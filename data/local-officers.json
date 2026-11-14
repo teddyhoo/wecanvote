@@ -1,0 +1,4460 @@
+{
+  "schema": "wecanvote-virginia-local-constitutional-officers-v1",
+  "generated": "2026-11-11",
+  "state": "Virginia",
+  "description": "Constitutional officers for all 133 Virginia localities (95 counties + 38 independent cities)",
+  "notes": {
+    "officer_types": [
+      "Commonwealth's Attorney",
+      "Sheriff",
+      "Commissioner of the Revenue",
+      "Treasurer",
+      "Clerk of the Circuit Court"
+    ],
+    "election_cycle": "Constitutional officers serve 4-year terms (last general election Nov 2023, next Nov 2027). Clerks of Circuit Court serve 8-year terms (last elected Nov 2023, next Nov 2031).",
+    "party_codes": {
+      "D": "Democrat",
+      "R": "Republican",
+      "I": "Independent",
+      "N/A": "Position abolished or not elected",
+      "NC": "Not confirmed - party affiliation not found in public records"
+    },
+    "abolished_positions": "Some localities operating under alternate government forms have abolished Commissioner of Revenue and/or Treasurer positions. Functions are handled by appointed staff.",
+    "shared_officers": "Some smaller independent cities share constitutional officers with adjacent counties."
+  },
+  "summary": {
+    "total_localities": 133,
+    "counties": 95,
+    "independent_cities": 38,
+    "theoretical_positions": 665,
+    "positions_abolished": 10,
+    "active_positions": 655,
+    "localities_with_abolished_positions": [
+      {
+        "name": "Albemarle County",
+        "abolished": [
+          "Commissioner of the Revenue",
+          "Treasurer"
+        ]
+      },
+      {
+        "name": "Fairfax County",
+        "abolished": [
+          "Commissioner of the Revenue",
+          "Treasurer"
+        ]
+      },
+      {
+        "name": "Henrico County",
+        "abolished": [
+          "Commissioner of the Revenue",
+          "Treasurer"
+        ]
+      },
+      {
+        "name": "Prince William County",
+        "abolished": [
+          "Commissioner of the Revenue",
+          "Treasurer"
+        ]
+      },
+      {
+        "name": "Alexandria (City)",
+        "abolished": [
+          "Commissioner of the Revenue",
+          "Treasurer"
+        ]
+      },
+      {
+        "name": "Richmond (City)",
+        "abolished": [
+          "Commissioner of the Revenue"
+        ]
+      }
+    ],
+    "shared_officer_arrangements": [
+      {
+        "cities": [
+          "Covington"
+        ],
+        "county": "Alleghany County",
+        "shared": [
+          "Commonwealth's Attorney",
+          "Sheriff",
+          "Clerk of the Circuit Court"
+        ]
+      },
+      {
+        "cities": [
+          "Emporia"
+        ],
+        "county": "Greensville County",
+        "shared": [
+          "Commonwealth's Attorney",
+          "Sheriff",
+          "Clerk of the Circuit Court"
+        ]
+      },
+      {
+        "cities": [
+          "Fairfax City"
+        ],
+        "county": "Fairfax County",
+        "shared": [
+          "Commonwealth's Attorney",
+          "Sheriff",
+          "Clerk of the Circuit Court"
+        ]
+      },
+      {
+        "cities": [
+          "Falls Church"
+        ],
+        "county": "Arlington County",
+        "shared": [
+          "Commonwealth's Attorney",
+          "Clerk of the Circuit Court"
+        ]
+      },
+      {
+        "cities": [
+          "Franklin"
+        ],
+        "county": "Southampton County",
+        "shared": [
+          "Commonwealth's Attorney",
+          "Sheriff",
+          "Clerk of the Circuit Court"
+        ]
+      },
+      {
+        "cities": [
+          "Galax"
+        ],
+        "county": "Grayson County",
+        "shared": [
+          "Commonwealth's Attorney",
+          "Sheriff",
+          "Treasurer"
+        ]
+      },
+      {
+        "cities": [
+          "Harrisonburg"
+        ],
+        "county": "Rockingham County",
+        "shared": [
+          "Clerk of the Circuit Court"
+        ]
+      },
+      {
+        "cities": [
+          "Lexington"
+        ],
+        "county": "Rockbridge County",
+        "shared": [
+          "Commonwealth's Attorney",
+          "Sheriff",
+          "Clerk of the Circuit Court"
+        ]
+      },
+      {
+        "cities": [
+          "Manassas",
+          "Manassas Park"
+        ],
+        "county": "Prince William County",
+        "shared": [
+          "Commonwealth's Attorney",
+          "Sheriff",
+          "Clerk of the Circuit Court"
+        ]
+      },
+      {
+        "cities": [
+          "Norton"
+        ],
+        "county": "Wise County",
+        "shared": [
+          "Commonwealth's Attorney",
+          "Clerk of the Circuit Court"
+        ]
+      },
+      {
+        "cities": [
+          "Poquoson"
+        ],
+        "county": "York County",
+        "shared": [
+          "Commonwealth's Attorney",
+          "Sheriff",
+          "Clerk of the Circuit Court"
+        ]
+      },
+      {
+        "cities": [
+          "Salem"
+        ],
+        "county": "Roanoke County",
+        "shared": [
+          "Clerk of the Circuit Court"
+        ]
+      },
+      {
+        "cities": [
+          "Williamsburg"
+        ],
+        "county": "James City County",
+        "shared": [
+          "Commonwealth's Attorney",
+          "Sheriff",
+          "Treasurer",
+          "Clerk of the Circuit Court"
+        ]
+      }
+    ]
+  },
+  "localities": [
+    {
+      "name": "Alexandria",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Bryan L. Porter",
+          "party": "D"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Sean Casey",
+          "party": "D"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": null,
+          "party": "N/A",
+          "status": "abolished",
+          "notes": "Abolished by charter 1974; functions handled by Director of Finance"
+        },
+        {
+          "office": "Treasurer",
+          "name": null,
+          "party": "N/A",
+          "status": "abolished",
+          "notes": "Abolished by charter 1974; functions handled by Director of Finance"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "J. Greg Parks",
+          "party": "D"
+        }
+      ]
+    },
+    {
+      "name": "Bristol",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Jerry Allen Wolfe",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "R. Tyrone Foster",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Cloe-Eva Barker",
+          "party": "D"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Angelia 'Angel' Britt",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Kelly L. Flannagan",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Buena Vista",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Joshua Elrod",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Randy Hamilton",
+          "party": "NC"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Ashton C. Beverley",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Amarilis 'Amy' Hudson",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Christopher W. Coleman",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Charlottesville",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Joseph D. Platania",
+          "party": "D"
+        },
+        {
+          "office": "Sheriff",
+          "name": "James E. Brown III",
+          "party": "D"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Todd D. Divers",
+          "party": "D"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Jason A. Vandever",
+          "party": "D"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Llezelle Agustin Dugger",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Chesapeake",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Matthew Hamel",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Wallace Chadwick III",
+          "party": "R",
+          "notes": "Elected Nov 2025, succeeding Dave Rosado"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Victoria Proffitt",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Corrie Kring",
+          "party": "D"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Alan P. Krasnoff",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Colonial Heights",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "A. Gray Collins III",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Todd B. Wilson",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Bill Feasenmyer Jr.",
+          "party": "NC",
+          "notes": "Re-elected 2025"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Teresa H. Cherry",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Stacy L. Stafford",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Covington",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Ann Gardner",
+          "party": "NC",
+          "notes": "Shared with Alleghany County"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Kyle Matt Moore",
+          "party": "NC",
+          "notes": "Shared with Alleghany County"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Crystal Hoke",
+          "party": "NC",
+          "notes": "Sworn in Dec 2025"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Gisela Roldan",
+          "party": "NC",
+          "notes": "Sworn in 2025"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Debra N. Byer",
+          "party": "NC",
+          "notes": "Shared with Alleghany County"
+        }
+      ]
+    },
+    {
+      "name": "Danville",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Michael J. Newman",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Michael S. Mondul",
+          "party": "NC"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Jack Thomson III",
+          "party": "NC",
+          "notes": "Sworn in 2026"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Sheila Williamson-Branch",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Gerald A. Gibson",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Emporia",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Phillip J. Nichols Jr.",
+          "party": "NC",
+          "notes": "Shared with Greensville County"
+        },
+        {
+          "office": "Sheriff",
+          "name": "William T. 'Tim' Jarratt Jr.",
+          "party": "NC",
+          "notes": "Shared with Greensville County"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Joyce Prince",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Karen Taylor",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Linda B. Edwards",
+          "party": "NC",
+          "notes": "Shared with Greensville County"
+        }
+      ]
+    },
+    {
+      "name": "Fairfax City",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Steve T. Descano",
+          "party": "D",
+          "notes": "Shared with Fairfax County"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Stacey Kincaid",
+          "party": "D",
+          "notes": "Shared with Fairfax County"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "William Page Johnson II",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Tom Scibilia",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Christopher J. Falcon",
+          "party": "NC",
+          "notes": "Shared with Fairfax County"
+        }
+      ]
+    },
+    {
+      "name": "Falls Church",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Parisa Dehghani-Tafti",
+          "party": "D",
+          "notes": "Shared with Arlington County"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Metin 'Matt' Cay",
+          "party": "D"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Tom Clinton",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Jody Acosta",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Paul Ferguson",
+          "party": "NC",
+          "notes": "Shared with Arlington County"
+        }
+      ]
+    },
+    {
+      "name": "Franklin",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Eric A. Cooke",
+          "party": "NC",
+          "notes": "Shared with Southampton County"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Josh A. Wyche Sr.",
+          "party": "NC",
+          "notes": "Shared with Southampton County"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Selenia Boone",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Dinah Babb",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Rick Francis",
+          "party": "NC",
+          "notes": "Shared with Southampton County"
+        }
+      ]
+    },
+    {
+      "name": "Fredericksburg",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Elizabeth K. 'Libby' Humphries",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Rashawn D. Cowles",
+          "party": "NC"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Tamara Stuart",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Marion Bowman",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Jeff Small",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Galax",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Brandon R. Boyles",
+          "party": "NC",
+          "notes": "Shared with Grayson County"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Richard A. Vaughan",
+          "party": "NC",
+          "notes": "Shared with Grayson County"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Rene' H. Funk",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "R. Pete Hall Jr.",
+          "party": "NC",
+          "notes": "Shared with Grayson County"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Gerald Goad / Susan M. Herrington",
+          "party": "NC",
+          "notes": "Depends on property location; shared with Carroll/Grayson Counties"
+        }
+      ]
+    },
+    {
+      "name": "Hampton",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Anton A. Bell",
+          "party": "D"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Karen E. Bowden",
+          "party": "D"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Michael Harris",
+          "party": "D",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Christine 'Chris' Snead",
+          "party": "D"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Linda Batchelor Smith",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Harrisonburg",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Marsha Garst",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Bryan Hutcheson",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Dan Cullers",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "L. Todd Garber",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Chaz W. Haywood",
+          "party": "R",
+          "notes": "Shared with Rockingham County"
+        }
+      ]
+    },
+    {
+      "name": "Hopewell",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Richard K. 'Rick' Newman",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Travis L. Stanley",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Debra Kloske Reason",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Jason A. Yancey",
+          "party": "I",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Tamara J. Ward",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Lexington",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Jared L. Moon",
+          "party": "R",
+          "notes": "Shared with Rockbridge County"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Tony A. McFaddin Jr.",
+          "party": "I",
+          "notes": "Shared with Rockbridge County"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Kelly Glass",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Pat DeLaney",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Michelle M. Trout",
+          "party": "NC",
+          "notes": "Shared with Rockbridge County"
+        }
+      ]
+    },
+    {
+      "name": "Lynchburg",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Bethany Harrison",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Donald Sloan",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Mitchell Nuckles",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Brian Triplett",
+          "party": "R",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Kenneth T. Swisher",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Manassas",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Amy Ashworth",
+          "party": "D",
+          "notes": "Shared with Prince William County/Manassas Park"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Glendell Hill",
+          "party": "R",
+          "notes": "Shared with Prince William County/Manassas Park"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Tim Demeria",
+          "party": "D",
+          "notes": "Re-elected 2025"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Patricia Richie-Folks",
+          "party": "D",
+          "notes": "Re-elected 2025"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Jacqueline C. Smith",
+          "party": "D",
+          "notes": "Shared with Prince William County/Manassas Park"
+        }
+      ]
+    },
+    {
+      "name": "Manassas Park",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Amy Ashworth",
+          "party": "D",
+          "notes": "Shared with Prince William County/Manassas"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Glendell Hill",
+          "party": "R",
+          "notes": "Shared with Prince William County/Manassas"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Lucy Pullen",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Donald Shuemaker",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Jacqueline C. Smith",
+          "party": "D",
+          "notes": "Shared with Prince William County/Manassas"
+        }
+      ]
+    },
+    {
+      "name": "Martinsville",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Patrick Flinn",
+          "party": "I",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Michael Law",
+          "party": "NC",
+          "notes": "Appointed after Steve Draper deceased Aug 2026"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Ruth Easley",
+          "party": "I",
+          "notes": "Re-elected 2025"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Sheila Clark",
+          "party": "I",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Jean P. Nunn",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Newport News",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Shannon Jones",
+          "party": "D",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Gabriel A. 'Gabe' Morgan",
+          "party": "D"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Tiffany M. Boyle",
+          "party": "D"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Sanu Y. Dieng-Cooper",
+          "party": "D",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Angela F. Reason",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Norfolk",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Ramin Fatehi",
+          "party": "D"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Joseph P. 'Joe' Baron",
+          "party": "D"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Blythe A. Scott",
+          "party": "D"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Daun Sessoms Hester",
+          "party": "D"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "George E. Schaefer III",
+          "party": "D"
+        }
+      ]
+    },
+    {
+      "name": "Norton",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Steven Craig Davis",
+          "party": "NC",
+          "notes": "Shared with Wise County"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Jason F. McConnell",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Marcus L. Adkins Jr.",
+          "party": "I",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Kristy L. Wells",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Dezarah Hall",
+          "party": "NC",
+          "notes": "Shared with Wise County"
+        }
+      ]
+    },
+    {
+      "name": "Petersburg",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Tiffany Buckner",
+          "party": "D"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Vanessa Reese Crawford",
+          "party": "D"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Brittany C. Flowers",
+          "party": "D"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Paul Z. Mullin Jr.",
+          "party": "D"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Maytee E. Parham",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Poquoson",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Krystyn Reid",
+          "party": "R",
+          "notes": "Shared with York County"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Ron Montgomery",
+          "party": "R",
+          "notes": "Shared with York County"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Joseph 'Joe' Coccimiglio",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Steven D. Clarke",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Kristen N. Nelson",
+          "party": "NC",
+          "notes": "Shared with York County"
+        }
+      ]
+    },
+    {
+      "name": "Portsmouth",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Stephanie N. Morales",
+          "party": "D"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Michael A. Moore",
+          "party": "NC"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Franklin D. Edmondson",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Paige D. Cherry",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Cynthia P. Morrison",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Radford",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Chris Rehak",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Mark R. Armentrout",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Kelsey Marletta",
+          "party": "D",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Joy Morrison",
+          "party": "D",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Ann Howard",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Richmond City",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Colette W. McEachin",
+          "party": "D"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Antionette Irving",
+          "party": "D"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": null,
+          "party": "N/A",
+          "status": "abolished",
+          "notes": "Not elected in Richmond; assessment functions handled by appointed City Assessor"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Nichole Armstead",
+          "party": "D"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Edward Jewett",
+          "party": "D"
+        }
+      ]
+    },
+    {
+      "name": "Roanoke City",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "John M. McNeil Jr.",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Antonio D. Hash",
+          "party": "NC"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Ryan S. LaFountain",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Tasha L. Burkett",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Brenda S. Hamilton",
+          "party": "D"
+        }
+      ]
+    },
+    {
+      "name": "Salem",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Matthew J. Pollard",
+          "party": "NC",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Christopher G. 'Chris' Shelor",
+          "party": "NC",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Kristie D. Chittum",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Danielle C. Crawford",
+          "party": "NC",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "W. Michael Galliher",
+          "party": "R",
+          "notes": "Shared with Roanoke County"
+        }
+      ]
+    },
+    {
+      "name": "Staunton",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "John Baber II",
+          "party": "NC",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Chris M. Hartless",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Maggie Ragon",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Richard R. 'Rick' Johnson",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Staci N. Falls",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Suffolk",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Narendra R. Pleas",
+          "party": "D"
+        },
+        {
+          "office": "Sheriff",
+          "name": "David D. Miles",
+          "party": "NC"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Susan L. Draper",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Andrew Owen",
+          "party": "NC",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "W. Randolph Carter Jr.",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Virginia Beach",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Colin Stolle",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Rocky Holcomb",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Philip Kellam",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Leigh Henderson",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Tina Sinnen",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Waynesboro",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "David L. Ledbetter",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Christopher Johnson Jr.",
+          "party": "NC"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Sabrina von Schilling",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Stephanie M. Beverage",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Nicole A. Briggs",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Williamsburg",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Nate Green",
+          "party": "R",
+          "notes": "Shared with James City County"
+        },
+        {
+          "office": "Sheriff",
+          "name": "David J. Hardin",
+          "party": "R",
+          "notes": "Shared with James City County"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Cash Arehart",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Jennifer Tomes",
+          "party": "R",
+          "notes": "Shared with James City County"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Elizabeth O'Connor",
+          "party": "R",
+          "notes": "Shared with James City County"
+        }
+      ]
+    },
+    {
+      "name": "Winchester",
+      "type": "independent_city",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Heather D. Hovermale",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "William E. Sales Jr.",
+          "party": "NC",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Ann T. Burkholder",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Gregory E. Price",
+          "party": "NC",
+          "notes": "Elected 2025"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "William D. Gardner",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Accomack County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "J. Spencer Morgan III",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "W. Todd Wessells",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Kimberly A. Satterwhite",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "James A. Lilliston Sr.",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Talia Custis Taylor",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Albemarle County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Jim Hingeley",
+          "party": "D"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Chan Bryant",
+          "party": "D"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": null,
+          "party": "N/A",
+          "status": "abolished",
+          "notes": "Abolished under alternate government form; functions handled by Director of Finance"
+        },
+        {
+          "office": "Treasurer",
+          "name": null,
+          "party": "N/A",
+          "status": "abolished",
+          "notes": "Abolished under alternate government form; functions handled by Director of Finance"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Jon R. Zug",
+          "party": "D"
+        }
+      ]
+    },
+    {
+      "name": "Alleghany County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Ann Gardner",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Kyle Moore",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Sheila K. Selleck",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Teresa S. Brown",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Debra N. Byer",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Amelia County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Lee R. Harrison",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Ricky L. Walker",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Laura M. Walsh",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Stephanie Gough Coleman",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Marilyn L. Wilson",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Amherst County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "W. Lyle Carver",
+          "party": "I",
+          "notes": "R-endorsed"
+        },
+        {
+          "office": "Sheriff",
+          "name": "L.J. 'Jimmy' Ayers III",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Jane L. Irby",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Joanne A. Carden",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Deborah C. Mozingo",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Appomattox County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Leslie M. 'Les' Fleet",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "R.N. 'Robby' Richardson",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Sara R. Henderson",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Victoria C. Phelps",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Janet A. Hix",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Arlington County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Parisa Dehghani-Tafti",
+          "party": "D"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Jose Quiroz",
+          "party": "D"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Kim Klingler",
+          "party": "D"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Kim Rucker",
+          "party": "D",
+          "notes": "Succeeded Carla de la Pava (retired Jul 2026); won Nov 2026 special election"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Paul F. Ferguson",
+          "party": "D"
+        }
+      ]
+    },
+    {
+      "name": "Augusta County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Timothy A. Martin",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Donald L. Smith",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "George E. Price",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "David L. Bourne",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Steve Landes",
+          "party": "R",
+          "notes": "Former Virginia House of Delegates member"
+        }
+      ]
+    },
+    {
+      "name": "Bath County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Charles S. Moore",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Robert W. Plecker",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Angel M. Grimm",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Pamela H. Webb",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Annette T. Loan",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Bedford County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Christopher Dolen",
+          "party": "R",
+          "notes": "Acting; W.W. 'Wes' Nance (R) elevated to circuit court judge"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Mike W. Miller",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Tracy T. Patterson",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "William M. Perrow",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Judy E. Reynolds",
+          "party": "R"
+        }
+      ]
+    },
+    {
+      "name": "Bland County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Patrick D. White",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Jason R. Ramsey",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Cindy U. Wright",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "K. Adam Kidd",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Lisa A. Hall",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Botetourt County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "John R.H. Alexander II",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Matthew T. Ward",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Christopher T. Booth",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Donna C. Boothe",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Tommy L. Moore",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Brunswick County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Meredith A. Smith",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Brian K. Roberts",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Camilla Clayton-Bright",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Jacqueline K. Mangrum",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Jacqueline S. Morgan",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Buchanan County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "M. Nikki Stiltner",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "John C. McClanahan",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "A. Ruth Horn",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Lonnie Keith Boyd",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Beverly S. Tiller",
+          "party": "D"
+        }
+      ]
+    },
+    {
+      "name": "Buckingham County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Kemper M. Beasley III",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "William G. 'Billy' Kidd Jr.",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Stephanie D. Love",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Christy L. Christian",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Justin D. Midkiff",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Campbell County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Paul A. McAndrews",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Winston W. 'Whit' Clark III",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Michele L. Roakes",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Manda R. Witkowski",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Valerie P. Younger",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Caroline County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Benjamin P. Heidt",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "C. Scott Moser",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Mark R. Bissoon",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Brittany E. Eisenbrown",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Susan W. Minarchi",
+          "party": "R"
+        }
+      ]
+    },
+    {
+      "name": "Carroll County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Roger D. Brooks",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Kevin A. Kemp",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "A. Wade Marion",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Malette A. Pickett",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Gerald R. Goad",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Charles City County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Tyler A. Klink",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Jayson T. Crawley",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Candice J. Jones",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Kourtney B. Brown",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Victoria E. Cox-Washington",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Charlotte County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Daniel J. Farnsworth Jr.",
+          "party": "R",
+          "notes": "Elected Nov 2025"
+        },
+        {
+          "office": "Sheriff",
+          "name": "James R. 'Randy' Grissom",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Naisha Pridgen Carter",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Sara E. Crawford",
+          "party": "I",
+          "notes": "Interim; appointed Oct 2025"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Annette Clowdis",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Chesterfield County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Erin B. Barr",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Karl S. Leonard",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Jenefer Hughes",
+          "party": "D"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Rebecca Longnaker",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Amanda L. Pohl",
+          "party": "D"
+        }
+      ]
+    },
+    {
+      "name": "Clarke County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Matthew E. Bass",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Travis Sumption",
+          "party": "NC"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Donna Peake",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Sharon E. Keeler",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "April Wilkerson",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Craig County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Matthew Dunne",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Trevor Craddock",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Danielle H. Snider",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Jackie Myers Parsons",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Sharon P. Oliver",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Culpeper County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Russell L. 'Russ' Rabb III",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Timothy W. Chilton",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Terry Leigh Yowell",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Missy Norris White",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Carson W. Beard",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Cumberland County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Wendy J. Hannah",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Darrell L. Hodges",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Julie A. Phillips",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "L.O. Pfeiffer Jr.",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Deidre D. Martin",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Dickenson County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Stephen W. Mullins",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Jeremy D. Fleming",
+          "party": "I",
+          "notes": "Formerly Democrat; left party 2021"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Shelly B. Mullins",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Angela Rakes",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Joshua R. Evans",
+          "party": "R"
+        }
+      ]
+    },
+    {
+      "name": "Dinwiddie County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Amanda N. Mann",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "D.T. 'Duck' Adams",
+          "party": "D"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Lori K. Stevens",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Jennifer Carraway Perkins",
+          "party": "D"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Barrett Chappell",
+          "party": "D"
+        }
+      ]
+    },
+    {
+      "name": "Essex County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "James M. Sitton II",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Walter 'Arnie' Holmes",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Kristen Andrews Foster",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Penny Davis",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Christina Ambrose",
+          "party": "NC",
+          "notes": "Appointed Jul 2023"
+        }
+      ]
+    },
+    {
+      "name": "Fairfax County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Steve T. Descano",
+          "party": "D"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Stacey Kincaid",
+          "party": "D"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": null,
+          "party": "N/A",
+          "status": "abolished",
+          "notes": "Abolished under Urban County Executive government form; functions handled by Director of Finance"
+        },
+        {
+          "office": "Treasurer",
+          "name": null,
+          "party": "N/A",
+          "status": "abolished",
+          "notes": "Abolished under Urban County Executive government form; functions handled by Director of Finance"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Christopher J. Falcon",
+          "party": "D"
+        }
+      ]
+    },
+    {
+      "name": "Fauquier County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Scott C. Hook",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Robert P. 'Bob' Mosier",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Eric Maybach",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Tanya Remson Wilcox",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Gail H. Barb",
+          "party": "R"
+        }
+      ]
+    },
+    {
+      "name": "Floyd County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "William Eric Branscom",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Brian Craig",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Lisa D. Baker",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Melissa M. Keith",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Rhonda T. Vaughn",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Fluvanna County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Jeff Haislip",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Eric Hess",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Lauren R. Sheridan",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Debbie Rittenhouse",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Tristana Treadway",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Franklin County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "W. Cooper Brown",
+          "party": "NC",
+          "notes": "Won 2022 special election"
+        },
+        {
+          "office": "Sheriff",
+          "name": "W.Q. 'Bill' Overton Jr.",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Margaret S. Torrence",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Susan Wray",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Teresa J. Brown",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Frederick County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Ross P. Spicer",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "L.W. 'Lenny' Millholland",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Tonya C. Sibert",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "C. William 'Bill' Orndoff Jr.",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Sarah J. Kahle",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Giles County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Robert M. Lilly Jr.",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "W. Morgan Millirons",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Lisa Corell",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Angela L. Higginbotham",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Sherry E. Gautier",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Gloucester County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "John T. Dusewicz",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Darrell W. Warren Jr.",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "JoAnne Harris",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Tara L. Thomas",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Gloria J. Owens",
+          "party": "NC",
+          "notes": "Interim; special election scheduled Nov 2026"
+        }
+      ]
+    },
+    {
+      "name": "Goochland County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "John Lumpkins",
+          "party": "I",
+          "notes": "R-endorsed"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Steven N. Creasey",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Jennifer Brown",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Pamela E. Duncan",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Amanda Adams",
+          "party": "R"
+        }
+      ]
+    },
+    {
+      "name": "Grayson County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Brandon Boyles",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Gary C. Hash",
+          "party": "NC",
+          "notes": "Interim Jan 2026; won Nov 2026 special election"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Jessica Vaughan",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Sarah Hash-Trimble",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Renee Hall Nester",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Greene County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Edwin 'Win' Consolvo",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Steven S. Smith",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Kim Tate",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Stephanie Deal",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Ashby Lamb-Gomez",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Greensville County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Phillip J. Nichols Jr.",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "William T. 'Tim' Jarratt Jr.",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Martha S. Swenson",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Pamela A. Lifsey",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Linda B. Edwards",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Halifax County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Tracy Q. Martin",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Fred S. Clark",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Brenda P. Powell",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Shana Hetzell",
+          "party": "NC",
+          "notes": "Interim"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Cathy Cosby",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Hanover County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Mackenzie K. Babichenko",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Gregory W. Six",
+          "party": "NC",
+          "notes": "Appointed interim Mar 2026; won Nov 2026 special election"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "T. Scott Harris",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Timothy R. Boschen",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Frank D. Hargrove Jr.",
+          "party": "R"
+        }
+      ]
+    },
+    {
+      "name": "Henrico County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Shannon L. Taylor",
+          "party": "D"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Alisa A. Gregory",
+          "party": "D"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": null,
+          "party": "N/A",
+          "status": "abolished",
+          "notes": "Abolished under County Manager government form (adopted 1934); functions handled by Department of Finance"
+        },
+        {
+          "office": "Treasurer",
+          "name": null,
+          "party": "N/A",
+          "status": "abolished",
+          "notes": "Abolished under County Manager government form (adopted 1934); functions handled by Department of Finance"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Heidi S. Barshinger",
+          "party": "R"
+        }
+      ]
+    },
+    {
+      "name": "Henry County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "M. Andrew Nester",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Wayne Davis",
+          "party": "I",
+          "notes": "Appointed interim Jul 2023; elected Nov 2023"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Tiffany R. Hairston",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Tiffanie Seay Hairston",
+          "party": "NC",
+          "notes": "Assumed role Feb 2026"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Katherine Minter Salgado",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Highland County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Megan Yelen",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Robert W. 'Bob' Kelly",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Yvonne Wimer",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Christy Harper",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Judy W. Hupman",
+          "party": "NC"
+        }
+      ],
+      "notes": "Virginia's least-populated county"
+    },
+    {
+      "name": "Isle of Wight County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Georgette C. Phillips",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "James R. Clarke Jr.",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Gerald H. Gwaltney",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Julie D. Slye",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Laura E. Smith",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "James City County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Nathan R. 'Nate' Green",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "David J. Hardin",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Richard W. Bradshaw",
+          "party": "D"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Jennifer D. 'Jenni' Tomes",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Elizabeth O'Connor",
+          "party": "R"
+        }
+      ]
+    },
+    {
+      "name": "King and Queen County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Meredith Adkins",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "William R. 'Rob' Balderson",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Kelly Norman Lumpkin",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Stephanie H. Sears",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Hattie M. Robinson",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "King George County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Keri A. Gusmann",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Chris A. Giles",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Regina K. Puckett",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Randy R. Jones",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Jessica M. Mattingly",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "King William County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Tiffany M. Webb",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Thomas D. 'Don' Lumpkin Jr.",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Karena Funkhouser",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Abbi N. Carlton",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Tina Glazebrook",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Lancaster County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Anthony Spencer",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Patrick McCranie",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Elizabeth 'Beth' Cornwell",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Bonnie J. Dickson",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Diane H. Mumford",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Lee County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "H. Fuller Cridlin",
+          "party": "D"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Gary B. Parsons",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Christopher R. Jones",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Nathan P. Cope",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "L. Rene Lamey",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Loudoun County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Robert D. 'Bob' Anderson",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Michael L. 'Mike' Chapman",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Robert S. Wertz",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Henry 'H. Roger' Eickelberg",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Gary Clemens",
+          "party": "R"
+        }
+      ]
+    },
+    {
+      "name": "Louisa County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "R.E. 'Rusty' McGuire",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Donald A. 'Donnie' Lowe",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Stacey Coleman Fletcher",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Henry B. Wash",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Patty Coleman Madison",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Lunenburg County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Rhonda K. Alexander",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Arthur Townsend Jr.",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Elizabeth Y. 'Liz' Hamlett",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Wanda B. Barnes",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Gordon F. Erby",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Madison County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Clarissa T. Berry",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Erik J. Weaver",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Brian L. Daniel",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Stephanie G. Murray",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Leeta D. Louk",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Mathews County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Kimberly Hensley",
+          "party": "NC",
+          "notes": "Appointed interim Feb 2026 following death of T. Marie Walls"
+        },
+        {
+          "office": "Sheriff",
+          "name": "L. April Edwards",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Les Hall",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Wendy Stewart",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Elizabeth Brown",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Mecklenburg County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "R. Allen Nash",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Robert W. 'Bobby' Hawkins Jr.",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Lisa Carlton Wagstaff",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Marsha Coleman Seamans",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Michelle Gregory Gordon",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Middlesex County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Michael T. Hurd",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Christopher J. Easter",
+          "party": "I",
+          "notes": "Won Nov 2026 special election; succeeded David P. Bushey"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Mae Burke Diggs",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Traci Wright",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Rachel Hartenbach",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Montgomery County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Patrick Jensen",
+          "party": "R",
+          "notes": "Took office Aug 2026; won Nov 2026 special election"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Robert G. Page",
+          "party": "R",
+          "notes": "Interim; Tim Brown (D) won Nov 2026 special election, pending swearing-in"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Brenda H. Winkle",
+          "party": "D"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Mary M. Weaver",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Tiffany M. Couch",
+          "party": "D"
+        }
+      ]
+    },
+    {
+      "name": "Nelson County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Daniel L. Rutherford",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Mark Embrey",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Kimberly T. 'Kim' Goff",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Neely T. Hull",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Lisa D. Bryant",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "New Kent County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "T. Scott Renick",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Lee S. Bailey",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Laura M. Ecimovic",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Charles H. Evelyn III",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Amy P. Crump",
+          "party": "R"
+        }
+      ]
+    },
+    {
+      "name": "Northampton County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Jack A. Thornton III",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "David L. Doughty Jr.",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Consuelo Gonzalez",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Kristin N. Willis",
+          "party": "I",
+          "notes": "Outgoing; Nolan Rayfield won Nov 2026 election"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Traci L. Johnson",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Northumberland County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Jane Blackwell Wrightson",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "John Beauchamp",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Todd E. Thomas",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Pamela A. 'Pam' King",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Deborah T. Bingham",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Nottoway County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Leanne E. Watrous",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Robert L. Jones Sr.",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Christy A. Hudson",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Tammie Raiford",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Kathryn L. 'Kate' Spence",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Orange County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "S. Page Higginbotham III",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Jason C. Smith",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Renee Lloyd Pope",
+          "party": "I"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Dawn W. Herndon",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Melissa Morris",
+          "party": "I"
+        }
+      ]
+    },
+    {
+      "name": "Page County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Chapman Good",
+          "party": "R",
+          "notes": "Elected Nov 2025"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Chad Cubbage",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Rebecca Smith",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Penny Gray",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "C. Grayson Markowitz",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Patrick County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Dayna K. Bobbitt",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Daniel M. 'Dan' Smith",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Glennda Morse",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Sandra K. Stone",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Morgan Boothe",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Pittsylvania County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Bryan Haskins",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Mike Taylor",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Robin Goard",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Vanessa Reynolds Scearce",
+          "party": "NC",
+          "notes": "Elected Nov 2025 special election"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Angie Reece Harris",
+          "party": "R"
+        }
+      ]
+    },
+    {
+      "name": "Powhatan County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Robert 'Rob' Cerullo",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Brad W. Nunnally",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "J.B. 'Jamie' Timberlake II",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Becky Nunnally",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Teresa Dobbins",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Prince Edward County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Megan L. Clark",
+          "party": "D"
+        },
+        {
+          "office": "Sheriff",
+          "name": "L.A. 'Tony' Epps",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Crystal M. Hensley",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Donna B. Nunnally",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "D. Lynnette Coe",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Prince George County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Susan O'Prandy Fierro",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "R.W. 'Buck' Vargo",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Lindsay A. Lane",
+          "party": "I",
+          "notes": "Interim; succeeded Darlene Rowsey (retired Dec 2025)"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Susan Clark Vargo",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Deborah H. 'Debbie' Edwards",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Prince William County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Amy Ashworth",
+          "party": "D"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Glendell Hill Sr.",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": null,
+          "party": "N/A",
+          "status": "abolished",
+          "notes": "Position does not exist; functions handled by appointed Director of Finance"
+        },
+        {
+          "office": "Treasurer",
+          "name": null,
+          "party": "N/A",
+          "status": "abolished",
+          "notes": "Position does not exist; functions handled by appointed Director of Finance"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Jacqueline C. Smith",
+          "party": "D"
+        }
+      ]
+    },
+    {
+      "name": "Pulaski County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Justin L. Griffith",
+          "party": "R",
+          "notes": "Formerly D; switched to R in 2022"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Michael W. 'Mike' Worrell",
+          "party": "R",
+          "notes": "Formerly D; switched to R in 2022"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Kim Matthews",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Melinda Worrell",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Spencer A. Rygas",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Rappahannock County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Arthur L. Goff",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Connie S. Compton",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Mary A. Graham",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Debra L. Knick",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Kaitlin R. Struckmann",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Richmond County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Elizabeth A. 'Libby' Trible",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Stephan B. 'Steve' Smith",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Jennifer W. Delano",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Kristie S. Brann",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Cheryl B. Pierson",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Roanoke County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Brian T. Holohan",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "J. Eric Orange",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "P. Jason Peters",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "F. Kevin Hutchins",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "W. Michael Galliher",
+          "party": "R"
+        }
+      ],
+      "notes": "All-Republican slate since 2023"
+    },
+    {
+      "name": "Rockbridge County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Jared L. Moon",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Tony A. McFaddin Jr.",
+          "party": "I",
+          "notes": "Elected Nov 2025"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Brooke N. Tomlin",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Melissa A. 'Missy' Whitesell",
+          "party": "I"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Michelle M. Trout",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Rockingham County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Marsha L. Garst",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Bryan F. Hutcheson",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "J. Daniel Cullers",
+          "party": "R"
+        },
+        {
+          "office": "Treasurer",
+          "name": "L. Todd Garber",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Chaz W. Haywood",
+          "party": "R"
+        }
+      ]
+    },
+    {
+      "name": "Russell County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Zack A. Stoots",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "William J. 'Bill' Watson",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Randy Williams",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Alicia McGlothlin",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "M. Katie Crabtree Patton",
+          "party": "R"
+        }
+      ]
+    },
+    {
+      "name": "Scott County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Kyle B. Kilgore",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Jeff B. Edds",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Tammy Tiller",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Kevin Helms",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Mark 'Bo' Taylor",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Shenandoah County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Elizabeth H. 'Lizzy' Cooper",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Timothy C. Carter",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Melissa D. Hockman",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Cindy A. George",
+          "party": "D"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Karla S. Ortts",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Smyth County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Phillip L. 'Bucky' Blevins Jr.",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "B.C. 'Chip' Shuler",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Bradley Powers",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Tom Burkett",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "John H. Graham",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Southampton County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Eric A. Cooke",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Josh A. Wyche Sr.",
+          "party": "D"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Amy Carr",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Cindy Edwards",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Richard L. Francis",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Spotsylvania County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Ryan G. Mehaffey",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Roger L. Harris",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Shellie Bowman",
+          "party": "NC",
+          "notes": "Won Nov 2026 special election; succeeded Deborah Williams (deceased Feb 2026)"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Larry Pritchett",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Christalyn M. Jett",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Stafford County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Eric Olsen",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "David P. Decatur",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Scott Mayausky",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Michael O. Sienkowski",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Kathy Sterne",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Surry County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Derek A. Davis",
+          "party": "I"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Carlos L. Turner",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Jonathan F. Judkins",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Onike Ruffin",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Thomas L.S. Mayes",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Sussex County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Regina T. Sykes",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Ernest L. Giles Sr.",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Ellen G. Boone",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Deste J. Cox",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Gary Williams",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Tazewell County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "J. Chris Plaster",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Brian Hieatt",
+          "party": "R",
+          "notes": "Formerly D; switched to R in 2020"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "David R. Anderson",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "David T. Larimer II",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Charity D. Hurst",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Warren County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "John S. Bell",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Crystal M. Cline",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Sherry T. Sours",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Janice M. Shanks",
+          "party": "R"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Angela 'Angie' M. Moore",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Washington County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Joshua S. Cumbow",
+          "party": "D"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Blake Andis",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "April Hamby Crabtree",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Fred W. Parker",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Patricia S. Moore",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Westmoreland County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Christopher D. Robison",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "C.O. Balderson",
+          "party": "I"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "William K. Hoover",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Bonnie Self",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Anne B. Garner",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Wise County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "M. Brett Hall",
+          "party": "NC"
+        },
+        {
+          "office": "Sheriff",
+          "name": "E. Grant Kilgore",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Douglas Mullins Jr.",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Delores W. Smith",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Dezarah Hall",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "Wythe County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Gerald E. Mabe II",
+          "party": "R",
+          "notes": "Acting"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Anthony Cline",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Adam Linkous",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Lori Guynn",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Jeremiah Musser",
+          "party": "NC"
+        }
+      ]
+    },
+    {
+      "name": "York County",
+      "type": "county",
+      "officers": [
+        {
+          "office": "Commonwealth's Attorney",
+          "name": "Krystyn L. Reid",
+          "party": "R"
+        },
+        {
+          "office": "Sheriff",
+          "name": "Ron Montgomery",
+          "party": "R"
+        },
+        {
+          "office": "Commissioner of the Revenue",
+          "name": "Sarah K. Webb",
+          "party": "NC"
+        },
+        {
+          "office": "Treasurer",
+          "name": "Candice Kelley",
+          "party": "NC"
+        },
+        {
+          "office": "Clerk of the Circuit Court",
+          "name": "Kristen N. Nelson",
+          "party": "NC"
+        }
+      ]
+    }
+  ]
+}

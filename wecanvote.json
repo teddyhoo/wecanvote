@@ -1,0 +1,171 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WeCanVoteCandidateCard",
+  "type": "object",
+  "required": ["id", "metadata", "phylogenetic_traits", "presentation", "lineage_node"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "example": "cand_aoc_ny14"
+    },
+    "metadata": {
+      "type": "object",
+      "required": ["full_name", "office", "jurisdiction", "party_affiliation"],
+      "properties": {
+        "full_name": { "type": "string", "example": "Alexandria Ocasio-Cortez" },
+        "office": { "type": "string", "example": "U.S. House of Representatives" },
+        "jurisdiction": { "type": "string", "example": "NY-14" },
+        "party_affiliation": { "type": "string", "example": "Democratic" }
+      }
+    },
+    "phylogenetic_traits": {
+      "type": "object",
+      "description": "The 'Genome' layer: discrete binary/categorical traits used for phylogenetic cladogram distance calculations.",
+      "required": ["synapomorphies", "voting_matrix", "platform_stances", "caucus_membership", "donor_profile"],
+      "properties": {
+        "synapomorphies": {
+          "type": "array",
+          "description": "Key derived traits defining clade branch points.",
+          "items": { "type": "string" },
+          "example": ["REJECTS_CORPORATE_PAC", "MEDICARE_FOR_ALL_SPONSOR", "GREEN_NEW_DEAL_AUTHOR"]
+        },
+        "voting_matrix": {
+          "type": "object",
+          "description": "Binary roll-call markers (1 = Yea, 0 = Nay, -1 = Abstained/Absent).",
+          "additionalProperties": {
+            "type": "integer",
+            "enum": [-1, 0, 1]
+          },
+          "example": {
+            "bill_hr1_2023": 1,
+            "bill_hr45_2024": 0,
+            "bill_s12_2024": -1
+          }
+        },
+        "platform_stances": {
+          "type": "object",
+          "description": "Categorical position spectrums across core issue vectors.",
+          "additionalProperties": {
+            "type": "string",
+            "enum": ["PROPORTIONAL", "INCREMENTAL", "STATUS_QUO", "DEREGULATORY", "ABOLITIONIST"]
+          },
+          "example": {
+            "climate_policy": "ABOLITIONIST",
+            "healthcare": "PROPORTIONAL",
+            "campaign_finance": "ABOLITIONIST"
+          }
+        },
+        "caucus_membership": {
+          "type": "array",
+          "items": { "type": "string" },
+          "example": ["Congressional Progressive Caucus", "DSA National"]
+        },
+        "donor_profile": {
+          "type": "object",
+          "properties": {
+            "small_dollar_ratio": { "type": "number", "minimum": 0.0, "maximum": 1.0, "example": 0.78 },
+            "pac_ratio": { "type": "number", "minimum": 0.0, "maximum": 1.0, "example": 0.02 },
+            "self_funded_ratio": { "type": "number", "minimum": 0.0, "maximum": 1.0, "example": 0.00 }
+          }
+        }
+      }
+    },
+    "presentation": {
+      "type": "object",
+      "description": "The 'Phenotype' & Card Layer: attributes visible on the physical or interactive card face.",
+      "required": ["card_rarity", "rhetorical_style", "card_stats", "visual_assets"],
+      "properties": {
+        "card_rarity": {
+          "type": "string",
+          "enum": ["COMMON", "RARE", "EPIC", "LEGENDARY"],
+          "example": "EPIC"
+        },
+        "rhetorical_style": {
+          "type": "string",
+          "description": "Phenotypic expression in media/campaigning.",
+          "enum": ["POPULIST_INSURGENT", "INSTITUTIONAL_CENTRIST", "TRADITIONAL_CONSERVATIVE", "LIBERTARIAN_RADICAL"],
+          "example": "POPULIST_INSURGENT"
+        },
+        "card_stats": {
+          "type": "object",
+          "description": "Normalized 1-100 values driving gameplay mechanics and comparison charts.",
+          "properties": {
+            "bipartisanship_score": { "type": "integer", "minimum": 1, "maximum": 100, "example": 24 },
+            "party_line_fidelity": { "type": "integer", "minimum": 1, "maximum": 100, "example": 89 },
+            "legislative_effectiveness": { "type": "integer", "minimum": 1, "maximum": 100, "example": 68 },
+            "grassroots_power": { "type": "integer", "minimum": 1, "maximum": 100, "example": 95 }
+          }
+        },
+        "visual_assets": {
+          "type": "object",
+          "properties": {
+            "avatar_url": { "type": "string", "format": "uri" },
+            "card_frame_theme": { "type": "string", "example": "PROGRESSIVE_CLADE_HOLO" }
+          }
+        }
+      }
+    },
+    "lineage_node": {
+      "type": "object",
+      "description": "Tree coordinate metadata for mapping on phylogenetic cladograms.",
+      "required": ["clade_id", "ancestral_node_id", "divergence_distance"],
+      "properties": {
+        "clade_id": { "type": "string", "example": "clade_dem_left_socialist" },
+        "ancestral_node_id": { "type": "string", "example": "node_new_deal_legacy" },
+        "divergence_distance": {
+          "type": "number",
+          "description": "Distance metric (e.g., Hamming/Jaccard) from the party baseline node.",
+          "example": 0.42
+        }
+      }
+    }
+  }
+}
+
+{
+  "id": "cand_aoc_ny14",
+  "metadata": {
+    "full_name": "Alexandria Ocasio-Cortez",
+    "office": "U.S. House of Representatives",
+    "jurisdiction": "NY-14",
+    "party_affiliation": "Democratic"
+  },
+  "phylogenetic_traits": {
+    "synapomorphies": ["REJECTS_CORPORATE_PAC", "GREEN_NEW_DEAL_AUTHOR", "MEDICARE_FOR_ALL_SPONSOR"],
+    "voting_matrix": {
+      "bill_hr1_2023": 1,
+      "bill_hr45_2024": 0,
+      "bill_s12_2024": -1
+    },
+    "platform_stances": {
+      "climate_policy": "ABOLITIONIST",
+      "healthcare": "PROPORTIONAL",
+      "campaign_finance": "ABOLITIONIST"
+    },
+    "caucus_membership": ["Congressional Progressive Caucus", "DSA National"],
+    "donor_profile": {
+      "small_dollar_ratio": 0.78,
+      "pac_ratio": 0.02,
+      "self_funded_ratio": 0.00
+    }
+  },
+  "presentation": {
+    "card_rarity": "EPIC",
+    "rhetorical_style": "POPULIST_INSURGENT",
+    "card_stats": {
+      "bipartisanship_score": 24,
+      "party_line_fidelity": 89,
+      "legislative_effectiveness": 68,
+      "grassroots_power": 95
+    },
+    "visual_assets": {
+      "avatar_url": "https://wecanvote.org/assets/cards/cand_aoc_ny14.png",
+      "card_frame_theme": "PROGRESSIVE_CLADE_HOLO"
+    }
+  },
+  "lineage_node": {
+    "clade_id": "clade_dem_left_socialist",
+    "ancestral_node_id": "node_new_deal_legacy",
+    "divergence_distance": 0.42
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WeCanVote_DataSourcesRegistry",
+  "version": "1.0.0",
+  "sources": {
+    "federal_campaign_finance": {
+      "id": "openfec",
+      "name": "OpenFEC API",
+      "base_url": "https://api.open.fec.gov/v1",
+      "auth_type": "api_key",
+      "auth_header_param": "api_key",
+      "rate_limit_per_min": 1000,
+      "endpoints": {
+        "candidate_search": "/candidates/search/",
+        "candidate_detail": "/candidate/{candidate_id}/",
+        "candidate_totals": "/candidate/{candidate_id}/totals/",
+        "committee_financials": "/committee/{committee_id}/totals/"
+      },
+      "target_schema_mapping": {
+        "candidate_id": "id",
+        "name": "metadata.full_name",
+        "office_full": "metadata.office",
+        "state": "metadata.jurisdiction",
+        "party": "metadata.party_affiliation",
+        "receipts": "phylogenetic_traits.donor_profile.total_receipts"
+      }
+    },
+    "federal_legislative_records": {
+      "id": "congress_gov",
+      "name": "Congress.gov API v3",
+      "base_url": "https://api.congress.gov/v3",
+      "auth_type": "api_key",
+      "auth_header_param": "api_key",
+      "rate_limit_per_min": 250,
+      "endpoints": {
+        "member_detail": "/member/{bioguide_id}",
+        "sponsored_legislation": "/member/{bioguide_id}/sponsored-legislation",
+        "house_roll_call": "/house-vote/{congress}/{session}/{vote_number}/members"
+      },
+      "target_schema_mapping": {
+        "bioguideId": "lineage_node.external_ids.bioguide",
+        "sponsoredLegislation": "phylogenetic_traits.synapomorphies"
+      }
+    },
+    "state_legislative_records": {
+      "id": "open_states",
+      "name": "Open States REST API v3",
+      "base_url": "https://v3.openstates.org",
+      "auth_type": "api_key",
+      "auth_header_name": "X-API-KEY",
+      "rate_limit_per_min": 300,
+      "endpoints": {
+        "people": "/people",
+        "bills": "/bills",
+        "jurisdictions": "/jurisdictions"
+      },
+      "target_schema_mapping": {
+        "id": "lineage_node.external_ids.openstates",
+        "name": "metadata.full_name",
+        "current_role": "metadata.office",
+        "links": "presentation.visual_assets.web_links"
+      }
+    },
+    "watchdog_analytics": {
+      "id": "propublica_congress",
+      "name": "ProPublica Congress API",
+      "base_url": "https://projects.propublica.org/congress/v1",
+      "auth_type": "api_key",
+      "auth_header_name": "X-API-Key",
+      "endpoints": {
+        "member_profile": "/members/{member_id}.json",
+        "member_votes": "/members/{member_id}/votes.json"
+      },
+      "target_schema_mapping": {
+        "votes_with_party_pct": "presentation.card_stats.party_line_fidelity",
+        "missed_votes_pct": "presentation.card_stats.attendance_rate"
+      }
+    }
+  }
+}

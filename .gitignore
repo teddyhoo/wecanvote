@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/source/
+lobbyist-cache/
+voting-cache/
+.env
+virginia-ga-voting-records.json

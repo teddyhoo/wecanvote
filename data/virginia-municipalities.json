@@ -1,0 +1,1014 @@
+{
+  "schema": "wecanvote-virginia-municipalities-v1",
+  "generated": "2026-11-14",
+  "count": 133,
+  "localities": [
+    {
+      "name": "Accomack",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 9,
+      "election_method": "By district; 4-year terms"
+    },
+    {
+      "name": "Albemarle",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 6,
+      "election_method": "By district; 4-year terms"
+    },
+    {
+      "name": "Alexandria",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "All at-large; 3-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected on separate ballot"
+    },
+    {
+      "name": "Alleghany",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": "By district; staggered terms"
+    },
+    {
+      "name": "Amelia",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": "By district; staggered terms"
+    },
+    {
+      "name": "Amherst",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": "By district"
+    },
+    {
+      "name": "Appomattox",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": "By district"
+    },
+    {
+      "name": "Arlington",
+      "type": "county",
+      "governing_body": "County Board",
+      "total_seats": 5,
+      "election_method": "All at-large; staggered 4-year terms"
+    },
+    {
+      "name": "Augusta",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": "By district"
+    },
+    {
+      "name": "Bath",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": "By district"
+    },
+    {
+      "name": "Bedford",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": "By district"
+    },
+    {
+      "name": "Bland",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 4,
+      "election_method": "By district"
+    },
+    {
+      "name": "Botetourt",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": "By district"
+    },
+    {
+      "name": "Bristol",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 5,
+      "election_method": "All at-large; staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Chosen by council"
+    },
+    {
+      "name": "Brunswick",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": "By district"
+    },
+    {
+      "name": "Buchanan",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": "By district"
+    },
+    {
+      "name": "Buckingham",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": "By district"
+    },
+    {
+      "name": "Buena Vista",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "Mayor at-large (2-yr term); 6 from 2 wards (4-yr staggered)",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Campbell",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": "By district"
+    },
+    {
+      "name": "Caroline",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 6,
+      "election_method": "By district; all elected simultaneously"
+    },
+    {
+      "name": "Carroll",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 6,
+      "election_method": "5 districts + 1 at-large"
+    },
+    {
+      "name": "Charles City",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 3,
+      "election_method": "By district"
+    },
+    {
+      "name": "Charlotte",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": "By district (A-G)"
+    },
+    {
+      "name": "Charlottesville",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 5,
+      "election_method": "All at-large; 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Chosen by council (2-year term)"
+    },
+    {
+      "name": "Chesapeake",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 9,
+      "election_method": "All at-large; nonpartisan; 4-year staggered terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Chesterfield",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": "By district; 4-year terms"
+    },
+    {
+      "name": "Clarke",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": "By district"
+    },
+    {
+      "name": "Colonial Heights",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "All at-large; staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Chosen by council"
+    },
+    {
+      "name": "Covington",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 5,
+      "election_method": "By district; one per 5 voting districts; 4-year terms",
+      "form_of_government": "Transitioning to Mayor-Council (approved Nov 2024)",
+      "mayor_selection": "Chosen by council (currently)"
+    },
+    {
+      "name": "Craig",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": "By district"
+    },
+    {
+      "name": "Culpeper",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": "By district"
+    },
+    {
+      "name": "Cumberland",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": "By district"
+    },
+    {
+      "name": "Danville",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 9,
+      "election_method": "All at-large; 4-year staggered terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Chosen by council"
+    },
+    {
+      "name": "Dickenson",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Dinwiddie",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Emporia",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 8,
+      "election_method": "Mixed: Mayor at-large; 7 by district; 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Essex",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Fairfax",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 10,
+      "election_method": ""
+    },
+    {
+      "name": "Fairfax City",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "All at-large; nonpartisan; 2-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Falls Church",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "All at-large; 4-year staggered terms; nonpartisan",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Chosen by council (2-year term)"
+    },
+    {
+      "name": "Fauquier",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Floyd",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Fluvanna",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Franklin City",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "Mixed: Mayor at-large (2-yr); 6 by ward (4-yr)",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Franklin County",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": ""
+    },
+    {
+      "name": "Frederick",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": ""
+    },
+    {
+      "name": "Fredericksburg",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "Mixed: Mayor + 2 at-large; 4 by ward; staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Galax",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "All at-large; staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Chosen by council"
+    },
+    {
+      "name": "Giles",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Gloucester",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": ""
+    },
+    {
+      "name": "Goochland",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Grayson",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Greene",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Greensville",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 4,
+      "election_method": ""
+    },
+    {
+      "name": "Halifax",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 8,
+      "election_method": ""
+    },
+    {
+      "name": "Hampton",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "All at-large; staggered 4-year terms; nonpartisan",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Hanover",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": ""
+    },
+    {
+      "name": "Harrisonburg",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 5,
+      "election_method": "All at-large; staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Chosen by council"
+    },
+    {
+      "name": "Henrico",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Henry",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 6,
+      "election_method": ""
+    },
+    {
+      "name": "Highland",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 3,
+      "election_method": ""
+    },
+    {
+      "name": "Hopewell",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "By ward; one per ward; 4-year staggered terms; nonpartisan",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Chosen by council"
+    },
+    {
+      "name": "Isle of Wight",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "James City",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "King George",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "King William",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "King and Queen",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Lancaster",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Lee",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Lexington",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "6 at-large + 1 mayor separately; staggered 4-year terms; nonpartisan",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Loudoun",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 9,
+      "election_method": ""
+    },
+    {
+      "name": "Louisa",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": ""
+    },
+    {
+      "name": "Lunenburg",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": ""
+    },
+    {
+      "name": "Lynchburg",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "Mixed: 4 by ward + 3 at-large; staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Chosen by council"
+    },
+    {
+      "name": "Madison",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Manassas",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "All at-large (mayor separate); staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Manassas Park",
+      "type": "city",
+      "governing_body": "City Governing Body",
+      "total_seats": 7,
+      "election_method": "All at-large (mayor separate); staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Martinsville",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 5,
+      "election_method": "All at-large; staggered 4-year terms; nonpartisan",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Chosen by council"
+    },
+    {
+      "name": "Mathews",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Mecklenburg",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 9,
+      "election_method": ""
+    },
+    {
+      "name": "Middlesex",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Montgomery",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": ""
+    },
+    {
+      "name": "Nelson",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "New Kent",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Newport News",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "Mayor at-large; 6 from 3 districts (2 each); staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Norfolk",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 8,
+      "election_method": "Mixed: Mayor at-large + 5 wards + 2 superwards; staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large (since 2006)"
+    },
+    {
+      "name": "Northampton",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Northumberland",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Norton",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 5,
+      "election_method": "All at-large; staggered 4-year terms; nonpartisan by charter",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Chosen by council"
+    },
+    {
+      "name": "Nottoway",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Orange",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Page",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 6,
+      "election_method": ""
+    },
+    {
+      "name": "Patrick",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Petersburg",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "By ward; one per ward; staggered 4-year terms; nonpartisan",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Chosen by council"
+    },
+    {
+      "name": "Pittsylvania",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": ""
+    },
+    {
+      "name": "Poquoson",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "Mayor at-large; 6 from 3 precincts (2 each); staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Portsmouth",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "All at-large; staggered terms; nonpartisan",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Powhatan",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Prince Edward",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 8,
+      "election_method": ""
+    },
+    {
+      "name": "Prince George",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Prince William",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 8,
+      "election_method": ""
+    },
+    {
+      "name": "Pulaski",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Radford",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 5,
+      "election_method": "All at-large; staggered 4-year terms; nonpartisan",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Rappahannock",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Richmond",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 9,
+      "election_method": "9 by district; mayor separately elected at-large; 4-year terms",
+      "form_of_government": "Strong Mayor-Council",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Richmond County",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Roanoke",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "Mayor separately elected + 6 at-large; staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Roanoke County",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Rockbridge",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Rockingham",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Russell",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": ""
+    },
+    {
+      "name": "Salem",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 5,
+      "election_method": "All at-large; staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Chosen by council"
+    },
+    {
+      "name": "Scott",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": ""
+    },
+    {
+      "name": "Shenandoah",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 6,
+      "election_method": ""
+    },
+    {
+      "name": "Smyth",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": ""
+    },
+    {
+      "name": "Southampton",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 6,
+      "election_method": ""
+    },
+    {
+      "name": "Spotsylvania",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": ""
+    },
+    {
+      "name": "Stafford",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": ""
+    },
+    {
+      "name": "Staunton",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 7,
+      "election_method": "All at-large; staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Chosen by council"
+    },
+    {
+      "name": "Suffolk",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 8,
+      "election_method": "Mayor at-large + 7 by borough; staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Surry",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Sussex",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": ""
+    },
+    {
+      "name": "Tazewell",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Virginia Beach",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 11,
+      "election_method": "Mayor at-large + 10 by district (10-1 system); staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Warren",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Washington",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": ""
+    },
+    {
+      "name": "Waynesboro",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 5,
+      "election_method": "4 by ward + 1 at-large; staggered 4-year terms",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Chosen by council"
+    },
+    {
+      "name": "Westmoreland",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    },
+    {
+      "name": "Williamsburg",
+      "type": "city",
+      "governing_body": "City Council",
+      "total_seats": 5,
+      "election_method": "All at-large; staggered 4-year terms; nonpartisan",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Chosen by council"
+    },
+    {
+      "name": "Winchester",
+      "type": "city",
+      "governing_body": "Common Council",
+      "total_seats": 9,
+      "election_method": "Mayor at-large + 8 from 4 wards (2 per ward); even-year elections",
+      "form_of_government": "Council-Manager",
+      "mayor_selection": "Directly elected at-large"
+    },
+    {
+      "name": "Wise",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 8,
+      "election_method": ""
+    },
+    {
+      "name": "Wythe",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 7,
+      "election_method": ""
+    },
+    {
+      "name": "York",
+      "type": "county",
+      "governing_body": "Board of Supervisors",
+      "total_seats": 5,
+      "election_method": ""
+    }
+  ]
+}

@@ -1,0 +1,842 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WeCanVote_Virginia_FederalDelegation",
+  "version": "1.0.0",
+  "jurisdiction_root": "US-VA",
+  "last_updated": "2026-11-10",
+  "congress": "119th (2025-2027)",
+  "data_provenance": {
+    "primary_sources": [
+      "Congress.gov",
+      "GovTrack.us",
+      "Ballotpedia",
+      "Virginia Public Access Project (vpap.org)",
+      "Heritage Action Scorecard",
+      "League of Conservation Voters Scorecard",
+      "VoteSmart.org",
+      "Official member websites"
+    ],
+    "note": "Data reflects officeholders as of November 2026 including 2026 midterm results where available. Voting records cover 118th and 119th Congress."
+  },
+
+  "delegation_summary": {
+    "total_members": 13,
+    "partisan_composition": {"D": 9, "R": 4},
+    "senate": {"D": 2, "R": 0},
+    "house": {"D": 7, "R": 4},
+    "note": "Virginia's federal delegation shifted to 9D-4R after the 2024 elections. The 2026 midterms retained this composition — Warner won re-election and all House incumbents held."
+  },
+
+  "us_senate": [
+    {
+      "id": "va_sen_warner",
+      "office": "U.S. Senator",
+      "seat_class": 2,
+      "full_name": "Mark Robert Warner",
+      "party": "Democratic",
+      "first_elected": 2008,
+      "took_office": "2009-01-03",
+      "current_term_expires": "2033-01-03",
+      "term_number": 4,
+      "final_term": true,
+      "final_term_note": "Warner announced in July 2026 this will be his last term",
+      "date_of_birth": "1954-12-15",
+      "official_website": "https://www.warner.senate.gov",
+      "bioguide_id": "W000805",
+      "fec_id": null,
+
+      "background": {
+        "birthplace": "Indianapolis, Indiana",
+        "education": ["B.A. George Washington University 1977 (Valedictorian)", "J.D. Harvard Law School 1980"],
+        "career_before_senate": "Early investor in cellular telephone industry; co-founded company that became Nextel; Governor of Virginia 2002-2006; first in family to graduate college",
+        "notable": "Amassed significant wealth in tech sector; Virginia ranked best state for business during his governorship"
+      },
+
+      "committee_assignments": [
+        {"committee": "Select Committee on Intelligence", "role": "Vice Chairman"},
+        {"committee": "Banking, Housing, and Urban Affairs"},
+        {"committee": "Finance"},
+        {"committee": "Budget"},
+        {"committee": "Rules and Administration"}
+      ],
+      "party_leadership": "Senate Democratic Conference Vice Chair",
+
+      "election_history": {
+        "2026": {"result": "won", "pct": 61.1, "opponent": "Bert Mizusawa (R)", "opponent_pct": 38.7, "margin": "+22.4"},
+        "2020": {"result": "won", "pct": 56.0},
+        "2014": {"result": "won", "pct": 49.1, "note": "Narrowly defeated Ed Gillespie"},
+        "2008": {"result": "won", "pct": 65.0}
+      },
+
+      "voting_record": {
+        "party_unity_119th": 92.6,
+        "missed_votes_lifetime_pct": 3.2,
+        "missed_votes_119th_pct": 6.1,
+        "bipartisan_bills_117th": "25 of 47 bills had bipartisan cosponsor (53%)",
+        "key_votes": [
+          {"bill": "Ukraine/Israel/Taiwan Aid ($95B)", "congress": "118th", "vote": "YEA", "note": "Strongly advocated; compared inaction to Chamberlain appeasement"},
+          {"bill": "Laken Riley Act (S.5)", "congress": "119th", "vote": "YEA", "note": "One of 12 Democrats joining all Republicans; passed 64-35"},
+          {"bill": "Secure America Act (S.2) - Budget Reconciliation", "congress": "119th", "vote": "NAY"},
+          {"bill": "Ketanji Brown Jackson SCOTUS Confirmation", "congress": "117th", "vote": "YEA"},
+          {"bill": "Neil Gorsuch SCOTUS Nomination", "congress": "115th", "vote": "NAY"},
+          {"bill": "Government Shutdown Prevention", "congress": "118th", "vote": "YEA"}
+        ]
+      },
+
+      "interest_group_ratings": {
+        "league_of_conservation_voters": {"lifetime": 92},
+        "nra": "F",
+        "aclu": {"range": "52-93% depending on session"},
+        "us_chamber_of_commerce": {"range": "15-70% across years", "note": "Viewed as business-friendly Democrat"}
+      },
+
+      "key_policy_priorities": [
+        "AI and technology regulation (authored AI AGENT Act; released 'Framework for America's AI Future' July 2026)",
+        "National security and intelligence oversight (Vice Chair, Intelligence Committee)",
+        "Technology sector regulation and data privacy",
+        "Federal workforce protection (Virginia has highest concentration of federal employees)",
+        "Bipartisan fiscal dealmaking"
+      ],
+
+      "campaign_finance_2026": {
+        "total_raised": 20222105,
+        "total_spent": 21664081,
+        "top_contributor": "AIPAC ($671,482)",
+        "top_sectors": ["Technology", "Financial Services", "Healthcare/Pharma", "Real Estate"],
+        "avg_online_donation": 27
+      }
+    },
+
+    {
+      "id": "va_sen_kaine",
+      "office": "U.S. Senator",
+      "seat_class": 1,
+      "full_name": "Timothy Michael Kaine",
+      "party": "Democratic",
+      "first_elected": 2012,
+      "took_office": "2013-01-03",
+      "current_term_expires": "2031-01-03",
+      "term_number": 3,
+      "date_of_birth": "1958-02-26",
+      "official_website": "https://www.kaine.senate.gov",
+      "bioguide_id": "K000384",
+
+      "background": {
+        "birthplace": "Saint Paul, Minnesota",
+        "education": ["B.A. Economics, University of Missouri 1979", "J.D. Harvard Law School 1983"],
+        "career_before_senate": "Jesuit missionary in Honduras (fluent in Spanish); civil rights attorney in Richmond for 17 years; Richmond City Council 1994-1998; Mayor of Richmond 1998-2001; Lt. Governor of Virginia 2002-2006; Governor of Virginia 2006-2010; DNC Chair 2009-2011; 2016 Democratic VP nominee (Clinton ticket)",
+        "notable": "Won one of the largest civil rights jury verdicts ever — insurance company discrimination against minority neighborhoods. Grew up working in father's ironworking shop."
+      },
+
+      "committee_assignments": [
+        {"committee": "Armed Services", "subcommittees": ["Seapower (Ranking Member)", "Emerging Threats and Capabilities", "Readiness and Management Support"]},
+        {"committee": "Foreign Relations", "subcommittees": ["Western Hemisphere (Ranking Member)", "Near East, South Asia, Central Asia, and Counterterrorism"]},
+        {"committee": "Health, Education, Labor, and Pensions (HELP)"},
+        {"committee": "Budget"}
+      ],
+
+      "election_history": {
+        "2024": {"result": "won", "note": "Re-elected to 3rd term"},
+        "2018": {"result": "won", "pct": 57.0},
+        "2012": {"result": "won", "pct": 52.9}
+      },
+
+      "voting_record": {
+        "party_unity_119th": 89.4,
+        "missed_votes_lifetime_pct": 1.9,
+        "missed_votes_118th_pct": 0.6,
+        "missed_votes_119th_pct": 1.2,
+        "bipartisan_bills_116th": "21 of 39 bills had bipartisan cosponsor (54%)",
+        "key_votes": [
+          {"bill": "Ukraine/Israel/Taiwan Aid ($95B, HR 815)", "congress": "118th", "vote": "YEA"},
+          {"bill": "Laken Riley Act (S.5) - Motion to Proceed", "congress": "119th", "vote": "YEA"},
+          {"bill": "Laken Riley Act (S.5) - Final Passage", "congress": "119th", "vote": "NAY", "note": "Supported debate but opposed final passage; had amendment blocked by Republicans"},
+          {"bill": "Secure America Act (S.2) - Budget Reconciliation", "congress": "119th", "vote": "NAY", "note": "Submitted amendment for rural health care"},
+          {"bill": "Government Shutdown Reopening (Nov 2025)", "congress": "119th", "vote": "YEA", "note": "One of 8 Democrats to cross party lines; demanded federal worker protections and ACA premium protections"},
+          {"bill": "Ketanji Brown Jackson SCOTUS Confirmation", "congress": "117th", "vote": "YEA"},
+          {"bill": "Brett Kavanaugh SCOTUS Nomination", "congress": "115th", "vote": "NAY"},
+          {"bill": "FY2026 NDAA", "congress": "119th", "vote": "YEA", "note": "His AUMF repeal provision was included"},
+          {"bill": "War Powers Resolutions (Iran, Venezuela, Cuba)", "congress": "119th", "vote": "Sponsor/YEA", "note": "Led efforts to restrict unauthorized military force"}
+        ]
+      },
+
+      "interest_group_ratings": {
+        "league_of_conservation_voters": {"lifetime": 97, "2024": 100},
+        "nra": {"2024": 0, "2018": 0},
+        "aclu": {"range": "67-100% depending on session"},
+        "us_chamber_of_commerce": {"range": "50-75%"},
+        "heritage_action": {"119th": 0}
+      },
+
+      "key_policy_priorities": [
+        "War powers and congressional authority over military force (signature issue; led successful repeal of 1991/2002 AUMFs)",
+        "Military and defense (SASC Seapower Subcommittee Ranking Member; Navy/Marine Corps oversight)",
+        "Healthcare as a right (Long COVID Support Act; Community Health Centers funding $1.86B; ACA defense)",
+        "Education (universal Pre-K; $100 Pell Grant increase to $7,495 max; career/technical education)",
+        "Cost of living ($10.35B Child Care and Development Block Grant; childcare cost reduction)",
+        "Foreign policy (Western Hemisphere policy; Ukraine support; condemns Russian aggression)",
+        "Federal workforce protection"
+      ],
+
+      "campaign_finance_2024": {
+        "total_raised": 14583509,
+        "pac_money": 2100000,
+        "pac_count": 440,
+        "top_sectors": ["Real Estate/Construction ($5.4M)", "Political ($4.5M)", "Financial Services ($3.8M)", "Law ($3.2M)", "Technology/Communications ($2.8M)", "Organized Labor ($2.3M)"]
+      }
+    }
+  ],
+
+  "us_house": [
+    {
+      "id": "va_house_01_wittman",
+      "office": "U.S. Representative",
+      "district": 1,
+      "district_geography": "Eastern Virginia along Chesapeake Bay — Henrico (partial), Chesterfield (partial), Hanover, James City, York, Gloucester, Westmoreland, and several other Tidewater/Northern Neck counties; cities of Poquoson and Williamsburg",
+      "full_name": "Robert Joseph 'Rob' Wittman",
+      "party": "Republican",
+      "first_elected": 2007,
+      "first_elected_note": "Special election replacing the late Rep. Jo Ann Davis",
+      "official_website": "https://wittman.house.gov",
+
+      "background": {
+        "date_of_birth": "1959-02-03",
+        "education": ["B.S. Biology, Virginia Tech", "M.S. Health Policy, UNC", "Ph.D. Public Policy, VCU"],
+        "career_before_congress": "VA Dept. of Health environmental health specialist (20 years); Mayor of Montross 1992-1996; VA House of Delegates 2005-2007"
+      },
+
+      "committee_assignments": [
+        {"committee": "Armed Services", "role": "Vice Chairman; Chair of Tactical Air and Land Forces Subcommittee"},
+        {"committee": "Natural Resources", "role": "Vice Chairman"},
+        {"committee": "Select Committee on the CCP"}
+      ],
+
+      "election_2024": {"pct": 56.4, "opponent": "Leslie Mehta (D)", "opponent_pct": 43.6, "margin": "+12.8"},
+
+      "voting_record": {
+        "votes_with_party_119th_pct": 98,
+        "votes_with_trump_pct": 100,
+        "missed_votes_119th_pct": 3.0,
+        "key_votes": [
+          {"bill": "Speaker Election — McCarthy (Jan 2023)", "vote": "YEA"},
+          {"bill": "Speaker Election — Johnson (Jan 2025)", "vote": "YEA"},
+          {"bill": "One Big Beautiful Bill Act (Jul 2025)", "vote": "YEA"},
+          {"bill": "Ukraine Security Supplemental (Apr 2024)", "vote": "NAY"},
+          {"bill": "Ukraine Support Act (2026)", "vote": "NAY"},
+          {"bill": "Fiscal Responsibility Act (2023)", "vote": "YEA"},
+          {"bill": "Government Shutdown Reopening (Nov 2025)", "vote": "YEA"},
+          {"bill": "FY2024 NDAA", "vote": "YEA"}
+        ]
+      },
+
+      "interest_group_ratings": {
+        "heritage_action": {"119th": 72, "lifetime": 75},
+        "nra": 93,
+        "lcv": {"2025": 3, "lifetime": 9},
+        "us_chamber": "Endorsed"
+      },
+
+      "key_policy_priorities": [
+        "National defense and military readiness (Armed Services Vice Chair)",
+        "Great power competition with China (Select CCP Committee)",
+        "Chesapeake Bay environmental issues",
+        "Fiscal conservatism",
+        "Military families and veterans"
+      ]
+    },
+
+    {
+      "id": "va_house_02_kiggans",
+      "office": "U.S. Representative",
+      "district": 2,
+      "district_geography": "Southeastern Virginia — Virginia Beach, Suffolk, Franklin, Isle of Wight, Accomack, Northampton (Eastern Shore), parts of Chesapeake and Southampton",
+      "full_name": "Jennifer Ayers 'Jen' Kiggans",
+      "party": "Republican",
+      "first_elected": 2022,
+      "first_elected_note": "Defeated incumbent Elaine Luria (D)",
+      "official_website": "https://kiggans.house.gov",
+
+      "background": {
+        "date_of_birth": "1971",
+        "education": ["B.S. Nursing, Old Dominion University", "M.S.N. Nurse Practitioner, Vanderbilt University"],
+        "career_before_congress": "U.S. Navy helicopter pilot 10 years (2 Persian Gulf deployments); Board-Certified Nurse Practitioner; VA State Senate 2020-2023"
+      },
+
+      "committee_assignments": [
+        {"committee": "Armed Services", "subcommittees": ["Cyber, IT, and Innovation", "Military Personnel", "Seapower"]},
+        {"committee": "Natural Resources"},
+        {"committee": "Veterans' Affairs", "role": "Chair, Oversight and Investigations Subcommittee"}
+      ],
+
+      "election_2024": {"pct": 50.7, "opponent": "Missy Cotter Smasal (D)", "opponent_pct": 46.9, "margin": "+3.8", "note": "Competitive swing district"},
+
+      "voting_record": {
+        "votes_with_party_119th_pct": 95,
+        "missed_votes_119th_pct": 1.9,
+        "key_votes": [
+          {"bill": "Speaker Election — Johnson (Jan 2025)", "vote": "YEA"},
+          {"bill": "One Big Beautiful Bill Act (Jul 2025)", "vote": "YEA"},
+          {"bill": "Ukraine Security Supplemental (Apr 2024)", "vote": "YEA", "note": "One of few VA Republicans supporting Ukraine aid"},
+          {"bill": "Ukraine Support Act (Jun 2026)", "vote": "YEA"},
+          {"bill": "Fiscal Responsibility Act (2023)", "vote": "YEA"},
+          {"bill": "Government Shutdown Reopening (Nov 2025)", "vote": "YEA"},
+          {"bill": "ACA Subsidy Reinstatement (Jan 2026)", "vote": "YEA"}
+        ]
+      },
+
+      "interest_group_ratings": {
+        "nra": 92,
+        "lcv": {"2025": 6, "lifetime": 11},
+        "club_for_growth": {"2025": 84},
+        "us_chamber": "Endorsed (2026)"
+      },
+
+      "key_policy_priorities": [
+        "Veterans' affairs and VA healthcare reform",
+        "Military readiness (district includes Naval Station Norfolk, NAS Oceana, Little Creek)",
+        "Pro-Ukraine assistance (breaks with some GOP colleagues)",
+        "Healthcare accessibility",
+        "Pragmatic on government funding"
+      ]
+    },
+
+    {
+      "id": "va_house_03_scott",
+      "office": "U.S. Representative",
+      "district": 3,
+      "district_geography": "Hampton Roads core — Norfolk, Newport News, Hampton, Portsmouth, part of Chesapeake. Home to Naval Station Norfolk (world's largest naval base), Newport News Shipbuilding, Joint Base Langley-Eustis",
+      "full_name": "Robert Cortez 'Bobby' Scott",
+      "party": "Democratic",
+      "first_elected": 1992,
+      "official_website": "https://bobbyscott.house.gov",
+
+      "background": {
+        "date_of_birth": "1947-04-30",
+        "education": ["B.A. Government, Harvard College 1969", "J.D. Boston College Law School 1973"],
+        "career_before_congress": "Massachusetts National Guard; practiced law in Newport News; VA House of Delegates 1978-1983; VA State Senate 1983-1993. Of African American and Filipino descent — first voting member of Congress with Filipino ancestry. Longest-serving member of VA's current delegation."
+      },
+
+      "committee_assignments": [
+        {"committee": "Education and Workforce", "role": "Ranking Member"},
+        {"committee": "Budget"}
+      ],
+
+      "election_2024": {"pct": 70.0, "opponent": "John Sitka III (R)", "opponent_pct": 29.8, "margin": "+40.1"},
+
+      "voting_record": {
+        "votes_with_party_119th_pct": 99.8,
+        "missed_votes_119th_pct": 0.6,
+        "key_votes": [
+          {"bill": "Speaker Election — Jeffries (Jan 2023)", "vote": "YEA"},
+          {"bill": "Speaker Election — Jeffries (Jan 2025)", "vote": "YEA"},
+          {"bill": "One Big Beautiful Bill Act (Jul 2025)", "vote": "NAY"},
+          {"bill": "Ukraine Security Supplemental (Apr 2024)", "vote": "YEA"},
+          {"bill": "Fiscal Responsibility Act (2023)", "vote": "NAY"},
+          {"bill": "Government Shutdown Reopening (Nov 2025)", "vote": "NAY", "note": "Voted against the CR terms, not favoring the shutdown"},
+          {"bill": "SAVE Act", "vote": "NAY"},
+          {"bill": "HALT Fentanyl Act", "vote": "NAY"}
+        ]
+      },
+
+      "interest_group_ratings": {
+        "heritage_action": {"116th": 5},
+        "nra": "F",
+        "lcv": {"2023": 100, "lifetime": 93},
+        "aclu": 100,
+        "naacp": 97,
+        "ada": "90-100% consistently"
+      },
+
+      "key_policy_priorities": [
+        "Education and workforce development (Ranking Member of Education and Workforce)",
+        "Criminal justice reform (authored Youth PROMISE Act)",
+        "Labor protections and workers' rights",
+        "Healthcare expansion and affordability",
+        "Civil rights and voting rights"
+      ]
+    },
+
+    {
+      "id": "va_house_04_mcclellan",
+      "office": "U.S. Representative",
+      "district": 4,
+      "district_geography": "Richmond southward through Southside — Richmond city, parts of Henrico and Chesterfield, Petersburg, Hopewell, Colonial Heights, Charles City, Prince George, Dinwiddie, Sussex, Brunswick, Greensville, Emporia",
+      "full_name": "Jennifer Leigh McClellan",
+      "party": "Democratic",
+      "first_elected": 2023,
+      "first_elected_note": "Special election Feb 21, 2023 replacing the late A. Donald McEachin; re-elected Nov 2024",
+      "official_website": "https://mcclellan.house.gov",
+
+      "background": {
+        "date_of_birth": "1972-12-28",
+        "birthplace": "Petersburg, Virginia",
+        "education": ["B.A. University of Richmond 1994", "J.D. University of Virginia 1997"],
+        "career_before_congress": "VA House of Delegates 2006-2017 (71st District); VA State Senate 2017-2023. First Black woman elected to Congress from Virginia. Member of CBC, CPC, and New Democrat Coalition."
+      },
+
+      "committee_assignments": [
+        {"committee": "Energy and Commerce", "subcommittees": ["Communications and Technology", "Energy"]}
+      ],
+
+      "election_2024": {"pct": 67.5, "opponent": "Bill Moher (R)", "opponent_pct": 32.5, "margin": "+35.0"},
+
+      "voting_record": {
+        "votes_with_party_119th_pct": 98,
+        "missed_votes_119th_pct": 0.0,
+        "key_votes": [
+          {"bill": "Speaker Election — Jeffries (Jan 2025)", "vote": "YEA"},
+          {"bill": "One Big Beautiful Bill Act (Jul 2025)", "vote": "NAY"},
+          {"bill": "Ukraine Security Supplemental (Apr 2024)", "vote": "YEA"},
+          {"bill": "Fiscal Responsibility Act (2023)", "vote": "YEA"},
+          {"bill": "Government Shutdown Reopening (Nov 2025)", "vote": "NAY"}
+        ]
+      },
+
+      "interest_group_ratings": {
+        "heritage_action": 0,
+        "club_for_growth": {"2025": 0},
+        "lcv": {"2025": 100, "lifetime": 100},
+        "nra": {"2024": 0}
+      },
+
+      "key_policy_priorities": [
+        "Medicaid and healthcare access protection",
+        "Energy and telecommunications policy",
+        "Racial equity and civil rights",
+        "Environmental justice",
+        "Reproductive rights",
+        "Gun violence prevention"
+      ]
+    },
+
+    {
+      "id": "va_house_05_mcguire",
+      "office": "U.S. Representative",
+      "district": 5,
+      "district_geography": "Largest VA district by area (10,181 sq mi) — central Virginia from Richmond suburbs through Southside: Charlottesville, Danville, Lynchburg, Albemarle, Bedford, Campbell, Halifax, Henry, Pittsylvania, and many other counties",
+      "full_name": "John Joseph McGuire III",
+      "party": "Republican",
+      "first_elected": 2024,
+      "first_elected_note": "Defeated incumbent Bob Good (R) in primary by 374 votes with Trump endorsement",
+      "official_website": "https://mcguire.house.gov",
+
+      "background": {
+        "date_of_birth": "1968-08-24",
+        "birthplace": "Richmond, Virginia",
+        "education": "Part of childhood in foster care; U.S. Navy SEAL for 10 years",
+        "career_before_congress": "Founded SEAL Team PT Inc.; VA House of Delegates 2018-2024; VA State Senate 2024-2025"
+      },
+
+      "committee_assignments": [
+        {"committee": "Armed Services", "subcommittees": ["Cyber, IT, and Innovation", "Tactical Air and Land Forces"]},
+        {"committee": "Oversight and Government Reform", "subcommittees": ["Cybersecurity and IT", "Health Care and Financial Services", "Military and Foreign Affairs"]}
+      ],
+
+      "election_2024": {"pct": 57.3, "opponent": "Gloria Tinsley Witt (D)", "opponent_pct": 42.3, "margin": "+15.0"},
+
+      "voting_record": {
+        "votes_with_party_119th_pct": 95,
+        "missed_votes_119th_pct": 1.6,
+        "key_votes": [
+          {"bill": "Speaker Election — Johnson (Jan 2025)", "vote": "YEA"},
+          {"bill": "One Big Beautiful Bill Act (Jul 2025)", "vote": "YEA"},
+          {"bill": "Government Shutdown Reopening (Nov 2025)", "vote": "YEA"},
+          {"bill": "Laken Riley Act", "vote": "YEA"},
+          {"bill": "Born-Alive Abortion Survivors Protection Act", "vote": "YEA"},
+          {"bill": "ICC Counteraction Act (protect Israel from ICC)", "vote": "YEA"}
+        ],
+        "note": "Freshman — no 118th Congress votes"
+      },
+
+      "interest_group_ratings": {
+        "heritage_action": {"119th": 100},
+        "club_for_growth": {"2025": 95},
+        "lcv": {"2025": 0},
+        "nra": {"2026": "A"}
+      },
+
+      "key_policy_priorities": [
+        "Border security and immigration enforcement (Trump-aligned)",
+        "National defense and military readiness (Navy SEAL background)",
+        "Government oversight and accountability",
+        "Veterans' issues",
+        "Fiscal conservatism",
+        "Pro-Second Amendment"
+      ]
+    },
+
+    {
+      "id": "va_house_06_cline",
+      "office": "U.S. Representative",
+      "district": 6,
+      "district_geography": "Shenandoah Valley and western Virginia — Augusta, Bath, Botetourt, Clarke, Frederick, Highland, Page, Roanoke County, Rockbridge, Rockingham, Shenandoah, Warren counties; cities of Buena Vista, Covington, Harrisonburg, Lexington, Roanoke, Salem, Staunton, Waynesboro, Winchester",
+      "full_name": "Ben L. Cline",
+      "party": "Republican",
+      "first_elected": 2018,
+      "first_elected_note": "Succeeded retiring Rep. Bob Goodlatte",
+      "official_website": "https://cline.house.gov",
+
+      "background": {
+        "date_of_birth": "1972-02-29",
+        "birthplace": "Stillwater, Oklahoma; raised in Rockbridge County, VA",
+        "education": ["B.A. Political Science, Bates College 1994", "J.D. University of Richmond 2007"],
+        "career_before_congress": "Legislative assistant to Rep. Bob Goodlatte; Assistant Commonwealth's Attorney for Rockingham County/Harrisonburg; VA House of Delegates 2002-2018 (16 years). Member of House Freedom Caucus."
+      },
+
+      "committee_assignments": [
+        {"committee": "Appropriations", "subcommittees": ["Agriculture/FDA", "Commerce/Justice/Science"]},
+        {"committee": "Budget"},
+        {"committee": "Judiciary", "subcommittees": ["Courts/IP/AI", "Administrative State/Regulatory Reform/Antitrust"]},
+        {"committee": "Permanent Select Committee on Intelligence", "subcommittees": ["Defense Intelligence", "NSA and Cyber"]}
+      ],
+
+      "election_2024": {"pct": 63.1, "opponent": "Ken Mitchell (D)", "margin": "+26.0"},
+
+      "voting_record": {
+        "votes_with_party_119th_pct": 98,
+        "missed_votes_pct": "Low",
+        "key_votes": [
+          {"bill": "Speaker Election — Johnson (Jan 2025)", "vote": "YEA"},
+          {"bill": "One Big Beautiful Bill Act (Jul 2025)", "vote": "YEA"},
+          {"bill": "Ukraine Security Supplemental (Apr 2024)", "vote": "NAY"},
+          {"bill": "Ukraine Aid — voted for 3 amendments to cut Ukraine aid", "vote": "YEA (to cut)"},
+          {"bill": "$95B Foreign Aid Package (2024)", "vote": "NAY on Ukraine; YEA on Israel and Taiwan portions"},
+          {"bill": "Fiscal Responsibility Act (2023)", "vote": "NAY", "note": "Too lenient — wanted REINS Act and more spending reform"},
+          {"bill": "$1.7T Omnibus (Dec 2022)", "vote": "NAY"},
+          {"bill": "Government Shutdown Reopening (Nov 2025)", "vote": "YEA"}
+        ]
+      },
+
+      "interest_group_ratings": {
+        "heritage_action": {"119th": 100, "118th": 100, "lifetime": 98},
+        "club_for_growth": {"2025": 100, "lifetime": 96},
+        "nra": {"2024": 100},
+        "lcv": {"2025": 0, "lifetime": 1},
+        "national_taxpayers_union": {"2024": "B (78%)"}
+      },
+
+      "key_policy_priorities": [
+        "Fiscal conservatism and spending reduction (Freedom Caucus)",
+        "Strict opposition to Ukraine aid funding",
+        "Strong pro-Israel stance",
+        "Second Amendment rights",
+        "Regulatory reform (REINS Act champion)",
+        "Agricultural policy (Shenandoah Valley farming)",
+        "Intelligence and national security oversight"
+      ]
+    },
+
+    {
+      "id": "va_house_07_vindman",
+      "office": "U.S. Representative",
+      "district": 7,
+      "district_geography": "Central/Northern Virginia — Caroline, Culpeper, Greene, King George, Madison, Orange, Spotsylvania counties, City of Fredericksburg, parts of Prince William and Stafford counties",
+      "full_name": "Eugene Simon Vindman",
+      "party": "Democratic",
+      "first_elected": 2024,
+      "first_elected_note": "Won open seat after Abigail Spanberger chose to run for Governor instead of re-election. No special election was needed — Spanberger served through Jan 3, 2025 and Vindman was sworn in the same day.",
+      "official_website": "https://vindman.house.gov",
+
+      "background": {
+        "date_of_birth": "1975-06-06",
+        "birthplace": "Kyiv, Ukrainian SSR, Soviet Union",
+        "education": ["West Point graduate", "J.D. University of Pennsylvania Law School"],
+        "career_before_congress": "U.S. Army Lieutenant Colonel (20+ years including Iraq deployments and NSC posting); twin brother Alexander Vindman was key witness in Trump's first impeachment. Jewish immigrant family."
+      },
+
+      "committee_assignments": [
+        {"committee": "Agriculture", "subcommittees": ["Commodity Markets/Digital Assets/Rural Development", "Conservation/Research/Biotechnology"]},
+        {"committee": "Armed Services", "subcommittees": ["Cyber, IT, and Innovation", "Seapower and Projection Forces"]}
+      ],
+
+      "election_2024": {"pct": 51.2, "opponent": "Derrick Anderson (R)", "opponent_pct": 48.5, "margin": "+2.7", "note": "Race not called until day after election"},
+      "election_2026": {"note": "Won re-election Nov 3, 2026"},
+
+      "voting_record": {
+        "votes_with_party_119th_pct": 91.2,
+        "missed_votes_119th_pct": 0.8,
+        "key_votes": [
+          {"bill": "Speaker Election — Jeffries (Jan 2025)", "vote": "YEA"},
+          {"bill": "One Big Beautiful Bill Act (May & Jul 2025)", "vote": "NAY"},
+          {"bill": "Ukraine Aid", "vote": "Strong advocate — led 50+ members to reverse DoD halt on Ukraine munitions; among 32 demanding $400M aid delivery acceleration"},
+          {"bill": "Government Funding CRs", "vote": "Voted with Democrats"}
+        ]
+      },
+
+      "interest_group_ratings": {
+        "afl_cio": {"2025": 92},
+        "lcv": {"2025": 88},
+        "heritage_action": {"2026": 0},
+        "cpac": {"2025": 26},
+        "club_for_growth": {"2025": 31}
+      },
+
+      "key_policy_priorities": [
+        "Ukraine support and national security (leading congressional voice; Pentagon tensions over Ukraine consulting allegations)",
+        "Government ethics (ban Congress from prediction markets, stock trading, post-service lobbying)",
+        "Tax cuts for working families; free IRS Direct File",
+        "VA healthcare and rural/maternal health",
+        "Bipartisan infrastructure and environment"
+      ]
+    },
+
+    {
+      "id": "va_house_08_beyer",
+      "office": "U.S. Representative",
+      "district": 8,
+      "district_geography": "Directly across Potomac from D.C. — Arlington County, cities of Alexandria and Falls Church, northern/eastern portions of Fairfax County. Primarily urban Northern Virginia.",
+      "full_name": "Donald Sternoff Beyer Jr.",
+      "party": "Democratic",
+      "first_elected": 2014,
+      "official_website": "https://beyer.house.gov",
+
+      "background": {
+        "date_of_birth": "1950-06-20",
+        "birthplace": "Trieste, Free Territory of Trieste (now Italy)",
+        "education": ["Presidential Scholar 1968", "B.A. Economics, Williams College", "Enrolled at George Mason University for CS degree at age 72 (2022)"],
+        "career_before_congress": "Owned Volvo automobile dealerships in Northern Virginia (family business 1973-2019); Lt. Governor of Virginia 1990-1998; U.S. Ambassador to Switzerland and Liechtenstein 2009-2013 under Obama. Member of both New Democrat Coalition and Congressional Progressive Caucus."
+      },
+
+      "committee_assignments": [
+        {"committee": "Ways and Means", "subcommittees": ["Trade", "Tax"]},
+        {"committee": "Science, Space, and Technology", "role": "Ranking Member, Space and Aeronautics Subcommittee"},
+        {"committee": "Joint Economic Committee", "role": "Chairman (Ranking Democratic member)"}
+      ],
+
+      "election_2024": {"pct": 71.5, "opponent": "Jerry Torres (R)", "opponent_pct": 24.7, "margin": "+46.8"},
+
+      "voting_record": {
+        "votes_with_party_119th_pct": 98,
+        "missed_votes_lifetime_pct": 3.0,
+        "missed_votes_119th_pct": 2.4,
+        "key_votes": [
+          {"bill": "Speaker Election — Jeffries (Jan 2025)", "vote": "YEA"},
+          {"bill": "One Big Beautiful Bill Act (May & Jul 2025)", "vote": "NAY"},
+          {"bill": "Ukraine Security Supplemental (Apr 2024)", "vote": "YEA"},
+          {"bill": "Fiscal Responsibility Act / Debt Ceiling (2023)", "vote": "YEA"},
+          {"bill": "Israel Security Supplemental (Apr 2024) — standalone", "vote": "NAY"},
+          {"bill": "Infrastructure Investment and Jobs Act", "vote": "YEA"}
+        ]
+      },
+
+      "interest_group_ratings": {
+        "lcv": {"2025": 100, "lifetime": 97},
+        "aclu": {"2025": 90},
+        "nra": 0
+      },
+
+      "key_policy_priorities": [
+        "Climate and environment (100% LCV score)",
+        "Tax policy and fairness (Ways and Means)",
+        "Science, AI policy, fusion energy, space exploration",
+        "Economic equity (Joint Economic Committee Chairman)",
+        "Gun safety",
+        "Healthcare and prescription drug pricing"
+      ]
+    },
+
+    {
+      "id": "va_house_09_griffith",
+      "office": "U.S. Representative",
+      "district": 9,
+      "district_geography": "Largest VA district (9,114 sq mi) — rural/mountainous southwest Virginia: Bland, Buchanan, Carroll, Dickenson, Floyd, Giles, Grayson, Lee, Montgomery, Patrick, Pulaski, Russell, Scott, Smyth, Tazewell, Washington, Wise, Wythe and more. Cities of Bristol, Galax, Martinsville, Norton, Radford. Home to Virginia Tech. 58% rural.",
+      "full_name": "Howard Morgan Griffith",
+      "party": "Republican",
+      "first_elected": 2010,
+      "first_elected_note": "Defeated longtime Democratic incumbent Rick Boucher",
+      "official_website": "https://morgangriffith.house.gov",
+
+      "background": {
+        "date_of_birth": "1958-03-15",
+        "birthplace": "Philadelphia, PA; raised in Salem, VA",
+        "education": ["B.A. Emory and Henry College 1980", "J.D. Washington and Lee University 1983"],
+        "career_before_congress": "Private law practice in Salem; VA House of Delegates 1994-2011 (served as Majority Leader)"
+      },
+
+      "committee_assignments": [
+        {"committee": "Energy and Commerce", "role": "Chairman, Environment Subcommittee; member of Health and Oversight subcommittees"},
+        {"committee": "Rules"},
+        {"committee": "House Administration"},
+        {"committee": "Joint Committee on the Library"}
+      ],
+
+      "election_2024": {"pct": 72.6, "opponent": "Karen Baker (D)", "opponent_pct": 27.4, "margin": "+45.2", "note": "Most conservative district in Virginia"},
+
+      "voting_record": {
+        "votes_with_party_119th_pct": 89,
+        "missed_votes_lifetime_pct": 2.2,
+        "missed_votes_119th_pct": 1.0,
+        "key_votes": [
+          {"bill": "Speaker Election — Johnson (Jan 2025)", "vote": "YEA"},
+          {"bill": "Speaker Removal — McCarthy (Oct 2023)", "vote": "NAY (voted against removal)"},
+          {"bill": "One Big Beautiful Bill Act (May & Jul 2025)", "vote": "YEA"},
+          {"bill": "Ukraine Aid ($60B, Apr 2024)", "vote": "YEA", "note": "One of 101 Republicans supporting Ukraine aid"},
+          {"bill": "Fiscal Responsibility Act (2023)", "vote": "NAY", "note": "Insufficient spending reforms; missing REINS Act"},
+          {"bill": "Government Shutdown Reopening (Nov 2025)", "vote": "YEA on 2026 funding; NAY on 2023 clean CR"}
+        ]
+      },
+
+      "interest_group_ratings": {
+        "heritage_action": {"119th": 91, "118th": 87, "lifetime": 76},
+        "nra": {"2024": 100, "endorsed": true},
+        "lcv": "Very low (single digits)",
+        "family_research_council": "Endorsed"
+      },
+
+      "key_policy_priorities": [
+        "Coal and natural gas industry champion (E&C Environment Chair)",
+        "Opioid crisis response (devastating impact on SW Virginia district)",
+        "Regulatory reform (REINS Act champion)",
+        "Fiscal conservatism with exceptions for military",
+        "Second Amendment",
+        "Border security"
+      ]
+    },
+
+    {
+      "id": "va_house_10_subramanyam",
+      "office": "U.S. Representative",
+      "district": 10,
+      "district_geography": "Northern Virginia suburbs/exurbs — all of Loudoun, Fauquier, and Rappahannock counties; portions of Fairfax and Prince William counties; cities of Manassas and Manassas Park. One of fastest-growing districts in VA.",
+      "full_name": "Suhas Subramanyam",
+      "party": "Democratic",
+      "first_elected": 2024,
+      "first_elected_note": "Won open seat after Jennifer Wexton (D) retired due to progressive supranuclear palsy",
+      "official_website": "https://subramanyam.house.gov",
+
+      "background": {
+        "date_of_birth": "1986-09-26",
+        "birthplace": "Houston, Texas",
+        "education": ["B.A. Philosophy, Tulane University", "J.D. with honors, Northwestern University"],
+        "career_before_congress": "White House Office of the Chief Technology Officer under Obama (2015-2017); Senate Judiciary Committee staff; tech sector business owner; VA House of Delegates 2020-2024; VA State Senate 2024-2025. First Indian American from the East Coast elected to Congress. First South Asian American elected to VA General Assembly (2019). Tamil immigrant parents (physicians from India)."
+      },
+
+      "committee_assignments": [
+        {"committee": "Oversight and Government Reform", "role": "Ranking Member, Military and Foreign Affairs Subcommittee", "subcommittees": ["Cybersecurity/IT", "Delivering on Government Efficiency"]},
+        {"committee": "Science, Space, and Technology", "subcommittees": ["Energy", "Research and Technology"]},
+        {"committee": "Ethics"}
+      ],
+
+      "election_2024": {"pct": 52.1, "opponent": "Mike Clancy (R)", "opponent_pct": 47.5, "margin": "+4.6"},
+      "election_2026": {"note": "Won re-election Nov 3, 2026 vs. Dave T. Beckwith (R)"},
+
+      "voting_record": {
+        "votes_with_party_119th_pct": 98,
+        "missed_votes_119th_pct": 0.3,
+        "missed_votes_note": "2 of 676 roll call votes — far better than 2.1% median",
+        "key_votes": [
+          {"bill": "Speaker Election — Jeffries (Jan 2025)", "vote": "YEA"},
+          {"bill": "One Big Beautiful Bill Act (May & Jul 2025)", "vote": "NAY"},
+          {"bill": "Federal Worker Union Rights — repeal of Trump executive order", "vote": "YEA"},
+          {"bill": "Government Shutdown", "note": "Refused congressional pay during shutdown; championed legislation to halt pay during shutdowns"}
+        ]
+      },
+
+      "interest_group_ratings": {
+        "afl_cio": {"2025": 92},
+        "lcv": {"2025": 100},
+        "heritage_action": {"119th": 8},
+        "cpac": {"2025": 13},
+        "club_for_growth": {"2025": 28}
+      },
+
+      "key_policy_priorities": [
+        "Federal workforce protection (represents 36,000+ federal workers/contractors)",
+        "Technology and AI policy (Obama White House tech policy background)",
+        "Data privacy and data center oversight",
+        "Healthcare affordability (Medicare drug price negotiation)",
+        "Housing affordability (bipartisan first-time homebuyer bill)",
+        "Immigration reform and H-1B visa protections",
+        "Consumer protection"
+      ]
+    },
+
+    {
+      "id": "va_house_11_walkinshaw",
+      "office": "U.S. Representative",
+      "district": 11,
+      "district_geography": "Most of Fairfax County and City of Fairfax — Herndon, Vienna, McLean, Reston, Tysons, Centreville, Chantilly, Burke, Springfield, Great Falls. 96.7% Fairfax County residents.",
+      "full_name": "James Robert Walkinshaw",
+      "party": "Democratic",
+      "first_elected": 2025,
+      "first_elected_note": "Won Sept 9, 2025 special election to fill vacancy caused by death of Gerry Connolly (D) on May 21, 2025 (esophageal cancer). Won re-election Nov 2026.",
+      "official_website": "https://walkinshaw.house.gov",
+
+      "background": {
+        "date_of_birth": "1982-10-22",
+        "birthplace": "Arlington, Virginia",
+        "education": ["B.A. New York University 2005"],
+        "career_before_congress": "Managed Gerry Connolly's 2007 and 2008 campaigns; Connolly's Chief of Staff 2009-2019; Fairfax County Board of Supervisors, Braddock District 2019-2025. Connolly endorsed Walkinshaw for his seat on May 7, 2025, two weeks before his death. Won Democratic firehouse primary June 28, 2025 with 59%."
+      },
+
+      "committee_assignments": [
+        {"committee": "Homeland Security", "subcommittees": ["Border Security and Enforcement", "Cybersecurity and Infrastructure Protection"]},
+        {"committee": "Oversight and Government Reform", "subcommittees": ["Delivering on Government Efficiency", "Military and Foreign Affairs"]}
+      ],
+
+      "election_2025_special": {"pct": 75.1, "opponent": "Stewart Whitson (R)", "opponent_pct": 24.7, "margin": "+50.4"},
+      "election_2026": {"note": "Won re-election vs. Arthur Purves (R)"},
+
+      "voting_record": {
+        "votes_with_party_119th_pct": 97,
+        "missed_votes_119th_pct": 0.5,
+        "missed_votes_note": "Joined Congress September 2025 — shorter voting record",
+        "key_votes": [
+          {"bill": "H.R. 4058 Emergency Preparedness Grants (Nov 2025)", "vote": "YEA", "note": "Passed 380-45"},
+          {"bill": "Federal Worker Protection bills", "vote": "Lead sponsor of 5 key bills", "note": "Saving the Civil Service Act; FAIR Act with 4.3% pay raise"},
+          {"bill": "Government Efficiency/DOGE Oversight", "note": "Active on Oversight Committee scrutinizing DOGE initiative"}
+        ]
+      },
+
+      "interest_group_ratings": {
+        "afl_cio": {"2025": 100},
+        "lcv": {"2025": 100, "lifetime": 100}
+      },
+
+      "key_policy_priorities": [
+        "Federal workforce protection (top priority — hundreds of thousands of federal workers/contractors in district)",
+        "Oversight of government efficiency proposals and DOGE",
+        "Healthcare as a human right",
+        "Gun violence prevention (assault weapons ban, universal background checks)",
+        "Climate action and clean energy",
+        "Cybersecurity (dual committee jurisdiction)",
+        "Education affordability"
+      ]
+    }
+  ],
+
+  "cross_delegation_voting_patterns": {
+    "one_big_beautiful_bill_act_jul_2025": {
+      "description": "Major Republican reconciliation bill — tax cuts, border/immigration, Medicaid/SNAP changes",
+      "yea": ["Wittman (R-1)", "Kiggans (R-2)", "McGuire (R-5)", "Cline (R-6)", "Griffith (R-9)"],
+      "nay": ["Scott (D-3)", "McClellan (D-4)", "Vindman (D-7)", "Beyer (D-8)", "Subramanyam (D-10)", "Walkinshaw (D-11)"],
+      "pattern": "Strict party-line vote"
+    },
+    "ukraine_aid_apr_2024": {
+      "description": "$60B Ukraine security supplemental",
+      "yea": ["Kiggans (R-2)", "Scott (D-3)", "McClellan (D-4)", "Beyer (D-8)", "Griffith (R-9)"],
+      "nay": ["Wittman (R-1)", "Cline (R-6)"],
+      "not_in_office": ["McGuire (R-5)", "Vindman (D-7)", "Subramanyam (D-10)", "Walkinshaw (D-11)"],
+      "pattern": "Bipartisan — Kiggans and Griffith broke with GOP; Cline and Wittman opposed"
+    },
+    "government_shutdown_nov_2025": {
+      "description": "Vote to reopen government after 43-day shutdown",
+      "pattern": "All Republicans voted to reopen; Democrats split — some opposed the CR terms"
+    },
+    "speaker_elections": {
+      "jan_2025": {
+        "johnson": ["Wittman", "Kiggans", "McGuire", "Cline", "Griffith"],
+        "jeffries": ["Scott", "McClellan", "Vindman", "Beyer", "Subramanyam"],
+        "walkinshaw": "Not yet in office"
+      }
+    },
+    "overall_delegation_ideology": {
+      "most_conservative": ["Cline (R-6, Heritage 100%)", "McGuire (R-5, Heritage 100%)"],
+      "moderate_republican": ["Kiggans (R-2, Club for Growth 84% — supports Ukraine aid, ACA subsidies)"],
+      "traditional_conservative": ["Wittman (R-1, Heritage 72%)", "Griffith (R-9, Heritage 91%)"],
+      "moderate_democrat": ["Vindman (D-7, party unity 91.2% — lowest among delegation Dems)"],
+      "mainstream_democrat": ["McClellan (D-4)", "Subramanyam (D-10)", "Walkinshaw (D-11)", "Beyer (D-8)"],
+      "progressive_democrat": ["Scott (D-3, party unity 99.8%, ACLU 100%)"]
+    }
+  }
+}

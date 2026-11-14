@@ -1,0 +1,670 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WeCanVote_Virginia_OfficeTaxonomy",
+  "version": "1.0.0",
+  "jurisdiction_root": "US-VA",
+  "jurisdiction_name": "Commonwealth of Virginia",
+  "last_updated": "2026-11-10",
+  "data_sources": {
+    "primary": [
+      {
+        "id": "vpap",
+        "name": "Virginia Public Access Project",
+        "url": "https://www.vpap.org/",
+        "description": "Nonpartisan nonprofit — campaign finance, elections, lobbying, state government data",
+        "coverage": ["state", "local", "federal_delegation"]
+      },
+      {
+        "id": "va_elections",
+        "name": "Virginia Department of Elections",
+        "url": "https://www.elections.virginia.gov/",
+        "description": "Official state election administration — candidate lists, results, voter registration, election calendars",
+        "coverage": ["state", "local", "school_board"]
+      },
+      {
+        "id": "va_lis",
+        "name": "Virginia Legislative Information System (LIS)",
+        "url": "https://lis.virginia.gov/",
+        "description": "Bill tracking, committee schedules, Code of Virginia, session archives back to 1994",
+        "coverage": ["state_legislative"]
+      },
+      {
+        "id": "va_ga",
+        "name": "Virginia General Assembly",
+        "url": "https://virginiageneralassembly.gov/",
+        "description": "Official legislative portal — member directories, committees, session info",
+        "coverage": ["state_legislative"]
+      }
+    ],
+    "secondary": [
+      {
+        "id": "ballotpedia",
+        "name": "Ballotpedia",
+        "url": "https://ballotpedia.org/Virginia",
+        "description": "Encyclopedia of American politics — elections, candidates, ballot measures",
+        "coverage": ["all_levels"]
+      },
+      {
+        "id": "va_courts",
+        "name": "Virginia's Judicial System",
+        "url": "https://www.vacourts.gov/",
+        "description": "Official court system — judge directories, court structure",
+        "coverage": ["judicial"]
+      },
+      {
+        "id": "open_states",
+        "name": "Open States API v3",
+        "url": "https://v3.openstates.org/",
+        "description": "Structured API for state legislators, bills, votes",
+        "coverage": ["state_legislative"]
+      },
+      {
+        "id": "va_code",
+        "name": "Code of Virginia",
+        "url": "https://law.lis.virginia.gov/",
+        "description": "Full searchable text of Virginia's laws — legal basis for all offices",
+        "coverage": ["legal_authority"]
+      },
+      {
+        "id": "vaco",
+        "name": "Virginia Association of Counties",
+        "url": "https://www.vaco.org/",
+        "description": "County government resources, constitutional officer info",
+        "coverage": ["county"]
+      },
+      {
+        "id": "va_dhcd",
+        "name": "Virginia Dept. of Housing and Community Development",
+        "url": "https://www.dhcd.virginia.gov/pdcs",
+        "description": "Planning District Commission directory",
+        "coverage": ["special_districts"]
+      },
+      {
+        "id": "va_dcr",
+        "name": "Virginia Dept. of Conservation and Recreation",
+        "url": "https://www.dcr.virginia.gov/soil-and-water/swcdlist",
+        "description": "Soil and Water Conservation District directory",
+        "coverage": ["special_districts"]
+      },
+      {
+        "id": "va_dbhds",
+        "name": "Virginia Dept. of Behavioral Health and Developmental Services",
+        "url": "https://dbhds.virginia.gov/",
+        "description": "Community Services Board directory",
+        "coverage": ["special_districts"]
+      }
+    ]
+  },
+
+  "office_hierarchy": {
+
+    "L0_federal_delegation": {
+      "label": "Federal Offices (Virginia Delegation)",
+      "description": "Virginia's elected representation in the U.S. Congress",
+      "offices": {
+        "us_senator": {
+          "label": "U.S. Senator",
+          "total_seats": 2,
+          "term_years": 6,
+          "term_limit": null,
+          "selection_method": "popular_election",
+          "election_cycle": "staggered_even_years",
+          "election_cycle_detail": {
+            "class_1": {"next_election": 2030, "note": "Tim Kaine seat"},
+            "class_2": {"next_election": 2026, "note": "Mark Warner seat"}
+          },
+          "jurisdiction_scope": "statewide",
+          "official_website_pattern": "https://www.{lastname}.senate.gov/",
+          "data_sources": ["openfec", "congress_gov", "vpap", "ballotpedia"],
+          "voting_record_sources": ["congress_gov", "propublica_congress", "voteview"],
+          "policy_statement_sources": ["senate_gov_website", "press_releases", "social_media"]
+        },
+        "us_representative": {
+          "label": "U.S. Representative",
+          "total_seats": 11,
+          "term_years": 2,
+          "term_limit": null,
+          "selection_method": "popular_election",
+          "election_cycle": "even_years",
+          "next_election": 2026,
+          "jurisdiction_scope": "congressional_district",
+          "districts": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+          "official_website_pattern": "https://{lastname}.house.gov/",
+          "data_sources": ["openfec", "congress_gov", "vpap", "ballotpedia"],
+          "voting_record_sources": ["congress_gov", "propublica_congress", "voteview"],
+          "policy_statement_sources": ["house_gov_website", "press_releases", "social_media"]
+        }
+      }
+    },
+
+    "L1_statewide_constitutional": {
+      "label": "Statewide Constitutional Officers",
+      "description": "Three officers elected statewide per Virginia Constitution. Virginia holds elections in odd years following presidential elections (off-off cycle). Governor cannot serve consecutive terms.",
+      "legal_authority": "Constitution of Virginia, Article V",
+      "election_cycle": "odd_years_post_presidential",
+      "election_cycle_years": [2025, 2029, 2033],
+      "offices": {
+        "governor": {
+          "label": "Governor of Virginia",
+          "total_seats": 1,
+          "term_years": 4,
+          "term_limit": "no_consecutive_terms",
+          "term_limit_note": "Virginia is the only state prohibiting the governor from serving consecutive terms",
+          "selection_method": "popular_election",
+          "next_election": 2029,
+          "jurisdiction_scope": "statewide",
+          "official_website": "https://www.governor.virginia.gov/",
+          "succession_line": 1,
+          "data_sources": ["vpap", "va_elections", "ballotpedia"],
+          "policy_statement_sources": ["governor_website", "executive_orders", "press_releases", "budget_proposals"]
+        },
+        "lieutenant_governor": {
+          "label": "Lieutenant Governor of Virginia",
+          "total_seats": 1,
+          "term_years": 4,
+          "term_limit": null,
+          "selection_method": "popular_election",
+          "election_note": "Elected on separate ballot from Governor — may be of different party",
+          "next_election": 2029,
+          "jurisdiction_scope": "statewide",
+          "role": "Presides over the State Senate; casts tie-breaking votes",
+          "official_website": "https://www.ltgov.virginia.gov/",
+          "succession_line": 2,
+          "data_sources": ["vpap", "va_elections", "ballotpedia"],
+          "policy_statement_sources": ["ltgov_website", "press_releases", "senate_presiding_record"]
+        },
+        "attorney_general": {
+          "label": "Attorney General of Virginia",
+          "total_seats": 1,
+          "term_years": 4,
+          "term_limit": null,
+          "selection_method": "popular_election",
+          "next_election": 2029,
+          "jurisdiction_scope": "statewide",
+          "role": "Chief legal officer of the Commonwealth",
+          "official_website": "https://www.oag.state.va.us/",
+          "succession_line": 3,
+          "data_sources": ["vpap", "va_elections", "ballotpedia"],
+          "policy_statement_sources": ["oag_website", "attorney_general_opinions", "press_releases", "legal_briefs"]
+        }
+      }
+    },
+
+    "L2_state_legislative": {
+      "label": "Virginia General Assembly",
+      "description": "Bicameral state legislature — one of the oldest legislative bodies in the Western Hemisphere (est. 1619). Sessions convene annually in Richmond.",
+      "legal_authority": "Constitution of Virginia, Article IV",
+      "official_website": "https://virginiageneralassembly.gov/",
+      "legislative_information_system": "https://lis.virginia.gov/",
+      "chambers": {
+        "senate": {
+          "label": "Senate of Virginia",
+          "total_seats": 40,
+          "term_years": 4,
+          "term_limit": null,
+          "selection_method": "popular_election",
+          "election_cycle": "odd_years",
+          "election_cycle_years": [2023, 2027, 2031],
+          "next_election": 2027,
+          "jurisdiction_scope": "senate_district",
+          "presiding_officer": "Lieutenant Governor",
+          "member_directory_url": "https://virginiageneralassembly.gov/house/members/members.php?chamber=S",
+          "data_sources": ["va_lis", "va_ga", "vpap", "open_states", "ballotpedia"],
+          "voting_record_sources": ["va_lis", "open_states", "vpap"],
+          "policy_statement_sources": ["member_websites", "bill_patronage", "committee_votes", "floor_votes"]
+        },
+        "house_of_delegates": {
+          "label": "Virginia House of Delegates",
+          "total_seats": 100,
+          "term_years": 2,
+          "term_limit": null,
+          "selection_method": "popular_election",
+          "election_cycle": "odd_years",
+          "election_cycle_years": [2023, 2025, 2027],
+          "next_election": 2027,
+          "jurisdiction_scope": "house_district",
+          "presiding_officer": "Speaker of the House",
+          "member_directory_url": "https://virginiageneralassembly.gov/house/members/members.php?chamber=H",
+          "data_sources": ["va_lis", "va_ga", "vpap", "open_states", "ballotpedia"],
+          "voting_record_sources": ["va_lis", "open_states", "vpap"],
+          "policy_statement_sources": ["member_websites", "bill_patronage", "committee_votes", "floor_votes"]
+        }
+      }
+    },
+
+    "L3_judicial": {
+      "label": "Virginia Judicial System",
+      "description": "Four-tier court system. All Virginia judges are elected by the General Assembly, NOT by popular vote. Governor makes interim appointments to fill vacancies between sessions. Virginia and South Carolina are the only states using legislative election of judges.",
+      "legal_authority": "Constitution of Virginia, Article VI",
+      "official_website": "https://www.vacourts.gov/",
+      "selection_method": "legislative_election",
+      "selection_method_detail": "Majority vote of both chambers of the General Assembly",
+      "courts": {
+        "supreme_court": {
+          "label": "Supreme Court of Virginia",
+          "total_seats": 7,
+          "term_years": 12,
+          "selection_method": "legislative_election",
+          "jurisdiction_scope": "statewide",
+          "data_sources": ["va_courts", "ballotpedia"],
+          "policy_record_sources": ["published_opinions", "vacourts_gov"]
+        },
+        "court_of_appeals": {
+          "label": "Court of Appeals of Virginia",
+          "total_seats": 17,
+          "total_seats_note": "Expanding to 21 effective September 2026",
+          "term_years": 8,
+          "selection_method": "legislative_election",
+          "jurisdiction_scope": "appellate_circuits",
+          "data_sources": ["va_courts", "ballotpedia"]
+        },
+        "circuit_courts": {
+          "label": "Circuit Courts",
+          "total_circuits": 31,
+          "approximate_total_judges": 170,
+          "term_years": 8,
+          "selection_method": "legislative_election",
+          "jurisdiction_scope": "judicial_circuit",
+          "role": "Courts of general jurisdiction — felonies, civil cases over $4,500, appeals from district courts",
+          "data_sources": ["va_courts", "ballotpedia"]
+        },
+        "general_district_courts": {
+          "label": "General District Courts",
+          "total_districts": 32,
+          "approximate_total_judges": 130,
+          "term_years": 6,
+          "selection_method": "legislative_election",
+          "jurisdiction_scope": "judicial_district",
+          "role": "Misdemeanors, traffic offenses, civil cases under $25,000, preliminary hearings for felonies",
+          "data_sources": ["va_courts"]
+        },
+        "juvenile_domestic_relations_courts": {
+          "label": "Juvenile and Domestic Relations District Courts",
+          "total_districts": 32,
+          "approximate_total_judges": 100,
+          "term_years": 6,
+          "selection_method": "legislative_election",
+          "jurisdiction_scope": "judicial_district",
+          "data_sources": ["va_courts"]
+        },
+        "magistrates": {
+          "label": "Magistrates",
+          "term_years": 4,
+          "selection_method": "appointed_by_chief_circuit_judge",
+          "note": "Not elected — appointed by the chief circuit court judge of each jurisdiction",
+          "data_sources": ["va_courts"]
+        }
+      }
+    },
+
+    "L4_local_constitutional_officers": {
+      "label": "Local Constitutional Officers",
+      "description": "Five constitutional officers elected in each of Virginia's 133 county-equivalent jurisdictions (95 counties + 38 independent cities). Mandated by Article VII, Section 4 of the Virginia Constitution. Compensation set by the Virginia Compensation Board.",
+      "legal_authority": "Constitution of Virginia, Article VII, Section 4; Code of Virginia Title 15.2, Chapter 16",
+      "total_jurisdictions": 133,
+      "total_positions": 665,
+      "election_cycle": "odd_years",
+      "offices": {
+        "commonwealths_attorney": {
+          "label": "Commonwealth's Attorney",
+          "seats_per_jurisdiction": 1,
+          "total_seats": 133,
+          "term_years": 4,
+          "selection_method": "popular_election",
+          "role": "Chief prosecutor — prosecutes felonies and misdemeanors; advises law enforcement",
+          "data_sources": ["vpap", "va_elections", "ballotpedia"],
+          "policy_statement_sources": ["office_website", "prosecution_policies", "press_releases"]
+        },
+        "sheriff": {
+          "label": "Sheriff",
+          "seats_per_jurisdiction": 1,
+          "total_seats": 133,
+          "term_years": 4,
+          "selection_method": "popular_election",
+          "role": "Chief law enforcement officer — serves civil process, operates local jail, provides courtroom security",
+          "data_sources": ["vpap", "va_elections", "ballotpedia"],
+          "policy_statement_sources": ["office_website", "press_releases"]
+        },
+        "commissioner_of_revenue": {
+          "label": "Commissioner of the Revenue",
+          "seats_per_jurisdiction": 1,
+          "total_seats": 133,
+          "term_years": 4,
+          "selection_method": "popular_election",
+          "role": "Assesses taxes on personal property, business licenses, meals tax, and other local levies",
+          "data_sources": ["vpap", "va_elections", "ballotpedia"]
+        },
+        "treasurer": {
+          "label": "Treasurer",
+          "seats_per_jurisdiction": 1,
+          "total_seats": 133,
+          "term_years": 4,
+          "selection_method": "popular_election",
+          "role": "Collects and disburses local tax revenues; manages locality financial accounts",
+          "data_sources": ["vpap", "va_elections", "ballotpedia"]
+        },
+        "clerk_of_circuit_court": {
+          "label": "Clerk of the Circuit Court",
+          "seats_per_jurisdiction": 1,
+          "total_seats": 133,
+          "term_years": 8,
+          "term_note": "Only local constitutional officer with an 8-year term",
+          "selection_method": "popular_election",
+          "role": "Maintains all circuit court records — deeds, wills, marriages, civil/criminal case files",
+          "data_sources": ["vpap", "va_elections", "ballotpedia"]
+        }
+      }
+    },
+
+    "L5_local_governing_bodies": {
+      "label": "Local Governing Bodies",
+      "description": "Virginia has 133 county-equivalent jurisdictions (95 counties + 38 independent cities) plus ~190 incorporated towns. Counties are governed by Boards of Supervisors; independent cities and towns by elected councils.",
+      "locality_types": {
+        "county": {
+          "label": "County Government",
+          "total_jurisdictions": 95,
+          "governing_body": {
+            "label": "Board of Supervisors",
+            "seats_per_jurisdiction": "varies (typically 5-9 members, elected by district or at-large)",
+            "estimated_total_seats": 700,
+            "term_years": 4,
+            "selection_method": "popular_election",
+            "role": "Legislative and policy-making body for the county; sets tax rates, adopts budgets, enacts ordinances"
+          },
+          "chief_administrative_officer": {
+            "label": "County Administrator / County Executive",
+            "selection_method": "appointed_by_board_of_supervisors",
+            "note": "Some counties (e.g., Fairfax, Arlington, Prince William, Henrico) have an appointed County Executive form of government"
+          },
+          "data_sources": ["vpap", "va_elections", "vaco", "county_websites"],
+          "policy_statement_sources": ["board_meeting_minutes", "adopted_budgets", "ordinances", "county_website"]
+        },
+        "independent_city": {
+          "label": "Independent City Government",
+          "total_jurisdictions": 38,
+          "governing_body": {
+            "label": "City Council",
+            "seats_per_jurisdiction": "varies (typically 5-11 members)",
+            "estimated_total_seats": 300,
+            "term_years": "typically 4 years",
+            "selection_method": "popular_election"
+          },
+          "mayor": {
+            "label": "Mayor",
+            "selection_method": "varies — some directly elected, some chosen by council from among members",
+            "term_years": "varies (2 or 4 years)",
+            "note": "Virginia cities use either strong-mayor or council-manager forms of government"
+          },
+          "chief_administrative_officer": {
+            "label": "City Manager",
+            "selection_method": "appointed_by_city_council",
+            "note": "Most Virginia cities use the council-manager form"
+          },
+          "all_38_independent_cities": [
+            "Alexandria", "Bristol", "Buena Vista", "Charlottesville", "Chesapeake",
+            "Colonial Heights", "Covington", "Danville", "Emporia", "Fairfax",
+            "Falls Church", "Franklin", "Fredericksburg", "Galax", "Hampton",
+            "Harrisonburg", "Hopewell", "Lexington", "Lynchburg", "Manassas",
+            "Manassas Park", "Martinsville", "Newport News", "Norfolk", "Norton",
+            "Petersburg", "Poquoson", "Portsmouth", "Radford", "Richmond",
+            "Roanoke", "Salem", "Staunton", "Suffolk", "Virginia Beach",
+            "Waynesboro", "Williamsburg", "Winchester"
+          ],
+          "data_sources": ["vpap", "va_elections", "city_websites", "ballotpedia"],
+          "policy_statement_sources": ["council_meeting_minutes", "adopted_budgets", "ordinances", "city_website"]
+        },
+        "incorporated_town": {
+          "label": "Incorporated Town Government",
+          "total_jurisdictions": 190,
+          "jurisdiction_note": "Towns remain WITHIN their parent county — residents pay both town and county taxes and vote in both town and county elections",
+          "governing_body": {
+            "label": "Town Council",
+            "seats_per_jurisdiction": "varies (typically 5-7 members)",
+            "estimated_total_seats": 1100,
+            "term_years": "typically 4 years (some 2 years)",
+            "selection_method": "popular_election"
+          },
+          "mayor": {
+            "label": "Mayor",
+            "selection_method": "varies — directly elected or chosen by council",
+            "term_years": "varies"
+          },
+          "data_sources": ["vpap", "va_elections", "ballotpedia", "town_websites"]
+        }
+      }
+    },
+
+    "L6_school_boards": {
+      "label": "School Boards / School Divisions",
+      "description": "Virginia has 132 school divisions (not always one-to-one with localities). Most have elected boards; approximately 13 still have appointed boards. Under Code of Virginia §22.1-47.3, localities may switch between elected and appointed boards via petition and referendum.",
+      "legal_authority": "Code of Virginia Title 22.1",
+      "total_divisions": 132,
+      "total_elected_divisions": 119,
+      "total_appointed_divisions": 13,
+      "estimated_total_board_seats": 900,
+      "typical_board_size": "5-9 members",
+      "typical_term_years": 4,
+      "appointed_divisions": [
+        "Alleghany Highlands Public Schools",
+        "Franklin City Public Schools",
+        "Galax City Public Schools",
+        "Hanover County Public Schools",
+        "Hopewell City Public Schools",
+        "Lynchburg City Schools",
+        "Manassas Park City Schools",
+        "Martinsville City Public Schools",
+        "Poquoson City Public Schools",
+        "Richmond County Public Schools",
+        "Roanoke City Public Schools",
+        "Salem City Schools",
+        "Williamsburg-James City County Public Schools"
+      ],
+      "appointed_selection_method": "Appointed by local governing body (city council or board of supervisors)",
+      "elected_selection_method": "popular_election",
+      "data_sources": ["va_elections", "vpap", "ballotpedia", "school_division_websites"],
+      "policy_statement_sources": ["board_meeting_minutes", "adopted_budgets", "school_improvement_plans", "division_website"]
+    },
+
+    "L7_special_districts_and_authorities": {
+      "label": "Special Districts and Authorities",
+      "description": "Virginia had 172+ special districts as of 2012 and the number has continued to grow. Virginia ranks 43rd nationally in special district count because its strong county/city system handles functions that special districts serve elsewhere.",
+      "categories": {
+        "planning_district_commissions": {
+          "label": "Planning District Commissions (PDCs)",
+          "total": 21,
+          "legal_authority": "Regional Cooperation Act (1968)",
+          "description": "Voluntary regional associations of local governments covering all of Virginia. Foster intergovernmental cooperation for planning.",
+          "governance": "Boards composed of elected officials and citizens from member localities",
+          "selection_method": "appointed_by_member_localities",
+          "data_sources": ["va_dhcd"],
+          "all_21_pdcs": [
+            "LENOWISCO PDC (1)",
+            "Cumberland Plateau PDC (2)",
+            "Mount Rogers PDC (3)",
+            "New River Valley Regional Commission (4)",
+            "Roanoke Valley-Alleghany Regional Commission (5)",
+            "Central Shenandoah PDC (6)",
+            "Northern Shenandoah Valley Regional Commission (7)",
+            "Northern Virginia Regional Commission (8)",
+            "Rappahannock-Rapidan Regional Commission (9)",
+            "Thomas Jefferson PDC (10)",
+            "Region 2000 / Central Virginia PDC (11)",
+            "West Piedmont PDC (12)",
+            "Southside PDC (13)",
+            "Commonwealth Regional Council (14)",
+            "Richmond Regional PDC (15)",
+            "George Washington Regional Commission (16)",
+            "Northern Neck PDC (17)",
+            "Middle Peninsula PDC (18)",
+            "Crater PDC (19)",
+            "Hampton Roads PDC (23)",
+            "Accomack-Northampton PDC (22)"
+          ]
+        },
+        "soil_and_water_conservation_districts": {
+          "label": "Soil and Water Conservation Districts (SWCDs)",
+          "total": 47,
+          "description": "Soil conservation, erosion control, flood prevention, water resource management",
+          "governance": "Board of directors — some members directly elected by voters, some appointed",
+          "selection_method": "mixed_elected_and_appointed",
+          "selection_note": "Notable because some board members are DIRECTLY ELECTED by local voters — one of the few special district types with elected positions in Virginia",
+          "data_sources": ["va_dcr"]
+        },
+        "community_services_boards": {
+          "label": "Community Services Boards (CSBs)",
+          "total": 40,
+          "description": "Behavioral health, developmental disability, and substance abuse services. Serve all 133 localities.",
+          "governance": "Board members appointed by local governing bodies",
+          "selection_method": "appointed_by_local_governing_bodies",
+          "data_sources": ["va_dbhds"]
+        },
+        "economic_development_authorities": {
+          "label": "Economic Development Authorities",
+          "total": "approximately 133 (one per locality, most localities have one)",
+          "legal_authority": "Industrial Development and Revenue Bond Act",
+          "description": "Issue bonds and provide incentives for economic development",
+          "governance": "Board members appointed by local governing body",
+          "selection_method": "appointed_by_local_governing_body"
+        },
+        "regional_jail_authorities": {
+          "label": "Regional Jail Authorities",
+          "total": "multiple",
+          "description": "Operate regional jails serving multiple localities",
+          "governance": "Boards drawn from participating jurisdictions",
+          "selection_method": "appointed_by_member_localities"
+        },
+        "transportation_authorities": {
+          "label": "Transportation Districts and Authorities",
+          "description": "Regional transportation planning, funding, and operations",
+          "notable_entities": [
+            {
+              "name": "Northern Virginia Transportation Authority (NVTA)",
+              "jurisdiction": "Northern Virginia localities",
+              "url": "https://thenovaauthority.org/"
+            },
+            {
+              "name": "Hampton Roads Transportation Accountability Commission (HRTAC)",
+              "jurisdiction": "Hampton Roads region",
+              "url": "https://www.hrtac.org/"
+            },
+            {
+              "name": "Washington Metropolitan Area Transit Authority (WMATA)",
+              "jurisdiction": "Multi-state (VA/DC/MD)",
+              "url": "https://www.wmata.com/",
+              "note": "Multi-jurisdiction — Virginia appoints board members"
+            },
+            {
+              "name": "Hampton Roads Transit (HRT)",
+              "jurisdiction": "Hampton Roads cities",
+              "url": "https://gohrt.com/"
+            },
+            {
+              "name": "Greater Richmond Transit Company (GRTC)",
+              "jurisdiction": "Richmond metro area",
+              "url": "https://ridegrtc.com/"
+            }
+          ],
+          "selection_method": "varies — typically appointed by member localities or Governor"
+        },
+        "airport_authorities": {
+          "label": "Airport Authorities",
+          "description": "Operate regional airports",
+          "notable_entities": [
+            {
+              "name": "Metropolitan Washington Airports Authority (MWAA)",
+              "jurisdiction": "Multi-state (VA/DC)",
+              "airports": ["Ronald Reagan Washington National Airport", "Washington Dulles International Airport"],
+              "url": "https://www.mwaa.com/",
+              "governance": "Board members appointed by Governor of Virginia, Mayor of DC, Governor of Maryland, and President of the United States"
+            },
+            {
+              "name": "Capital Region Airport Commission",
+              "jurisdiction": "Richmond area",
+              "airports": ["Richmond International Airport"]
+            },
+            {
+              "name": "Norfolk Airport Authority",
+              "jurisdiction": "Hampton Roads",
+              "airports": ["Norfolk International Airport"]
+            }
+          ],
+          "selection_method": "appointed_by_participating_jurisdictions_and_governor"
+        },
+        "water_sewer_authorities": {
+          "label": "Water and Sewer Authorities",
+          "description": "Provide regional water and wastewater services",
+          "notable_entities": [
+            "Hampton Roads Sanitation District (HRSD)",
+            "Fairfax Water",
+            "Rivanna Water and Sewer Authority",
+            "Prince William County Service Authority",
+            "Western Virginia Water Authority"
+          ],
+          "selection_method": "appointed_by_member_localities"
+        },
+        "redevelopment_and_housing_authorities": {
+          "label": "Redevelopment and Housing Authorities",
+          "total": "multiple (most larger cities and some counties)",
+          "description": "Public housing and community redevelopment",
+          "governance": "Board members appointed by local governing body",
+          "selection_method": "appointed_by_local_governing_body"
+        },
+        "area_agencies_on_aging": {
+          "label": "Area Agencies on Aging",
+          "total": 25,
+          "description": "Coordinate services for elderly residents across planning districts",
+          "selection_method": "appointed"
+        }
+      }
+    }
+  },
+
+  "summary_statistics": {
+    "total_directly_elected_office_types": {
+      "federal_delegation": 13,
+      "statewide_constitutional": 3,
+      "state_legislators": 140,
+      "local_constitutional_officers": 665,
+      "local_governing_body_seats_estimated": 2100,
+      "school_board_seats_elected_estimated": 750,
+      "soil_water_conservation_elected_estimated": 94,
+      "grand_total_estimated_elected_seats": 3765,
+      "note": "This count excludes judicial officers (elected by General Assembly, not popular vote) and all appointed positions"
+    },
+    "total_appointed_or_legislatively_elected": {
+      "judges_all_levels_estimated": 430,
+      "appointed_school_board_seats_estimated": 150,
+      "special_district_appointed_estimated": "500+",
+      "note": "Appointed officials still exercise significant policy-making authority"
+    }
+  },
+
+  "election_calendar_virginia": {
+    "general_pattern": "Virginia holds state elections in ODD years (post-presidential off-off cycle). Federal elections in EVEN years.",
+    "next_major_elections": {
+      "2026": {
+        "type": "Federal midterm",
+        "offices": ["U.S. Senate (Class 2 — Warner seat)", "All 11 U.S. House seats"]
+      },
+      "2027": {
+        "type": "State legislative",
+        "offices": ["All 40 State Senate seats", "All 100 House of Delegates seats"]
+      },
+      "2029": {
+        "type": "Statewide + local constitutional",
+        "offices": ["Governor", "Lieutenant Governor", "Attorney General", "All local constitutional officers (Commonwealth's Attorney, Sheriff, Commissioner of Revenue, Treasurer)", "Note: Clerk of Circuit Court on 8-year cycle"]
+      }
+    }
+  },
+
+  "virginia_unique_features": [
+    "Only U.S. state where the Governor cannot serve consecutive terms",
+    "One of only 2 states (with New Jersey) that elects Governor in off-off years",
+    "One of only 2 states (with South Carolina) where judges are elected by the legislature, not by voters or governor",
+    "All cities are independent of counties — the only state with this system (38 independent cities)",
+    "Town residents vote in BOTH town and county elections and pay both sets of taxes",
+    "The General Assembly (est. 1619) is one of the oldest legislative bodies in the Western Hemisphere",
+    "5 constitutional officers are mandated per locality — creating 665 elected positions",
+    "The Dillon Rule strictly limits local governments to powers expressly granted by the General Assembly"
+  ]
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WeCanVote Virginia Political Dashboard</title>
+  <link rel="stylesheet" href="/static/css/dashboard.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+<div class="header">
+  <h1><span>WeCanVote</span> Virginia Political Dashboard</h1>
+  <div class="stat-chips" id="stat-chips">
+    <span class="chip"><b>3</b> Statewide</span>
+    <span class="chip">Senate <b>21D-19R</b></span>
+    <span class="chip">House <b>64D-36R</b></span>
+    <span class="chip">Federal <b>9D-4R</b></span>
+    <span class="chip"><b>655</b> Officers</span>
+    <span class="chip"><b>815</b> Council/BOS</span>
+    <span class="chip"><b>820</b> School Board</span>
+    <span class="chip"><b>473</b> Judges</span>
+    <span class="chip"><b>347</b> Spc Districts</span>
+    <span class="chip"><b>596K</b> Votes</span>
+    <span class="chip"><b>1,656</b> Lobbyists</span>
+  </div>
+  <button class="theme-btn" id="theme-toggle">Toggle Theme</button>
+</div>
+
+<nav class="tab-bar" id="nav"></nav>
+<main id="app"></main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+<script type="module" src="/static/js/app.js"></script>
+</body>
+</html>

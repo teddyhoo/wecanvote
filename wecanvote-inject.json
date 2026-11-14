@@ -1,0 +1,43 @@
+/*
+Data Tier,Source Types,Extracted Character States (Genome/Phenotype),Ingestion Strategy & APIs
+
+Tier 1: Owned Media,"Campaign Website, X/Twitter, Instagram, Bluesky, YouTube, Substack",
+        "Phenotype: Rhetorical tone, stated issue priorities, primary campaign imagery, key endorsements","Web scraping (DOM parsing), 
+        Social APIs, RSS feeds, LLM text-summarization for issue stance tagging"
+
+Tier 2: Compulsory Records,"FEC / State Election Boards, Financial Disclosures, Official Roll-Call","Genome: 
+          Hard financial ties (PAC vs. individual), voting history, legislation co-sponsorship, wealth profile",
+          "FEC API, State Ethics Portals, Senate/House XML data feeds, Voteview / NOMINATE data"
+
+Tier 3: Watchdog Data,"ProPublica Congress API, OpenSecrets, Vote Smart, GovTrack","Genome/Synapomorphies: 
+          Bipartisanship indices, interest group ratings (e.g., NRA, Sierra Club), campaign finance sector breakdowns","REST APIs (ProPublica, OpenSecrets), structured data dumps, automated cron synchronization"
+Tier 4: Dynamic Ingestion,"Local News Aggregators, Debate Transcripts, Town Hall Recordings","Phenotype Drift: Shifting rhetoric over time, local vs. national messaging divergence","News APIs, automated speech-to-text transcripts, sentiment analysis engines"
+*/
+{
+  "phylogenetic_traits": {
+    "synapomorphies": [
+      {
+        "trait_id": "REJECTS_CORPORATE_PAC",
+        "verified": true,
+        "provenance": {
+          "source_tier": "TIER_2_COMPULSORY",
+          "source_name": "FEC Form 3 / OpenSecrets API",
+          "source_url": "https://www.fec.gov/data/candidate/C00680967/",
+          "last_verified": "2026-10-15T00:00:00Z"
+        }
+      }
+    ],
+    "platform_stances": {
+      "climate_policy": {
+        "value": "ABOLITIONIST",
+        "provenance": {
+          "source_tier": "TIER_1_OWNED",
+          "source_name": "Campaign Issues Page",
+          "source_url": "https://example-candidate.com/issues/climate",
+          "confidence_score": 0.95,
+          "last_scraped": "2026-11-01T12:00:00Z"
+        }
+      }
+    }
+  }
+}

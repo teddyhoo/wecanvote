@@ -1,0 +1,373 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "WeCanVote_Virginia_Officeholders_Statewide_and_GeneralAssembly",
+  "version": "1.0.0",
+  "jurisdiction_root": "US-VA",
+  "last_updated": "2026-11-10",
+  "assembly": "164th Virginia General Assembly",
+  "data_provenance": {
+    "primary_sources": [
+      "Virginia General Assembly Official Website (virginiageneralassembly.gov)",
+      "Virginia Department of Elections (elections.virginia.gov)",
+      "Virginia Public Access Project (vpap.org)",
+      "Ballotpedia"
+    ],
+    "note": "Data reflects officeholders as of November 2026, including all special elections through that date."
+  },
+
+  "statewide_constitutional_officers": {
+    "partisan_control": "Democratic (3D-0R)",
+    "election_date": "2025-11-04",
+    "inauguration_date": "2026-01-17",
+    "term_expires": "2030-01-12",
+    "next_election": "2029-11-06",
+    "officers": [
+      {
+        "id": "va_gov_spanberger",
+        "office": "Governor of Virginia",
+        "full_name": "Abigail Davis Spanberger",
+        "party": "Democratic",
+        "took_office": "2026-01-17",
+        "term_expires": "2030-01-12",
+        "eligible_for_reelection": false,
+        "eligible_note": "Virginia prohibits consecutive gubernatorial terms",
+        "official_website": "https://www.governor.virginia.gov/",
+        "previous_office": "U.S. House of Representatives, VA-7 (2019-2025)",
+        "background": "Former CIA case officer (2006-2014) and U.S. Postal Inspector. First woman elected Governor of Virginia.",
+        "election_result_2025": {
+          "votes_pct": 57.58,
+          "opponent": "Winsome Earle-Sears (R)",
+          "margin": "approx. +15 points"
+        },
+        "key_policy_priorities": [
+          "Affordable Virginia Agenda (housing, healthcare, energy costs)",
+          "Virginia Energy Plan and Data Center Accountability Framework",
+          "Public education investment",
+          "Public safety — signed assault weapons ban",
+          "Minimum wage increase",
+          "2026 Virginia redistricting referendum support"
+        ],
+        "policy_statement_sources": [
+          "https://www.governor.virginia.gov/",
+          "Executive orders",
+          "Budget proposals",
+          "Press releases"
+        ],
+        "notable_vetoes": [
+          "Recreational cannabis retail market legislation",
+          "Collective bargaining legislation"
+        ]
+      },
+      {
+        "id": "va_ltgov_hashmi",
+        "office": "Lieutenant Governor of Virginia",
+        "full_name": "Ghazala Fatima Hashmi",
+        "party": "Democratic",
+        "took_office": "2026-01-17",
+        "term_expires": "2030-01-12",
+        "official_website": "https://www.ltgov.virginia.gov/",
+        "previous_office": "Virginia State Senate, District 10 (2020-2024) / District 15 (2024-2026)",
+        "background": "Born in Hyderabad, India. PhD in American literature from Emory University. Longtime community college educator. First Muslim woman elected to statewide office in the United States. First South Asian American elected statewide in Virginia.",
+        "election_result_2025": {
+          "votes_pct": 55.65,
+          "opponent": "John Reid (R)",
+          "margin": "approx. +11 points"
+        },
+        "key_policy_priorities": [
+          "Universal Pre-K education",
+          "Healthcare access expansion",
+          "Affordable housing",
+          "Environmental protection",
+          "Workers' rights and economic equity",
+          "Immigrant community representation"
+        ],
+        "policy_statement_sources": [
+          "https://www.ltgov.virginia.gov/",
+          "Senate presiding record",
+          "Press releases"
+        ]
+      },
+      {
+        "id": "va_ag_jones",
+        "office": "Attorney General of Virginia",
+        "full_name": "Jerrauld Charles 'Jay' Jones",
+        "party": "Democratic",
+        "took_office": "2026-01-17",
+        "term_expires": "2030-01-12",
+        "official_website": "https://www.oag.state.va.us/",
+        "previous_office": "Virginia House of Delegates, District 89 (2018-2021)",
+        "background": "Born 1989 in Norfolk, VA. B.A. from College of William & Mary, J.D. from UVA School of Law. Former Goldman Sachs risk management, former Assistant AG in DC consumer protection. First Black Attorney General of Virginia. Father Jerrauld Jones held the same 89th District seat (1988-2002).",
+        "election_result_2025": {
+          "votes_pct": 53.14,
+          "votes": 1804940,
+          "opponent": "Jason Miyares (R, incumbent)",
+          "opponent_votes": 1577843,
+          "margin": "approx. +6 points"
+        },
+        "key_policy_priorities": [
+          "Consumer protection (created new Public Advocacy Division)",
+          "Immigration law defense — reversed predecessor's position",
+          "Higher education autonomy protections",
+          "Health data privacy enforcement",
+          "Environmental enforcement",
+          "Confronting federal overreach"
+        ],
+        "policy_statement_sources": [
+          "https://www.oag.state.va.us/",
+          "Attorney General opinions",
+          "Legal briefs and enforcement actions",
+          "Press releases"
+        ]
+      }
+    ]
+  },
+
+  "general_assembly": {
+    "senate": {
+      "label": "Senate of Virginia",
+      "total_seats": 40,
+      "partisan_composition": {"D": 21, "R": 19},
+      "last_general_election": "2023-11-07",
+      "next_general_election": "2027-11-02",
+      "presiding_officer": "Lt. Gov. Ghazala Hashmi (D)",
+      "president_pro_tempore": "L. Louise Lucas (D-18)",
+      "majority_leader": "Scott Surovell (D-34)",
+      "minority_leader": "Ryan McDougle (R-26)",
+      "members": [
+        {"district": 1,  "name": "Timmy French",                "party": "R", "first_elected": 2023},
+        {"district": 2,  "name": "Mark D. Obenshain",           "party": "R", "first_elected": 2004},
+        {"district": 3,  "name": "Christopher T. Head",          "party": "R", "first_elected": 2023},
+        {"district": 4,  "name": "David R. Suetterlein",         "party": "R", "first_elected": 2015},
+        {"district": 5,  "name": "T. Travis Hackworth",          "party": "R", "first_elected": 2021},
+        {"district": 6,  "name": "Todd E. Pillion",              "party": "R", "first_elected": 2020},
+        {"district": 7,  "name": "William M. Stanley Jr.",       "party": "R", "first_elected": 2011},
+        {"district": 8,  "name": "Mark J. Peake",                "party": "R", "first_elected": 2017},
+        {"district": 9,  "name": "Tammy Brankley Mulchi",        "party": "R", "first_elected": 2024, "note": "Won special election Jan 2024 replacing Frank Ruff (R) who retired"},
+        {"district": 10, "name": "Luther H. Cifers III",         "party": "R", "first_elected": 2025, "note": "Won special election Jan 2025 replacing John McGuire (R) who was elected to U.S. House VA-5"},
+        {"district": 11, "name": "R. Creigh Deeds",              "party": "D", "first_elected": 2001},
+        {"district": 12, "name": "Glen H. Sturtevant Jr.",       "party": "R", "first_elected": 2023, "note": "Previously served 2016-2020 in old District 10"},
+        {"district": 13, "name": "Lashrecse D. Aird",            "party": "D", "first_elected": 2023},
+        {"district": 14, "name": "Lamont Bagby",                 "party": "D", "first_elected": 2023},
+        {"district": 15, "name": "Michael J. Jones",             "party": "D", "first_elected": 2026, "note": "Won special election Jan 2026 replacing Ghazala Hashmi (D) who became Lt. Governor"},
+        {"district": 16, "name": "Schuyler T. VanValkenburg",    "party": "D", "first_elected": 2023},
+        {"district": 17, "name": "Emily M. Jordan",              "party": "R", "first_elected": 2023},
+        {"district": 18, "name": "L. Louise Lucas",              "party": "D", "first_elected": 1992},
+        {"district": 19, "name": "Christie New Craig",           "party": "R", "first_elected": 2023},
+        {"district": 20, "name": "Bill DeSteph",                 "party": "R", "first_elected": 2015},
+        {"district": 21, "name": "Angelia Williams Graves",      "party": "D", "first_elected": 2023},
+        {"district": 22, "name": "Aaron R. Rouse",               "party": "D", "first_elected": 2023, "note": "First entered Senate via special election Jan 2023 in old 7th District"},
+        {"district": 23, "name": "Mamie E. Locke",               "party": "D", "first_elected": 2004},
+        {"district": 24, "name": "J.D. 'Danny' Diggs",           "party": "R", "first_elected": 2023},
+        {"district": 25, "name": "Richard H. Stuart",            "party": "R", "first_elected": 2008},
+        {"district": 26, "name": "Ryan T. McDougle",             "party": "R", "first_elected": 2006},
+        {"district": 27, "name": "Tara A. Durant",               "party": "R", "first_elected": 2023},
+        {"district": 28, "name": "Bryce E. Reeves",              "party": "R", "first_elected": 2011},
+        {"district": 29, "name": "Jeremy S. McPike",             "party": "D", "first_elected": 2015},
+        {"district": 30, "name": "Danica A. Roem",               "party": "D", "first_elected": 2023},
+        {"district": 31, "name": "Russet W. Perry",              "party": "D", "first_elected": 2023},
+        {"district": 32, "name": "Kannan Srinivasan",            "party": "D", "first_elected": 2025, "note": "Won special election Jan 2025 replacing Suhas Subramanyam (D) who was elected to U.S. House VA-10"},
+        {"district": 33, "name": "Jennifer D. Carroll Foy",      "party": "D", "first_elected": 2023},
+        {"district": 34, "name": "Scott A. Surovell",            "party": "D", "first_elected": 2015},
+        {"district": 35, "name": "David W. Marsden",             "party": "D", "first_elected": 2010},
+        {"district": 36, "name": "Stella G. Pekarsky",           "party": "D", "first_elected": 2023},
+        {"district": 37, "name": "Saddam Azlan Salim",           "party": "D", "first_elected": 2023},
+        {"district": 38, "name": "Jennifer B. Boysko",           "party": "D", "first_elected": 2019},
+        {"district": 39, "name": "Elizabeth Bennett-Parker",      "party": "D", "first_elected": 2026, "note": "Won special election Feb 2026 replacing Adam Ebbin (D) who resigned"},
+        {"district": 40, "name": "Barbara A. Favola",            "party": "D", "first_elected": 2012}
+      ],
+      "special_elections_since_2023": [
+        {
+          "district": 9,
+          "date": "2024-01-09",
+          "winner": "Tammy Brankley Mulchi (R)",
+          "reason": "Frank Ruff (R) retired before taking office due to health"
+        },
+        {
+          "district": 10,
+          "date": "2025-01-07",
+          "winner": "Luther H. Cifers III (R)",
+          "reason": "John McGuire (R) elected to U.S. House VA-5 in Nov 2024"
+        },
+        {
+          "district": 15,
+          "date": "2026-01-06",
+          "winner": "Michael J. Jones (D)",
+          "reason": "Ghazala Hashmi (D) elected Lt. Governor in Nov 2025"
+        },
+        {
+          "district": 32,
+          "date": "2025-01-07",
+          "winner": "Kannan Srinivasan (D)",
+          "reason": "Suhas Subramanyam (D) elected to U.S. House VA-10 in Nov 2024"
+        },
+        {
+          "district": 39,
+          "date": "2026-02-10",
+          "winner": "Elizabeth Bennett-Parker (D)",
+          "reason": "Adam Ebbin (D) resigned to join Virginia Cannabis Control Authority"
+        }
+      ]
+    },
+
+    "house_of_delegates": {
+      "label": "Virginia House of Delegates",
+      "total_seats": 100,
+      "partisan_composition": {"D": 64, "R": 36},
+      "last_general_election": "2025-11-04",
+      "next_general_election": "2027-11-02",
+      "speaker": "Don L. Scott Jr. (D-88)",
+      "majority_leader": "Charniele L. Herring (D-4)",
+      "minority_leader": "Terry L. Kilgore (R-45)",
+      "election_2025_note": "Democrats expanded from 51-49 to 64-36, flipping 13 Republican-held seats — a supermajority",
+      "members": [
+        {"district": 1,   "name": "Patrick A. Hope",              "party": "D"},
+        {"district": 2,   "name": "Adele Y. McClure",             "party": "D"},
+        {"district": 3,   "name": "Alfonso H. Lopez",             "party": "D"},
+        {"district": 4,   "name": "Charniele L. Herring",         "party": "D"},
+        {"district": 5,   "name": "Elizabeth B. Bennett-Parker",   "party": "D", "note": "Also won SD-39 special election Feb 2026 — status may need verification"},
+        {"district": 6,   "name": "Richard C. 'Rip' Sullivan Jr.","party": "D"},
+        {"district": 7,   "name": "Karen Keys-Gamarra",           "party": "D"},
+        {"district": 8,   "name": "Irene Shin",                   "party": "D"},
+        {"district": 9,   "name": "Karrie K. Delaney",            "party": "D"},
+        {"district": 10,  "name": "Dan I. Helmer",                "party": "D"},
+        {"district": 11,  "name": "Gretchen Bulova",              "party": "D", "note": "Won special election Jan 13, 2026 replacing David Bulova (D) who became Secretary of Natural and Historic Resources"},
+        {"district": 12,  "name": "Holly M. Seibold",             "party": "D"},
+        {"district": 13,  "name": "Marcus B. Simon",              "party": "D"},
+        {"district": 14,  "name": "Vivian E. Watts",              "party": "D"},
+        {"district": 15,  "name": "Laura Jane Cohen",             "party": "D"},
+        {"district": 16,  "name": "Paul E. Krizek",               "party": "D"},
+        {"district": 17,  "name": "Garrett McGuire",              "party": "D", "note": "Won special election Jan 20, 2026 replacing Mark Sickles (D) who became Secretary of Finance"},
+        {"district": 18,  "name": "Kathy K.L. Tran",              "party": "D"},
+        {"district": 19,  "name": "Rozia A. Henson Jr.",          "party": "D"},
+        {"district": 20,  "name": "Sonia Vasquez Luna",           "party": "D", "note": "Won special election Nov 3, 2026 replacing Michelle Maldonado (D) who resigned for family reasons"},
+        {"district": 21,  "name": "Joshua E. Thomas",             "party": "D"},
+        {"district": 22,  "name": "Elizabeth R. Guzman",          "party": "D"},
+        {"district": 23,  "name": "Margaret Franklin",            "party": "D", "note": "Won special election Jan 13, 2026 replacing Candi Mundon King (D) who became Secretary of the Commonwealth"},
+        {"district": 24,  "name": "Luke E. Torian",               "party": "D"},
+        {"district": 25,  "name": "Briana D. Sewell",             "party": "D"},
+        {"district": 26,  "name": "Kannan 'J.J.' Srinivasan Singh","party": "D"},
+        {"district": 27,  "name": "Atoosa Reaser",                "party": "D"},
+        {"district": 28,  "name": "David A. Reid",                "party": "D"},
+        {"district": 29,  "name": "Fernando 'Marty' Martinez",    "party": "D"},
+        {"district": 30,  "name": "John C. McAuliff",             "party": "D"},
+        {"district": 31,  "name": "Delores R. Oates",             "party": "R"},
+        {"district": 32,  "name": "William 'Bill' Wiley",         "party": "R"},
+        {"district": 33,  "name": "Justin S. Pence",              "party": "R"},
+        {"district": 34,  "name": "Tony O. Wilt",                 "party": "R"},
+        {"district": 35,  "name": "Chris Runion",                 "party": "R"},
+        {"district": 36,  "name": "Ellen H. McLaughlin",          "party": "R"},
+        {"district": 37,  "name": "Terry L. Austin",              "party": "R"},
+        {"district": 38,  "name": "Sam Rasoul",                   "party": "D"},
+        {"district": 39,  "name": "William 'Bill' Davis",         "party": "R"},
+        {"district": 40,  "name": "Joe McNamara",                 "party": "R"},
+        {"district": 41,  "name": "Lily A. Franklin",             "party": "D"},
+        {"district": 42,  "name": "Jason S. Ballard",             "party": "R"},
+        {"district": 43,  "name": "Will W. Morefield",            "party": "R"},
+        {"district": 44,  "name": "Israel D. O'Quinn",            "party": "R"},
+        {"district": 45,  "name": "Terry L. Kilgore",             "party": "R"},
+        {"district": 46,  "name": "Mitchell S. Cornett",          "party": "R"},
+        {"district": 47,  "name": "Wren M. Williams",             "party": "R"},
+        {"district": 48,  "name": "Eric J. Phillips",             "party": "R"},
+        {"district": 49,  "name": "Madison E. Whittle",           "party": "R"},
+        {"district": 50,  "name": "Tommy Wright",                 "party": "R"},
+        {"district": 51,  "name": "Eric W. Zehr",                 "party": "R"},
+        {"district": 52,  "name": "Wendell S. Walker",            "party": "R"},
+        {"district": 53,  "name": "Timothy V. 'Tim' Griffin",     "party": "R"},
+        {"district": 54,  "name": "Katrina E. Callsen",           "party": "D"},
+        {"district": 55,  "name": "Amy J. Laufer",                "party": "D"},
+        {"district": 56,  "name": "Tommy L. Garrett Jr.",         "party": "R"},
+        {"district": 57,  "name": "May C. Nivar",                 "party": "D"},
+        {"district": 58,  "name": "Rodney T. Willett",            "party": "D"},
+        {"district": 59,  "name": "R. Lee 'Buddy' Fowler Jr.",    "party": "R"},
+        {"district": 60,  "name": "C. Scott Wyatt",               "party": "R"},
+        {"district": 61,  "name": "Michael J. Webert",            "party": "R"},
+        {"district": 62,  "name": "Karen S. Hamilton",            "party": "R"},
+        {"district": 63,  "name": "R. Philip Scott",              "party": "R"},
+        {"district": 64,  "name": "Stacey T. Carroll",            "party": "D"},
+        {"district": 65,  "name": "Joshua G. Cole",               "party": "D"},
+        {"district": 66,  "name": "Nicole E. Cole",               "party": "D"},
+        {"district": 67,  "name": "Hillary Pugh Kent",            "party": "R"},
+        {"district": 68,  "name": "M. Keith Hodges",              "party": "R"},
+        {"district": 69,  "name": "Mark L. Downey",               "party": "D"},
+        {"district": 70,  "name": "Shelly A. Simonds",            "party": "D"},
+        {"district": 71,  "name": "Jessica A. Anderson",          "party": "D"},
+        {"district": 72,  "name": "R. Lee Ware Jr.",              "party": "R"},
+        {"district": 73,  "name": "Leslie D. Mehta",              "party": "D"},
+        {"district": 74,  "name": "Michael B. 'Mike' Cherry",     "party": "R"},
+        {"district": 75,  "name": "Lindsey Dougherty",            "party": "D"},
+        {"district": 76,  "name": "Debra D. Gardner",             "party": "D"},
+        {"district": 77,  "name": "Charlie Schmidt",              "party": "D", "note": "Won special election Jan 6, 2026 replacing Michael Jones (D) who moved to State Senate SD-15"},
+        {"district": 78,  "name": "Betsy B. Carr",                "party": "D"},
+        {"district": 79,  "name": "Rae Cousins",                  "party": "D"},
+        {"district": 80,  "name": "Destiny LeVere Bolling",       "party": "D"},
+        {"district": 81,  "name": "Delores L. McQuinn",           "party": "D"},
+        {"district": 82,  "name": "Kimberly P. Adams",            "party": "D"},
+        {"district": 83,  "name": "H. Otto Wachsmann III",        "party": "R"},
+        {"district": 84,  "name": "Nadarius E. Clark",            "party": "D"},
+        {"district": 85,  "name": "Cia M. Price",                 "party": "D"},
+        {"district": 86,  "name": "Virgil Thornton Sr.",           "party": "D"},
+        {"district": 87,  "name": "Jeion C. Ward",                "party": "D"},
+        {"district": 88,  "name": "Don L. Scott Jr.",             "party": "D"},
+        {"district": 89,  "name": "Kacey Carnegie",               "party": "D"},
+        {"district": 90,  "name": "Jason S. 'Jay' Leftwich",      "party": "R"},
+        {"district": 91,  "name": "Cliff Hayes Jr.",              "party": "D"},
+        {"district": 92,  "name": "Bonita G. Anthony",            "party": "D"},
+        {"district": 93,  "name": "Jackie H. Glass",              "party": "D"},
+        {"district": 94,  "name": "Phil M. Hernandez",            "party": "D"},
+        {"district": 95,  "name": "Alex Q. Askew",                "party": "D"},
+        {"district": 96,  "name": "Kelly K. Convirs-Fowler",      "party": "D"},
+        {"district": 97,  "name": "Michael P. Feggans",           "party": "D"},
+        {"district": 98,  "name": "Andrew Rice",                  "party": "R", "note": "Won special election Mar 17, 2026 replacing Barry Knight (R) who died Feb 19, 2026"},
+        {"district": 99,  "name": "Anne Ferrell Tata",            "party": "R"},
+        {"district": 100, "name": "Robert S. Bloxom Jr.",         "party": "R"}
+      ],
+      "special_elections_since_2025": [
+        {
+          "district": 11,
+          "date": "2026-01-13",
+          "winner": "Gretchen Bulova (D)",
+          "reason": "David Bulova (D) appointed Secretary of Natural and Historic Resources"
+        },
+        {
+          "district": 17,
+          "date": "2026-01-20",
+          "winner": "Garrett McGuire (D)",
+          "reason": "Mark Sickles (D) appointed Secretary of Finance"
+        },
+        {
+          "district": 20,
+          "date": "2026-11-03",
+          "winner": "Sonia Vasquez Luna (D)",
+          "reason": "Michelle Maldonado (D) resigned May 31, 2026 for family reasons"
+        },
+        {
+          "district": 23,
+          "date": "2026-01-13",
+          "winner": "Margaret Franklin (D)",
+          "reason": "Candi Mundon King (D) appointed Secretary of the Commonwealth"
+        },
+        {
+          "district": 77,
+          "date": "2026-01-06",
+          "winner": "Charlie Schmidt (D)",
+          "reason": "Michael Jones (D) resigned to take State Senate District 15 seat"
+        },
+        {
+          "district": 98,
+          "date": "2026-03-17",
+          "winner": "Andrew Rice (R)",
+          "reason": "Barry Knight (R) died February 19, 2026"
+        }
+      ]
+    }
+  },
+
+  "political_landscape_summary": {
+    "as_of": "2026-11-10",
+    "statewide": "3D-0R (full Democratic sweep in 2025 — all three offices flipped from Republican)",
+    "senate": "21D-19R (narrow Democratic majority; 5 special elections since 2023 general election)",
+    "house": "64D-36R (Democratic supermajority after 2025 wave — flipped 13 R-held seats; 6 special elections in 2026)",
+    "trifecta": "Democratic trifecta — Governor, Senate majority, and House supermajority all Democratic",
+    "context": "The 2025 elections represented a significant blue shift. Democrats won all three statewide offices and expanded their House majority from 51-49 to 64-36. Combined with the 21-19 Senate majority from 2023, Virginia has a Democratic trifecta with a House supermajority."
+  }
+}
