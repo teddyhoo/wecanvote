@@ -2,12 +2,23 @@
 from contextlib import asynccontextmanager
 from pathlib import Path
 
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import FileResponse
+from starlette.middleware.base import BaseHTTPMiddleware
 
 from app.routers import voting
 from app.services.voting_service import VotingService
+
+
+class NoCacheStaticMiddleware(BaseHTTPMiddleware):
+    """Prevent browser caching of static JS/CSS during development."""
+    async def dispatch(self, request: Request, call_next):
+        response = await call_next(request)
+        if request.url.path.startswith("/static/"):
+            response.headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
+            response.headers["Pragma"] = "no-cache"
+        return response
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 data_dir = BASE_DIR / "data"
@@ -31,6 +42,7 @@ async def lifespan(app: FastAPI):
 
 
 app = FastAPI(title="WeCanVote Virginia", lifespan=lifespan)
+app.add_middleware(NoCacheStaticMiddleware)
 
 # API routers
 app.include_router(voting.router, prefix="/api/voting", tags=["voting"])

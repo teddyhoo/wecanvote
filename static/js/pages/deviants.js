@@ -1,6 +1,6 @@
 import { makeBarChart } from '../lib/charts.js';
 import { sortTable, filterTable } from '../lib/tables.js';
-import { sessionLabel, lisUrl, partyClass } from '../lib/utils.js';
+import { sessionLabel, lisUrl, partyClass } from '../lib/utils.js?v=20261119';
 
 let cache = null;
 

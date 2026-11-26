@@ -1,13 +1,15 @@
 {
-  "schema": "wecanvote-special-districts-v1",
-  "generated": "2026-11-11",
+  "schema": "wecanvote-special-districts-v2",
+  "generated": "2026-11-18",
   "state": "Virginia",
-  "description": "Special districts and authorities across all 10 categories for Virginia (Layer 7)",
+  "description": "Special districts and authorities across all 10 categories for Virginia (Layer 7), with governance characterization",
   "notes": [
     "SWCDs are the only special district category with directly elected positions",
     "All other categories have appointed boards",
     "Data reflects best available public sources as of research date",
-    "Members listed as 'Director N' have confirmed seats but individual names require additional verification"
+    "Members listed as 'Director N' have confirmed seats but individual names require additional verification",
+    "v2 adds governance_detail to each category: enabling statute, appointment mechanism, term length, compensation, dual-office holding rules, and executive selection process",
+    "Governance data sourced from Virginia Code (law.lis.virginia.gov), federal Older Americans Act, and Virginia administrative code (22 VAC)"
   ],
   "summary": {
     "total_categories": 10,
@@ -36,6 +38,105 @@
       "governance": "appointed_by_member_localities",
       "legal_authority": "Regional Cooperation Act (1968)",
       "detail_level": "entity_and_leadership",
+      "governance_detail": {
+        "enabling_statute": "Va. Code Title 15.2, Chapter 42, §§15.2-4200 through 15.2-4222",
+        "political_subdivision": true,
+        "board_appointment": {
+          "appointed_by": "Governing bodies of member localities (Boards of Supervisors, City/Town Councils)",
+          "composition_requirement": "At least a majority must be elected officials of member locality governing bodies or members of the General Assembly",
+          "other_members": "Remaining members must be qualified voters and residents of the district",
+          "allocation": "Each county, city, and town over 3,500 population gets at least one representative; towns ≤3,500 may petition for representation",
+          "citation": "§15.2-4203(B)(4)"
+        },
+        "term_of_service": {
+          "elected_official_members": "Coterminous with their elected term of office",
+          "citizen_members": "Typically 4 years, set by charter agreement",
+          "term_limits": "None statewide; determined by appointing locality and charter",
+          "removal": "May be removed by appointing governing body at any time",
+          "citation": "§15.2-4203(B)(5)"
+        },
+        "compensation": {
+          "board_members": "Permissive, not mandatory; each locality decides whether to pay its appointees; amount capped by PDC; full-time salaried local government employees who serve as members cannot receive additional compensation",
+          "executive_director": "Salaried employee; salary set by board (range approximately $107,000–$212,000)",
+          "citation": "§15.2-4203(C)"
+        },
+        "dual_office_holding": {
+          "status": "required",
+          "detail": "Statutory majority of board must be elected officials; this is a defining structural feature of PDCs",
+          "exception_to_general_prohibition": "§15.2-1535(B)(2) explicitly permits local elected officials to serve on PDCs without violating Virginia's dual office holding prohibition",
+          "conflict_of_interest": "Commissioners subject to Virginia COIA (§2.2-3100 et seq.) and financial disclosure requirements",
+          "citation": "§15.2-4203(B)(4), §15.2-1535(B)(2)"
+        },
+        "executive_selection": {
+          "title": "Executive Director",
+          "appointed_by": "PDC Board of Commissioners",
+          "serves_at_pleasure_of": "Majority of the board membership",
+          "qualifications": "Professional planner/administrator; set by board under general employment authority",
+          "citation": "§15.2-4205(B)(7)"
+        }
+      },
+      "budget_profile": {
+        "state_appropriation": {
+          "budget_line_item": "Item 103, Department of Housing and Community Development, Community Development Services, Paragraph C",
+          "fy2025_per_pdc": {
+            "standard_18_pdcs": "$114,971",
+            "richmond_regional": "$152,957",
+            "large_metro_2_pdcs": "$190,943 (NVRC and Hampton Roads PDC)"
+          },
+          "total_state_to_all_21_pdcs": "$2,604,321/year (FY2025-2026)",
+          "proposed_fy2027": "$360,256/year per PDC uniform (pending approval, ~$7.6M total)",
+          "supplemental": "LENOWISCO and Cumberland Plateau receive additional coalfield economic development funds (~$38K–$42K each plus $200K split)"
+        },
+        "local_funding": {
+          "method": "Per capita dues from member localities, proportional to population share",
+          "per_capita_rate_range": "$0.645–$0.85 (varies by PDC)",
+          "percent_of_total_revenue": "5–7% of total PDC revenue; serves as required match for state/federal grants",
+          "note": "JLARC identified 4 PDCs with less than $50,000 total local financial support"
+        },
+        "federal_funding": {
+          "percent_of_total": "Largest single revenue category on average",
+          "major_programs": [
+            "FHWA/FTA Metropolitan Planning (PL) and Section 5303 planning funds (for 13 MPOs housed in PDCs)",
+            "VDOT State Planning and Research (SPR) funds for rural transportation planning",
+            "Appalachian Regional Commission (ARC) grants through DHCD (southwestern VA PDCs)",
+            "EDA Comprehensive Economic Development Strategy (CEDS) planning grants",
+            "HUD CDBG-related funds (administered through DHCD)",
+            "DHS/FEMA Homeland Security grants (SHSP, UASI, EMPG) through VDEM",
+            "EPA Section 604(b) Water Quality Management Planning grants through DEQ",
+            "DOL WIOA workforce funds (some PDCs)",
+            "OAA funds for PDCs housing Area Agencies on Aging"
+          ]
+        },
+        "other_revenue": [
+          "Virginia Housing PDC Housing Development Program ($40M statewide, $1–3M per PDC)",
+          "Fees for service / consulting contracts (planning, GIS, grant writing)",
+          "State agency contracts (beyond base appropriation; up to 55% of revenue for some PDCs)",
+          "Interest income"
+        ],
+        "budget_range": {
+          "smallest": "Under $3 million (small rural PDCs such as Accomack-Northampton)",
+          "largest": "$36.6 million (Thomas Jefferson PDC, FY2024; includes $25.9M federal)",
+          "examples": {
+            "Thomas_Jefferson_PDC": "$36,629,693 (FY2024)",
+            "Central_Shenandoah_PDC": "$35,500,000 (FY2024)",
+            "Hampton_Roads_PDC": "~$19,266,133 (FY2024)",
+            "NVRC": "$9,691,619 (FY2024)",
+            "George_Washington_RC": "$8,474,092 (FY2024)",
+            "PlanRVA": "$5,521,854 (FY2023)",
+            "Roanoke_Valley_Alleghany_RC": "$2,725,655 (FY2024)"
+          }
+        },
+        "total_system_size": {
+          "estimated_combined_annual": "~$95–100 million across all 21 PDCs",
+          "leverage_ratio": "Every $1 in state funding leveraged $37 (FY2023) to $46 (FY2024) in additional funding"
+        },
+        "financial_reporting": {
+          "annual_report": "Required by September 1 to all member localities and DHCD, showing sources and amounts of funding (§15.2-4215)",
+          "state_aid_condition": "Must submit annual report and work program to receive state aid (§15.2-4216)",
+          "audit": "Annual audit within 5 months of fiscal year end (by November 30) per APA specifications; filed with Auditor of Public Accounts",
+          "dhcd_biennial_report": "DHCD summarizes all 21 PDC reports for the Governor and General Assembly (§36-139.6; most recent: RD163, 2026)"
+        }
+      },
       "entities": [
         {
           "name": "LENOWISCO Planning District Commission",
@@ -513,6 +614,126 @@
       "legal_authority": "Code of Virginia Title 10.1, Chapter 5",
       "detail_level": "full_member_roster",
       "note": "Some directors are directly ELECTED by voters — unique among VA special districts",
+      "governance_detail": {
+        "enabling_statute": "Va. Code Title 10.1, Chapter 5, §§10.1-500 through 10.1-573",
+        "political_subdivision": true,
+        "board_appointment": {
+          "model": "Hybrid: elected by voters and appointed by state board",
+          "single_county_districts": "3 elected by registered voters + 2 appointed by VA Soil and Water Conservation Board",
+          "multi_county_districts": "2 elected per county/city + 2 at-large appointed by VA Soil and Water Conservation Board",
+          "appointed_director_requirement": "One appointed director must be the Virginia Cooperative Extension (VCE) agent for the district",
+          "residency": "All directors must reside within district boundaries",
+          "election_process": "Candidates file nominating petitions; elections held in November general elections every 4th year (2003, 2007, 2011, 2015, 2019, 2023, 2027...)",
+          "vacancy_filling": "Filled by appointment by the VA Soil and Water Conservation Board for the unexpired term",
+          "citation": "§§10.1-515, 10.1-523, 10.1-527, 10.1-529, 10.1-530"
+        },
+        "term_of_service": {
+          "length": "4 years for all directors (elected and appointed)",
+          "start_date": "January 1 following election/appointment",
+          "staggering": "Elected, VCE-appointed, and at-large-appointed directors serve on different 4-year cycles for continuity",
+          "term_limits": "None specified in statute",
+          "removal": "By VA Soil and Water Conservation Board for neglect of duty or malfeasance, after sworn complaint and hearing",
+          "citation": "§§10.1-530, 10.1-536"
+        },
+        "compensation": {
+          "board_members": "None. Directors receive no compensation; entitled only to reimbursement of necessary expenses including travel",
+          "district_manager": "Salaried employee; compensation set by the board of directors",
+          "citation": "§10.1-531"
+        },
+        "dual_office_holding": {
+          "status": "not_required_but_officials_by_nature",
+          "detail": "Elected SWCD directors are locally elected officials (appear on November ballot). They are classified as officials of a political subdivision. Subject to biennial FOIA training (locally elected officials) and COIA training. Not state employees; unpaid officials analogous to some school board members.",
+          "citation": "§§10.1-538, 10.1-529.1"
+        },
+        "executive_selection": {
+          "title": "District Manager / Secretary-Treasurer (title varies by district)",
+          "appointed_by": "Board of directors",
+          "qualifications_approved_by": "VA Soil and Water Conservation Board must approve qualifications for the secretary-treasurer position",
+          "surety_bond": "Required for staff handling funds",
+          "annual_audit": "Required by state auditors or certified public accountants",
+          "citation": "§§10.1-532, 10.1-535"
+        },
+        "associate_directors": {
+          "note": "Districts may also appoint associate directors (non-statutory advisory role); 2-year terms, no voting rights, no compensation"
+        }
+      },
+      "budget_profile": {
+        "revenue_mix": {
+          "state_government": "~70% of operating funds (largest source)",
+          "local_government": "~20% of revenues on average",
+          "other": "~10% (grants, equipment rental, tree sales, fees, interest)"
+        },
+        "state_appropriation": {
+          "budget_line_item": "Item 362, Department of Conservation and Recreation, Land and Resource Management",
+          "administrative_operational": "$15,044,091/year (FY2027-2028 general fund)",
+          "base_technical_assistance": "$4,550,000/year (FY2027-2028)",
+          "environmental_education": "$2,000,000/year from general fund",
+          "director_allowance": "$500 per director per year for travel/training",
+          "dam_maintenance": "$4,500 per dam for 104 dams maintained by 12 districts (~$468,000 total)",
+          "minimum_adequate_per_district": "$124,000/year (determined by VA Soil and Water Conservation Board)"
+        },
+        "vacs_cost_share_program": {
+          "description": "Virginia Agricultural BMP Cost-Share Program — largest dollar flow through SWCDs",
+          "statutory_authority": "§10.1-546.1",
+          "fy2027": "$304,000,000 (record — 5th consecutive year of record funding)",
+          "fy2025": "$207,000,000",
+          "fy2024": "$124,600,000",
+          "fy2023": "~$123,000,000",
+          "geographic_split": "70% Chesapeake Bay watershed / 30% Southern Rivers",
+          "per_farmer_cap": "Up to $300,000 in state cost-share reimbursement",
+          "eligible_practices": "Over 60 agricultural best management practices",
+          "technical_assistance_set_aside": "13% or $1,300,000 (whichever greater) to SWCDs for technical assistance"
+        },
+        "other_grant_flow_through": {
+          "crep": {
+            "program": "Conservation Reserve Enhancement Program",
+            "initial_budget": "$91 million combined federal/state",
+            "state_match": "$2,000,000/year",
+            "state_cost_share": "Up to 25%, not to exceed $200/acre"
+          },
+          "vcap": {
+            "program": "Virginia Conservation Assistance Program (administered by VASWCD)",
+            "funding": "$2,000,000 from general fund via WQIF"
+          },
+          "dam_safety": {
+            "repair_rehabilitation_fund": "$25,000,000 (FY2027) for major dam modification/upgrade/rehabilitation",
+            "prior_appropriation": "$20,000,000 for Dam Safety Act compliance",
+            "dam_safety_grant_fund": "$5,000,000 per grant cycle (matching grants)"
+          },
+          "epa_319h": "Clean Water Act §319(h) nonpoint source grants through DEQ (up to $1.5M per grant cycle)",
+          "chesapeake_bay_wqif": "Water Quality Improvement Fund received $201.1M supplemental (FY2025); SWCDs are primary delivery mechanism"
+        },
+        "local_funding": {
+          "percent_of_revenue": "~20% on average; highly variable by locality",
+          "note": "Fairfax County is a major funder of Northern Virginia SWCD; rural localities contribute much less"
+        },
+        "other_revenue": [
+          "Equipment rental programs (24 districts operate no-till drills, straw-blowers, spray rigs, manure spreaders)",
+          "Tree sales and merchandise (~$3 million/year collectively across all 47 districts)",
+          "Erosion/sediment control plan fees",
+          "Interest income"
+        ],
+        "budget_range": {
+          "smallest": "$150,000–$250,000 (small rural districts with minimal programs)",
+          "largest": "$1,583,533 (Culpeper SWCD FY2024-2025 operating budget; largest of 47 districts)",
+          "cost_share_allocation_range": "$147,730 (Northern Virginia SWCD) to $9,932,609 (Culpeper SWCD) in FY2026"
+        },
+        "total_system_size": {
+          "vacs_alone_fy2027": "$304,000,000",
+          "district_operating_combined": "Estimated $15–25 million (47 districts combined, excluding pass-through)",
+          "total_with_all_programs": "Well over $350 million annually when including VACS, CREP, dam safety, and all operating funds"
+        },
+        "financial_reporting": {
+          "surety_bonds": "Required for all employees/officers handling funds (§10.1-535)",
+          "annual_audit": "Required by APA or approved CPA (§10.1-535)",
+          "dcr_audit_cycle": "DCR contracts for audits on a 2-year rotating basis; additional audits at Board request",
+          "budget_approval": "Annual budget must be approved by full SWCD Board before July 1",
+          "monthly_treasurer_report": "Required at each Board meeting",
+          "separate_accounts": "Must maintain separate checking accounts for different fund sources",
+          "semi_annual_ga_reports": "DCR submits reports RD165 and RD619 to General Assembly detailing each SWCD's cost-share budget and expenditures",
+          "single_audit": "Required if receiving $750,000+ in federal funds within a fiscal year"
+        }
+      },
       "entities": [
         {
           "name": "Appomattox River Soil and Water Conservation District",
@@ -2776,6 +2997,143 @@
       "governance": "appointed_by_local_governing_bodies",
       "legal_authority": "Code of Virginia Title 37.2",
       "detail_level": "entity_and_leadership",
+      "governance_detail": {
+        "enabling_statute": "Va. Code Title 37.2, Chapter 5, §§37.2-500 through 37.2-512; Behavioral Health Authorities under Chapter 6, §§37.2-600 through 37.2-615",
+        "political_subdivision": false,
+        "political_subdivision_note": "CSBs are public bodies but not political subdivisions; BHAs are bodies corporate and politic with greater legal independence",
+        "board_appointment": {
+          "appointed_by": "Governing body of the establishing locality/localities (Board of Supervisors or City Council)",
+          "board_size": "No fewer than 6 and no more than 18 members",
+          "composition_requirements": [
+            "One-third must be consumers/family members of service recipients, at least one of whom is currently receiving services",
+            "Must be broadly representative of the community",
+            "Sheriffs or designees should be appointed when practical",
+            "One or more nongovernmental service providers may be appointed"
+          ],
+          "prohibitions": [
+            "No CSB employee or employee/board member of an organization receiving CSB funding may serve",
+            "No majority of local government officials (elected or appointed)",
+            "No more than 2 officials (elected or appointed) per locality"
+          ],
+          "citation": "§37.2-501"
+        },
+        "term_of_service": {
+          "length": "3 years from January 1 (or July 1 at locality's option)",
+          "staggering": "Initial terms staggered as 1-year, 2-year, and 3-year groups",
+          "term_limits": "Maximum 3 consecutive 3-year terms (9 years); partial terms filling vacancies do not count",
+          "reappointment_after_gap": "After 1-year gap, former member may be reappointed",
+          "removal": "By appointing authority for cause, after written statement and opportunity to be heard",
+          "citation": "§37.2-502"
+        },
+        "compensation": {
+          "board_members": "Permissive; maximum $600 per year per member for meeting attendance; paid from local general fund; no state or federal reimbursement",
+          "executive_director": "Salaried employee; salary range approved by DBHDS for operating CSBs; annually renewable contract with performance objectives",
+          "citation": "§37.2-503"
+        },
+        "dual_office_holding": {
+          "status": "permitted_but_limited",
+          "detail": "Elected officials may serve (§15.2-1535(B)(6) carves out CSB service as permissible). However: (1) no CSB board may have a majority of government officials, (2) no more than 2 officials per locality (§37.2-501), and (3) no more than 1 elected official per locality (§15.2-1535(D) — stricter than §37.2-501)",
+          "citation": "§37.2-501, §15.2-1535(B)(6), §15.2-1535(D)"
+        },
+        "executive_selection": {
+          "operating_csb": {
+            "title": "Executive Director",
+            "appointed_by": "Board itself",
+            "qualifications": "Must meet minimum qualifications established by DBHDS",
+            "salary": "Range approved by DBHDS"
+          },
+          "administrative_policy_csb": {
+            "title": "Executive Director",
+            "appointed_by": "Board participates jointly with local government in appointment",
+            "qualifications": "Same DBHDS minimums"
+          },
+          "policy_advisory_csb": {
+            "title": "Director of local government department",
+            "appointed_by": "Local government; board participates in selection and annual evaluation"
+          },
+          "behavioral_health_authority": {
+            "title": "CEO",
+            "appointed_by": "BHA Board",
+            "independence": "BHA may establish administrative infrastructure independent of local governing body (§37.2-605)"
+          },
+          "citation": "§37.2-504"
+        },
+        "board_types": {
+          "operating": "Board directly provides services through own staff and contracts; ~27 of 40 CSBs",
+          "administrative_policy": "Board sets policy and administers service delivery; shares exec director appointment with local gov't; ~10 of 40 CSBs",
+          "policy_advisory": "Board advises local government department that provides services; 2 localities (Loudoun County, Virginia Beach)",
+          "behavioral_health_authority": "Body corporate and politic with greatest independence; only Richmond BHA currently operates; governed under Chapter 6"
+        }
+      },
+      "budget_profile": {
+        "revenue_mix_approximate": {
+          "medicaid": "~30–34% (largest single payer; ~$446M statewide FY2023)",
+          "state_general_fund_via_dbhds": "~26–27%",
+          "local_government": "~20–23% (ranges from 2% to 87% of state+local share by CSB)",
+          "federal_block_grants": "~5–6%",
+          "fees_for_service_insurance": "~5–8%",
+          "other": "~3–5%"
+        },
+        "state_appropriation": {
+          "budget_line_item": "Item 295, Department of Behavioral Health and Developmental Services",
+          "total_state_gf_to_csbs_fy2025": "~$613.6 million",
+          "allocation_method": "Primarily historical — based on prior-year budgets (JLARC criticized this as limiting needs-based targeting)",
+          "major_categories": {
+            "community_mental_health": "$687–$690 million (FY2026)",
+            "substance_abuse": "$135.6 million",
+            "developmental_disability": "$115.4 million"
+          },
+          "step_va_funding": "$145.7 million distributed across all 40 CSBs (FY2025); grew from $5M (FY2018) to $133M (FY2026)",
+          "workforce_development": "$21.3 million/year (clinical supervision, loan repayment, scholarships) + $7.5 million/year for direct workforce growth",
+          "marcus_alert": "$600,000/year flat per CSB coverage area; $3.6M (year 1) + $7.8M (year 2) for remaining 13 CSBs"
+        },
+        "federal_funding": {
+          "samhsa_mental_health_block_grant": "$7,864,221 (FFY2026 award to Virginia)",
+          "samhsa_substance_abuse_block_grant": "$11,889,096 (FFY2026 award to Virginia)",
+          "distribution": "DBHDS administers and distributes block grants to CSBs through performance contracts"
+        },
+        "local_match_requirement": {
+          "minimum": "10% of combined state and local funds (§§37.2-509, 37.2-611)",
+          "compliance_issue": "At least 11 CSBs have failed to meet the 10% match each year since FY2022",
+          "lost_revenue_from_noncompliance": "~$3.4 million (0.3% of total)",
+          "waiver": "CSBs may request waiver if unable to meet match at start of fiscal year"
+        },
+        "grant_flow_through": {
+          "step_va": "9 essential services mandated for all 40 CSBs; $145.7M (FY2025)",
+          "opioid_settlement": {
+            "distribution": "55% to VA Opioid Abatement Authority (OAA), 30% to localities, 15% state",
+            "regional_requirement": "35% of OAA's share (19.25% of total) must fund cooperative partnerships involving 2+ localities in a CSB region",
+            "equity": "Awards distributed equitably among all CSB regions"
+          },
+          "dbhds_performance_contracts": "Primary vehicle for distributing state/federal funds; biennial contract with 13+ exhibits",
+          "arpa_covid": "Most ARPA behavioral health funds committed/expended; expenditure deadline December 31, 2026"
+        },
+        "budget_range": {
+          "tiers": {
+            "very_large_over_100M": "1 CSB — Fairfax-Falls Church ($292.9M adopted FY2026)",
+            "large_36M_to_100M": "15 CSBs — e.g., Virginia Beach ($56.2M), Prince William ($53.1M), Mount Rogers ($62.3M)",
+            "medium_19M_to_36M": "13 CSBs — e.g., Planning District One ($21.1M)",
+            "small_under_19M": "11 CSBs — e.g., Harrisonburg-Rockingham ($17.6M), Dickenson County BH ($6.2M — smallest)"
+          },
+          "range_ratio": "47:1 between largest and smallest"
+        },
+        "total_system_size": {
+          "all_40_csbs_combined_fy2025": "More than $1.8 billion (all sources)",
+          "all_40_csbs_fy2023": "More than $1.6 billion",
+          "all_40_csbs_fy2018": "$1.28 billion",
+          "growth": "~41% growth over 7 years (FY2018 to FY2025)",
+          "total_public_bh_ds_system": "$3.158 billion (FY2025, CSBs + state facilities)",
+          "individuals_served": "207,092 unduplicated (FY2023)",
+          "coverage": "All 133 cities and counties"
+        },
+        "financial_reporting": {
+          "performance_contracts": "Biennial contract with DBHDS; mid-year and end-of-year financial reports required",
+          "audit": "CPA audit of all contract programs required; single audit if $1M+ in federal subrecipient funds (2 CFR 200)",
+          "data_system": "Community Automated Reporting System (CARS)",
+          "contract_deadline": "Must be executed by September 30; failure results in loss of all state/federal funding",
+          "dbhds_reviews": "Periodic comprehensive administrative and financial reviews"
+        }
+      },
       "entities": [
         {
           "name": "Alexandria Community Services Board",
@@ -3320,6 +3678,131 @@
       "count": 25,
       "governance": "appointed",
       "detail_level": "entity_and_leadership",
+      "governance_detail": {
+        "enabling_statute": "Federal: Older Americans Act of 1965 (42 U.S.C. §3026); State: Va. Code Title 51.5, Chapter 14, Article 3, §§51.5-134 through 51.5-138; Administrative: 22 VAC 30-60",
+        "political_subdivision": false,
+        "political_subdivision_note": "AAAs are designated agencies, not political subdivisions; may be hosted by nonprofits, PDCs, or local governments",
+        "board_appointment": {
+          "governing_board": {
+            "appointment_varies_by_host": true,
+            "if_hosted_by_local_government": "Board members appointed by the local governing body or bodies",
+            "if_hosted_by_nonprofit": "Board constituted per nonprofit bylaws with local government input",
+            "if_hosted_by_pdc": "Board members are the PDC member-jurisdiction representatives"
+          },
+          "advisory_council": {
+            "required_by": "Federal law — Older Americans Act §306(a)(6)(D) and 45 CFR 1321.63",
+            "composition": [
+              "More than 50% must be older individuals including minority participants or eligible participants",
+              "Must include representatives of older persons",
+              "Must include local elected officials",
+              "Must include health care provider representatives including veterans' health care providers",
+              "Must include family caregivers (may include older relative caregivers)",
+              "Must include at least one representative from each racial or ethnic minority community in the planning and service area",
+              "Must include representatives of the general public"
+            ],
+            "prohibition": "Paid agency staff and their immediate family members may not serve on the Advisory Council",
+            "note": "Advisory Council shall not operate as a board of directors for the AAA"
+          },
+          "citation": "22 VAC 30-60-210; §51.5-135(A)(6); 45 CFR 1321.63"
+        },
+        "term_of_service": {
+          "length": "Set by each AAA's bylaws; typically 2–4 years with staggered terms",
+          "standardization": "Not standardized at state level; each AAA establishes terms in its bylaws",
+          "advisory_council_meetings": "Must meet at least quarterly",
+          "citation": "22 VAC 30-60; DARS Guidance Document 6499"
+        },
+        "compensation": {
+          "board_members": "Generally none; members serve as volunteers. Expense reimbursement possible per individual AAA policy",
+          "executive_director": "Salaried employee; compensation set by governing board",
+          "citation": "DARS Board & Advisory Council Handbook (Guidance Document 6499)"
+        },
+        "dual_office_holding": {
+          "status": "permitted_and_expected",
+          "detail": "Federal law requires Advisory Councils to include local elected officials. When AAAs are hosted by PDCs, the governing board itself typically includes elected officials. No prohibition on government officials serving; their participation is considered essential for coordination.",
+          "restriction": "Only paid AAA staff and immediate family members are barred from Advisory Council service",
+          "citation": "OAA §306(a)(6)(D); 45 CFR 1321.63"
+        },
+        "executive_selection": {
+          "title": "Director / Executive Director",
+          "appointed_by": "Governing Board of the AAA",
+          "process": "AAA must prepare a description of duties and recruitment criteria in advance before hiring",
+          "state_role": "DARS sets regulatory framework but does not directly hire AAA executive directors",
+          "citation": "22 VAC 30-60-210"
+        },
+        "relationship_to_state": {
+          "designated_by": "Virginia Department for Aging and Rehabilitative Services (DARS)",
+          "funding": "Grants/contracts from DARS using OAA Title III federal funds and state general funds",
+          "oversight": "DARS monitors compliance in three areas: administration, program operations, and governance/fiscal operations",
+          "designation_renewal": "Annual, contingent on area plan approval and performance",
+          "termination": "DARS may terminate designation under 22 VAC 30-60-60 and designate a new AAA under 22 VAC 30-60-70"
+        }
+      },
+      "budget_profile": {
+        "federal_funding": {
+          "oaa_title_iii_total_to_virginia_fy2024": "$37,858,717",
+          "breakdown": {
+            "title_iii_b_supportive_services": "$9,865,837",
+            "title_iii_c1_congregate_meals": "$13,579,855",
+            "title_iii_c2_home_delivered_meals": "$9,115,343",
+            "title_iii_d_preventive_health": "$638,057",
+            "title_iii_e_caregiver_support": "$4,659,625"
+          },
+          "nsip": "Nutrition Services Incentive Program — additional federal cash or commodities per meal served",
+          "mippa": "Medicare Improvements for Patients and Providers Act — outreach for Medicare beneficiaries; 16,451 contacts SFY2025"
+        },
+        "state_appropriation": {
+          "budget_line_items": "Item 315 (Individual Care Services) and Item 316 (Nutritional Services), DARS",
+          "item_315_fy2025": "$40,439,449/year (GF: $20,653,634; Federal Trust: $19,495,815; Special: $290,000)",
+          "item_316_fy2025": "$22,144,603/year (GF: $6,403,648; Federal Trust: $15,740,955)",
+          "combined_items_315_316": "~$62.6 million/year in state-appropriated funds",
+          "supplemental_aaa_funding": "$5,000,000/year (FY2025-26) distributed equally to 25 AAAs (~$200,000 each)",
+          "additional_supplements": "$1,500,000 (FY2026); $700,000/year census hold-harmless; $600,000/year VICAP/SHIP match",
+          "fy2027_increase": "$3,000,000/year additional GF support for AAAs"
+        },
+        "intrastate_funding_formula": {
+          "weighted_factors": {
+            "population_60_plus_in_poverty": "50%",
+            "population_60_plus_total": "20%",
+            "population_60_plus_rural": "10%",
+            "population_60_plus_minority_in_poverty": "10%",
+            "aaa_share_of_population_60_plus": "10%"
+          },
+          "rolling_base": "40% of prior FFY allocation carries forward",
+          "admin_set_aside": "5% for state agency operations",
+          "transfer_provisions": "Up to 15% from III-C1 to III-C2; up to 20% from III-C to III-B",
+          "data_source": "2018-2022 ACS Special Tabulation on Aging"
+        },
+        "local_funding": "County/city general fund contributions vary widely; program income from cost-sharing and meal donations",
+        "grant_flow_through_programs": [
+          "Home-delivered meals (Meals on Wheels): ~$21M combined federal+state; 2.2M meals to homebound adults (SFY2025)",
+          "Congregate meals: ~$23M combined; 579,525 meals in group settings",
+          "Homemaker/home care: 72,405 hours (SFY2025)",
+          "Caregiver support (NFCSP): $4.7M federal; 424 caregivers received respite vouchers",
+          "VICAP/SHIP Medicare counseling: 32,661 beneficiaries counseled",
+          "Long-Term Care Ombudsman: $710,000/year state + federal",
+          "Public Guardian/Conservator: $6,941,000/year state",
+          "Evidence-based health programs (falls prevention, chronic disease): $638K federal",
+          "Farmers Market Nutrition Program: USDA + state vouchers"
+        ],
+        "budget_range": {
+          "largest": "~$9.5 million (Fairfax Area AAA, PSA 29, county-operated)",
+          "large": "~$9.0 million (Prince William AAA, PSA 30, county-operated)",
+          "mid_range": "~$3.5 million (Shenandoah AAA, PSA 7, nonprofit)",
+          "smallest": "$1.5–3.0 million (small rural nonprofit AAAs)",
+          "national_median_comparison": "$3.99 million (2020 national median per USAging survey)"
+        },
+        "total_system_size": {
+          "dars_administered_funds": "~$62.6 million/year (Items 315+316)",
+          "additional_state_supplements": "~$7–8 million/year",
+          "oaa_title_iii_federal": "~$37.9 million (FY2024)",
+          "estimated_all_25_aaas_combined": "$75–90 million/year (all federal, state, local, and program income)"
+        },
+        "financial_reporting": {
+          "federal": "SPR annual reports through DARS to ACL; NAPIS data reporting; Single Audit if >$750K federal",
+          "state": "Area Plan for Aging Services (4-year, updated annually); monthly/quarterly financial reports to DARS; annual audit; 22 VAC 30-60 compliance",
+          "local": "Reporting to governing bodies and advisory councils; nonprofit AAAs file IRS Form 990"
+        }
+      },
       "entities": [
         {
           "name": "Mountain Empire Older Citizens, Inc.",
@@ -3853,6 +4336,102 @@
       "governance": "appointed_by_local_governing_body",
       "legal_authority": "Industrial Development and Revenue Bond Act (Code of Virginia Title 15.2, Chapter 49)",
       "detail_level": "catalog",
+      "governance_detail": {
+        "enabling_statute": "Va. Code Title 15.2, Chapter 49, §§15.2-4900 through 15.2-4920",
+        "political_subdivision": false,
+        "political_subdivision_note": "EDAs are public corporate bodies created by locality ordinance, not political subdivisions",
+        "board_appointment": {
+          "appointed_by": "Governing body of the locality (Board of Supervisors, City/Town Council)",
+          "standard_board_size": 7,
+          "exceptions_by_locality": {
+            "Wise_County": 8,
+            "Henrico_County": 10,
+            "Roanoke_County": 10,
+            "Russell_County": "9 (including town representatives)",
+            "King_William_County": 9,
+            "City_of_Norfolk": 11,
+            "City_of_Chesapeake": 9,
+            "small_towns": "5–7 members"
+          },
+          "residency": "Must reside in the locality or an adjoining locality at time of appointment and thereafter",
+          "oath": "Must take oath prescribed by Va. Code §49-1 before entering duties",
+          "citation": "§15.2-4903, §15.2-4904"
+        },
+        "term_of_service": {
+          "initial_terms": "Staggered: 1, 2, 3, and 4 years",
+          "subsequent_terms": "4 years",
+          "holdover": "Director whose term expires continues until successor is appointed",
+          "removal": "May be removed for missing 3 consecutive meetings or 4 meetings within 12 months, or by unanimous vote of governing body",
+          "term_limits": "Generally none under state law; Chesapeake has statutory 2-consecutive-term limit (effective July 1, 2017)",
+          "citation": "§15.2-4904"
+        },
+        "compensation": {
+          "board_members": "No salary; may receive up to $200 per regular, special, or committee meeting as set by the appointing governing body, plus expense reimbursement",
+          "advisory_committees": "Up to $50 per meeting day plus expenses",
+          "citation": "§15.2-4904, §15.2-4905(11)"
+        },
+        "dual_office_holding": {
+          "status": "prohibited",
+          "detail": "No director shall be an officer or employee of the locality",
+          "narrow_exceptions": [
+            "Towns with population under 3,500: governing body members may serve but cannot constitute a majority of the EDA board",
+            "Buchanan County: constitutional officer with prior board service may continue with governing body approval",
+            "Essex County: board of supervisors may appoint one locality employee",
+            "Frederick County: board of supervisors may appoint one of its own members",
+            "Mathews County: board of supervisors may appoint one locality employee",
+            "Craig County: additional exception referenced in statute"
+          ],
+          "citation": "§15.2-4904"
+        },
+        "executive_selection": {
+          "title": "Executive Director (title varies; not statutorily required)",
+          "appointed_by": "Board of directors, using general employment authority",
+          "statutory_basis": "Board has power to employ and compensate employees and agents as deemed necessary",
+          "practice_note": "Many smaller EDAs share staff with the locality or use the locality's Director of Economic Development rather than hiring a dedicated executive",
+          "citation": "§15.2-4905(9)"
+        }
+      },
+      "budget_profile": {
+        "structural_note": "EDAs primarily function as conduit bond issuers rather than operating agencies with traditional revenue-and-expenditure budgets. The core financial activity of most EDAs is bond issuance authority, not operating appropriations. Conduit bonds flow through the EDA as a legal vehicle but are payable only from revenues of the borrower — neither the EDA, the locality, nor the Commonwealth bears repayment responsibility.",
+        "revenue_sources": [
+          "Local government appropriation (primary source for operating costs)",
+          "Bond administrative/issuance fees (often nominal or $0)",
+          "Lease/rental revenue from EDA-owned properties",
+          "Interest/investment income",
+          "Occasional state/federal pass-through grants (GO Virginia, CDBG)"
+        ],
+        "operating_budget_range": {
+          "largest": "$27,034,452 (Henrico County EDA FY2025 — includes hotel/motel tax revenue for convention center)",
+          "large_suburban": "$9,097,563 (Fairfax County EDA FY2027 — personnel: $5.2M, operating: $3.9M; EDA bond admin fees: $0)",
+          "mid_size": "~$4.7 million operating revenue (Norfolk EDA FY2023; total assets: $29M)",
+          "mid_size_rural": "~$4.1 million total operating expenses (Botetourt County EDA FY2023; county contribution: $4.7M)",
+          "small_rural": "$11,500 (Page County EDA FY2027 — legal/accounting and stipends only)",
+          "range_note": "Most small rural EDAs operate on less than $50,000/year funded entirely by local appropriation"
+        },
+        "bond_activity": {
+          "private_activity_bond_cap_2025": "$1,145,455,350 total state ceiling (25% = $286,363,838 allocated to industrial development bonds)",
+          "examples": {
+            "Chesterfield_County_EDA": "$430 million outstanding revenue bonds; $311 million single bond sale (June 2024)",
+            "Henrico_County_EDA": "$48.1 million Series 2024B revenue bonds",
+            "Albemarle_County_EDA": "$156.5 million approved for revenue and refunding bonds",
+            "Winchester_City_EDA": "$285 million conduit bonds authorized for Valley Health projects",
+            "Fairfax_County_EDA": "$36.6 million facilities revenue refunding bonds (August 2024)"
+          },
+          "statewide_note": "Virginia total state and local debt outstanding: ~$59.3 billion (FY2025); $34.2 billion non-tax-supported (includes EDA/IDA conduit bonds)"
+        },
+        "grant_programs": [
+          "GO Virginia (Growth and Opportunity Fund) — regional competitive grants through DHCD",
+          "CDBG economic development (up to $1.25M per project through DHCD)",
+          "Virginia Economic Development Incentive Grant (VEDIG) — state discretionary",
+          "Economic Development Access Program — VDOT-administered road access grants",
+          "Locally-funded business incentive/grant programs administered by EDAs"
+        ],
+        "financial_reporting": {
+          "statutory_requirement": "Must keep suitable records and arrange annual audits (§15.2-4904); copies to governing body; open to public inspection",
+          "apa_audit": "Required within 5 months of fiscal year end per §30-140; conducted per APA specifications",
+          "bond_disclosure": "IRS bond issuance certifications; continuing disclosure agreements for outstanding bonds"
+        }
+      },
       "entities": [
         {
           "name": "Economic Development Authority of Accomack County",
@@ -5058,6 +5637,79 @@
       "count": 19,
       "governance": "appointed_by_member_localities",
       "detail_level": "entity_and_leadership",
+      "governance_detail": {
+        "enabling_statute": "Va. Code Title 53.1, Chapter 3, Article 3.1 (§§53.1-95.2 through 53.1-95.19) and Article 5 (§§53.1-105 through 53.1-133)",
+        "political_subdivision": false,
+        "political_subdivision_note": "Jail authorities are public bodies created by participating political subdivisions",
+        "board_appointment": {
+          "composition": "At least the sheriff from each participating political subdivision (ex officio), plus one representative from each participating locality appointed by its governing body",
+          "eligibility": "Any member of a local governing body is eligible for appointment",
+          "alternates": "May be appointed; sheriffs choose their own alternates; alternates have full voting rights when principal is absent",
+          "citation": "§53.1-106, §53.1-95.4"
+        },
+        "term_of_service": {
+          "length": "Set by creating agreement (not uniform statewide)",
+          "sheriffs": "Ex officio — coterminous with term of office as sheriff",
+          "citation": "§53.1-95.4(A)(2)"
+        },
+        "compensation": {
+          "board_members": "Necessary expenses plus a daily allowance for each day in attendance; total annual compensation capped at $1,200 per member; paid by respective governing bodies",
+          "citation": "§53.1-108"
+        },
+        "dual_office_holding": {
+          "status": "required",
+          "detail": "Sheriffs serve ex officio (structurally built in). Members of local governing bodies are explicitly eligible for appointment. Only restriction: no person may simultaneously serve as superintendent of a facility supervised by that board.",
+          "citation": "§53.1-106"
+        },
+        "executive_selection": {
+          "title": "Superintendent",
+          "appointed_by": "Jail board",
+          "serves_at_pleasure_of": "The board",
+          "conflict_restriction": "Cannot serve as officer/partner of, or derive personal benefit from, any private corrections enterprise",
+          "citation": "§53.1-106(B)(4), §53.1-109.2"
+        }
+      },
+      "budget_profile": {
+        "revenue_sources": {
+          "state_compensation_board": {
+            "total_statewide_fy2024": "$434.3 million (all jails including per diems, personnel, medical)",
+            "regional_jail_per_diems": "$24.4 million (FY2024)",
+            "per_diem_state_responsible_inmates": "$15/day (felons with sentences >1 year)",
+            "per_diem_local_responsible_inmates": "$8/day (increased from $5, effective September 1, 2024)",
+            "per_diem_jail_farm": "$22/day (increased from $19)",
+            "personnel_support": "Commonwealth pays two-thirds of salaries for regional jail superintendents and approved medical/treatment personnel",
+            "capital_reimbursement": "Up to 1/2 for projects approved before July 1, 2015; 1/4 for projects after"
+          },
+          "local_contributions": {
+            "total_statewide_fy2024": "$691.8 million (all jails)",
+            "cost_sharing": "Based on each member locality's proportion of total prisoner-days confined, plus proportionate share of fixed costs",
+            "personnel_match": "One-third of approved superintendent/medical staff salaries paid pro rata by participating subdivisions"
+          },
+          "federal_funds": {
+            "total_statewide_fy2024": "$41.3 million (3.4% of total)",
+            "per_diems_for_federal_detainees": "$34.1 million",
+            "federal_grants": "$4.4 million (DOJ, SCAAP, Resident Substance Abuse Treatment)",
+            "other_federal": "$2.8 million"
+          }
+        },
+        "total_system_size": {
+          "total_statewide_jail_expenditures_fy2024": "$1,200,600,000 (including capital)",
+          "regional_jails_reporting": "22 regional jails reported",
+          "surplus": "Regional jails exceeded expenditures by $37.7M ($8.77/inmate day surplus)"
+        },
+        "cost_per_inmate_day_examples": {
+          "Western_Virginia_RJ": "$91.95 operating, $109.98 total (40.6% state funded, 12.4% federal)",
+          "New_River_Valley_RJ": "$68.27 (lowest cost)",
+          "Rappahannock_RJ": "$88.92"
+        },
+        "budget_line_item": "Item 61 (Financial Assistance for Confinement), Compensation Board",
+        "financial_reporting": {
+          "audit": "Annual independent audit per APA Specifications for Audits of Authorities, Boards, and Commissions",
+          "standards": "Government Auditing Standards (Comptroller General)",
+          "jail_cost_report": "Annual report to General Assembly by Compensation Board (most recent: RD873, FY2024)",
+          "apa_filing": "Financial reports filed with APA local government reporting system"
+        }
+      },
       "entities": [
         {
           "name": "Albemarle-Charlottesville Regional Jail",
@@ -5332,6 +5984,104 @@
       "count": 11,
       "governance": "varies",
       "detail_level": "entity_and_leadership",
+      "governance_detail": {
+        "enabling_statute": "Varies by authority — NVTA: Va. Code Title 33.2, Chapter 25 (§§33.2-2500 et seq.); HRTAC: Title 33.2, Chapter 26 (§§33.2-2600 et seq.); others have individual enabling acts",
+        "political_subdivision": true,
+        "board_appointment": {
+          "nvta": {
+            "total_members": 17,
+            "composition": [
+              "Chief elected officer of each member county and city (or designee who must be a current elected officer)",
+              "2 House delegates (appointed by Speaker) and 1 senator (appointed by Senate Rules) — all from member jurisdictions",
+              "2 gubernatorial appointees: 1 CTB member, 1 citizen with transportation expertise",
+              "3 ex officio nonvoting: Director of Rail and Public Transportation, Commissioner of Highways, 1 chief elected official of a member town"
+            ],
+            "citation": "§33.2-2502"
+          },
+          "hrtac": {
+            "total_members": 23,
+            "composition": [
+              "Chief elected officer of each of 10 member cities",
+              "4 elected officials from member counties (appointed by county resolution)",
+              "3 House delegates and 2 senators from the region (appointed by legislative leadership)",
+              "4 ex officio nonvoting: CTB representative, Director of Rail and Public Transportation, Commissioner of Highways, Executive Director of VA Port Authority"
+            ],
+            "delegation_provision": "Members may designate another elected official from their governing body to attend individual meetings with 48 hours written notice",
+            "citation": "§33.2-2602"
+          }
+        },
+        "term_of_service": {
+          "most_members": "Coterminous with their terms of office",
+          "nvta_citizen_appointee": "4-year term",
+          "citation": "§33.2-2502, §33.2-2602"
+        },
+        "compensation": {
+          "board_members": "Per rate provided in the general appropriation act for legislative members engaged in inter-session business (or lesser amount as determined), plus reimbursable expenses upon approval",
+          "citation": "§33.2-2506, §33.2-2605"
+        },
+        "dual_office_holding": {
+          "status": "required",
+          "detail": "Structurally required — the majority of voting members are chief elected local officials and state legislators by design. Only the NVTA's one citizen gubernatorial appointee may not hold office.",
+          "citation": "§33.2-2502, §33.2-2602"
+        },
+        "executive_selection": {
+          "title": "Chief Executive Officer",
+          "appointed_by": "The Authority/Commission board",
+          "firewall": "CEO cannot contemporaneously serve as a member of the Authority/Commission",
+          "support": "VDOT and DRPT must make employees available to assist upon request",
+          "citation": "§33.2-2503, §33.2-2603"
+        }
+      },
+      "budget_profile": {
+        "note": "Virginia's transportation authorities vary enormously in scale and funding structure. Combined estimated annual flow across all entities: ~$2.0 billion+.",
+        "nvta": {
+          "total_revenue_fy2025": "$437.3 million",
+          "revenue_sources": {
+            "regional_sales_and_use_tax_0_7_pct": "$362.4 million",
+            "grantors_tax": "$37.0 million",
+            "nvtd_transfer": "$20.0 million",
+            "i66_operations_enhancement_transfer": "$16.7 million"
+          },
+          "distribution": "70% regional projects ($306.1M) / 30% local distribution ($131.2M)",
+          "fy2025_appropriations": "$358.4 million toward 9 projects",
+          "enabling_revenue": "HB 2313 (enacted 2013)"
+        },
+        "hrtac": {
+          "total_revenue_fy2025": "$343.2 million",
+          "revenue_sources": {
+            "sales_and_use_tax": "$201.1 million",
+            "local_fuels_tax": "$66.2 million",
+            "investment_interest_income": "$75.9 million"
+          },
+          "long_range_fy2024_2030": "$7.261 billion",
+          "long_range_through_fy2045": "$11.57 billion"
+        },
+        "wmata_virginia_share": {
+          "total_operating_fy2025": "$459.6 million (base: $340.2M + regional additional: $119.4M)",
+          "capital_funding": "$154.5 million",
+          "general_fund_appropriation": "$60.2 million (FY2025), $76.7 million (FY2026 amended)",
+          "wmata_total_budget": "$2.4 billion operating; $4.4 billion combined"
+        },
+        "vre": {
+          "operating_budget_fy2025": "$119.9 million",
+          "fare_revenue": "$23.0 million budgeted (8,500 avg daily riders)",
+          "combined_operating_and_capital": "$190.7 million"
+        },
+        "other_entities": {
+          "prtc_fy2025_revenue": "$164.4 million",
+          "grtc_fy2025_revenue": "$99.3 million (CVTA-generated: $24.5M for operations)",
+          "hrt_fy2025_total_expenses": "$145.4 million (operating revenue: $13.6M; non-operating: $131.8M including $46.1M federal aid)"
+        },
+        "dedicated_tax_revenues": [
+          "Regional sales and use tax (0.7% NoVA, Hampton Roads)",
+          "Grantor's tax surcharges",
+          "Local fuels tax",
+          "Transient occupancy tax contributions",
+          "I-66 toll revenue (~$40M inside Beltway; ~$580M combined NoVA toll facilities)"
+        ],
+        "total_system_estimate": "~$2.0 billion+ annually flowing through Virginia's transportation authorities",
+        "financial_reporting": "Annual independent audits; JCTA (Joint Commission on Transportation Accountability) reports for NVTA/HRTAC; APA oversight"
+      },
       "entities": [
         {
           "name": "Northern Virginia Transportation Authority",
@@ -5580,6 +6330,90 @@
       "count": 8,
       "governance": "appointed_by_participating_jurisdictions_and_governor",
       "detail_level": "entity_and_leadership",
+      "governance_detail": {
+        "enabling_statute": "General: Va. Code Title 5.1, Chapter 3 (§§5.1-31 et seq.); MWAA: Title 5.1, Chapter 10 (§§5.1-150 et seq.); many individual authorities created by special Acts of Assembly",
+        "political_subdivision": false,
+        "political_subdivision_note": "Framework statute — governance details set by individual creating agreements or special acts, not uniform statewide formula",
+        "board_appointment": {
+          "general_authorities": {
+            "method": "Determined by the interlocal agreement or enabling legislation for each authority",
+            "statutory_basis": "§5.1-36 requires the creating agreement to specify board name, composition, and powers",
+            "example": "Charlottesville-Albemarle: 3 members (city manager, county executive, 1 chosen jointly by both governing bodies)"
+          },
+          "mwaa": {
+            "total_members": 17,
+            "composition": [
+              "7 by Virginia's Governor (require General Assembly confirmation)",
+              "4 by D.C.'s Mayor",
+              "3 by Maryland's Governor",
+              "3 by U.S. President"
+            ],
+            "citation": "§5.1-155"
+          }
+        },
+        "term_of_service": {
+          "general_authorities": "Set by creating agreement; commonly staggered 4-year terms",
+          "mwaa": "6-year terms, staggered; maximum 2 consecutive terms",
+          "citation": "§5.1-155"
+        },
+        "compensation": {
+          "general_authorities": "Varies; typical pattern is expense reimbursement without salary. Peninsula Airport Commission pays $175–$200/month.",
+          "mwaa": "No compensation; expense reimbursement only",
+          "citation": "§5.1-155"
+        },
+        "dual_office_holding": {
+          "status": "permitted_for_general_but_prohibited_for_mwaa",
+          "general_authorities": "Explicitly permitted — §5.1-41: members of a locality's governing body may serve on airport boards (specific statutory exception to Virginia's dual office prohibition)",
+          "mwaa": "Prohibited — MWAA members cannot hold elected or appointed public office",
+          "citation": "§5.1-41, §5.1-155"
+        },
+        "executive_selection": {
+          "general_authorities": "Per creating agreement; typically board appoints a CEO/executive director who cannot be a board member",
+          "mwaa": "Board annually elects officers (chairman, vice-chairman, secretary, treasurer); may appoint executive staff",
+          "citation": "§5.1-155"
+        }
+      },
+      "budget_profile": {
+        "revenue_sources_typical": [
+          "Airline revenues (landing fees, terminal rents, gate fees)",
+          "Parking revenues (often the largest non-airline source)",
+          "Concessions (food/beverage, retail)",
+          "Rental car revenues",
+          "Passenger Facility Charges (PFCs): up to $4.50/enplaning passenger",
+          "FAA Airport Improvement Program (AIP) formula + discretionary grants",
+          "State aviation grants (Virginia Aviation Board / Department of Aviation)",
+          "Bond proceeds for capital projects"
+        ],
+        "mwaa": {
+          "aviation_operating_budget_fy2025": "$828.9 million",
+          "aviation_operating_revenue": "$828.4 million (airline-related: $252.9M; ancillary parking/concessions/rental: $543.6M)",
+          "dulles_toll_road_revenue": "$198.4 million (services bond debt for Metrorail project)",
+          "combined_total_operating": "~$1.03 billion",
+          "outstanding_bond_debt": "~$4.9 billion across 19 series",
+          "planned_future_debt": "~$5.5 billion through 2028",
+          "capital_program": "$9 billion adopted; $20+ billion Dulles redevelopment announced (2026)",
+          "enplanements_2024": "26.6 million (record)"
+        },
+        "other_entities": {
+          "Norfolk_Airport_Authority": "$67.5 million operating revenue (FY2024)",
+          "Capital_Region_Airport_RIC": "$68.4 million operating revenue (FY2024; parking alone: $30.2M)",
+          "Roanoke_Regional_Airport": "$17.5 million operating budget (FY2027); $38.3M capital program",
+          "Charlottesville_Albemarle_Airport": "~$11 million operating budget (FY2024; ~700K passengers)",
+          "Peninsula_Airport_PHF": "$8.2 million (FY2025 — smallest; 5 consecutive deficit years; $4M Newport News subsidy)"
+        },
+        "faa_aip_grants": {
+          "national_pfc_collections": "~$3.7 billion/year",
+          "virginia_recent_grant_cycle": "$21 million announced for Commonwealth airports",
+          "examples": "Roanoke: $5.9M runway/taxiway, $4.2M terminal, $230K signs/lighting"
+        },
+        "total_system_estimate": "~$1.2 billion+ combined (dominated by MWAA at $1.03B)",
+        "financial_reporting": {
+          "audit": "Annual independent audit per APA Specifications for Audits of Authorities, Boards, and Commissions",
+          "single_audit": "Required if receiving >$750,000 in federal funds",
+          "pfc_reporting": "Quarterly reports to FAA",
+          "bond_disclosure": "Continuing disclosure agreements for outstanding revenue bonds"
+        }
+      },
       "entities": [
         {
           "name": "Metropolitan Washington Airports Authority",
@@ -5750,6 +6584,85 @@
       "count": 15,
       "governance": "appointed_by_member_localities",
       "detail_level": "entity_and_leadership",
+      "governance_detail": {
+        "enabling_statute": "Va. Code Title 15.2, Chapter 51 — Virginia Water and Waste Authorities Act (§§15.2-5100 et seq.)",
+        "political_subdivision": true,
+        "board_appointment": {
+          "single_locality": "5 members (or, for counties, optionally equal to the number of board of supervisors members), appointed by the governing body",
+          "multi_locality": "Not less than 1 member from each participating locality and not less than 5 total; specific numbers set by creating agreement or concurrent resolutions",
+          "alternates": "May be selected with identical qualifications; can vote when primary member is absent",
+          "citation": "§15.2-5113"
+        },
+        "term_of_service": {
+          "maximum": "4 years",
+          "term_limits": "None — members may succeed themselves",
+          "holdover": "Members hold office until successors are appointed",
+          "citation": "§15.2-5113, §15.2-5102"
+        },
+        "compensation": {
+          "board_members": "Set by resolution of the appointing governing body or bodies; plus reimbursement of actual expenses; no statutory cap",
+          "citation": "§15.2-5113"
+        },
+        "dual_office_holding": {
+          "status": "explicitly_permitted",
+          "detail": "One or more members of the governing body or one or more directors of an EDA/IDA may be appointed as board members, 'the provisions of any other law to the contrary notwithstanding' — a specific statutory override of the general dual office prohibition",
+          "citation": "§15.2-5113"
+        },
+        "executive_selection": {
+          "title": "Chief Administrative / Executive Officer",
+          "appointed_by": "Board members",
+          "serves_at_pleasure_of": "The board",
+          "other_officers": "Board elects a chairman from among its members; secretary and treasurer (who need not be members) may be combined",
+          "citation": "§15.2-5113"
+        }
+      },
+      "budget_profile": {
+        "revenue_sources": [
+          "User fees/rates (primary source — typically 85–95% of operating revenue)",
+          "Connection/availability charges (new development)",
+          "Revenue bonds (backed by user fee revenue streams)",
+          "State Revolving Fund (SRF) loans (below-market-rate from EPA/state)",
+          "WIFIA loans (Water Infrastructure Finance and Innovation Act — federal)",
+          "EPA/DEQ grants (Water Quality Improvement Fund — WQIF)",
+          "State grants (Virginia Resources Authority)",
+          "Interest/investment income"
+        ],
+        "hrsd": {
+          "total_revenues_fy2025": "$467.2 million (9% increase over FY2024)",
+          "operating_revenues": "$452.1 million",
+          "appropriations_breakdown": {
+            "operations": "$222.9 million",
+            "debt_service": "$95.6 million",
+            "capital_transfers": "$150.6 million"
+          },
+          "ten_year_cip": "~$3.0 billion (80%+ regulatory mandates)",
+          "swift_program": {
+            "total_cost": "$2.4–2.9 billion",
+            "wifia_loans": "$1.32 billion secured",
+            "clean_water_revolving_fund": "Up to $100 million programmatic loan",
+            "wqif_grants": "$988.6 million"
+          }
+        },
+        "other_entities": {
+          "Fairfax_Water": "$226.8 million operating revenue (FY2024); serves 1.8 million people",
+          "Prince_William_County_Service_Authority": "~$84.7 million estimated annual revenue; $923M 5-year CIP",
+          "Western_Virginia_Water_Authority": "Maintains ~1,500 miles of drinking water pipe; Roanoke area"
+        },
+        "state_revolving_fund": {
+          "drinking_water_srf_base": "$6.6 million EPA capitalization (FY2024)",
+          "bil_supplemental": "$35.2 million (FY2025)",
+          "standard_loans": "$66.2 million offered (2024)",
+          "clean_water_srf_fy2025": "$180.6 million approved for 17 projects (from $340.5M in applications)"
+        },
+        "total_system_estimate": "Combined operating budgets well in excess of $1.5 billion for the 15 designated authority entities; Virginia water/sewer CIPs alone total $5.0 billion across 356 line items",
+        "financial_reporting": {
+          "audit": "Annual independent audit per APA Specifications for Audits of Authorities, Boards, and Commissions",
+          "srf_recipients": "Subject to federal Single Audit requirements",
+          "deq_vdh_reporting": "Required for SRF loan recipients",
+          "bond_disclosure": "Revenue bond continuing disclosure obligations",
+          "statutory_annual_report": "§15.2-5431.33 requires annual financial report and audit"
+        }
+      },
       "entities": [
         {
           "name": "Hampton Roads Sanitation District",
@@ -6013,6 +6926,110 @@
       "count": 28,
       "governance": "appointed_by_local_governing_body",
       "detail_level": "catalog",
+      "governance_detail": {
+        "enabling_statute": "Va. Code Title 36, Chapter 1 — Housing Authorities Law (§§36-1 et seq.); Article 2 — Commissioners, Officers, Agents and Employees",
+        "political_subdivision": false,
+        "political_subdivision_note": "Housing authorities are public corporate bodies, not political subdivisions",
+        "activation": {
+          "method": "Referendum required under §36-4 and §36-4.1 before authority can be activated",
+          "initiation": "By governing body resolution or by petition of at least 2% of qualified voters",
+          "citation": "§36-4, §36-4.1"
+        },
+        "board_appointment": {
+          "appointed_by": "Governing body of the city or county",
+          "board_size": "Not more than 9 and not less than 5 commissioners",
+          "first_chairman": "Designated by the governing body; thereafter authority selects own chairman from among commissioners",
+          "regional_authorities": "Governor creates by executive order; commissioners appointed by governing bodies of participating localities",
+          "citation": "§36-11, §36-40"
+        },
+        "term_of_service": {
+          "initial_terms": "Staggered: 1, 2, 3, 4, and 5 years respectively",
+          "subsequent_terms": "4 years",
+          "holdover": "Members hold office until successors are appointed",
+          "term_limits": "Generally none; Chesapeake: max 2 consecutive terms (effective July 1, 2017)",
+          "removal": "For inefficiency, neglect of duty, or misconduct; requires 10 days notice and hearing opportunity",
+          "citation": "§36-11, §36-17"
+        },
+        "compensation": {
+          "board_members": "Stipend up to $500 per month per commissioner for services (with governing body approval), plus allowable expenses",
+          "alternate_provisions": [
+            "Counties with 90,000+ population adjoining 3+ first-class cities: up to $25 daily, capped at $300 annually (§36-11.1)",
+            "Multi-city authorities: salaries up to $150 per month plus expense reimbursement"
+          ],
+          "citation": "§36-11.1:1, §36-11.1"
+        },
+        "dual_office_holding": {
+          "status": "prohibited",
+          "detail": "No commissioner may be an officer or employee of the city or county for which the authority is created (exception only where city/town charters specifically provide otherwise)",
+          "post_service_restriction": "Chesapeake: former members cannot work for the Authority within 1 year after service ends",
+          "citation": "§36-11"
+        },
+        "executive_selection": {
+          "title": "Secretary / Executive Director",
+          "statutory_language": "Authority may employ a secretary (who shall be executive director)",
+          "appointed_by": "Commissioners (the board)",
+          "serves_at_pleasure_of": "The commissioners",
+          "other_officers": "Commissioners elect chairman and vice-chairman from among themselves",
+          "citation": "§36-13"
+        }
+      },
+      "budget_profile": {
+        "revenue_sources": {
+          "hud_funding_primary": {
+            "total_hud_to_virginia_fy2023": "~$1.7 billion",
+            "section_8_housing_choice_vouchers": "Largest single funding stream; ~30 PHAs administer vouchers",
+            "public_housing_operating_fund": "Formula-based operating subsidies for public housing units",
+            "capital_fund_program": "$55.5 million to Virginia (FY2024) for 26 housing authorities",
+            "public_housing_total": "$618.5 million supporting 13,321 units at 41 PHAs",
+            "cdbg_home_esg": "Community development entitlement grants to larger jurisdictions"
+          },
+          "virginia_housing_vhda": {
+            "note": "VHDA is a self-supporting quasi-governmental instrumentality — not a traditional PHA. Issues its own bonds; does not receive state appropriations for operations.",
+            "total_assets": "$12.35 billion (June 30, 2025)",
+            "bond_issuance_fy2025": "$1.1 billion ($973.7M homeownership, $126.3M rental housing)",
+            "bond_issuance_fy2024": "$1.2 billion"
+          },
+          "lihtc_allocation": {
+            "nine_percent_credits": "Federal per-capita multiplier $3.00 (2025); Virginia: ~$25–26 million annual allocation",
+            "four_percent_credits": "Non-competitive, associated with tax-exempt bond-financed projects",
+            "state_lihtc": "Annual cap $60 million (proposed increase to $100M)",
+            "lihtc_annual_combined": "~$85–125 million in federal + state credits; ~$300 million annually administered supporting ~$7.2 billion in development (5-year period)"
+          },
+          "local_contributions": "Vary by jurisdiction; e.g., Norfolk: up to $3.5 million annually"
+        },
+        "budget_range": {
+          "largest": {
+            "fairfax_county_rha": "$174.3 million total housing/community development (FY2024; GF: $33.8M, other county: $49M, HUD: $91.5M)",
+            "note": "Moving to Work (MTW) designated agency with greater flexibility"
+          },
+          "large": {
+            "norfolk_rha": "~$161 million comprehensive budget; ~$115M operating; 5,234 vouchers allocated; 1,864 public housing units",
+            "richmond_rha": "$93.9 million total operating revenue (FY2024; HUD operating: $73.5M; HUD capital: $6.7M)"
+          },
+          "small": "Smaller PHAs: $5–20 million range"
+        },
+        "grant_flow_through": [
+          "HUD Capital Fund grants for public housing modernization",
+          "CDBG/HOME grants (entitlement jurisdictions)",
+          "VHDA LIHTC allocations and bond-financed mortgage programs",
+          "DHCD Homeless and Special Needs Housing funding",
+          "Section 8 Housing Choice Voucher payments"
+        ],
+        "total_system_size": {
+          "hud_total_to_virginia": "~$1.7 billion annually",
+          "vhda_assets_under_management": "$12.35 billion",
+          "vhda_annual_bond_issuance": "$1.1–1.2 billion",
+          "combined_28_authority_operating_budgets": "~$1.0–1.5 billion estimated statewide"
+        },
+        "financial_reporting": {
+          "gaas_gas": "Annual audit per GAAP, GAAS, and Government Auditing Standards",
+          "hud_fds": "Annual Financial Data Schedule (FDS) submission to HUD Real Estate Assessment Center (REAC)",
+          "single_audit": "Required if >$750,000 in federal funds",
+          "apa": "Virginia APA specifications apply; localities may also require audits by resolution",
+          "vhda_audit": "Independent annual audit; audited statements published annually",
+          "lihtc_compliance": "Annual compliance monitoring by Virginia Housing — income verification and physical inspection"
+        }
+      },
       "entities": [
         {
           "name": "Virginia Housing (formerly Virginia Housing Development Authority / VHDA)",

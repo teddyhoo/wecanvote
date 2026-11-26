@@ -8,6 +8,14 @@ import re
 from pathlib import Path
 
 
+def _norm_session(code):
+    """Convert 5-digit blob session codes to 3-digit legacy format."""
+    code = str(code)
+    if len(code) == 5 and code[:2] == '20':
+        return code[2:]
+    return code
+
+
 class VotingService:
     def __init__(self):
         self.members = {}           # member_no -> member summary
@@ -48,7 +56,7 @@ class VotingService:
                 "name": name,
                 "chamber": chamber,
                 "party": party,
-                "sessions": member.get("sessions", []),
+                "sessions": [_norm_session(s) for s in member.get("sessions", [])],
                 "total_roll_calls": vs.get("total_roll_calls", 0),
                 "yea": vs.get("yea", 0),
                 "nay": vs.get("nay", 0),
@@ -58,6 +66,9 @@ class VotingService:
             }
 
             votes = member.get("votes", [])
+            # Normalize session codes from 5-digit to 3-digit
+            for vote in votes:
+                vote["session"] = _norm_session(vote["session"])
             self.member_votes[mno] = votes
 
             for vote in votes:

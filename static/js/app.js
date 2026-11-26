@@ -2,27 +2,32 @@
 
 import { destroyCharts } from './lib/charts.js';
 
+const _v = '?v=20261119';
 const routes = {
-  '':          () => import('./pages/overview.js'),
-  'ga':        () => import('./pages/ga.js'),
-  'federal':   () => import('./pages/federal.js'),
-  'officers':  () => import('./pages/officers.js'),
-  'bodies':    () => import('./pages/bodies.js'),
-  'schools':   () => import('./pages/schools.js'),
-  'judicial':  () => import('./pages/judicial.js'),
-  'special':   () => import('./pages/special.js'),
-  'voting':    () => import('./pages/voting.js'),
-  'deviants':  () => import('./pages/deviants.js'),
-  'lobbying':  () => import('./pages/lobbying.js'),
-  'map':       () => import('./pages/map.js'),
+  '':          () => import('./pages/overview.js' + _v),
+  'government': () => import('./pages/government.js' + _v),
+  'ga':        () => import('./pages/ga.js' + _v),
+  'federal':   () => import('./pages/federal.js' + _v),
+  'officers':  () => import('./pages/officers.js' + _v),
+  'bodies':    () => import('./pages/bodies.js' + _v),
+  'departments': () => import('./pages/departments.js' + _v),
+  'schools':   () => import('./pages/schools.js' + _v),
+  'judicial':  () => import('./pages/judicial.js' + _v),
+  'special':   () => import('./pages/special.js' + _v),
+  'voting':    () => import('./pages/voting.js' + _v),
+  'deviants':  () => import('./pages/deviants.js' + _v),
+  'lobbying':  () => import('./pages/lobbying.js' + _v),
+  'map':       () => import('./pages/map.js' + _v),
 };
 
 const tabLabels = {
   '': 'Overview',
+  'government': 'My Government',
   'ga': 'General Assembly',
   'federal': 'Federal Delegation',
   'officers': 'Constitutional Officers',
   'bodies': 'Governing Bodies',
+  'departments': 'Departments',
   'schools': 'School Boards',
   'judicial': 'Judicial System',
   'special': 'Special Districts',

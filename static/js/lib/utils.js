@@ -17,8 +17,15 @@ export function partyClass(party) {
 
 export function sessionLabel(code) {
   if (!code) return '';
+  if (code.length === 5) {
+    // 5-digit blob code: YYYY + type (e.g. 20261 = 2026 regular)
+    const yr = code.slice(0, 4);
+    const suffix = code[4] === '2' ? ' (special)' : '';
+    return yr + suffix;
+  }
+  // 3-digit legacy code: YY + type (e.g. 241 = 2024 regular)
   const yr = '20' + code.slice(0, 2);
-  const suffix = code.length === 3 && code[2] === '2' ? ' (special)' : '';
+  const suffix = code[2] === '2' ? ' (special)' : '';
   return yr + suffix;
 }
 

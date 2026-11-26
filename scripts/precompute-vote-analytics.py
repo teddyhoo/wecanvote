@@ -44,7 +44,24 @@ FORMER_MEMBER_PARTIES = {
     "S0095": "R", "S0097": "R", "S0099": "R", "S0102": "D", "S0103": "D",
     "S0104": "D", "S0107": "D", "S0109": "R", "S0110": "D", "S0123": "R",
     "S0128": "D",
+    # 2025-2027 session members
+    "H0259": "R", "H0262": "R", "H0269": "D", "H0284": "D", "H0342": "R",
+    "H0360": "D", "H0385": "D", "H0386": "D", "H0387": "D", "H0388": "D",
+    "H0389": "D", "H0390": "R", "H0391": "D", "H0392": "D", "H0393": "D",
+    "H0394": "R", "H0395": "D", "H0396": "D", "H0397": "D", "H0398": "R",
+    "H0399": "D", "H0400": "D", "H0401": "R", "H0402": "D", "H0403": "D",
+    "H0404": "D", "H0405": "D", "H0406": "D", "H0407": "R",
+    "S0132": "R", "S0133": "D", "S0134": "D", "S0135": "D",
 }
+
+
+def normalize_session_code(code):
+    """Convert 5-digit blob session codes to 3-digit legacy format.
+    e.g. '20251' -> '251', '20262' -> '262'. 3-digit codes pass through."""
+    code = str(code)
+    if len(code) == 5 and code[:2] == '20':
+        return code[2:]  # 20251 -> 251, 20261 -> 261, 20262 -> 262
+    return code
 
 
 def sanitize_str(s):
@@ -175,7 +192,7 @@ def main():
             'nm': member['name'],
             'no': mno,
             'ch': 'H' if member['chamber'] == 'House' else 'S',
-            's': member.get('sessions', []),
+            's': [normalize_session_code(s) for s in member.get('sessions', [])],
             'y': vs.get('yea', 0),
             'n': vs.get('nay', 0),
             'x': vs.get('abstain', 0),

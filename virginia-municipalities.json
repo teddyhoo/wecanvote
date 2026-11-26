@@ -20,7 +20,7 @@
       "total_seats": 7,
       "website_url": "https://www.alexandriava.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Bristol",
@@ -31,7 +31,7 @@
       "total_seats": 5,
       "website_url": "https://www.bristolva.org",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Buena Vista",
@@ -41,8 +41,8 @@
       "form_of_government": "Council-Manager",
       "total_seats": 7,
       "website_url": "https://www.bvcity.org",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Charlottesville",
@@ -53,7 +53,7 @@
       "total_seats": 5,
       "website_url": "https://www.charlottesville.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Chesapeake",
@@ -64,7 +64,7 @@
       "total_seats": 9,
       "website_url": "https://www.cityofchesapeake.net",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Colonial Heights",
@@ -75,7 +75,7 @@
       "total_seats": 7,
       "website_url": "https://www.colonialheightsva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Covington",
@@ -86,7 +86,7 @@
       "total_seats": 5,
       "website_url": "https://www.covington.va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Danville",
@@ -97,7 +97,7 @@
       "total_seats": 9,
       "website_url": "https://www.danvilleva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Emporia",
@@ -106,9 +106,9 @@
       "governing_body": "City Council",
       "form_of_government": "Council-Manager",
       "total_seats": 8,
-      "website_url": "https://www.emporiava.com",
+      "website_url": "https://www.ci.emporia.va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Fairfax City",
@@ -119,7 +119,7 @@
       "total_seats": 7,
       "website_url": "https://www.fairfaxva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Falls Church",
@@ -130,7 +130,7 @@
       "total_seats": 7,
       "website_url": "https://www.fallschurchva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Franklin City",
@@ -139,9 +139,9 @@
       "governing_body": "City Council",
       "form_of_government": "Council-Manager",
       "total_seats": 7,
-      "website_url": "https://www.franklinva.com",
+      "website_url": "https://www.franklinva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Fredericksburg",
@@ -151,8 +151,8 @@
       "form_of_government": "Council-Manager",
       "total_seats": 7,
       "website_url": "https://www.fredericksburgva.gov",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Galax",
@@ -162,8 +162,8 @@
       "form_of_government": "Council-Manager",
       "total_seats": 7,
       "website_url": "https://www.galaxva.com",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Hampton",
@@ -173,8 +173,8 @@
       "form_of_government": "Council-Manager",
       "total_seats": 7,
       "website_url": "https://www.hampton.gov",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Harrisonburg",
@@ -185,7 +185,7 @@
       "total_seats": 5,
       "website_url": "https://www.harrisonburgva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Hopewell",
@@ -196,7 +196,7 @@
       "total_seats": 7,
       "website_url": "https://www.hopewellva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Lexington",
@@ -206,8 +206,8 @@
       "form_of_government": "Council-Manager",
       "total_seats": 7,
       "website_url": "https://www.lexingtonva.gov",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Lynchburg",
@@ -218,7 +218,7 @@
       "total_seats": 7,
       "website_url": "https://www.lynchburgva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Manassas",
@@ -229,7 +229,7 @@
       "total_seats": 7,
       "website_url": "https://www.manassasva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Manassas Park",
@@ -240,7 +240,7 @@
       "total_seats": 7,
       "website_url": "https://www.manassasparkva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Martinsville",
@@ -251,7 +251,7 @@
       "total_seats": 5,
       "website_url": "https://www.martinsville-va.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Newport News",
@@ -262,7 +262,7 @@
       "total_seats": 7,
       "website_url": "https://www.nnva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Norfolk",
@@ -273,7 +273,7 @@
       "total_seats": 8,
       "website_url": "https://www.norfolk.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Norton",
@@ -282,9 +282,9 @@
       "governing_body": "City Council",
       "form_of_government": "Council-Manager",
       "total_seats": 5,
-      "website_url": "https://www.nortonva.org",
+      "website_url": "https://www.nortonva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Petersburg",
@@ -295,7 +295,7 @@
       "total_seats": 7,
       "website_url": "https://www.petersburgva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Poquoson",
@@ -306,7 +306,7 @@
       "total_seats": 7,
       "website_url": "https://www.poquoson-va.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Portsmouth",
@@ -317,7 +317,7 @@
       "total_seats": 7,
       "website_url": "https://www.portsmouthva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Radford",
@@ -328,7 +328,7 @@
       "total_seats": 5,
       "website_url": "https://www.radfordva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Richmond",
@@ -339,7 +339,7 @@
       "total_seats": 10,
       "website_url": "https://www.rva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Roanoke",
@@ -349,8 +349,8 @@
       "form_of_government": "Council-Manager",
       "total_seats": 7,
       "website_url": "https://www.roanokeva.gov",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Salem",
@@ -361,7 +361,7 @@
       "total_seats": 5,
       "website_url": "https://www.salemva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Staunton",
@@ -372,7 +372,7 @@
       "total_seats": 7,
       "website_url": "https://www.staunton.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Suffolk",
@@ -383,7 +383,7 @@
       "total_seats": 8,
       "website_url": "https://www.suffolkva.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Virginia Beach",
@@ -393,8 +393,8 @@
       "form_of_government": "Council-Manager",
       "total_seats": 11,
       "website_url": "https://www.virginiabeach.gov",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Waynesboro",
@@ -404,8 +404,8 @@
       "form_of_government": "Council-Manager",
       "total_seats": 5,
       "website_url": "https://www.waynesboro.va.us",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Williamsburg",
@@ -416,7 +416,7 @@
       "total_seats": 5,
       "website_url": "https://www.williamsburgva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Winchester",
@@ -427,7 +427,7 @@
       "total_seats": 9,
       "website_url": "https://www.winchesterva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Accomack",
@@ -438,7 +438,7 @@
       "total_seats": 9,
       "website_url": "https://www.co.accomack.va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Albemarle",
@@ -448,8 +448,8 @@
       "form_of_government": "",
       "total_seats": 6,
       "website_url": "https://www.albemarle.org",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Alleghany",
@@ -460,7 +460,7 @@
       "total_seats": 7,
       "website_url": "https://www.co.alleghany.va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Amelia",
@@ -471,7 +471,7 @@
       "total_seats": 5,
       "website_url": "https://www.ameliacova.com",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Amherst",
@@ -482,7 +482,7 @@
       "total_seats": 5,
       "website_url": "https://www.countyofamherst.com",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Appomattox",
@@ -493,7 +493,7 @@
       "total_seats": 5,
       "website_url": "https://www.appomattoxcountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Arlington",
@@ -504,7 +504,7 @@
       "total_seats": 5,
       "website_url": "https://www.arlingtonva.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Augusta",
@@ -514,8 +514,8 @@
       "form_of_government": "",
       "total_seats": 7,
       "website_url": "https://www.co.augusta.va.us",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Bath",
@@ -524,9 +524,9 @@
       "governing_body": "Board of Supervisors",
       "form_of_government": "",
       "total_seats": 5,
-      "website_url": "https://www.bathcountyva.org",
+      "website_url": "https://www.bathcountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Bedford",
@@ -536,8 +536,8 @@
       "form_of_government": "",
       "total_seats": 7,
       "website_url": "https://www.bedfordcountyva.gov",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Bland",
@@ -546,9 +546,9 @@
       "governing_body": "Board of Supervisors",
       "form_of_government": "",
       "total_seats": 4,
-      "website_url": "https://www.bland.org",
+      "website_url": "https://www.blandcountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Botetourt",
@@ -559,7 +559,7 @@
       "total_seats": 5,
       "website_url": "https://www.botetourtva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Brunswick",
@@ -570,7 +570,7 @@
       "total_seats": 5,
       "website_url": "https://www.brunswickco.com",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Buchanan",
@@ -581,7 +581,7 @@
       "total_seats": 7,
       "website_url": "https://www.buchanancounty.com",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Buckingham",
@@ -590,9 +590,9 @@
       "governing_body": "Board of Supervisors",
       "form_of_government": "",
       "total_seats": 7,
-      "website_url": "https://www.buckinghamcounty.virginia.gov",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_url": "https://www.buckinghamcountyva.org",
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Campbell",
@@ -603,7 +603,7 @@
       "total_seats": 7,
       "website_url": "https://www.co.campbell.va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Caroline",
@@ -614,7 +614,7 @@
       "total_seats": 6,
       "website_url": "https://www.co.caroline.va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Carroll",
@@ -625,7 +625,7 @@
       "total_seats": 6,
       "website_url": "https://www.carrollcountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Charles City",
@@ -634,9 +634,9 @@
       "governing_body": "Board of Supervisors",
       "form_of_government": "",
       "total_seats": 3,
-      "website_url": "https://www.co.charles-city.va.us",
+      "website_url": "https://www.charlescityva.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Charlotte",
@@ -647,7 +647,7 @@
       "total_seats": 7,
       "website_url": "https://www.charlottecountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Chesterfield",
@@ -658,7 +658,7 @@
       "total_seats": 5,
       "website_url": "https://www.chesterfield.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Clarke",
@@ -668,8 +668,8 @@
       "form_of_government": "",
       "total_seats": 5,
       "website_url": "https://www.clarkecounty.gov",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Craig",
@@ -680,7 +680,7 @@
       "total_seats": 5,
       "website_url": "https://www.craigcountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Culpeper",
@@ -691,7 +691,7 @@
       "total_seats": 7,
       "website_url": "https://www.culpepercounty.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Cumberland",
@@ -702,7 +702,7 @@
       "total_seats": 5,
       "website_url": "https://www.cumberlandcounty.virginia.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Dickenson",
@@ -713,7 +713,7 @@
       "total_seats": 5,
       "website_url": "https://www.dickensoncounty.com",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Dinwiddie",
@@ -724,7 +724,7 @@
       "total_seats": 5,
       "website_url": "https://www.dinwiddieva.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Essex",
@@ -735,7 +735,7 @@
       "total_seats": 5,
       "website_url": "https://www.essex-virginia.org",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Fairfax",
@@ -746,7 +746,7 @@
       "total_seats": 10,
       "website_url": "https://www.fairfaxcounty.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Fauquier",
@@ -756,8 +756,8 @@
       "form_of_government": "",
       "total_seats": 5,
       "website_url": "https://www.fauquiercounty.gov",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Floyd",
@@ -766,9 +766,9 @@
       "governing_body": "Board of Supervisors",
       "form_of_government": "",
       "total_seats": 5,
-      "website_url": "https://www.floydcova.org",
+      "website_url": "https://www.floydcova.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Fluvanna",
@@ -778,8 +778,8 @@
       "form_of_government": "",
       "total_seats": 5,
       "website_url": "https://www.fluvannacounty.org",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Franklin County",
@@ -790,7 +790,7 @@
       "total_seats": 7,
       "website_url": "https://www.franklincountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Frederick",
@@ -800,8 +800,8 @@
       "form_of_government": "",
       "total_seats": 7,
       "website_url": "https://www.fcva.us",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Giles",
@@ -810,9 +810,9 @@
       "governing_body": "Board of Supervisors",
       "form_of_government": "",
       "total_seats": 5,
-      "website_url": "https://www.gilescounty.org",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_url": "https://www.gilescountyva.org",
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Gloucester",
@@ -823,7 +823,7 @@
       "total_seats": 7,
       "website_url": "https://www.gloucesterva.info",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Goochland",
@@ -834,7 +834,7 @@
       "total_seats": 5,
       "website_url": "https://www.goochlandva.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Grayson",
@@ -845,7 +845,7 @@
       "total_seats": 5,
       "website_url": "https://www.graysoncountyva.com",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Greene",
@@ -856,7 +856,7 @@
       "total_seats": 5,
       "website_url": "https://www.greenecountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Greensville",
@@ -867,7 +867,7 @@
       "total_seats": 4,
       "website_url": "https://www.greensvillecountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Halifax",
@@ -878,7 +878,7 @@
       "total_seats": 8,
       "website_url": "https://www.halifaxcountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Hanover",
@@ -889,7 +889,7 @@
       "total_seats": 7,
       "website_url": "https://www.hanovercounty.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Henrico",
@@ -900,7 +900,7 @@
       "total_seats": 5,
       "website_url": "https://www.henrico.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Henry",
@@ -909,9 +909,9 @@
       "governing_body": "Board of Supervisors",
       "form_of_government": "",
       "total_seats": 6,
-      "website_url": "https://www.martinsville-henry.com",
+      "website_url": "https://www.henrycountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Highland",
@@ -921,8 +921,8 @@
       "form_of_government": "",
       "total_seats": 3,
       "website_url": "https://www.highlandcova.org",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Isle of Wight",
@@ -933,7 +933,7 @@
       "total_seats": 5,
       "website_url": "https://www.co.isle-of-wight.va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "James City",
@@ -943,8 +943,8 @@
       "form_of_government": "",
       "total_seats": 5,
       "website_url": "https://www.jamescitycountyva.gov",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "King and Queen",
@@ -955,7 +955,7 @@
       "total_seats": 5,
       "website_url": "https://www.kingandqueenco.net",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "King George",
@@ -966,7 +966,7 @@
       "total_seats": 5,
       "website_url": "https://www.king-george.va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "King William",
@@ -977,7 +977,7 @@
       "total_seats": 5,
       "website_url": "https://www.kingwilliamcounty.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Lancaster",
@@ -988,7 +988,7 @@
       "total_seats": 5,
       "website_url": "https://www.lancova.com",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Lee",
@@ -997,9 +997,9 @@
       "governing_body": "Board of Supervisors",
       "form_of_government": "",
       "total_seats": 5,
-      "website_url": "https://www.leecountyva.gov",
+      "website_url": "https://www.leecova.com",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Loudoun",
@@ -1010,7 +1010,7 @@
       "total_seats": 9,
       "website_url": "https://www.loudoun.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Louisa",
@@ -1020,8 +1020,8 @@
       "form_of_government": "",
       "total_seats": 7,
       "website_url": "https://www.louisacounty.gov",
-      "website_source": "seed",
-      "crawl_status": "pending"
+      "website_source": "unknown",
+      "crawl_status": "completed"
     },
     {
       "name": "Lunenburg",
@@ -1032,7 +1032,7 @@
       "total_seats": 7,
       "website_url": "https://www.lunenburgva.org",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Madison",
@@ -1043,7 +1043,7 @@
       "total_seats": 5,
       "website_url": "https://www.madisonco.virginia.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Mathews",
@@ -1054,7 +1054,7 @@
       "total_seats": 5,
       "website_url": "https://www.mathewscountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Mecklenburg",
@@ -1063,9 +1063,9 @@
       "governing_body": "Board of Supervisors",
       "form_of_government": "",
       "total_seats": 9,
-      "website_url": "https://www.maborova.us",
+      "website_url": "https://www.mecklenburgva.com",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Middlesex",
@@ -1076,7 +1076,7 @@
       "total_seats": 5,
       "website_url": "https://www.co.middlesex.va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Montgomery",
@@ -1087,7 +1087,7 @@
       "total_seats": 7,
       "website_url": "https://www.montgomerycountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Nelson",
@@ -1098,7 +1098,7 @@
       "total_seats": 5,
       "website_url": "https://www.nelsoncounty.com",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "New Kent",
@@ -1107,9 +1107,9 @@
       "governing_body": "Board of Supervisors",
       "form_of_government": "",
       "total_seats": 5,
-      "website_url": "https://www.co.new-kent.va.us",
+      "website_url": "https://www.newkent-va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Northampton",
@@ -1120,7 +1120,7 @@
       "total_seats": 5,
       "website_url": "https://www.co.northampton.va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Northumberland",
@@ -1129,9 +1129,9 @@
       "governing_body": "Board of Supervisors",
       "form_of_government": "",
       "total_seats": 5,
-      "website_url": "https://www.northumberland-county.com",
+      "website_url": "https://www.co.northumberland.va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Nottoway",
@@ -1140,9 +1140,9 @@
       "governing_body": "Board of Supervisors",
       "form_of_government": "",
       "total_seats": 5,
-      "website_url": "https://www.nottowayva.org",
+      "website_url": "https://nottoway.org",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Orange",
@@ -1153,7 +1153,7 @@
       "total_seats": 5,
       "website_url": "https://www.orangecountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Page",
@@ -1164,7 +1164,7 @@
       "total_seats": 6,
       "website_url": "https://www.pagecounty.virginia.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Patrick",
@@ -1175,7 +1175,7 @@
       "total_seats": 5,
       "website_url": "https://www.co.patrick.va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Pittsylvania",
@@ -1186,7 +1186,7 @@
       "total_seats": 7,
       "website_url": "https://www.pittsylvaniacountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Powhatan",
@@ -1197,7 +1197,7 @@
       "total_seats": 5,
       "website_url": "https://www.powhatanva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Prince Edward",
@@ -1208,7 +1208,7 @@
       "total_seats": 8,
       "website_url": "https://www.co.prince-edward.va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Prince George",
@@ -1219,7 +1219,7 @@
       "total_seats": 5,
       "website_url": "https://www.princegeorgecountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Prince William",
@@ -1230,7 +1230,7 @@
       "total_seats": 8,
       "website_url": "https://www.pwcva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Pulaski",
@@ -1241,7 +1241,7 @@
       "total_seats": 5,
       "website_url": "https://www.pulaskicounty.org",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Rappahannock",
@@ -1252,7 +1252,7 @@
       "total_seats": 5,
       "website_url": "https://www.rappahannockcountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Richmond County",
@@ -1263,7 +1263,7 @@
       "total_seats": 5,
       "website_url": "https://www.co.richmond.va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Roanoke County",
@@ -1274,7 +1274,7 @@
       "total_seats": 5,
       "website_url": "https://www.roanokecountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Rockbridge",
@@ -1283,9 +1283,9 @@
       "governing_body": "Board of Supervisors",
       "form_of_government": "",
       "total_seats": 5,
-      "website_url": "https://www.rockbridgecountyva.gov",
+      "website_url": "https://www.co.rockbridge.va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Rockingham",
@@ -1296,7 +1296,7 @@
       "total_seats": 5,
       "website_url": "https://www.rockinghamcountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Russell",
@@ -1307,7 +1307,7 @@
       "total_seats": 7,
       "website_url": "https://www.russellcountyva.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Scott",
@@ -1318,7 +1318,7 @@
       "total_seats": 7,
       "website_url": "https://www.scottcountyva.com",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Shenandoah",
@@ -1329,7 +1329,7 @@
       "total_seats": 6,
       "website_url": "https://www.shenandoahcountyva.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Smyth",
@@ -1340,7 +1340,7 @@
       "total_seats": 7,
       "website_url": "https://www.smythcounty.org",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Southampton",
@@ -1351,7 +1351,7 @@
       "total_seats": 6,
       "website_url": "https://www.southamptoncounty.org",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Spotsylvania",
@@ -1362,7 +1362,7 @@
       "total_seats": 7,
       "website_url": "https://www.spotsylvania.va.us",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Stafford",
@@ -1373,7 +1373,7 @@
       "total_seats": 7,
       "website_url": "https://www.staffordcountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Surry",
@@ -1384,7 +1384,7 @@
       "total_seats": 5,
       "website_url": "https://www.surrycountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Sussex",
@@ -1395,7 +1395,7 @@
       "total_seats": 7,
       "website_url": "https://www.sussexcountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Tazewell",
@@ -1404,9 +1404,9 @@
       "governing_body": "Board of Supervisors",
       "form_of_government": "",
       "total_seats": 5,
-      "website_url": "https://www.tazewellcounty.org",
+      "website_url": "https://tazewellcountyva.org",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Warren",
@@ -1415,9 +1415,9 @@
       "governing_body": "Board of Supervisors",
       "form_of_government": "",
       "total_seats": 5,
-      "website_url": "https://www.warrencountyva.net",
+      "website_url": "https://www.warrencountyva.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Washington",
@@ -1428,7 +1428,7 @@
       "total_seats": 7,
       "website_url": "https://www.washcova.com",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Westmoreland",
@@ -1439,7 +1439,7 @@
       "total_seats": 5,
       "website_url": "https://www.westmoreland-county.org",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Wise",
@@ -1450,7 +1450,7 @@
       "total_seats": 8,
       "website_url": "https://www.wisecounty.org",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "Wythe",
@@ -1461,7 +1461,7 @@
       "total_seats": 7,
       "website_url": "https://www.wytheco.org",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     },
     {
       "name": "York",
@@ -1472,7 +1472,7 @@
       "total_seats": 5,
       "website_url": "https://www.yorkcounty.gov",
       "website_source": "seed",
-      "crawl_status": "pending"
+      "crawl_status": "completed"
     }
   ]
 }

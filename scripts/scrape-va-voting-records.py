@@ -120,18 +120,36 @@ def download_csv(session_code, filename):
     # Build URL based on code length
     code = str(session_code)
     if len(code) == 5:
-        url = f"{BLOB_BASE}/{code}/{filename}"
+        # Blob storage is case-sensitive. 2025+ sessions use UPPERCASE for
+        # Vote.csv, History.csv, Bills.csv but mixed-case for Members.csv.
+        # Try the original filename first, then uppercase variant.
+        variants = [filename, filename.upper()]
+        url = None
+        raw = None
+        for variant in variants:
+            try_url = f"{BLOB_BASE}/{code}/{variant}"
+            try:
+                raw = _fetch_url(try_url)
+                url = try_url
+                break
+            except urllib.error.HTTPError as e:
+                if e.code in (404, 403):
+                    continue
+                raise
+            except urllib.error.URLError:
+                continue
+        if raw is None:
+            return None
     else:
         url = f"{LEGACY_BASE}/{code}/{filename}"
-
-    try:
-        raw = _fetch_url(url)
-    except urllib.error.HTTPError as e:
-        if e.code in (404, 403):
+        try:
+            raw = _fetch_url(url)
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 403):
+                return None
+            raise
+        except urllib.error.URLError:
             return None
-        raise
-    except urllib.error.URLError:
-        return None
 
     # Decode — some CSVs have Windows-1252 chars
     text = raw.decode("utf-8", errors="replace")
