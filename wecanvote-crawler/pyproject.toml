@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "wecanvote-crawler"
+version = "0.1.0"
+description = "National municipal government website crawler for civic data collection"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+dependencies = [
+    "requests>=2.31.0",
+    "beautifulsoup4>=4.12.0",
+    "pyyaml>=6.0",
+    "jsonschema>=4.20.0",
+]
+
+[project.optional-dependencies]
+tls = ["tls_client>=1.0.0"]
+browser = ["playwright>=1.40.0"]
+cffi = ["curl_cffi>=0.6.0"]
+all = [
+    "tls_client>=1.0.0",
+    "playwright>=1.40.0",
+    "curl_cffi>=0.6.0",
+]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+
+[project.scripts]
+wecanvote-crawl = "crawler.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

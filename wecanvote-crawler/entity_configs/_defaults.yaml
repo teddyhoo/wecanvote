@@ -1,0 +1,41 @@
+# WECANVOTE Crawler - Global Defaults
+# Per-state overrides go in entity_configs/overrides/{STATE}.yaml
+
+crawl:
+  fetch_delay: 0.75
+  search_delay: 2.0
+  per_domain_rpm: 40
+  request_timeout: 60
+  download_timeout: 120
+  max_pages_per_entity: 200
+  max_pdfs_per_entity: 100
+  min_pdf_size: 1024
+  max_tier: 2
+
+# Known Legistar clients (auto-detected, but can override here)
+legistar_clients:
+  # Format: entity_census_id: legistar_client_slug
+  # These are discovered during crawling and cached for future runs
+
+# Known Socrata portals
+socrata_portals:
+  # Format: entity_census_id: portal_url
+
+# Known Municode instances
+municode_instances:
+  # Format: entity_census_id: municode_url
+
+# Sitemap discovery paths (tried in order)
+sitemap_paths:
+  - /sitemap.xml
+  - /sitemap_index.xml
+  - /sitemap/sitemap.xml
+  - /sitemaps/sitemap.xml
+
+# User agents
+user_agents:
+  polite: "WeCanVote-Crawler/0.1 (civic data project; polite; cached)"
+  realistic: >-
+    Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)
+    AppleWebKit/537.36 (KHTML, like Gecko)
+    Chrome/131.0.0.0 Safari/537.36
