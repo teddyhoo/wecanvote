@@ -81,10 +81,22 @@ class BFSCrawler:
             if domain != self._base_domain:
                 continue
 
-            # Skip non-HTML
+            # Skip non-HTML by extension
             if any(url.lower().endswith(ext) for ext in (
                 ".pdf", ".jpg", ".png", ".gif", ".css", ".js", ".zip", ".doc", ".docx",
-                ".xls", ".xlsx", ".ppt", ".pptx", ".mp4", ".mp3",
+                ".xls", ".xlsx", ".ppt", ".pptx", ".mp4", ".mp3", ".wav", ".svg",
+                ".ico", ".woff", ".woff2", ".ttf", ".eot",
+            )):
+                continue
+
+            # Skip known file-serving and infrastructure URL patterns
+            url_lower = url.lower()
+            if any(pat in url_lower for pat in (
+                "/viewfile/", "/downloadfile/", "/download/", "/getfile/",
+                "/blobserver/", "/getattachment/", "/getdocument/",
+                "/documentcenter/view/", "/archive/view/",
+                "/cdn-cgi/", "/wp-json/", "/xmlrpc.php",
+                "/wp-admin/", "/wp-login.php",
             )):
                 continue
 
@@ -117,6 +129,15 @@ class BFSCrawler:
             resp = self.http.get(url, timeout=30)
             if resp.status_code >= 400:
                 return None
+
+            # Skip non-HTML responses (PDFs served without .pdf extension, etc.)
+            content_type = resp.headers.get("Content-Type", "")
+            if content_type and not any(
+                ct in content_type.lower()
+                for ct in ("text/html", "text/xml", "application/xhtml", "text/plain")
+            ):
+                return None
+
             html = resp.text
         except Exception:
             return None

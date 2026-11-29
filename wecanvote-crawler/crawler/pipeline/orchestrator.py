@@ -129,6 +129,10 @@ class CrawlOrchestrator:
         if "pdfs" in self.active_phases:
             self._phase_pdfs(entity)
 
+        # Inject crawl stats from state into adapter results
+        crawl_stats = self._build_crawl_stats(entity)
+        adapter_results.insert(0, crawl_stats)
+
         # Phase 6: Assemble
         result = self.assembler.assemble(
             entity, adapter_results, crawl_notes="; ".join(crawl_notes)
@@ -315,20 +319,42 @@ class CrawlOrchestrator:
         scored.sort()
 
         downloaded = 0
-        for _, url in scored[:self.config.max_pdfs_per_entity]:
+        failed = 0
+        total_to_download = len(scored[:self.config.max_pdfs_per_entity])
+        for i, (_, url) in enumerate(scored[:self.config.max_pdfs_per_entity], 1):
             if self.cache.is_cached(entity.slug, url, "pdf"):
+                downloaded += 1
                 continue
             path = self.cache.pdf_path(entity.slug, url)
+            logger.debug(f"  PDF [{i}/{total_to_download}] {url[:100]}")
             size = download_file(
                 url, path,
-                timeout=self.config.download_timeout,
+                timeout=min(self.config.download_timeout, 60),
                 min_size=self.config.min_pdf_size,
             )
             if size:
                 downloaded += 1
+                logger.debug(f"    -> {size:,} bytes")
+            else:
+                failed += 1
 
-        logger.info(f"  Downloaded {downloaded} PDFs")
+        logger.info(f"  Downloaded {downloaded} PDFs ({failed} failed)")
         self.state.mark_phase_complete(entity.census_id, "pdfs")
+
+    def _build_crawl_stats(self, entity: EntityTarget) -> dict:
+        """Build a schema-compatible dict of crawl statistics from state."""
+        pages_crawled = self.state.get_crawl_data(entity.census_id, "pages_crawled", 0)
+        sitemap_found = self.state.get_crawl_data(entity.census_id, "sitemap_found", False)
+        pdf_links = self.state.get_crawl_data(entity.census_id, "pdf_links", [])
+
+        stats: dict = {
+            "site_metadata": {
+                "crawl_depth_achieved": pages_crawled,
+                "has_sitemap": sitemap_found,
+            }
+        }
+
+        return stats
 
     def write_state_results(self, results: dict[str, dict], entities: list[EntityTarget]) -> None:
         """Write results grouped by state to output JSON files."""
