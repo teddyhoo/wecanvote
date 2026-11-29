@@ -33,6 +33,7 @@ dev = [
 
 [project.scripts]
 wecanvote-crawl = "crawler.cli:main"
+wecanvote-probe = "crawler.probe_cli:main"
 
 [tool.setuptools.packages.find]
 where = ["."]
