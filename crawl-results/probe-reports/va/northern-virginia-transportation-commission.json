@@ -1,0 +1,142 @@
+{
+  "entity": {
+    "name": "NORTHERN VIRGINIA TRANSPORTATION COMMISSION",
+    "state": "VA",
+    "census_id": "158695"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Commissioners",
+      "type": "council",
+      "meetings_found": 5
+    },
+    {
+      "name": "Legislative and Policy Agenda",
+      "type": "council",
+      "meetings_found": 5
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 16,
+    "by_category": {
+      "other": 10,
+      "agenda": 4,
+      "meeting_minutes": 2
+    },
+    "by_body": {
+      "Commissioners": 16
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://novatransit.org/uploads/meetings/2025/Dec2025agenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Dec2025agenda.pdf"
+    },
+    {
+      "url": "https://novatransit.org/uploads/meetings/2025/Dec2025minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Dec2025minutes.pdf"
+    },
+    {
+      "url": "https://novatransit.org/uploads/meetings/2025/Nov2025agenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Nov2025agenda.pdf"
+    },
+    {
+      "url": "https://novatransit.org/uploads/meetings/2025/Nov2025minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Nov2025minutes.pdf"
+    },
+    {
+      "url": "https://novatransit.org/uploads/meetings/2025/ECOct2025agenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "ECOct2025agenda.pdf"
+    },
+    {
+      "url": "https://novatransit.org/uploads/meetings/2025/WMATALPCSept2025agenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "WMATALPCSept2025agenda.pdf"
+    },
+    {
+      "url": "https://novatransit.org/uploads/meetings/2025/ForumDec2025summary.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "ForumDec2025summary.pdf"
+    },
+    {
+      "url": "https://novatransit.org/uploads/meetings/2025/Dec2025kit.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Dec2025kit.pdf"
+    },
+    {
+      "url": "https://novatransit.org/uploads/meetings/2025/Dec2025HandoutsPresentations.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Dec2025HandoutsPresentations.pdf"
+    },
+    {
+      "url": "https://novatransit.org/uploads/meetings/2025/Nov2025kit.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Nov2025kit.pdf"
+    },
+    {
+      "url": "https://novatransit.org/uploads/meetings/2025/Nov2025HandoutsPresentations.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Nov2025HandoutsPresentations.pdf"
+    },
+    {
+      "url": "https://novatransit.org/uploads/meetings/2025/ECOct2025materials.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "ECOct2025materials.pdf"
+    },
+    {
+      "url": "https://novatransit.org/uploads/meetings/2025/ECOct2025summary.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "ECOct2025summary.pdf"
+    },
+    {
+      "url": "https://novatransit.org/uploads/meetings/2025/WMATALPCSept2025materials.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "WMATALPCSept2025materials.pdf"
+    },
+    {
+      "url": "https://novatransit.org/uploads/meetings/2025/WMATALPCSept2025presentation.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "WMATALPCSept2025presentation.pdf"
+    },
+    {
+      "url": "https://novatransit.org/uploads/meetings/2025/WMATALPCSept2025summary.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "WMATALPCSept2025summary.pdf"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "commissioners",
+      "legislative and policy agenda"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": [
+      "/uploads/meetings"
+    ]
+  }
+}

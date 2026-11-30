@@ -1,0 +1,326 @@
+{
+  "entity": {
+    "name": "CHESAPEAKE LAND BANK AUTHORITY",
+    "state": "VA",
+    "census_id": "251060"
+  },
+  "platforms_detected": [
+    "CivicEngage",
+    "Accela",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Apply for Residential Water Service",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "City Council Agenda & Meetings",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Garbarge Drop-Off Site",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "City Council Agendas",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "City Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "City Council Members",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Addressing the City Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "City Council Rules of Order & Procedure (PDF)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Legislative Program",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Request for Mayor / City Council Member at a Special Event",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Ordinances",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Who Is My Legislator",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council & Mayoral Elections",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Former Council Members",
+      "type": "council",
+      "meetings_found": 5
+    },
+    {
+      "name": "Legislative Delegation Listing (PDF)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "City Council Meetings",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Meetings",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "School Board Meetings",
+      "type": "school",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 2
+    },
+    {
+      "name": "BZA Applications",
+      "type": "zoning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Filing for a Zoning Appeal or Variance",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chesapeake Bay Preservation Area Board (CBPA)",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chesapeake Board of Historic & Architectural Review",
+      "type": "historic",
+      "meetings_found": 1
+    },
+    {
+      "name": "Historic Preservation Commission",
+      "type": "historic",
+      "meetings_found": 5
+    },
+    {
+      "name": "Planning Department",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chesapeake City Council Audit Committee",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Chesapeake Environmental Improvement Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chesapeake Historic Preservation Commission",
+      "type": "historic",
+      "meetings_found": 5
+    },
+    {
+      "name": "Board of Historic & Architectural Review",
+      "type": "historic",
+      "meetings_found": 1
+    },
+    {
+      "name": "Chesapeake Other Post Employment Benefits (OPEB) Finance Board",
+      "type": "budget",
+      "meetings_found": 3
+    },
+    {
+      "name": "Chesapeake Redevelopment & Housing Authority",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fire Prevention Code Appeals Board",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Hampton Roads Planning District Commission",
+      "type": "planning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Hampton Roads Transportation Planning Organization",
+      "type": "planning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Local Board of Building Code Appeals",
+      "type": "zoning",
+      "meetings_found": 5
+    },
+    {
+      "name": "Local Emergency Planning Committee",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commissions Members",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Stormwater Committee",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Tidewater Community College Board",
+      "type": "utility",
+      "meetings_found": 3
+    },
+    {
+      "name": "Tidewater Youth Services Commission (Formerly Tidewater Regional Group Home Commission)",
+      "type": "utility",
+      "meetings_found": 3
+    },
+    {
+      "name": "Utility Review Board",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "City Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Operating & Capital Improvement Budgets",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "City Code & Zoning Ordinances",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Audit Services",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Department Audits & Special Audits",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Department",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "City Council Priority Projects",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "custom404",
+      "city council agenda & meetings",
+      "government meetings"
+    ],
+    "new_body_names": [
+      "apply for residential water service",
+      "city council agenda & meetings",
+      "garbarge drop-off site",
+      "city council agendas",
+      "city council members",
+      "addressing the city council",
+      "city council rules of order & procedure (pdf)",
+      "legislative program",
+      "request for mayor / city council member at a special event",
+      "zoning ordinances",
+      "who is my legislator",
+      "council & mayoral elections",
+      "former council members",
+      "legislative delegation listing (pdf)",
+      "city council meetings",
+      "planning commission meetings",
+      "school board meetings",
+      "bza applications",
+      "filing for a zoning appeal or variance",
+      "chesapeake bay preservation area board (cbpa)",
+      "chesapeake board of historic & architectural review",
+      "planning department",
+      "chesapeake city council audit committee",
+      "chesapeake environmental improvement council",
+      "chesapeake historic preservation commission",
+      "board of historic & architectural review",
+      "chesapeake other post employment benefits (opeb) finance board",
+      "chesapeake redevelopment & housing authority",
+      "fire prevention code appeals board",
+      "hampton roads planning district commission",
+      "hampton roads transportation planning organization",
+      "local emergency planning committee",
+      "planning commissions members",
+      "stormwater committee",
+      "tidewater community college board",
+      "tidewater youth services commission (formerly tidewater regional group home commission)",
+      "utility review board",
+      "city budget",
+      "operating & capital improvement budgets",
+      "city code & zoning ordinances",
+      "commissioner of revenue",
+      "audit services",
+      "department audits & special audits",
+      "budget department",
+      "city council priority projects"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

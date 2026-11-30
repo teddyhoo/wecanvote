@@ -1,0 +1,58 @@
+{
+  "entity": {
+    "name": "BREAKS INTERSTATE PARK COMMISSION",
+    "state": "VA",
+    "census_id": "114582"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Splash in the Park Waterpark",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Folder: Event Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Waterpark",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "October Whitewater Weekends",
+      "type": "utility",
+      "meetings_found": 1
+    },
+    {
+      "name": "Waterpark Opens for the Season!",
+      "type": "utility",
+      "meetings_found": 1
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "park calendar and special events",
+      "park commission"
+    ],
+    "new_body_names": [
+      "splash in the park waterpark",
+      "folder: event planning",
+      "waterpark",
+      "october whitewater weekends",
+      "waterpark opens for the season!"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

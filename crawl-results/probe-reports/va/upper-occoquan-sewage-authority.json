@@ -1,0 +1,104 @@
+{
+  "entity": {
+    "name": "UPPER OCCOQUAN SEWAGE AUTHORITY",
+    "state": "VA",
+    "census_id": "187876"
+  },
+  "platforms_detected": [
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Treatment",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Typical Water Product Quality",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Global Connections Map by WateReuse",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Potable Water Reuse at UOSA",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Imagine a Day Without Water 2025",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Making Clean Water See how we do it \u21e8",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Learn about UOSA\u2019s Water Treatment Process",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 3,
+    "by_category": {
+      "other": 2,
+      "budget_finance": 1
+    },
+    "by_body": {
+      "Budget/Finance Section": 3
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.uosa.org/wp-content/uploads/2026/06/Capital-Improvements-Program-2026-Presentation.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Capital Improvement Plan"
+    },
+    {
+      "url": "http://www.uosa.org/wp-content/uploads/2024/01/PFAS-cycles-brochure-long.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Facts About PFAS"
+    },
+    {
+      "url": "http://www.uosa.org/wp-content/uploads/2026/02/UOSA-GIS-Data-Request-Form.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">GIS Data Request"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "facts about pfas",
+      "capital improvements capital improvements program \u21e8",
+      "the upper occoquan service authority learn about our history \u21e8"
+    ],
+    "new_body_names": [
+      "finance",
+      "water treatment",
+      "typical water product quality",
+      "global connections map by watereuse",
+      "potable water reuse at uosa",
+      "imagine a day without water 2025",
+      "making clean water see how we do it \u21e8",
+      "learn about uosa\u2019s water treatment process"
+    ],
+    "new_document_terms": [
+      "target=\"_blank\">capital improvement plan"
+    ],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "entity": {
+    "name": "EASTERN VIRGINIA MEDICAL SCHOOL",
+    "state": "VA",
+    "census_id": "140687"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Strategic Planning & Initiatives",
+      "type": "planning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Housing & Residence Life",
+      "type": "housing",
+      "meetings_found": 3
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 3,
+    "by_category": {
+      "other": 3
+    },
+    "by_body": {
+      "Budget/Finance Section": 3
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.evms.edu/sites/default/files/2024/documents/RandRform2425.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Student Rights &amp; Responsibilities"
+    },
+    {
+      "url": "http://www.evms.edu/sites/default/files/documents/outside-agency-scholarships.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Outside Agency Scholarship list"
+    },
+    {
+      "url": "http://www.evms.edu/sites/default/files/documents/scholarshipguide.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "title=\"scholarshipguide.pdf\" data-entity-type=\"file\" data-entity-uuid=\"f6a416e1-3351-4d8e-8304-389423cc2b16\" data-entity-substitution=\"file\">Scholarship"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "military students",
+      "academic calendar",
+      "military connection center"
+    ],
+    "new_body_names": [
+      "strategic planning & initiatives",
+      "housing & residence life"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,382 @@
+{
+  "entity": {
+    "name": "Fairfax",
+    "state": "VA",
+    "census_id": "114514"
+  },
+  "platforms_detected": [
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Watersheds",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Land Use & Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Parks Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Projects",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Property & Housing",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Affordable Housing",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Code & Zoning",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Land Use",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Auditor",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget & Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 5
+    },
+    {
+      "name": "Housing Solutions",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council of Governments",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Records Center",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Loudoun County Circuit Court Historic Records",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fairfax Food Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Multicultural Advisory Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Housing",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "More about the Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "How Our Budget is Built in Fairfax County",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Land Use Cases",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Transportation Committee Meeting: Dec. 1, 2026",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Environmental Committee Meeting: Dec. 1, 2026",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Board of Supervisors Legislative Committee Meeting: Dec. 1, 2026",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Budget Policy Committee Joint with School Board Committee Meeting: Dec. 1, 2026",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Meeting: Dec. 8, 2026",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Economic Initiatives Committee Meeting: Dec. 15, 2026",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Health and Human Services Committee Meeting: Dec. 15, 2026",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Auditor of the Board",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Draft 2027 Legislative Program",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "2026 General Assembly Final Report to the Board of Supervisors - June 9, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Legislative Report No. 4",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Legislative Report No. 3 - Board Legislative Committee Meeting of Feb. 27, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Legislative Report No. 2 - Board Legislative Committee Meeting of Feb. 13, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Legislative Report No. 1 \u2013 Board Legislative Committee Meetings of Jan. 23 and Jan. 30, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fairfax County 2026 Legislative Program - Adopted Dec. 9, 2025",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "2027 Board Legislative Reports",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "2026 Board Legislative Reports",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Alert:",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Audit Committee",
+      "type": "budget",
+      "meetings_found": 5
+    },
+    {
+      "name": "Quarterly Auditor's Reports",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "AuditoroftheBoard@fairfaxcounty.gov",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Office of Financial & Program Audit",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Office of Financial & Program Audit Alert:",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Clerk for the Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Independent Police Auditor",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 6,
+    "by_category": {
+      "budget_finance": 4,
+      "agenda": 1,
+      "zoning_permitting": 1,
+      "other": 1
+    },
+    "by_body": {
+      "Budget": 3,
+      "Board of Supervisors Environmental Committee Meeting: Dec. 1, 2026": 1,
+      "Budget/Finance Section": 2
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2027/FY2027%20Add-On%20Package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY2027 Add-On Package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/Documents/fy2027/fy2027-adopted-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2027-adopted-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2026/fy2026-adopted-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2026-adopted-package.pdf"
+    },
+    {
+      "url": "https://www.fairfaxcounty.gov/budget/sites/budget/files/IRMA%20Letter%20Final%20REV%2009_03_2026.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"nav-link submenu-link\" >Independently Registered Municipal Advisor Exemption Letter"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/boardofsupervisors/sites/boardofsupervisors/files/Assets/documents/Agenda-Item-1_Draft%207-7-2026-BOSEC-Meeting-Summary_A-1a.pdf",
+      "priority": 8,
+      "category": "agenda",
+      "title": "Agenda-Item-1_Draft 7-7-2026-BOSEC-Meeting-Summary_A-1a.pdf"
+    },
+    {
+      "url": "https://www.fairfaxcounty.gov/strategicplan/sites/strategicplan/files/Fairfax%20County%20Annual%20Report.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"btn btn-primary\">Read the Full Report"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "land records",
+      "vital records",
+      "mental health",
+      "military & veterans",
+      "climate action dashboard",
+      "small business",
+      "auditor",
+      "board members",
+      "boards, authorities & commissions",
+      "clerk services",
+      "committees",
+      "meetings & agendas",
+      "budget & finance",
+      "events calendar",
+      "public meetings calendar",
+      "board approves accessory living unit updates board approves accessory living unit updates",
+      "board approves new restrictions on automated license plate reader technology board approves new restrictions on automated license plate reader technology",
+      "meeting schedule",
+      "speak at a public hearing",
+      "more events"
+    ],
+    "new_body_names": [
+      "watersheds",
+      "land use & planning",
+      "parks planning",
+      "planning projects",
+      "property & housing",
+      "affordable housing",
+      "code & zoning",
+      "land use",
+      "auditor",
+      "budget & finance",
+      "budget",
+      "housing solutions",
+      "council of governments",
+      "historic records center",
+      "loudoun county circuit court historic records",
+      "fairfax food council",
+      "multicultural advisory council",
+      "housing",
+      "more about the board of supervisors",
+      "how our budget is built in fairfax county",
+      "land use cases",
+      "board of supervisors transportation committee meeting: dec. 1, 2026",
+      "board of supervisors environmental committee meeting: dec. 1, 2026",
+      "board of supervisors legislative committee meeting: dec. 1, 2026",
+      "board of supervisors budget policy committee joint with school board committee meeting: dec. 1, 2026",
+      "board of supervisors meeting: dec. 8, 2026",
+      "board of supervisors economic initiatives committee meeting: dec. 15, 2026",
+      "board of supervisors health and human services committee meeting: dec. 15, 2026",
+      "auditor of the board",
+      "draft 2027 legislative program",
+      "2026 general assembly final report to the board of supervisors - june 9, 2026",
+      "legislative report no. 4",
+      "legislative report no. 3 - board legislative committee meeting of feb. 27, 2026",
+      "legislative report no. 2 - board legislative committee meeting of feb. 13, 2026",
+      "legislative report no. 1 \u2013 board legislative committee meetings of jan. 23 and jan. 30, 2026",
+      "fairfax county 2026 legislative program - adopted dec. 9, 2025",
+      "2027 board legislative reports",
+      "2026 board legislative reports",
+      "board of supervisors alert:",
+      "quarterly auditor's reports",
+      "auditoroftheboard@fairfaxcounty.gov",
+      "office of financial & program audit",
+      "office of financial & program audit alert:",
+      "clerk for the board of supervisors",
+      "independent police auditor"
+    ],
+    "new_document_terms": [
+      "fy2027 add-on package.pdf",
+      "fy2027-adopted-package.pdf",
+      "fy2026-adopted-package.pdf",
+      "agenda-item-1_draft 7-7-2026-bosec-meeting-summary_a-1a.pdf",
+      "class=\"nav-link submenu-link\" >independently registered municipal advisor exemption letter"
+    ],
+    "new_url_patterns": [
+      "/budget/sites",
+      "/boardofsupervisors/sites"
+    ]
+  }
+}

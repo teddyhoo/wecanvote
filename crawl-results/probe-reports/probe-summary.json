@@ -1,0 +1,36 @@
+{
+  "entities_probed": 16,
+  "total_governing_bodies": 149,
+  "total_meetings_found": 162,
+  "total_documents_inventoried": 1171,
+  "coverage_by_category": {
+    "budget_finance": 347,
+    "agenda": 11,
+    "zoning_permitting": 59,
+    "other": 620,
+    "meeting_minutes": 49,
+    "addendum": 30,
+    "annual_report": 27,
+    "department": 1,
+    "audit": 113
+  },
+  "platforms_detected": {
+    "generic": 13,
+    "arcgis_hub": 3,
+    "CivicEngage": 1,
+    "Accela": 1,
+    "Legistar": 1,
+    "Municode": 1,
+    "legistar": 1,
+    "socrata": 1,
+    "municode": 1
+  },
+  "vocabulary_stats": {
+    "nav_link_patterns": 130,
+    "governing_body_names": 158,
+    "document_type_terms": 472,
+    "url_path_patterns": 30,
+    "platform_slugs": 2,
+    "total_entries": 790
+  }
+}

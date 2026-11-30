@@ -1,0 +1,163 @@
+{
+  "entity": {
+    "name": "Washington",
+    "state": "VA",
+    "census_id": "176755"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "TOWN COUNCIL",
+      "type": "council",
+      "meetings_found": 5
+    },
+    {
+      "name": "PLANNING COMMISSION",
+      "type": "planning",
+      "meetings_found": 5
+    },
+    {
+      "name": "ARCHITECTURAL REVIEW BOARD",
+      "type": "historic",
+      "meetings_found": 5
+    },
+    {
+      "name": "ZONING ADMINISTRATOR",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "BOARD OF ZONING APPEALS",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "WATER AND SEWER SERVICE",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 16,
+    "by_category": {
+      "meeting_minutes": 15,
+      "other": 1
+    },
+    "by_body": {
+      "TOWN COUNCIL": 5,
+      "PLANNING COMMISSION": 5,
+      "ARCHITECTURAL REVIEW BOARD": 5
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/09/Washington-Town-Council-Minutes-July-13-2026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Washington-Town-Council-Minutes-July-13-2026.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/09/Draft-Minutes-May-11-2026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Draft-Minutes-May-11-2026.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/07/Approved-Minutes-April-13-2026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Approved-Minutes-April-13-2026.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/07/Draft-Minutes-March-9-2026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Draft-Minutes-March-9-2026.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/07/Approved-Minutes-February-16-2026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Approved-Minutes-February-16-2026.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/09/PC-Meeting-Minutes-July-27-2026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PC-Meeting-Minutes-July-27-2026.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/07/PC-Meeting-Minutes_June-22-2026-DRAFT-.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PC-Meeting-Minutes_June-22-2026-DRAFT-.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/07/PC-Meeting-Minutes_February-23-2026-DRAFT-copy.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PC-Meeting-Minutes_February-23-2026-DRAFT-copy.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/01/Washington_PC_Minutes_Oct_27_2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Washington_PC_Minutes_Oct_27_2025.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/10/Washington_PC_Minutes_Sept_22_2025_DRAFT.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Washington_PC_Minutes_Sept_22_2025_DRAFT.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/08/ARB_Minutes_July_2026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB_Minutes_July_2026.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/07/ARB_Meeting_Minutes_May_2026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB_Meeting_Minutes_May_2026.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/07/ARB_Meeting_Minutes_April_2026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB_Meeting_Minutes_April_2026.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/07/Meeting-Minutes-2026.01.20.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Meeting-Minutes-2026.01.20.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/07/Meeting-Minutes-2025.12.15.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Meeting-Minutes-2025.12.15.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/11/Washington-Virginia-a-History.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Washington, Virginia, a History 1735-2018  by Maureen I. Harris, PhD, MPH"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "zoning administrator",
+      "water and sewer service"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": [
+      "/wp-content/uploads"
+    ]
+  }
+}
