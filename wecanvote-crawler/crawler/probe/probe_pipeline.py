@@ -40,6 +40,11 @@ from crawler.probe.navigator import MeetingNavigator
 from crawler.probe.document_inventory import DocumentInventory
 from crawler.probe.probe_state import ProbeStateManager
 from crawler.probe.probe_report import ProbeReportWriter
+from crawler.probe.enhanced_crawler import (
+    EnhancedCrawler,
+    load_entity_overrides,
+    apply_entity_override,
+)
 
 log = logging.getLogger(__name__)
 
@@ -56,6 +61,8 @@ class ProbeConfig:
     max_meetings: int = 200
     max_bodies: int = 50
     max_pages_per_body: int = 20
+    max_items_per_meeting: int = 0  # 0 = unlimited
+    skip_attachments: bool = False
     start_date: str = ""
     body_types: list[str] = field(default_factory=list)
     download: bool = False
@@ -99,6 +106,10 @@ class DeepCrawlProbe:
             pass
 
         self._http_client: Optional[TieredHttpClient] = None
+
+        # Load entity overrides
+        overrides_dir = config.crawl_config.entity_configs_dir / "overrides"
+        self._entity_overrides = load_entity_overrides(overrides_dir)
 
     def _get_http_client(self, entity_name: str = "") -> TieredHttpClient:
         """Get or create the HTTP client."""
@@ -281,7 +292,7 @@ class DeepCrawlProbe:
                 self.vocab.learn_platform_slug("legistar", entity.slug, legistar_client)
                 log.info("  Legistar client: %s", legistar_client)
 
-        return {
+        result = {
             "html": html,
             "platforms_detected": platform_names,
             "cms": cms,
@@ -290,6 +301,28 @@ class DeepCrawlProbe:
             "budget_section_urls": budget_urls,
             "legistar_client": legistar_client,
         }
+
+        # Apply entity overrides if available
+        override = self._entity_overrides.get(entity.name)
+        if override:
+            result = apply_entity_override(result, override, entity.name)
+
+        # Run enhanced discovery if standard detection found nothing
+        if not result["meeting_section_urls"] and not result["budget_section_urls"]:
+            log.info("  Running enhanced crawl strategies for %s", entity.name)
+            enhanced = EnhancedCrawler(http, request_timeout=self.config.crawl_config.request_timeout)
+            discovery = enhanced.discover(
+                url, nav_links, cms=cms,
+            )
+            if discovery["meeting_urls"]:
+                result["meeting_section_urls"].extend(discovery["meeting_urls"])
+                log.info("  Enhanced: found %d meeting URLs", len(discovery["meeting_urls"]))
+            if discovery["budget_urls"]:
+                result["budget_section_urls"].extend(discovery["budget_urls"])
+                log.info("  Enhanced: found %d budget URLs", len(discovery["budget_urls"]))
+            result["enhanced_discovery"] = discovery
+
+        return result
 
     # ── Phase 2: BODIES ─────────────────────────────────────────────────
 
@@ -346,6 +379,8 @@ class DeepCrawlProbe:
             self.vocab,
             max_meetings=self.config.max_meetings,
             max_pages_per_body=self.config.max_pages_per_body,
+            max_items_per_meeting=self.config.max_items_per_meeting,
+            skip_attachments=self.config.skip_attachments,
             start_date=self.config.start_date,
         )
 
@@ -379,6 +414,31 @@ class DeepCrawlProbe:
             homepage_html=homepage_data.get("html", ""),
             homepage_url=entity.web_address,
         )
+
+        # If no documents found, try enhanced document center + sitemap strategies
+        if not documents:
+            log.info("  No documents found — running enhanced discovery strategies")
+            enhanced = EnhancedCrawler(http, request_timeout=self.config.crawl_config.request_timeout)
+            discovery = enhanced.discover(
+                entity.web_address,
+                homepage_data.get("nav_links", []),
+                cms=homepage_data.get("cms"),
+                strategies=["document_center", "sitemap"],
+            )
+            for edoc in discovery.get("document_urls", []):
+                from crawler.probe.document_inventory import _classify_document
+                cats, priority = _classify_document(edoc["url"], edoc.get("link_text", ""), self.vocab)
+                documents.append({
+                    "url": edoc["url"],
+                    "title": edoc.get("link_text", "") or edoc["url"].split("/")[-1],
+                    "source_body": edoc.get("source", "enhanced_discovery"),
+                    "source_meeting_date": "",
+                    "source_agenda_item": "",
+                    "file_type": "pdf",
+                    "link_text": edoc.get("link_text", ""),
+                    "classifications": cats,
+                    "priority": priority,
+                })
 
         # Log category breakdown
         from collections import Counter

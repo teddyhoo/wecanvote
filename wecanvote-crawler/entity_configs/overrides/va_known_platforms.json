@@ -1,0 +1,27 @@
+{
+  "CITY OF ALEXANDRIA": {
+    "legistar_client": "alexandria",
+    "notes": "Uses Legistar but no reference on homepage. Client slug: alexandria"
+  },
+  "CITY OF HAMPTON": {
+    "legistar_client": "hampton",
+    "notes": "Uses Legistar but no reference on homepage. Client slug: hampton"
+  },
+  "CITY OF CHARLOTTESVILLE": {
+    "legistar_client": "charlottesville",
+    "notes": "Uses Legistar but no reference on homepage. Client slug: charlottesville"
+  },
+  "CITY OF FALLS CHURCH": {
+    "known_urls": {
+      "meetings": "https://www.fallschurchva.gov/AgendaCenter",
+      "documents": "https://www.fallschurchva.gov/DocumentCenter"
+    },
+    "notes": "CivicEngage site with standard AgendaCenter/DocumentCenter paths"
+  },
+  "CITY OF FAIRFAX": {
+    "known_urls": {
+      "meetings": "https://www.fairfaxva.gov/government/city-council/council-meetings"
+    },
+    "notes": "Meeting page not linked from homepage navigation"
+  }
+}
