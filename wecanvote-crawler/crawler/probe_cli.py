@@ -69,9 +69,29 @@ def build_parser() -> argparse.ArgumentParser:
         help="Maximum bodies per entity (default: 50)",
     )
     parser.add_argument(
+        "--max-items-per-meeting",
+        type=int, default=0,
+        help="Max agenda items per meeting to process (0=unlimited, default: 0)",
+    )
+    parser.add_argument(
+        "--max-pages-per-body",
+        type=int, default=20,
+        help="Max HTML pages to crawl per body for generic scraping (default: 20)",
+    )
+    parser.add_argument(
+        "--skip-attachments",
+        action="store_true",
+        help="Skip fetching matter attachments (much faster Legistar crawl)",
+    )
+    parser.add_argument(
         "--download",
         action="store_true",
         help="Download priority documents (default: probe-only)",
+    )
+    parser.add_argument(
+        "--download-only",
+        action="store_true",
+        help="Download ALL inventoried documents from a previous probe run (no re-probing)",
     )
 
     # Resume and state
@@ -122,6 +142,18 @@ def build_parser() -> argparse.ArgumentParser:
         help="Maximum HTTP tier (1=requests, 2=tls_client, 3=playwright)",
     )
 
+    # HTML report generation
+    parser.add_argument(
+        "--html-report",
+        type=str, metavar="ENTITY_SLUG",
+        help="Generate HTML report from an existing probe JSON (e.g., richmond)",
+    )
+    parser.add_argument(
+        "--html-output",
+        type=Path, default=None,
+        help="Output path for HTML report (default: <slug>-report.html)",
+    )
+
     # Misc
     parser.add_argument(
         "--verbose", "-v",
@@ -159,6 +191,10 @@ def main(argv: list[str] | None = None) -> int:
     if args.output_dir:
         crawl_config.output_dir = args.output_dir
 
+    # --- HTML report mode ---
+    if args.html_report:
+        return _html_report(args, crawl_config)
+
     # --- Vocabulary stats mode ---
     if args.vocabulary_stats:
         return _vocabulary_stats(crawl_config)
@@ -174,6 +210,9 @@ def main(argv: list[str] | None = None) -> int:
         crawl_config=crawl_config,
         max_meetings=args.max_meetings,
         max_bodies=args.max_bodies,
+        max_pages_per_body=args.max_pages_per_body,
+        max_items_per_meeting=args.max_items_per_meeting,
+        skip_attachments=args.skip_attachments,
         start_date=args.start_date,
         body_types=args.body_type or [],
         download=args.download,
@@ -205,6 +244,10 @@ def main(argv: list[str] | None = None) -> int:
         logging.info("Dry run: %d entities would be probed", len(entities))
         return 0
 
+    # --- Download-only mode ---
+    if args.download_only:
+        return _download_all(crawl_config, entities, probe_config.run_id)
+
     # --- Run probe ---
     probe = DeepCrawlProbe(probe_config)
     try:
@@ -228,6 +271,146 @@ def main(argv: list[str] | None = None) -> int:
     logging.info("=" * 60)
 
     return 0 if failures == 0 else 1
+
+
+def _download_all(
+    config: CrawlConfig,
+    entities: list,
+    run_id: str,
+) -> int:
+    """Download ALL inventoried documents from a previous probe run."""
+    import hashlib
+    import time
+    from crawler.probe.probe_state import ProbeStateManager
+    from crawler.fetching.downloader import download_file
+
+    state_mgr = ProbeStateManager(config.state_dir, run_id=run_id)
+
+    # Build census_id → entity mapping for slug lookup
+    entity_map = {e.census_id: e for e in entities}
+
+    # Collect all documents to download
+    download_queue: list[tuple[str, dict]] = []  # (entity_slug, doc_dict)
+    for census_id, entity in entity_map.items():
+        entity_state = state_mgr.get_entity_state(census_id)
+        docs = entity_state.get("document_inventory", [])
+        for doc in docs:
+            if doc.get("file_type") == "pdf" and doc.get("url"):
+                download_queue.append((entity.slug, doc))
+
+    if not download_queue:
+        logging.error("No PDF documents found in probe state for the selected entities.")
+        logging.error("Run the probe first: wecanvote-probe --state VA")
+        return 1
+
+    logging.info("=" * 60)
+    logging.info("DOWNLOAD-ONLY MODE")
+    logging.info("Documents to download: %d PDFs", len(download_queue))
+    logging.info("=" * 60)
+
+    # Download with rate limiting
+    downloaded = 0
+    skipped = 0
+    failed = 0
+    total_bytes = 0
+    total = len(download_queue)
+
+    for i, (slug, doc) in enumerate(download_queue, 1):
+        url = doc["url"]
+        url_hash = hashlib.md5(url.encode()).hexdigest()[:12]
+        cache_dir = config.cache_dir / slug / "pdfs"
+        cache_dir.mkdir(parents=True, exist_ok=True)
+        local_path = cache_dir / f"{url_hash}.pdf"
+
+        if local_path.exists() and local_path.stat().st_size >= config.min_pdf_size:
+            skipped += 1
+            if skipped % 100 == 0:
+                logging.info(
+                    "  [%d/%d] Skipped %d already-downloaded ...",
+                    i, total, skipped,
+                )
+            continue
+
+        size = download_file(
+            url,
+            local_path,
+            timeout=config.download_timeout,
+            user_agent=config.user_agent,
+            min_size=config.min_pdf_size,
+        )
+        if size:
+            downloaded += 1
+            total_bytes += size
+            if downloaded % 25 == 0:
+                logging.info(
+                    "  [%d/%d] Downloaded %d (%.1f MB this session) ...",
+                    i, total, downloaded, total_bytes / 1_048_576,
+                )
+        else:
+            failed += 1
+
+        # Polite delay between downloads
+        time.sleep(config.fetch_delay)
+
+    logging.info("=" * 60)
+    logging.info("DOWNLOAD COMPLETE")
+    logging.info("  Downloaded: %d", downloaded)
+    logging.info("  Skipped (already cached): %d", skipped)
+    logging.info("  Failed: %d", failed)
+    logging.info("  Total PDFs on disk: %d", downloaded + skipped)
+    logging.info("  Cache: %s", config.cache_dir)
+    logging.info("=" * 60)
+
+    return 0
+
+
+def _html_report(args: argparse.Namespace, config: CrawlConfig) -> int:
+    """Generate an HTML report from an existing probe JSON."""
+    from crawler.probe.html_report import generate_report
+
+    slug = args.html_report.lower().strip()
+    states = [s.lower() for s in args.state] if args.state else []
+
+    # Search for the JSON file
+    report_dir = config.output_dir / "probe-reports"
+    candidates = []
+    if states:
+        for s in states:
+            candidate = report_dir / s / f"{slug}.json"
+            if candidate.exists():
+                candidates.append(candidate)
+    else:
+        # Search all state directories
+        if report_dir.exists():
+            for state_dir in sorted(report_dir.iterdir()):
+                if state_dir.is_dir():
+                    candidate = state_dir / f"{slug}.json"
+                    if candidate.exists():
+                        candidates.append(candidate)
+
+    if not candidates:
+        logging.error(
+            "No probe report found for '%s'. Searched in %s",
+            slug, report_dir,
+        )
+        return 1
+
+    json_path = candidates[0]
+    if len(candidates) > 1:
+        logging.warning(
+            "Multiple matches found, using %s. Others: %s",
+            json_path, ", ".join(str(c) for c in candidates[1:]),
+        )
+
+    logging.info("Generating HTML report from %s", json_path)
+    try:
+        out = generate_report(json_path, args.html_output)
+        logging.info("HTML report written to %s (%d KB)",
+                     out, out.stat().st_size // 1024)
+        return 0
+    except Exception:
+        logging.exception("Failed to generate HTML report")
+        return 1
 
 
 def _vocabulary_stats(config: CrawlConfig) -> int:
