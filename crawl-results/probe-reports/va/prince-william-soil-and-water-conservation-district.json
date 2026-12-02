@@ -1,0 +1,778 @@
+{
+  "entity": {
+    "name": "PRINCE WILLIAM SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "158727"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Water Quality",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Quality Monitoring",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Quality Newsletters",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Farm Transition Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "https://www.deq.virginia.gov/water/water-quantity/drought",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Find out\u00a0 how to contact your local soil and water conservation district",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "History on Soil and Water Conservation Districts",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "waterquality@pwswcd.org",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "waterqualityassistant@pwswcd.org",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 112,
+    "by_category": {
+      "other": 94,
+      "budget_finance": 18
+    },
+    "by_body": {
+      "Budget/Finance Section": 109
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_d9572262f68642f6ad0d141e45e49d8a.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FY 2023"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_8ff0afbaf98749e580aa21da2329dc82.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">\nFY 2022"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_89f04a643a62413bace824a4ec8757ee.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">\nFY 2021"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_7fb2c445cb9b4108a68dc815b94a4e0d.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FY 2019"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_f4fb898c3e09446c8de23f4621991402.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FY 2018"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_6138924a79654a468d9887264647a96f.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FY 2017"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_2a3d4fce69244638ae52d9d1b3222a66.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FY 2016"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_b03d28033a98489c8d51d825acb0ae55.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FY 2015"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_a285bc7b8e1a4c70be879d57c69d0e8d.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FY 2014-2015"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_95796861109246aa8e0b4980ac439e79.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FY 2013"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_c7841b22db644de39616070b8f3abe0a.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FY 2012"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_041dd6dd88fd446da5d9712a1a2ddfc7.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FY 2011"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_852780a7c1554133927c61484bc5f4bc.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FY 2010"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_f54ee63f4ac64292b317347af096c4cf.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FY 2009"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_7dd4d5c2bfb842cc8189851aff2e958e.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FY 2008"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_902d0da5470c4044b6d5b6b590d0746d.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FY 2007"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_037561ce5c9648cf87d53948edeb5735.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FY 2006"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_5d50ff5026734a5b9a73b95efa30d6bf.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FY 2002"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_9a501c362f3d4507bbf0d054abc7ad5f.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Summer 2024"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_947b4332faac4675a62961b2d8cb12f7.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">\nFall 2023"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_b0ba746777e7410585c085b78788af22.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2022/2023"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_902cc8b9e08c4cb8868035c547e0217c.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2021/2022"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_ef7f71349abd41519f8582680f3732b7.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Summer 2021"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_1fde93bb07964dd78fe47d8561f97f49.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2020"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_02c6b7f8b629470e86227ef2ffebdeb7.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2020"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_2e06befd215d44fa9c978274b22b56d1.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2020"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_69b2ed31ce4d4009887a2437772aefe0.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Summer 2019"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_f07cdaac157b4f0396f3e0d242b2f1ae.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter-Spring 2019"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_a7f3bdc651f846728844df69c7581687.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2018"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_884cfaaf26c140938bb5f6336b63fba6.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2017/2018"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_4ac7ef11833c47f5bc8c4f9ffcc0f1a8.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Summer 2016"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_0f68b3d20a61447c88abf139fd92a63e.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2015/2016"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_67183d1957844c528c90b6c7f392d3fa.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2015"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_2522c6ec6fe0404b9c0682b089699ce1.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Summer 2015"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_29514a2ce01b41ae9e90ff0612dca7a2.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Summer 2014"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_37788339cda74f698a510964f2a9ae37.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2014"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_1facb7882c7d41bb8f0ee9ab9bef1c6f.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2013/2014"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_e3d1263caff64379b0c9f5eac4fc8ab2.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2013"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_6a9bcbe658754d76be04eaf1a80a5fe3.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2013"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_1f40f9924cd94203b457d6c16b9e8fbe.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2009/2010"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_d1c46381bd2d4ee392f70d86333a3b72.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2007"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_743d2dcb5bec4671973ceb5139420d05.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2007"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_3760f550bec544e39a3ed98182457f2a.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2006/2007"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_6673bad95fce4849ab17905ddfdb179b.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2006"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_8bb87eb09643466eb3609f9a5c93407d.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2005"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_527999d321f642bab4bc740ef449c626.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Summer 2005"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_b4c3f8685b614359be6b7b2e9f9e23f6.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2005"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_e8950f0f4b70427784bf24d5d4434ceb.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">: July 1, 2020 - June 30, 2021"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_d51dbce82a0f40c580256d5bc1cf2a17.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">September 17, 2026"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_ea6be57f42cd4369a0a48bdd79f0b27c.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">August 20, 2026"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_25ba36c7f2bb4718be2743ee5b956d79.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">July 16, 2026"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_0f70aff93574431cbd2a0d9638dbfdef.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">June 18, 2026"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_b03dffef0c44420fbfe9ba88ae773b58.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">May 21, 2026"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_caa453e0ba2342e6881f99f3e762e7f0.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">April 16, 2026"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_72a2c908c57f4f79bb873fa06c6292f8.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">February 19, 2026"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_a0e103f8f39349c08768eca59792cfa2.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">January 15, 2026"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_b73aeff0730046d4bddf6dbfebae3320.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">December 18, 2025"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_5cd4bb4e2ba94d2eb8bffdc85f61a539.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">November 20, 2025"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_5e376a0a82db46728b8e632c2b7a8544.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">October 16, 2025"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_59076fc5c5e445488eb0e73758ea0223.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">September 18, 2025"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_b43ac0d867604bb592c550c180beb206.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">July 17, 2025"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_ca64c85900534ae4b0ace6fbc27f23eb.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">June 26, 2025"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_b68404be1b4f493aacc22970747d495e.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">May 15, 2025"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_e342cd4cea5249a286028fbd9cc0a353.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">April 17, 2025"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_2649016de5d54c0985430006bdcb8fdc.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">March 20, 2025"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_c43c4e1e2a1c4158a5491a8b589bbfae.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">February 20, 2025"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_4432fd405d3f4d4dabdc79e91db8ad0a.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">January 16, 2025"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_d05ce8313dd04428af3c7ad637550abd.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">December 19, 2024"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_4b4ceb0cd9f144c888d578c29953820b.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">November 21, 2024"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_5c5721ef235643a9a55105c136c0f067.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">October 17, 2024"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_adc7c9c3bf6046faa8cf4d4f92ff0932.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">September 19, 2024"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_bac8c1396f104f3dbd6d6a0ed8b3e7f8.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">August 15, 2024"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_b8d63d814d504b3e88e5fe98a704c18a.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">July 18, 2024"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_20269fa06bc848528d09cb783c168fc9.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">\u200bJune 20, 2024"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_cefc23d9fbca43059b383a6d30353369.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">\u200bMay 16, 2024"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_c13fea3df8a141539fcd0b4f44a1422c.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">\u200bApril 18, 2024"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_ce6c2079b52b4a6b8854e48a648f9929.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">\u200bMarch 21, 2024"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_db0d3415aa034f4f8022813d4d86db33.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">\u200bFebruary 15, 2024"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_1e9099b1f785404da7a3f8969e6a7b32.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">\u200bJanuary 18, 2024"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_b2ff412e2056480cb7a3f203225fc41f.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">December 14, 2023"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_e4ca8d088e434fe2a993e0162a6ce6b3.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">November 16, 2023"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_92a63d00a9ed44fbabb04ffbe0b79fa6.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">October 19, 2023"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_9ba165747ff748e0b2859558bff4cf4d.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">September 21, 2023"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_4ad7ae7f6c8d466b991dcfb264b7e6cc.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">August 17, 2023"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_ee073acfd1814931bcdcb34a6c3f4ea7.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">July 20, 2023"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_d1bd25b51cb143ca927baab13eb00aed.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">June 15, 2023"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_9f5dcf61f2f446d3bfa7367703150487.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">May 18, 2023"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_54abf6712f904caca0096d263c80957d.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">April 20, 2023"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_37e637d7dc874074bc7e52102dce9e4d.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">March 16, 2023"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_445470da65ff449cbc293a69a2ae434b.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">February 16, 2023"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_3b4e699404dc4bc8a5eecb59d0997f92.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">January 19, 2023"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_221c15280ea3460c8c069a6a982d3aaa.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">December 15, 2022"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_72f59617f2d44f92aed467375e5acd61.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">November 17, 2022"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_ba8cee49398a4870b6ac9057fd39e6f1.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">November 4, 2022 Special Meeting"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_d06634c8c97943ecbc87da1d5467a843.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">October 20, 2022"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_4a4f5a8d02494b1182942ef5a9858f75.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">September 15, 2022"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_ca36d55facdf4dd6b50d8840fc80adeb.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">August 18, 2022"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_25006156f22a4fd0abfcd1b36e925d43.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">July 21, 2022"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_5614ef05ccc943109dafc241ef9df525.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">November 12, 2026"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_41686c4a032c45f4b5dc5bcfe66a7ca3.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">September 10, 2026"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_92583e0628094fe8b97bd8262308b073.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">August 13, 2026"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_a7727f37a5e64be590dde7b2fb66657b.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">July 9, 2026"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_7af36e98ed18498f87c4f2328673bc7b.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">May 14, 2026"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_489bd1cc5a764d6fafd945b7ba44add0.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">April 9, 2026"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_83bc717bd16a4556891b31c9244587ec.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">February 12, 2026"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_ea083d9d957b4ad38d0653e998179ae5.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">December 11, 2025"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_4bf4ed42c4fa41fab08ab6cdad009fd2.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">October 9, 2025"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_ef3a1fd3f8e640189814007312068e5b.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">September 11, 2025"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_2b4861fb79ea4a709e25045312041e2d.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">July 10, 2025"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_38bc9e53d84340cfb0891ca7876e15e5.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Hay Clearing House"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_f08423cf87ec4cd9b38ed32bfbfa7ea4.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"apPOZK\">"
+    },
+    {
+      "url": "https://www.pwswcd.org/_files/ugd/7e5859_4dc9948ba0984f92bf62b14601a42f87.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"apPOZK\">"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "staff and bod",
+      "district staff contact info."
+    ],
+    "new_body_names": [
+      "water quality monitoring",
+      "water quality newsletters",
+      "farm transition planning",
+      "https://www.deq.virginia.gov/water/water-quantity/drought",
+      "find out\u00a0 how to contact your local soil and water conservation district",
+      "history on soil and water conservation districts",
+      "waterquality@pwswcd.org",
+      "waterqualityassistant@pwswcd.org"
+    ],
+    "new_document_terms": [
+      "target=\"_blank\" class=\"wixui-rich-text__text\">fy 2023",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">\nfy 2022",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">\nfy 2021",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">fy 2019",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">fy 2018",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">fy 2017",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">fy 2016",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">fy 2015",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">fy 2014-2015",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">fy 2013",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">fy 2012",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">fy 2011",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">fy 2010",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">fy 2009",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">fy 2008",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">fy 2007",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">fy 2006",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">fy 2002"
+    ],
+    "new_url_patterns": []
+  }
+}

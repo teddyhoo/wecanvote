@@ -1,0 +1,58 @@
+{
+  "entity": {
+    "name": "APPOMATTOX RIVER WATER AUTHORITY",
+    "state": "VA",
+    "census_id": "158753"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Water Treatment",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "ARWA Water Conservation News Release, May 1, 2026",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 3,
+    "by_category": {
+      "other": 2,
+      "press_release": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://arwava.org/wp-content/uploads/2026/11/2026-11-19-ARWA_BOD_PACKAGE.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">ARWA/SCWWA Board of Directors Meeting, November 19, 2026"
+    },
+    {
+      "url": "https://arwava.org/wp-content/uploads/2026/05/ARWAWaterConservationNewsRelease_05012026.pdf",
+      "priority": 1,
+      "category": "press_release",
+      "title": ">ARWA Water Conservation News Release, May 1, 2026"
+    },
+    {
+      "url": "https://arwava.org/wp-content/uploads/2024/10/Dam_Reading_Explanation.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" rel=\"noopener noreferrer\">click here"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "arwa water conservation news release, may 1, 2026"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

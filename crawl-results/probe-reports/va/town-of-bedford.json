@@ -1,0 +1,240 @@
+{
+  "entity": {
+    "name": "TOWN OF BEDFORD",
+    "state": "VA",
+    "census_id": "239780"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Town Council Meeting",
+      "type": "council",
+      "meetings_found": 13
+    },
+    {
+      "name": "Town Council Meeting Read On",
+      "type": "council",
+      "meetings_found": 13
+    },
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 7
+    },
+    {
+      "name": "Planning Commission Meeting Read On",
+      "type": "planning",
+      "meetings_found": 7
+    },
+    {
+      "name": "Housing Authority & CDBG Management Team Meeting",
+      "type": "housing",
+      "meetings_found": 7
+    },
+    {
+      "name": "Housing Authority & CDBG Management Team Meeting Read On",
+      "type": "housing",
+      "meetings_found": 7
+    },
+    {
+      "name": "Zoning and Building staff are temporarily located at 700 Orange Street .",
+      "type": "zoning",
+      "meetings_found": 11
+    },
+    {
+      "name": "Zoning: \u00a0540-587-6021",
+      "type": "zoning",
+      "meetings_found": 11
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 11
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "BZA Meeting",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "BOARD OF ZONING APPEALS",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Redevelopment & Housing",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Housing Authority",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Housing Authority Agenda",
+      "type": "housing",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 20,
+    "by_category": {
+      "agenda": 20,
+      "meeting_minutes": 10
+    },
+    "by_body": {
+      "Town Council Meeting": 20
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.bedfordva.gov/AgendaCenter/ViewFile/Agenda/_05072026-479",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05072026-479"
+    },
+    {
+      "url": "https://www.bedfordva.gov/AgendaCenter/ViewFile/Minutes/_05072026-479",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05072026-479"
+    },
+    {
+      "url": "https://www.bedfordva.gov/AgendaCenter/ViewFile/Agenda/_05082026-480",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05082026-480"
+    },
+    {
+      "url": "https://www.bedfordva.gov/AgendaCenter/ViewFile/Minutes/_05082026-480",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05082026-480"
+    },
+    {
+      "url": "https://www.bedfordva.gov/AgendaCenter/ViewFile/Agenda/_05192026-482",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05192026-482"
+    },
+    {
+      "url": "https://www.bedfordva.gov/AgendaCenter/ViewFile/Minutes/_05192026-482",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05192026-482"
+    },
+    {
+      "url": "https://www.bedfordva.gov/AgendaCenter/ViewFile/Agenda/_05052026-478",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05052026-478"
+    },
+    {
+      "url": "https://www.bedfordva.gov/AgendaCenter/ViewFile/Minutes/_05052026-478",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05052026-478"
+    },
+    {
+      "url": "https://www.bedfordva.gov/AgendaCenter/ViewFile/Agenda/_05022026-483",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05022026-483"
+    },
+    {
+      "url": "https://www.bedfordva.gov/AgendaCenter/ViewFile/Minutes/_05022026-483",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05022026-483"
+    },
+    {
+      "url": "http://www.bedfordva.gov/AgendaCenter/ViewFile/Agenda/_05072026-479",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05072026-479"
+    },
+    {
+      "url": "http://www.bedfordva.gov/AgendaCenter/ViewFile/Minutes/_05072026-479",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05072026-479"
+    },
+    {
+      "url": "http://www.bedfordva.gov/AgendaCenter/ViewFile/Agenda/_05082026-480",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05082026-480"
+    },
+    {
+      "url": "http://www.bedfordva.gov/AgendaCenter/ViewFile/Minutes/_05082026-480",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05082026-480"
+    },
+    {
+      "url": "http://www.bedfordva.gov/AgendaCenter/ViewFile/Agenda/_05192026-482",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05192026-482"
+    },
+    {
+      "url": "http://www.bedfordva.gov/AgendaCenter/ViewFile/Minutes/_05192026-482",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05192026-482"
+    },
+    {
+      "url": "http://www.bedfordva.gov/AgendaCenter/ViewFile/Agenda/_05052026-478",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05052026-478"
+    },
+    {
+      "url": "http://www.bedfordva.gov/AgendaCenter/ViewFile/Minutes/_05052026-478",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05052026-478"
+    },
+    {
+      "url": "http://www.bedfordva.gov/AgendaCenter/ViewFile/Agenda/_05022026-483",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05022026-483"
+    },
+    {
+      "url": "http://www.bedfordva.gov/AgendaCenter/ViewFile/Minutes/_05022026-483",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05022026-483"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "real estate available in the town",
+      "popular forms",
+      "town council meeting",
+      "housing authority & cdbg management team meeting"
+    ],
+    "new_body_names": [
+      "town council meeting",
+      "town council meeting read on",
+      "housing authority & cdbg management team meeting",
+      "housing authority & cdbg management team meeting read on",
+      "zoning and building staff are temporarily located at 700 orange street .",
+      "zoning: \u00a0540-587-6021",
+      "bza meeting",
+      "redevelopment & housing",
+      "housing authority agenda"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

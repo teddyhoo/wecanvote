@@ -1,0 +1,49 @@
+{
+  "entity": {
+    "name": "TIDEWATER SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "192989"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Clean Water Farm",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance: July 23, 2026",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance: August 27, 2026",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Conserving Water at Home Brochure",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "clean water farm",
+      "finance: july 23, 2026",
+      "finance: august 27, 2026",
+      "conserving water at home brochure"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "entity": {
+    "name": "COUNTY OF PAGE",
+    "state": "VA",
+    "census_id": "194531"
+  },
+  "platforms_detected": [
+    "eCode360",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors Work Session",
+      "type": "council",
+      "meetings_found": 6
+    },
+    {
+      "name": "Planning Commission Regular Meeting",
+      "type": "planning",
+      "meetings_found": 6
+    },
+    {
+      "name": "e-Commissioner Inquiry (File and Pay Online)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Regular Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Joint Meeting with the School Board",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Budget Work Session",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Meeting",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Building Code Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Work Session (cancelled)",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Work Session",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Regular Meeting (CANCELLED)",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Special Meeting",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Tourism Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Public Hearings",
+      "type": "council",
+      "meetings_found": 5
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 5
+    },
+    {
+      "name": "Planning Commission Public Hearings",
+      "type": "planning",
+      "meetings_found": 5
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 5
+    },
+    {
+      "name": "Building Code Appeals Board",
+      "type": "zoning",
+      "meetings_found": 5
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 5
+    },
+    {
+      "name": "Tourism Council",
+      "type": "council",
+      "meetings_found": 5
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 5
+    },
+    {
+      "name": "Zoning Office",
+      "type": "zoning",
+      "meetings_found": 5
+    },
+    {
+      "name": "Email the Zoning Office",
+      "type": "zoning",
+      "meetings_found": 5
+    },
+    {
+      "name": "What is my property zoned?",
+      "type": "zoning",
+      "meetings_found": 6
+    },
+    {
+      "name": "In addition to zoning, what other permits may be required?",
+      "type": "zoning",
+      "meetings_found": 6
+    },
+    {
+      "name": "Zoning",
+      "type": "zoning",
+      "meetings_found": 6
+    },
+    {
+      "name": "Zoning 11",
+      "type": "zoning",
+      "meetings_found": 6
+    },
+    {
+      "name": "foiacouncil@dls.virginia.gov",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Virginia Freedom of Information Advisory Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Public Hearings",
+      "type": "zoning",
+      "meetings_found": 5
+    },
+    {
+      "name": "Board of Zoning Appeals Public Hearings Planning Commission Public Hearings",
+      "type": "planning",
+      "meetings_found": 5
+    },
+    {
+      "name": "Board of Supervisors (2)",
+      "type": "council",
+      "meetings_found": 18
+    },
+    {
+      "name": "Board of Zoning Appeals (1)",
+      "type": "zoning",
+      "meetings_found": 16
+    },
+    {
+      "name": "Planning Commission  (1)",
+      "type": "planning",
+      "meetings_found": 16
+    },
+    {
+      "name": "Tourism Council (1)",
+      "type": "council",
+      "meetings_found": 16
+    },
+    {
+      "name": "Board of Supervisors (1)",
+      "type": "council",
+      "meetings_found": 18
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 9,
+    "by_category": {
+      "agenda": 9,
+      "meeting_minutes": 4
+    },
+    "by_body": {
+      "Board of Supervisors Work Session": 9
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.pagecounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_05182026-1086",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05182026-1086"
+    },
+    {
+      "url": "http://www.pagecounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05182026-1086",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05182026-1086"
+    },
+    {
+      "url": "http://www.pagecounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_05042026-1083",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05042026-1083"
+    },
+    {
+      "url": "http://www.pagecounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05042026-1083",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05042026-1083"
+    },
+    {
+      "url": "http://www.pagecounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_05262026-1087",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05262026-1087"
+    },
+    {
+      "url": "http://www.pagecounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05262026-1087",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05262026-1087"
+    },
+    {
+      "url": "http://www.pagecounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_05132026-1097",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05132026-1097"
+    },
+    {
+      "url": "http://www.pagecounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_05122026-1084",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05122026-1084"
+    },
+    {
+      "url": "http://www.pagecounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05122026-1084",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05122026-1084"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "public records request",
+      "2nd half taxes due",
+      "christmas holiday - county offices closed",
+      "christmas day holiday - county offices closed"
+    ],
+    "new_body_names": [
+      "e-commissioner inquiry (file and pay online)",
+      "board of supervisors joint meeting with the school board",
+      "board of building code appeals",
+      "planning commission work session (cancelled)",
+      "planning commission regular meeting (cancelled)",
+      "planning commission special meeting",
+      "tourism council meeting",
+      "tourism council",
+      "zoning office",
+      "email the zoning office",
+      "what is my property zoned?",
+      "in addition to zoning, what other permits may be required?",
+      "zoning",
+      "zoning 11",
+      "foiacouncil@dls.virginia.gov",
+      "virginia freedom of information advisory council",
+      "board of zoning appeals public hearings",
+      "board of zoning appeals public hearings planning commission public hearings",
+      "board of supervisors (2)",
+      "board of zoning appeals (1)",
+      "planning commission  (1)",
+      "tourism council (1)"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

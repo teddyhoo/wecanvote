@@ -1,0 +1,97 @@
+{
+  "entity": {
+    "name": "TOWN OF VINTON",
+    "state": "VA",
+    "census_id": "136043"
+  },
+  "platforms_detected": [
+    "Laserfiche",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "CANCELED:Town Council Meeting",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Community Development Committee Meeting",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance Committee Meeting",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Road Safety Audit--Hardy Road",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Vinton Historical Society & Museum",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Code (including Subdivision & Zoning)",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Quality Report",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "canceled:town council meeting",
+      "community development committee meeting",
+      "christmas eve holiday",
+      "christmas holiday",
+      "holiday refuse collection schedule"
+    ],
+    "new_body_names": [
+      "canceled:town council meeting",
+      "community development committee meeting",
+      "road safety audit--hardy road",
+      "vinton historical society & museum",
+      "town code (including subdivision & zoning)"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "entity": {
+    "name": "TOWN OF TROUTVILLE",
+    "state": "VA",
+    "census_id": "209693"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "TOWN COUNCIL",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "WATER REPORT",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Electronic Payments are finally here To process your Utility water payment please click on the...",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "To process your Utility water payment please click on the...",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town of Troutville Zoning Code",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Members",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "water report",
+      "electronic payments are finally here to process your utility water payment please click on the...",
+      "to process your utility water payment please click on the...",
+      "town of troutville zoning code"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

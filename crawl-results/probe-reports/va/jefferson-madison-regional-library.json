@@ -1,0 +1,1884 @@
+{
+  "entity": {
+    "name": "JEFFERSON-MADISON REGIONAL LIBRARY",
+    "state": "VA",
+    "census_id": "158741"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Trustees",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "JMRL Budget FY27",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "JMRL Budget Infographic FY27",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "JMRL Proposed Budget FY28",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "JMRL FY2025\u00a0Audit",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board Historical Documents",
+      "type": "historic",
+      "meetings_found": 3
+    },
+    {
+      "name": "Board of Trustees Meeting Handouts and Monthly Statistics",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Budget/Finance Committee",
+      "type": "budget",
+      "meetings_found": 50
+    },
+    {
+      "name": "5-Year Plan Committee",
+      "type": "planning",
+      "meetings_found": 50
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 290,
+    "by_category": {
+      "meeting_minutes": 42,
+      "other": 154,
+      "budget_finance": 48,
+      "agenda": 47,
+      "audit": 1
+    },
+    "by_body": {
+      "Board of Trustees": 286
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-11/2026_Ocotber_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "2026_Ocotber_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-10/2026_September_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "2026_September_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-11/BoardBudgetFinanceCommittee-Minutes-20261022.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "BoardBudgetFinanceCommittee-Minutes-20261022.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-10/JMRLBoardBudgetFinance%20Committee-10222026.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "JMRLBoardBudgetFinance Committee-10222026.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-09/2026_August_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "2026_August_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-08/July_2026_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "July_2026_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-07/June_2026_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "June_2026_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-06/May_2026_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "May_2026_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-05/April_2026_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "April_2026_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-04/2026_March_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "2026_March_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-03/2026_February_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "2026_February_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-02/January_2026_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "January_2026_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-01/December_2025_Operating%20.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "December_2025_Operating .pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-12/November_2025_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "November_2025_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-11/October-2025-Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "October-2025-Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-10/September_2025_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "September_2025_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-09/August_2025_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "August_2025_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-08/July_2025_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "July_2025_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-07/June_2025_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "June_2025_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-06/May_2025_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "May_2025_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-05/April_2025_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "April_2025_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-04/March_2025_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "March_2025_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-03/Feb_2025_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Feb_2025_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-02/Jan_2025_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Jan_2025_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-01/Dec_2024_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Dec_2024_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-12/Nov_2024_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Nov_2024_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-11/Oct-2024-Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Oct-2024-Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-10/Sept_2024_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Sept_2024_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-09/Aug_2024_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Aug_2024_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-08/July_2024_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "July_2024_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-07/June_2024_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "June_2024_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-06/May-2024-Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "May-2024-Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-05/April_2024_Operating%20.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "April_2024_Operating .pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-04/March_2024_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "March_2024_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-03/2024_February_Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "2024_February_Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-02/2024-January-Operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "2024-January-Operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-01/2023-December-operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "2023-December-operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-12/2023-November-operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "2023-November-operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-11/2023-October-operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "2023-October-operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-10/2023-September-operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "2023-September-operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-09/2023-August-operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "2023-August-operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-08/2023-July-operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "2023-July-operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-07/2023-June-operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "2023-June-operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-06/2023-May-operating.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "2023-May-operating.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2026-06/JMRLBudget-FY27.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">JMRL Budget FY27"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2026-07/JMRL-FY27-BudgetInfographic.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">JMRL Budget Infographic FY27"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2026-11/JMRLProposedBudget-FY28.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">JMRL Proposed Budget FY28"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2026-05/JeffersonMadisonRegionalLibrary-FY2025-Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">JMRL FY2025&nbsp;Audit"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-11/Board-Minutes-20261026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Board-Minutes-20261026.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-11/BD-Agenda-2026_11_23.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-Agenda-2026_11_23.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-10/BD-Agenda-2026_10_26.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-Agenda-2026_10_26.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-10/Board-Minutes-20260928.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Board-Minutes-20260928.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-09/BD-Agenda-2026_9_28.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-Agenda-2026_9_28.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-09/BoardMinutes-20260824.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20260824.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-08/BD-Agenda--2026_8_24.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-Agenda--2026_8_24.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-08/BoardMinutes-20260727.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20260727.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-07/BD_Agenda-2026_7_27.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD_Agenda-2026_7_27.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-07/BoardMinutes-20260622.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20260622.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-06/BD-Agenda-2026_6_22.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-Agenda-2026_6_22.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-06/BoardMinutes-20260518.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20260518.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-05/BD_Agenda-2026_5_18.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD_Agenda-2026_5_18.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-05/Boardminutes-20260427.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Boardminutes-20260427.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-04/BD_Agenda-2026_4_27.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD_Agenda-2026_4_27.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-04/BoardMinutes-20260323.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20260323.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-03/BD-Agenda-2026_3_23.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-Agenda-2026_3_23.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-04/BoardMinutes-20260223.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20260223.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-02/BD-Agenda-2026_02_23.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-Agenda-2026_02_23.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-02/BoardMinutes-20251222.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20251222.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-12/BD-Agenda-2025_12_22.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-Agenda-2025_12_22.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-01/BoardMinutes-20251117.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20251117.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-11/BD-Agenda-2025_11_17.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-Agenda-2025_11_17.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-11/BoardMinutes-20251027.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20251027.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-10/BD-Agenda-2025_10_27.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-Agenda-2025_10_27.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-10/BoardMinutes-20250922.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20250922.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-09/BD-Agenda-2025_9_22.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-Agenda-2025_9_22.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-09/BoardMinutes%2020250825.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes 20250825.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-08/BD-Agenda-2025_8_25.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-Agenda-2025_8_25.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-08/Board-Minutes-20250728.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Board-Minutes-20250728.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-07/BD-Agenda-2025_7_28.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-Agenda-2025_7_28.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-07/BoardMinutes-20250623.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20250623.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-06/BD-Agenda-2025_6_23.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-Agenda-2025_6_23.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-06/BoardMinutes-20250519.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20250519.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-05/BD-Agenda-2025_5_19.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-Agenda-2025_5_19.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-05/BoardMinutes-20250428.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20250428.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-04/BD-AGENDA-2025_4_28.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2025_4_28.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-04/BoardMinutes-20250324.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20250324.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-03/BD-AGENDA-2025_3_24.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2025_3_24.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-03/BoardMinutes-20250224.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20250224.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-02/BD-AGENDA-2024_2_24.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2024_2_24.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-02/BoardMinutes-20250127.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20250127.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-01/BD-AGENDA-2025_1_27.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2025_1_27.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-01/BoardMinutes-202441216.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-202441216.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-12/BD-AGENDA-2024_12_16.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2024_12_16.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-12/BoardMinutes-20241118.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20241118.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-11/BD-AGENDA-2024_11_18.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2024_11_18.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-11/BoardMinutes-20241028.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20241028.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-10/BD-AGENDA-2024_10_28.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2024_10_28.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-10/Board-Minutes-20240923.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Board-Minutes-20240923.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-09/BD-AGENDA-2024_9_23.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2024_9_23.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-09/BoardMinutes-20240826.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20240826.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-08/BD-AGENDA-2024_8_26.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2024_8_26.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-08/Board-Minutes-20240722.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Board-Minutes-20240722.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-07/BD-AGENDA-2024_7_22.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2024_7_22.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-07/Board-Minutes-20240624.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Board-Minutes-20240624.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-06/BD-AGENDA-2024_6_24.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2024_6_24.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-06/BoardMinutes-20240520.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20240520.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-05/BD-AGENDA-2024_5_20.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2024_5_20.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-05/BoardMinutes-20240422.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20240422.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-04/BD-AGENDA-2024_4_22.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2024_4_22.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-04/BoardMinutes-20240325.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20240325.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-03/BD-AGENDA-2024_3_25.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2024_3_25.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-03/BoardMinutes-20240226.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20240226.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-02/BD-AGENDA-2024_2_26.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2024_2_26.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-02/BoardMinutes-20240122.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20240122.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-01/BD-AGENDA-2024_1_22.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2024_1_22.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-01/BoardMinutes-20231218.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-20231218.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-12/BD%20AGENDA-2023_12_18.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD AGENDA-2023_12_18.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-12/BoardMinutes-2023-11-27.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-2023-11-27.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-11/BD-AGENDA-2023_11_27.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2023_11_27.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-11/BoardMinutes-2023-10-23.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-2023-10-23.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-10/BD-AGENDA-2023_10_23.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2023_10_23.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-10/BoardMinutes-2023-09-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-2023-09-25.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-09/BD-AGENDA-2023_9_25.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2023_9_25.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-09/BoardMinutes-2023-08-28.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-2023-08-28.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-08/BD-AGENDA-2023_8_28.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2023_8_28.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-08/BoardMinutes-2023-07-24.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-2023-07-24.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-07/BD-AGENDA-2023_7_24.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2023_7_24.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-07/BoardMinutes-2023-06-27.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-2023-06-27.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-06/BD-AGENDA-2023_6_26.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2023_6_26.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-06/BoardMinutes-2023-05-22.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BoardMinutes-2023-05-22.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-05/BD-AGENDA-2023_5_22.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2023_5_22.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-04/BD-AGENDA-2023_4_24.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2023_4_24.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-03/BD-AGENDA-2023_3_27.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2023_3_27.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-02/BD-AGENDA-2023_2_27.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2023_2_27.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-01/BD-AGENDA-2023_1_23.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2023_1_23.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2022-12/BD-AGENDA-2022_12_19.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "BD-AGENDA-2022_12_19.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-11/2026_October_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2026_October_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-11/2026_Ocotber_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2026_Ocotber_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-11/BoardMeetingHandouts-November2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-November2026.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-10/2026_September_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2026_September_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-10/2026_September_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2026_September_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-10/BoardMeetingHandouts-October2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-October2026.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-09/2026_August_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2026_August_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-09/2026_August_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2026_August_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-09/BoardMeetingHandouts-September2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-September2026.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-08/2027_July_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2027_July_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-08/July_2026_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "July_2026_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-08/BoardMeetingHandouts-August2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-August2026.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-07/2026_June_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2026_June_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-07/June_2026_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "June_2026_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-07/BoardMeetingHandouts-July2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-July2026.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-06/2026_May_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2026_May_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-06/May_2026_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "May_2026_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-06/BoardMeetingHandouts-June2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-June2026.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-05/2026_April_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2026_April_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-05/April_2026_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "April_2026_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-05/BoardMeetingHandouts-May2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-May2026.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-04/2026_March_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2026_March_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-04/2026_March_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2026_March_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-04/BoardMeetingHandouts_April2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts_April2026.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-03/2026_February_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2026_February_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-03/2026_February_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2026_February_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-03/BoardMeetingHandouts-March2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-March2026.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-02/2026_January_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2026_January_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-02/January_2026_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "January_2026_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-02/BoardMeetingHandouts_February2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts_February2026.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-01/2025_December_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025_December_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2026-01/December_2025_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "December_2025_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-12/2025_November_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025_November_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-12/November_2025_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "November_2025_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-12/BoardMeetingHandouts-December2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-December2025.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-11/2025_October_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025_October_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-11/October-2025-Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "October-2025-Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-11/BoardMeetingHandouts-November2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-November2025.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-10/2025_September_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025_September_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-10/September_2025_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "September_2025_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-10/BoardMeetingHandouts-October2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-October2025.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-09/2025_August_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025_August_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-09/August_2025_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "August_2025_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-09/BoardMeetingHandouts-September2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-September2025.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-08/2025_July_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025_July_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-08/July_2025_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "July_2025_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-08/BoardMeetingHandouts-August2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-August2025.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-07/2025_June_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025_June_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-07/June_2025_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "June_2025_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-07/BoardMeetingHandouts-July2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-July2025.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-06/2025_May_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025_May_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-06/May_2025_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "May_2025_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-06/BoardMeetingHandouts-June2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-June2025.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-05/2025_April_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025_April_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-05/April_2025_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "April_2025_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-05/BoardMeetingHandouts-May-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-May-2025.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-04/2025_March_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025_March_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-04/%20March_2025_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": " March_2025_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-04/BoardMeetingHandouts-%20April%202025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts- April 2025.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-03/2025_February_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025_February_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-03/Feb_2025_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Feb_2025_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-03/BoardMeetingHandouts-March2025-updated.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-March2025-updated.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-02/2025_January_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025_January_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-02/Jan_2025_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Jan_2025_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-02/BoardMeetingHandouts-February2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-February2025.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-01/2024_December_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024_December_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-01/%20Dec_2024_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": " Dec_2024_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2025-01/BoardMeetingHandouts-January2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-January2025.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-12/2024_November_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024_November_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-12/Nov_2024_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Nov_2024_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-12/BoardMeetingHandouts-December2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-December2024.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-11/2024_October_Stastistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024_October_Stastistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-11/Oct-2024-Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Oct-2024-Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-11/BoardMeetingHandouts-November2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-November2024.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-10/2024_September_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024_September_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-10/Sept_2024_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Sept_2024_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-10/BoardMeetingHandouts-October2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-October2024.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-09/2024_August_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024_August_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-09/Aug_2024_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Aug_2024_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-09/BoardMeetingHandouts-September2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-September2024.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-08/2024_July_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024_July_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-08/July_2024_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "July_2024_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-08/BoardMeetingHandouts-August2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-August2024.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-07/2024_June_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024_June_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-07/June_2024_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "June_2024_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-07/BoardMeetingHandouts-July2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-July2024.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-06/2024_May_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024_May_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-06/May-2024-Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "May-2024-Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-06/BoardMeetingHandouts-June2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-June2024.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-05/2024_April_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024_April_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-05/April_2024_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "April_2024_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-05/BoardMeetingHandouts-May2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-May2024.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-04/2024_March_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024_March_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-04/March_2024_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "March_2024_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-04/BoardMeetingHandouts-April2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-April2024.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-03/2024_February_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024_February_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-03/2024_February_Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024_February_Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-03/BoardMeetingHandouts-March2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-March2024.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-02/2024_January_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024_January_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-02/2024-January-Equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024-January-Equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-02/BoardMeetingHandouts-February2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-February2024.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-01/2023_December_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023_December_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-01/2023-December-equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-December-equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2024-01/BoardMeetingHandouts-January2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-January2024.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-12/2023_November_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023_November_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-12/2023-November-equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-November-equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-12/BoardMeetingHandouts-December2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-December2023.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-11/2023_October_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023_October_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-11/2023-October-equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-October-equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-11/BoardMeetingHandouts-November2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-November2023.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-10/2023_September_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023_September_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-10/2023-September-equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-September-equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-10/BoardMeetingHandouts-October2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-October2023.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-09/2023_August_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023_August_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-09/2023-August-equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-August-equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-09/BoardMeetingHandouts-September2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-September2023.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-08/2023_July_Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023_July_Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-08/2023-July-equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-July-equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-08/BoardMeetingHandouts-August2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-August2023.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-07/2023%20June%20Statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023 June Statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-07/2023-June-equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-June-equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-07/BoardMeetingHandouts-July2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-July2023.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-06/2023-May-statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-May-statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-06/2023-May-equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-May-equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-06/BoardMeetingHandouts-June2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-June2023.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-05/2023-April-statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-April-statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-05/2023-April-equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-April-equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-05/2023-April-financials-expenditure.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-April-financials-expenditure.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-05/BoardMeetingHandouts-May2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-May2023.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-05/2023-04-24.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-04-24.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-04/2023-March-statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-March-statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-04/2023-March-equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-March-equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-04/2023-March-financials-expenditure.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-March-financials-expenditure.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-06/BoardMeetingHandouts-April2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-April2023.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-04/2023-03-27.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-03-27.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-03/2023-February-statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-February-statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-03/2023-February-equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-February-equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-03/2023-February-financials-expenditure.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-February-financials-expenditure.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-03/BoardMeetingHandouts-March2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-March2023.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-03/2023-02-27.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-02-27.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-02/2023-January-statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-January-statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-02/2023-January-equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-January-equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-02/2023-January-financials-expenditure.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-January-financials-expenditure.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-02/BoardMeetingHandouts-February2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-February2023.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-02/2023-01-23.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-01-23.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-01/2022-December-statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2022-December-statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-01/2022-December-equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2022-December-equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-01/2022-December-2022-financials-expenditure.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2022-December-2022-financials-expenditure.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2023-01/BoardMeetingHandouts-January2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-January2023.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2023-01/2022-12-19.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2022-12-19.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2022-12/2022-November-statistics.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2022-November-statistics.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2022-12/2022-November-equipment.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2022-November-equipment.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/2022-12/2022-November-financials-expenditure.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2022-November-financials-expenditure.pdf"
+    },
+    {
+      "url": "http://WWW.JMRL.ORG/sites/default/files/board-meetings/2022-12/BoardMeetingHandouts-December2022.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BoardMeetingHandouts-December2022.pdf"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "event calendar",
+      "meeting rooms",
+      "notary services & request",
+      "jmrl budget fy27",
+      "jmrl budget infographic fy27",
+      "jmrl proposed budget fy28",
+      "jmrl fy2025 audit"
+    ],
+    "new_body_names": [
+      "jmrl budget fy27",
+      "jmrl budget infographic fy27",
+      "jmrl proposed budget fy28",
+      "jmrl fy2025\u00a0audit",
+      "board historical documents",
+      "board of trustees meeting handouts and monthly statistics",
+      "budget/finance committee",
+      "5-year plan committee"
+    ],
+    "new_document_terms": [
+      "2026_ocotber_operating.pdf",
+      "2026_september_operating.pdf",
+      "boardbudgetfinancecommittee-minutes-20261022.pdf",
+      "jmrlboardbudgetfinance committee-10222026.pdf",
+      "2026_august_operating.pdf",
+      "july_2026_operating.pdf",
+      "june_2026_operating.pdf",
+      "may_2026_operating.pdf",
+      "april_2026_operating.pdf",
+      "2026_march_operating.pdf",
+      "2026_february_operating.pdf",
+      "january_2026_operating.pdf",
+      "december_2025_operating .pdf",
+      "november_2025_operating.pdf",
+      "october-2025-operating.pdf",
+      "september_2025_operating.pdf",
+      "august_2025_operating.pdf",
+      "july_2025_operating.pdf",
+      "june_2025_operating.pdf",
+      "may_2025_operating.pdf",
+      "april_2025_operating.pdf",
+      "march_2025_operating.pdf",
+      "feb_2025_operating.pdf",
+      "jan_2025_operating.pdf",
+      "dec_2024_operating.pdf",
+      "nov_2024_operating.pdf",
+      "oct-2024-operating.pdf",
+      "sept_2024_operating.pdf",
+      "aug_2024_operating.pdf",
+      "july_2024_operating.pdf",
+      "june_2024_operating.pdf",
+      "may-2024-operating.pdf",
+      "april_2024_operating .pdf",
+      "march_2024_operating.pdf",
+      "2024_february_operating.pdf",
+      "2024-january-operating.pdf",
+      "2023-december-operating.pdf",
+      "2023-november-operating.pdf",
+      "2023-october-operating.pdf",
+      "2023-september-operating.pdf",
+      "2023-august-operating.pdf",
+      "2023-july-operating.pdf",
+      "2023-june-operating.pdf",
+      "2023-may-operating.pdf",
+      "target=\"_blank\">jmrl budget fy27",
+      ">jmrl budget infographic fy27",
+      ">jmrl proposed budget fy28",
+      ">jmrl fy2025&nbsp;audit"
+    ],
+    "new_url_patterns": []
+  }
+}

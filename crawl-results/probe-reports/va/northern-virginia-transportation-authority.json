@@ -1,0 +1,122 @@
+{
+  "entity": {
+    "name": "NORTHERN VIRGINIA TRANSPORTATION AUTHORITY",
+    "state": "VA",
+    "census_id": "198532"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Financial Statements and Budgets",
+      "type": "budget",
+      "meetings_found": 19
+    },
+    {
+      "name": "Transportation Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Legislative Program",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Initiatives",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Utility Navigation",
+      "type": "utility",
+      "meetings_found": 2
+    },
+    {
+      "name": "Planning for Possibility",
+      "type": "planning",
+      "meetings_found": 2
+    },
+    {
+      "name": "We\u2019re not just planning for our future, we\u2019re making it happen.",
+      "type": "planning",
+      "meetings_found": 2
+    },
+    {
+      "name": "Planning",
+      "type": "planning",
+      "meetings_found": 2
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 6,
+    "by_category": {
+      "other": 3,
+      "budget_finance": 3
+    },
+    "by_body": {
+      "Financial Statements and Budgets": 6
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://thenovaauthority.org/application/files/2217/7341/5958/FY2027_Local_Distribution_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY2027_Local_Distribution_Budget.pdf"
+    },
+    {
+      "url": "https://thenovaauthority.org/application/files/7517/7341/6557/FY2026_Local_Distribution_30_percent_Fund_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY2026_Local_Distribution_30_percent_Fund_Budget.pdf"
+    },
+    {
+      "url": "https://thenovaauthority.org/wp-content/uploads/2017/02/Policy-25-FY2017-Program-First-Drawdown-Commitment.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Policy-25-FY2017-Program-First-Drawdown-Commitment.pdf"
+    },
+    {
+      "url": "https://thenovaauthority.org/application/files/3317/9372/8645/6a.Northern_Virginia_Transportation_Authority_6_30_2026_Financial_and_Compliance_Reports_-_as_issued.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "6a.Northern_Virginia_Transportation_Authority_6_30_2026_Financial_and_Compliance_Reports_-_as_issued.pdf"
+    },
+    {
+      "url": "https://thenovaauthority.org/application/files/7917/6097/3541/Northern_Virginia_Transportation_Authority_6_30_2025_Financial_and_Compliance_Reports.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Northern_Virginia_Transportation_Authority_6_30_2025_Financial_and_Compliance_Reports.pdf"
+    },
+    {
+      "url": "https://thenovaauthority.org/wp-content/uploads/2020/12/Policy-20-Regional-Funds-70-Rev.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Policy-20-Regional-Funds-70-Rev.pdf"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "view meeting",
+      "add to calendar"
+    ],
+    "new_body_names": [
+      "financial statements and budgets",
+      "transportation planning",
+      "planning initiatives",
+      "utility navigation",
+      "planning for possibility",
+      "we\u2019re not just planning for our future, we\u2019re making it happen."
+    ],
+    "new_document_terms": [
+      "fy2027_local_distribution_budget.pdf",
+      "fy2026_local_distribution_30_percent_fund_budget.pdf",
+      "policy-25-fy2017-program-first-drawdown-commitment.pdf"
+    ],
+    "new_url_patterns": [
+      "/application/files"
+    ]
+  }
+}

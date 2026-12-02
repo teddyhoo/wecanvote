@@ -1,0 +1,179 @@
+{
+  "entity": {
+    "name": "COUNTY OF AMHERST",
+    "state": "VA",
+    "census_id": "194523"
+  },
+  "platforms_detected": [
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted FY 2027 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "For Immediate Release:  Budget Calendar Approved for Fiscal Year 2028",
+      "type": "budget",
+      "meetings_found": 12
+    },
+    {
+      "name": "For Immediate Release: Planning Commission Presents Annual Report",
+      "type": "planning",
+      "meetings_found": 5
+    },
+    {
+      "name": "Amherst County Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Building Appeals",
+      "type": "zoning",
+      "meetings_found": 4
+    },
+    {
+      "name": "Emergency Services Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Library Board of Trustees",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Museum & Historical Society",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 6
+    },
+    {
+      "name": "School Board",
+      "type": "school",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Process Land Use Applications",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Community Development",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Erosion & Sediment Control / Stormwater",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Rezoning",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Ordinance",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Audits",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "County Budget",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 36
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "adopted fy 2027 budget",
+      "amherst county service authority board meeting",
+      "amherst county board of supervisors meeting",
+      "electoral board meeting",
+      "eda board meeting",
+      "amherst county parks, recreation and cultural development board meeting",
+      "amherst county agriculture committee meeting",
+      "storytime at the amherst library",
+      "santa at the amherst library",
+      "art program at the amherst library",
+      "open mic night with rebecca bryant",
+      "town of amherst christmas parade",
+      "holiday arts and more",
+      "popular links",
+      "site links"
+    ],
+    "new_body_names": [
+      "adopted fy 2027 budget",
+      "for immediate release:  budget calendar approved for fiscal year 2028",
+      "for immediate release: planning commission presents annual report",
+      "amherst county board of supervisors meeting",
+      "building appeals",
+      "emergency services council",
+      "museum & historical society",
+      "process land use applications",
+      "board of appeals",
+      "erosion & sediment control / stormwater",
+      "rezoning",
+      "zoning ordinance"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

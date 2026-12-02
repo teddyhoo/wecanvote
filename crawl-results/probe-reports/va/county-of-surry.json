@@ -1,0 +1,238 @@
+{
+  "entity": {
+    "name": "COUNTY OF SURRY",
+    "state": "VA",
+    "census_id": "136018"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "County Officials Officials & council info",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Surry County Welcomes New Finance Director",
+      "type": "budget",
+      "meetings_found": 2
+    },
+    {
+      "name": "Surry County Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Surry County Board Of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 6
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Historic and Architectural Review",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Community Development",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Community Development Documents",
+      "type": "planning",
+      "meetings_found": 2
+    },
+    {
+      "name": "Watershed Implementation Plan",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Family Assessment & Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Youth Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Contact the Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Contact the Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance Department",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Contact Finance Department",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Contact Planning and Community Development",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Barbara Jones",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Contact Barbara Jones",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Email Finance Director",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 40
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 9,
+    "by_category": {
+      "agenda": 9,
+      "meeting_minutes": 1
+    },
+    "by_body": {
+      "Board of Supervisors": 9
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.surrycountyva.gov/AgendaCenter/ViewFile/Agenda/_05062021-245?html=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05062021-245"
+    },
+    {
+      "url": "https://www.surrycountyva.gov/AgendaCenter/ViewFile/Agenda/_05062021-245",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05062021-245"
+    },
+    {
+      "url": "https://www.surrycountyva.gov/AgendaCenter/ViewFile/Agenda/_05062021-245?packet=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05062021-245"
+    },
+    {
+      "url": "https://www.surrycountyva.gov/AgendaCenter/ViewFile/Agenda/_03182021-239?html=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03182021-239"
+    },
+    {
+      "url": "https://www.surrycountyva.gov/AgendaCenter/ViewFile/Minutes/_03182021-239",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03182021-239"
+    },
+    {
+      "url": "https://www.surrycountyva.gov/AgendaCenter/ViewFile/Agenda/_03182021-239",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03182021-239"
+    },
+    {
+      "url": "https://www.surrycountyva.gov/AgendaCenter/ViewFile/Agenda/_03182021-239?packet=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03182021-239"
+    },
+    {
+      "url": "https://www.surrycountyva.gov/AgendaCenter/ViewFile/Agenda/_02222021-236",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02222021-236"
+    },
+    {
+      "url": "https://www.surrycountyva.gov/AgendaCenter/ViewFile/Agenda/_01252021-233",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01252021-233"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "agendas & minutes follow county board meetings",
+      "notify me\u00ae notification sign up",
+      "county officials officials & council info",
+      "surry county welcomes new finance director",
+      "55+ class: l.i.f.t.",
+      "55+ class: chair yoga",
+      "surry county board of supervisors meeting",
+      "surry county, va: christmas parade & glow after the show"
+    ],
+    "new_body_names": [
+      "county officials officials & council info",
+      "surry county welcomes new finance director",
+      "surry county board of supervisors meeting",
+      "surry county board of supervisors",
+      "board of historic and architectural review",
+      "planning & community development",
+      "planning & community development documents",
+      "watershed implementation plan",
+      "family assessment & planning",
+      "youth council",
+      "contact the board of supervisors",
+      "contact the commissioner of the revenue",
+      "contact finance department",
+      "contact planning and community development",
+      "barbara jones",
+      "contact barbara jones",
+      "email finance director"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

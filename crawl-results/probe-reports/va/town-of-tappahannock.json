@@ -1,0 +1,133 @@
+{
+  "entity": {
+    "name": "TOWN OF TAPPAHANNOCK",
+    "state": "VA",
+    "census_id": "212134"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Historic Downtown",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Treasurer/Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning & Community Development",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Treatment Plant",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Pay Utility/Real Estate Bill",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Request Water & Sewer Connection",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Navigate to Treasurer/Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Navigate to Zoning & Community Development",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Public Hearing",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Tappahannock Launches School Zone Speed Safety Program",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Downtown Tappahannock",
+      "type": "historic",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 1,
+    "by_category": {
+      "other": 1
+    },
+    "by_body": {
+      "Budget/Finance Section": 1
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://storage.googleapis.com/juniper-media-library/547/2026/03/Updated%20Tappahannock%20Special%20Event%20Permit%20Application.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\"  class=\"sk-megamenu-column-item-submenu-link\">Special Event Permit/Park Reservation"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "about tappahannock",
+      "town calendar",
+      "town forms",
+      "treasurer/finance",
+      "navigate to contact us",
+      "read article 53621: board of zoning appeals",
+      "read article 53189: real estate and personal property taxes",
+      "read article 53187: town council public hearing",
+      "read article 52758: thanksgiving holiday trash and recycling schedule"
+    ],
+    "new_body_names": [
+      "historic downtown",
+      "treasurer/finance",
+      "zoning & community development",
+      "pay utility/real estate bill",
+      "request water & sewer connection",
+      "navigate to treasurer/finance",
+      "navigate to zoning & community development",
+      "town council public hearing",
+      "tappahannock launches school zone speed safety program",
+      "historic downtown tappahannock"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

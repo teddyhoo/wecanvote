@@ -1,0 +1,224 @@
+{
+  "entity": {
+    "name": "COUNTY OF BRUNSWICK",
+    "state": "VA",
+    "census_id": "136003"
+  },
+  "platforms_detected": [
+    "PowerSchool",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Southside Planning District Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Brunswick Museum & Historical Society",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historical Sites",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Virginia Enterprize Zone Program",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Permit",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Brunswick County Enterprise Zone Overview",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Local Emergency Planning Committee",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Government Annex Auditorium",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Great Creek Watershed & Park",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Strategic Housing Plan",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "BOARD OF SUPERVISORS 2026 MEETING SCHEDULE",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Brunswick County Budget Schedule - FY 2027 General Fund Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Click here to view the proposed FY 2026-2027 Operating Budget.",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "UPCOMING BOARD OF SUPERVISORS MEETINGS",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Brunswick County FY 2027 Budget Information",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Brunswick County Planning Commission Public Hearing Notice",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "BOARD OF SUPERVISORS MEETINGS",
+      "type": "council",
+      "meetings_found": 12
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 5,
+    "by_category": {
+      "other": 3,
+      "audit": 1,
+      "zoning_permitting": 1,
+      "budget_finance": 1
+    },
+    "by_body": {
+      "Budget/Finance Section": 2
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://brunswick.hosted.civiclive.com/UserFiles/Servers/Server_10858796/File/Public%20Notices/County%20Budget%20Advertisement%20-%20Public%20Hearing%20FY27.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"Budget 2027\">Click here to view the proposed FY 2026-2027 Operating Budget.&nbsp;"
+    },
+    {
+      "url": "https://brunswick.hosted.civiclive.com/UserFiles/Servers/Server_10858796/File/Public%20Notices/Board%202026%20Meetings%20Public%20Notice.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"2026 BOS Meeting Schedule\" style=\"font-family: Merriweather, serif; font-size: 30px; font-weight: bold; text-align: center;\">BOARD OF SUPERVISORS 2026 MEETING SCHEDULE"
+    },
+    {
+      "url": "http://www.brunswickco.com/UserFiles/Servers/Server_10858796/File/Government/Departments/Facilities and Maintenance/Auditorium/AUDITORIUM USE FORM.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "title=\"Application for Use\">Application for Use"
+    },
+    {
+      "url": "http://www.brunswickco.com/UserFiles/Servers/Server_8892405/File/Town%20Hall/Departments/Recreation/Brochures/Clarkstown_FW2018.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "title=\"Recreation Guide\" target=\"_blank\">\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\tRecreation Guide"
+    },
+    {
+      "url": "http://www.brunswickco.com/UserFiles/Servers/Server_10858796/File/Freedom of Information Act/FOIA Policy (2).pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"Freedom of Information Act\">Freedom of Information Act"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "board vision 2035",
+      "county ordinances/codes",
+      "election district map",
+      "clerk of the circuit court",
+      "solid waste/recycling",
+      "southside planning district commission",
+      "voter registration/electoral board",
+      "tax maps and real estate assessments",
+      "personal property/real estate taxes",
+      "va court system",
+      "freedom of information act",
+      "virginia courts system",
+      "va deed alert",
+      "eservices",
+      "frequently asked questions",
+      "important information",
+      "tax relief program",
+      "news and events",
+      "emergency services advisory board",
+      "local emergency planning committee",
+      "government annex auditorium",
+      "employee information & forms",
+      "pay & holiday calendar",
+      "ordinances/plans"
+    ],
+    "new_body_names": [
+      "southside planning district commission",
+      "brunswick museum & historical society",
+      "historical sites",
+      "virginia enterprize zone program",
+      "zoning permit",
+      "brunswick county enterprise zone overview",
+      "government annex auditorium",
+      "great creek watershed & park",
+      "strategic housing plan",
+      "board of supervisors 2026 meeting schedule",
+      "brunswick county budget schedule - fy 2027 general fund budget",
+      "click here to view the proposed fy 2026-2027 operating budget.",
+      "upcoming board of supervisors meetings",
+      "brunswick county fy 2027 budget information",
+      "brunswick county planning commission public hearing notice"
+    ],
+    "new_document_terms": [
+      "target=\"_blank\" title=\"2026 bos meeting schedule\" style=\"font-family: merriweather, serif; font-size: 30px; font-weight: bold; text-align: center;\">board of supervisors 2026 meeting schedule",
+      "target=\"_blank\" title=\"budget 2027\">click here to view the proposed fy 2026-2027 operating budget.&nbsp;"
+    ],
+    "new_url_patterns": [
+      "/userfiles/servers"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "entity": {
+    "name": "TOWN OF HAYSI",
+    "state": "VA",
+    "census_id": "114542"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "The Town of Haysi is providing FREE Whitewater Train Rides",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "HAYSI TOWN COUNCIL",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Workshop Minutes 2018 (pdf)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Workshop Minutes 2016 (pdf)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "April 2014 Budget Workshop (pdf)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "June Public Hearing on Budget Minutes 2013 (pdf)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "October Special Called Town Council Meeting Minutes 2013 (pdf)",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 1,
+    "by_category": {
+      "other": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://www.haysivirginia.gov/_files/ugd/174d8e_89ecfd8a65534beb8e709b5fdf90dc88.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Starting a Business in Haysi"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "about haysi",
+      "town clerk and foia info",
+      "business forms",
+      "2025 haysi's russell fork autumn fest schedule of events"
+    ],
+    "new_body_names": [
+      "the town of haysi is providing free whitewater train rides",
+      "haysi town council",
+      "budget workshop minutes 2018 (pdf)",
+      "budget workshop minutes 2016 (pdf)",
+      "april 2014 budget workshop (pdf)",
+      "june public hearing on budget minutes 2013 (pdf)",
+      "october special called town council meeting minutes 2013 (pdf)"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

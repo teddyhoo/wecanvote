@@ -1,0 +1,214 @@
+{
+  "entity": {
+    "name": "COUNTY OF YORK",
+    "state": "VA",
+    "census_id": "136019"
+  },
+  "platforms_detected": [
+    "Socrata",
+    "CivicClerk",
+    "JotForm",
+    "socrata",
+    "civicclerk",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 7
+    },
+    {
+      "name": "Budget Information",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meeting - Work Session",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "York County Continues Waterfront Cleanup After Thanksgiving Storm",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Celebrate the Holidays in Historic Yorktown",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Work Session",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Work Session Read On",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Zoning & Subdivision Appeals Meeting - CANCELLED",
+      "type": "zoning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Zoning & Subdivision Appeals Meeting - CANCELLED Read On",
+      "type": "zoning",
+      "meetings_found": 1
+    },
+    {
+      "name": "FY2027 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "YorkCam Waterfront Camera",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Building Code Appeals",
+      "type": "zoning",
+      "meetings_found": 29
+    },
+    {
+      "name": "Board of Zoning & Subdivision Appeals",
+      "type": "zoning",
+      "meetings_found": 33
+    },
+    {
+      "name": "Historical Committee",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historical Triangle Bicycle Advisory Committee",
+      "type": "historic",
+      "meetings_found": 33
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 14,
+    "by_category": {
+      "agenda": 14,
+      "meeting_minutes": 5
+    },
+    "by_body": {
+      "Board of Supervisors": 12,
+      "Board of Building Code Appeals": 2
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.yorkcounty.gov/AgendaCenter/ViewFile/Agenda/_05272026-1359",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05272026-1359"
+    },
+    {
+      "url": "https://www.yorkcounty.gov/AgendaCenter/ViewFile/Agenda/_05132026-1360",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05132026-1360"
+    },
+    {
+      "url": "https://www.yorkcounty.gov/AgendaCenter/ViewFile/Minutes/_05132026-1360",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05132026-1360"
+    },
+    {
+      "url": "https://www.yorkcounty.gov/AgendaCenter/ViewFile/Agenda/_04082026-1349",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04082026-1349"
+    },
+    {
+      "url": "https://www.yorkcounty.gov/AgendaCenter/ViewFile/Minutes/_04082026-1349",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04082026-1349"
+    },
+    {
+      "url": "https://www.yorkcounty.gov/AgendaCenter/ViewFile/Agenda/_03112026-1326",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03112026-1326"
+    },
+    {
+      "url": "https://www.yorkcounty.gov/AgendaCenter/ViewFile/Minutes/_03112026-1326",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03112026-1326"
+    },
+    {
+      "url": "https://www.yorkcounty.gov/AgendaCenter/ViewFile/Agenda/_02112026-1311",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02112026-1311"
+    },
+    {
+      "url": "https://www.yorkcounty.gov/AgendaCenter/ViewFile/Agenda/_01142026-1307",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01142026-1307"
+    },
+    {
+      "url": "https://www.yorkcounty.gov/AgendaCenter/ViewFile/Minutes/_01142026-1307",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01142026-1307"
+    },
+    {
+      "url": "http://www.yorkcounty.gov/AgendaCenter/ViewFile/Agenda/_05142025-1217",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05142025-1217"
+    },
+    {
+      "url": "http://www.yorkcounty.gov/AgendaCenter/ViewFile/Minutes/_05142025-1217",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05142025-1217"
+    },
+    {
+      "url": "https://www.yorkcounty.gov/AgendaCenter/ViewFile/Agenda/_05152024-1100",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05152024-1100"
+    },
+    {
+      "url": "http://www.yorkcounty.gov/AgendaCenter/ViewFile/Agenda/_05142026-1363",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05142026-1363"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "development dashboard",
+      "beautification committee",
+      "chesapeake bay board meeting",
+      "board of zoning & subdivision appeals meeting - cancelled",
+      "fy2027 budget",
+      "view all links",
+      "freedom of information act (foia) requests"
+    ],
+    "new_body_names": [
+      "board of supervisors meeting - work session",
+      "york county continues waterfront cleanup after thanksgiving storm",
+      "celebrate the holidays in historic yorktown",
+      "board of zoning & subdivision appeals meeting - cancelled",
+      "board of zoning & subdivision appeals meeting - cancelled read on",
+      "fy2027 budget",
+      "yorkcam waterfront camera",
+      "board of zoning & subdivision appeals",
+      "historical committee",
+      "historical triangle bicycle advisory committee"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

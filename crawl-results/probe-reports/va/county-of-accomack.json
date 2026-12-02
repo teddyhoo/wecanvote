@@ -1,0 +1,128 @@
+{
+  "entity": {
+    "name": "COUNTY OF ACCOMACK",
+    "state": "VA",
+    "census_id": "114501"
+  },
+  "platforms_detected": [
+    "BoardDocs",
+    "boarddocs",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Zoning Appeals (BZA) Meeting",
+      "type": "zoning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Zoning Appeals (BZA) Meeting Read on...",
+      "type": "zoning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Work Session - Strategic Priorities",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Work Session - Strategic Priorities Read on...",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Planning Commission Meeting Read on...",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Audit Committee Meeting",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Audit Committee Meeting Read on...",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors - Regular Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors - Regular Meeting Read on...",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Accomack Seeks Citizen Input on Effects of Environmental and Stormwater Regulations by November 20",
+      "type": "utility",
+      "meetings_found": 5
+    },
+    {
+      "name": "Land Use Revalidation Deadline Reminder",
+      "type": "planning",
+      "meetings_found": 5
+    },
+    {
+      "name": "Board of Supervisors Meeting Minutes",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "County Budget",
+      "type": "budget",
+      "meetings_found": 21
+    },
+    {
+      "name": "Planning Commission Meeting Work Session",
+      "type": "planning",
+      "meetings_found": 25
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "board of zoning appeals (bza) meeting",
+      "board of supervisors work session - strategic priorities",
+      "audit committee meeting",
+      "board of supervisors - regular meeting",
+      "**canceled** wetlands board meeting",
+      "board of supervisors meeting minutes",
+      "listen to meeting audio"
+    ],
+    "new_body_names": [
+      "board of zoning appeals (bza) meeting",
+      "board of zoning appeals (bza) meeting read on...",
+      "board of supervisors work session - strategic priorities",
+      "board of supervisors work session - strategic priorities read on...",
+      "planning commission meeting read on...",
+      "audit committee meeting",
+      "audit committee meeting read on...",
+      "board of supervisors - regular meeting",
+      "board of supervisors - regular meeting read on...",
+      "accomack seeks citizen input on effects of environmental and stormwater regulations by november 20",
+      "land use revalidation deadline reminder",
+      "board of supervisors meeting minutes",
+      "planning commission meeting work session"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

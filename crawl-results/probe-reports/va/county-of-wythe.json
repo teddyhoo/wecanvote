@@ -1,0 +1,255 @@
+{
+  "entity": {
+    "name": "COUNTY OF WYTHE",
+    "state": "VA",
+    "census_id": "176704"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Current County Budget",
+      "type": "budget",
+      "meetings_found": 18
+    },
+    {
+      "name": "Notice of Public Hearing - Land Use Classification \"Zoning\" Ordinance",
+      "type": "planning",
+      "meetings_found": 5
+    },
+    {
+      "name": "Wythe County Board of Supervisors Adopts $117.3 Million FY27 Budget with No Tax Increase",
+      "type": "council",
+      "meetings_found": 9
+    },
+    {
+      "name": "Water & Wastewater Committee - Canceled",
+      "type": "utility",
+      "meetings_found": 5
+    },
+    {
+      "name": "Public Hearing - Land Use Classification \"Zoning\" Ordinance",
+      "type": "planning",
+      "meetings_found": 4
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 5
+    },
+    {
+      "name": "Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 7
+    },
+    {
+      "name": "Virginia Department of Housing and Community Development (DHCD)",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Department of Housing and Urban Development (HUD)",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "International Code Council (ICC)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Virginia General Assembly\u2019s Joint Legislative Audit and Review Commission recently reported",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Land Use Classification Ordinance",
+      "type": "planning",
+      "meetings_found": 5
+    },
+    {
+      "name": "When does the Board of Supervisors Meet?",
+      "type": "council",
+      "meetings_found": 10
+    },
+    {
+      "name": "When are agenda for Board of Supervisors meetings published?",
+      "type": "council",
+      "meetings_found": 10
+    },
+    {
+      "name": "How do I pay my county water bill?",
+      "type": "utility",
+      "meetings_found": 10
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 20,
+    "by_category": {
+      "agenda": 20,
+      "meeting_minutes": 9
+    },
+    "by_body": {
+      "Current County Budget": 10,
+      "Land Use Classification Ordinance": 8,
+      "When does the Board of Supervisors Meet?": 2
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.wytheco.org/AgendaCenter/ViewFile/Agenda/_05262026-144",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05262026-144"
+    },
+    {
+      "url": "http://www.wytheco.org/AgendaCenter/ViewFile/Minutes/_05262026-144",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05262026-144"
+    },
+    {
+      "url": "http://www.wytheco.org/AgendaCenter/ViewFile/Agenda/_05122026-140",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05122026-140"
+    },
+    {
+      "url": "http://www.wytheco.org/AgendaCenter/ViewFile/Minutes/_05122026-140",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05122026-140"
+    },
+    {
+      "url": "http://www.wytheco.org/AgendaCenter/ViewFile/Agenda/_05262026-145",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05262026-145"
+    },
+    {
+      "url": "http://www.wytheco.org/AgendaCenter/ViewFile/Agenda/_05122026-141",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05122026-141"
+    },
+    {
+      "url": "http://www.wytheco.org/AgendaCenter/ViewFile/Agenda/_05182026-142",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05182026-142"
+    },
+    {
+      "url": "http://www.wytheco.org/AgendaCenter/ViewFile/Minutes/_05182026-142",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05182026-142"
+    },
+    {
+      "url": "http://www.wytheco.org/AgendaCenter/ViewFile/Agenda/_05042026-139",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05042026-139"
+    },
+    {
+      "url": "http://www.wytheco.org/AgendaCenter/ViewFile/Minutes/_05042026-139",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05042026-139"
+    },
+    {
+      "url": "https://www.wytheco.org/AgendaCenter/ViewFile/Agenda/_05262026-144",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05262026-144"
+    },
+    {
+      "url": "https://www.wytheco.org/AgendaCenter/ViewFile/Minutes/_05262026-144",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05262026-144"
+    },
+    {
+      "url": "https://www.wytheco.org/AgendaCenter/ViewFile/Agenda/_05122026-140",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05122026-140"
+    },
+    {
+      "url": "https://www.wytheco.org/AgendaCenter/ViewFile/Minutes/_05122026-140",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05122026-140"
+    },
+    {
+      "url": "https://www.wytheco.org/AgendaCenter/ViewFile/Agenda/_05182026-142",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05182026-142"
+    },
+    {
+      "url": "https://www.wytheco.org/AgendaCenter/ViewFile/Minutes/_05182026-142",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05182026-142"
+    },
+    {
+      "url": "https://www.wytheco.org/AgendaCenter/ViewFile/Agenda/_05042026-139",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05042026-139"
+    },
+    {
+      "url": "https://www.wytheco.org/AgendaCenter/ViewFile/Minutes/_05042026-139",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05042026-139"
+    },
+    {
+      "url": "https://www.wytheco.org/AgendaCenter/ViewFile/Minutes/_05272025-68",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05272025-68"
+    },
+    {
+      "url": "https://www.wytheco.org/AgendaCenter/ViewFile/Agenda/_01282025-76",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01282025-76"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "delinquent taxes wythe county has published the delinquent 2025 real estate and personal property tax listings. contact the treasurer's office with questions.",
+      "frequently asked questions clear answers to common wythe county questions.",
+      "holiday safety tips plan ahead for a safe and festive holiday season!",
+      "economic development learn more about the solis arx development.",
+      "public records & foia requests",
+      "codes & ordinances",
+      "current county budget",
+      "building & grounds committee - canceled",
+      "water & wastewater committee - canceled",
+      "public hearing - land use classification \"zoning\" ordinance",
+      "public hearing - proposed bond issuance for dunford road project",
+      "open door food pantry",
+      "downtown wytheville christmas parade"
+    ],
+    "new_body_names": [
+      "current county budget",
+      "notice of public hearing - land use classification \"zoning\" ordinance",
+      "wythe county board of supervisors adopts $117.3 million fy27 budget with no tax increase",
+      "water & wastewater committee - canceled",
+      "public hearing - land use classification \"zoning\" ordinance",
+      "virginia department of housing and community development (dhcd)",
+      "department of housing and urban development (hud)",
+      "international code council (icc)",
+      "virginia general assembly\u2019s joint legislative audit and review commission recently reported",
+      "land use classification ordinance",
+      "when does the board of supervisors meet?",
+      "when are agenda for board of supervisors meetings published?",
+      "how do i pay my county water bill?"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,744 @@
+{
+  "entity": {
+    "name": "COUNTY OF GREENSVILLE",
+    "state": "VA",
+    "census_id": "176682"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 4
+    },
+    {
+      "name": "Greensville County Water and Sewer Authority",
+      "type": "utility",
+      "meetings_found": 1
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 6
+    },
+    {
+      "name": "Building Appeals Board",
+      "type": "zoning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Central Virginia Health Planning Agency, Inc",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Crater Planning District Commission",
+      "type": "planning",
+      "meetings_found": 2
+    },
+    {
+      "name": "Greensville County School Board",
+      "type": "school",
+      "meetings_found": 1
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Housing",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer Authority",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Map Amendment",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Text Amendment",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer Services",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Ordinances",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Fees & Permits",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer Bill",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer Connection Fees",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer Facility Fee",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "County Budget Information",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer Budget Information",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer Service",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Review Budget Documents",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Jarratt Water Line Replacement Project Update learn more",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Greensville County Water & Sewer Authority, New Feature - Go Paperless learn more",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 74,
+    "by_category": {
+      "budget_finance": 65,
+      "department": 61,
+      "audit": 16,
+      "other": 9
+    },
+    "by_body": {
+      "Budget/Finance Section": 70
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/commissioner_of_the_revenue/GC Website Accessibility.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Accessibility"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/commissioner_of_the_revenue/Documents Center/Departments/IT Policy/Privacy policy.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Privacy Policy"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/commissioner_of_the_revenue/Documents Center/Departments/IT Policy/Terms of Use.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Terms of Use"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Fiscal Year 2027 - Revenues.pdf?t=202607270823560",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2027 - Revenues"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Fiscal Year 2027 - Expenditures.pdf?t=202607270824460",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2027 - Expenditures"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Fiscal Year 2026 - Revenues.pdf?t=202510061105330",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2026 - Revenues"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Fiscal Year 2026 - Expenditures.pdf?t=202510061105330",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2026 - Expenditures"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/Fiscal Year 2025 - Revenues.pdf?t=202510061105330",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2025 - Revenues"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/Fiscal Year 2025 - Expenditures.pdf?t=202510061105330",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2025 - Expenditures"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2024 County Revenue Budget Spreadsheet.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2024 - Revenues"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2024 County Expense Budget Spreadsheet.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2024 - Expenditures"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/Fiscal Year 2023 - Revenues.pdf?t=202510061105330",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2023 - Revenues"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/Fiscal Year 2023 - Expenditures.pdf?t=202510061105330",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2023 - Expenditures"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2022 County Budget 6-7-2021 Revenues.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2022 - Revenues"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2022 County Budget 6-7-2021 Expenditures.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2022 - Expenditures"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2021_County_Budget_6-25-2020_Revenues.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2021 - Revenues"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2021_County_Budget_6-25-2020_Expenditures.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2021 - Expenditures"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2020_County_Budget_6-30-2019_Revenues.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2020 - Revenues"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2020_County_Budget_6-30-2019_Expenditures.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2020 - Expenditures"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2019_County_Budget_6-30-2018_Revenue.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2019 - Revenues"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2019_County_Budget_6-30-2018_Expenditures.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2019 - Expenditures"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2018_County_Budget_6-30-2017_Revenues.1.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2018 - Revenues"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2018_County_Budget_6-30-2017_Expenditures.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2018 - Expenditures"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2017_County_Budget_6-30-2016_Revenues.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2017 - Revenues"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2017_County_Budget_6-30-2016_Expenditures.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2017 - Expenditures"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2016_County_Budget_6-30-2015_Revenues.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2016 - Revenues"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2016_County_Budget_6-30-2015_Expenditures.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2016 - Expenditures"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2015_County_Budget_6-30-2014_Revenues.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2015 - Revenues"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2015_County_Budget_6-30-2014_Expenditures.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2015 - Expenditures"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2014_County_Budget_6-30-2013_Revenues.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2014 - Revenues"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2014_County_Budget_6-30-2013_Expenditures.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2014 - Expenditures"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2013_County_Budget_6-30-2012_Revenues.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2013 - Revenues"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Budget/FY2013_County_Budget_6-30-2012_Expenditures.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2013 - Expenditures"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Greensville County FY2025 Audit.pdf?t=202609141619260",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Greensville County Audit - Fiscal Year 2025"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Greensville County Audit - Fiscal Year 2024.pdf?t=202510061105350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Greensville County Audit - Fiscal Year 2024"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Audit Reports/Greensville County Audit - Fiscal Year 2023.pdf?t=202510061105350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Greensville County Audit - Fiscal Year 2023"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Audit Reports/Greensville County-2022 Finance Audit.pdf?t=202510061105350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Greensville County Audit - Fiscal Year 2022"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Audit Reports/Greensville County Audit-Fiscal Year 2021.pdf?t=202510061105350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Greensville County Audit - Fiscal Year 2021"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Audit Reports/Greensville_County_FY2020_Audit.pdf?t=202510061105350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Greensville County Audit - Fiscal Year 2020"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Audit Reports/Greensville_County_FY2019_Audit.pdf?t=202510061105350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Greensville County Audit - Fiscal Year 2019"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Audit Reports/Greensville_County_FY2018_Audit.pdf?t=202510061105350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Greensville County Audit - Fiscal Year 2018"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Audit Reports/Greensville_Report_2017.pdf?t=202510061105350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Greensville County Audit - Fiscal Year 2017"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Audit Reports/Greensville_County_FY2016_Audit.pdf?t=202510061105350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Greensville County Audit - Fiscal Year 2016"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Audit Reports/Greensville_2015.pdf?t=202510061105350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Greensville County Audit - Fiscal Year 2015"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Audit Reports/Greensville_County_FY2014_Audit.pdf?t=202510061105350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Greensville County Audit - Fiscal Year 2014"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Audit Reports/Greensville_2013.pdf?t=202510061105350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Greensville County Audit - Fiscal Year 2013"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Audit Reports/Greensville_County_Audit_FY2012.pdf?t=202510061105350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Greensville County Audit - Fiscal Year 2012"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Audit Reports/Greensville_County_audit_FY2011.pdf?t=202510061105350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Greensville County Audit - Fiscal Year 2011"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/Administrative Building/Finance/Audit Reports/Greensville_County_Audit_FY2010.pdf?t=202510061105350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Greensville County Audit - Fiscal Year 2010"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/Fiscal Year 2027.pdf?t=202610150852030",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2027"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/W&S Fiscal Year 2026.pdf?t=202510310822130",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2026"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/W&S Fiscal Year 2025.pdf?t=202510310821470",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2025"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/Documents Center/Departments/Administrative Building/Water & Sewer Authority/Budget/Fiscal Year 2024.pdf?t=202510061105330",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2024"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/Documents Center/Departments/Administrative Building/Water & Sewer Authority/Budget/Fiscal Year 2023.pdf?t=202510061105330",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2023"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/Documents Center/Departments/Administrative Building/Water & Sewer Authority/Budget/FY2022 GCWSA Budget.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2022"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/Documents Center/Departments/Administrative Building/Water & Sewer Authority/Budget/FY2021_GCWSA_Budget_for_Website.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2021"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/Documents Center/Departments/Administrative Building/Water & Sewer Authority/Budget/FY2020_Budget_for_Website.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2020"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/Documents Center/Departments/Administrative Building/Water & Sewer Authority/Budget/FY2019_Budget_for_Website.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2019"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/Documents Center/Departments/Administrative Building/Water & Sewer Authority/Budget/FY2018_Budget_for_Website.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2018"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/Documents Center/Departments/Administrative Building/Water & Sewer Authority/Budget/FY2017_Budget_for_Website.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2017"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/Documents Center/Departments/Administrative Building/Water & Sewer Authority/Budget/FY2016_Budget_for_Website_2.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2016"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/Documents Center/Departments/Administrative Building/Water & Sewer Authority/Budget/FY2015_Budget_for_Website.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2015"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/Documents Center/Departments/Administrative Building/Water & Sewer Authority/Budget/GCWSA_FY_2014_BUDGET.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2014"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/Documents Center/Departments/Administrative Building/Water & Sewer Authority/Budget/GCWSA_FY_2013_BUDGET.pdf?t=202510061105340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2013"
+    },
+    {
+      "url": "https://cms7files.revize.com/greensvilleva/FY%202027%20Proposed%20Budget%20Calendar.pdf?t=202512230811040&t=202512230811040",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"additional-card\" >\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t2027 Budget Calendar\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\tReview key dates and deadlines related to the County's 2027 budget planning process."
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/GC Website Accessibility.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Accessibility"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/IT Policy/Privacy policy.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Privacy Policy"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/Documents Center/Departments/IT Policy/Terms of Use.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Terms of Use"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/GC Website Accessibility.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Accessibility"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/Documents Center/Departments/IT Policy/Privacy policy.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Privacy Policy"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/departments/adminstrative_building/water___sewer_authority/Documents Center/Departments/IT Policy/Terms of Use.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Terms of Use"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/GC Website Accessibility.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Accessibility"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/Documents Center/Departments/IT Policy/Privacy policy.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Privacy Policy"
+    },
+    {
+      "url": "http://www.greensvillecountyva.gov/Documents Center/Departments/IT Policy/Terms of Use.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Terms of Use"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "county boards and commissions",
+      "greensville county water and sewer authority",
+      "industrial development authority",
+      "southern virginia development corporation",
+      "transportation safety commission",
+      "regional boards and commissions",
+      "building appeals board",
+      "central virginia health planning agency, inc",
+      "crater criminal justice academy board",
+      "crater disability services board",
+      "crater district area agency on aging",
+      "crater district health advisory board",
+      "crater planning district commission",
+      "crater regional partnership",
+      "director of emergency services",
+      "district 19 community services board",
+      "emergency food and shelter program",
+      "greensville county school board",
+      "greensville/emporia airport commission",
+      "greensville/emporia social services board",
+      "improvement association, inc.",
+      "brightpoint community college",
+      "local law enforcement block grant advisory board",
+      "meherrin regional library board",
+      "mid-atlantic advanced manufacturing center regional industrial facility authority",
+      "southside community college board",
+      "southside community criminal justice board",
+      "southside regional jail authority",
+      "southside virginia education center",
+      "virginia gateway region",
+      "business license",
+      "tax relief programs",
+      "county staff directory",
+      "tax deadlines",
+      "zoning ordinances",
+      "copies of county documents",
+      "county budget information",
+      "water & sewer budget information",
+      "live streamed meetings",
+      "view full calendar!",
+      "greensville county water & sewer authority water line maintenance project - wednesday, december 2, 2026 learn more",
+      "personal property & real estate taxes - due date notice learn more",
+      "real estate auction ad learn more",
+      "jarratt water line replacement project update learn more",
+      "greensville county water & sewer authority, new feature - go paperless learn more",
+      "public notice - real estate reassessment public notice - real estate reassessment learn more",
+      "the va250 committee for greensville-emporia partners with e.w. wyatt middle school to bring the va250 mobile museum to students. the va250 committee for greensville-emporia partners with e.w. wyatt mi",
+      "greensville county sheriff's office & commonwealth's attorney notice - playing or offering for play skill games is criminal activity learn more"
+    ],
+    "new_body_names": [
+      "greensville county water and sewer authority",
+      "building appeals board",
+      "central virginia health planning agency, inc",
+      "greensville county school board",
+      "water & sewer authority",
+      "zoning map amendment",
+      "zoning text amendment",
+      "water & sewer services",
+      "planning fees & permits",
+      "water & sewer bill",
+      "water & sewer connection fees",
+      "water & sewer facility fee",
+      "county budget information",
+      "water & sewer budget information",
+      "review budget documents",
+      "jarratt water line replacement project update learn more",
+      "greensville county water & sewer authority, new feature - go paperless learn more"
+    ],
+    "new_document_terms": [
+      "target=\"_new\">accessibility",
+      "target=\"_new\">privacy policy",
+      "target=\"_new\">terms of use",
+      "target=\"_blank\">fiscal year 2027 - revenues",
+      "target=\"_blank\">fiscal year 2027 - expenditures",
+      "target=\"_blank\">fiscal year 2026 - revenues",
+      "target=\"_blank\">fiscal year 2026 - expenditures",
+      "target=\"_blank\">fiscal year 2025 - revenues",
+      "target=\"_blank\">fiscal year 2025 - expenditures",
+      "target=\"_blank\">fiscal year 2024 - revenues",
+      "target=\"_blank\">fiscal year 2024 - expenditures",
+      "target=\"_blank\">fiscal year 2023 - revenues",
+      "target=\"_blank\">fiscal year 2023 - expenditures",
+      "target=\"_blank\">fiscal year 2022 - revenues",
+      "target=\"_blank\">fiscal year 2022 - expenditures",
+      "target=\"_blank\">fiscal year 2021 - revenues",
+      "target=\"_blank\">fiscal year 2021 - expenditures",
+      "target=\"_blank\">fiscal year 2020 - revenues",
+      "target=\"_blank\">fiscal year 2020 - expenditures",
+      "target=\"_blank\">fiscal year 2019 - revenues",
+      "target=\"_blank\">fiscal year 2019 - expenditures",
+      "target=\"_blank\">fiscal year 2018 - revenues",
+      "target=\"_blank\">fiscal year 2018 - expenditures",
+      "target=\"_blank\">fiscal year 2017 - revenues",
+      "target=\"_blank\">fiscal year 2017 - expenditures",
+      "target=\"_blank\">fiscal year 2016 - revenues",
+      "target=\"_blank\">fiscal year 2016 - expenditures",
+      "target=\"_blank\">fiscal year 2015 - revenues",
+      "target=\"_blank\">fiscal year 2015 - expenditures",
+      "target=\"_blank\">fiscal year 2014 - revenues",
+      "target=\"_blank\">fiscal year 2014 - expenditures",
+      "target=\"_blank\">fiscal year 2013 - revenues",
+      "target=\"_blank\">fiscal year 2013 - expenditures",
+      "target=\"_blank\">greensville county audit - fiscal year 2025",
+      "target=\"_blank\">greensville county audit - fiscal year 2024",
+      "target=\"_blank\">greensville county audit - fiscal year 2023",
+      "target=\"_blank\">greensville county audit - fiscal year 2022",
+      "target=\"_blank\">greensville county audit - fiscal year 2021",
+      "target=\"_blank\">greensville county audit - fiscal year 2020",
+      "target=\"_blank\">greensville county audit - fiscal year 2019",
+      "target=\"_blank\">greensville county audit - fiscal year 2018",
+      "target=\"_blank\">greensville county audit - fiscal year 2017",
+      "target=\"_blank\">greensville county audit - fiscal year 2016",
+      "target=\"_blank\">greensville county audit - fiscal year 2015",
+      "target=\"_blank\">greensville county audit - fiscal year 2014",
+      "target=\"_blank\">greensville county audit - fiscal year 2013",
+      "target=\"_blank\">greensville county audit - fiscal year 2012",
+      "target=\"_blank\">greensville county audit - fiscal year 2011",
+      "target=\"_blank\">greensville county audit - fiscal year 2010",
+      "target=\"_blank\">fiscal year 2027",
+      "target=\"_blank\">fiscal year 2026",
+      "target=\"_blank\">fiscal year 2025",
+      "target=\"_blank\">fiscal year 2024",
+      "target=\"_blank\">fiscal year 2023",
+      "target=\"_blank\">fiscal year 2019",
+      "target=\"_blank\">fiscal year 2016",
+      "target=\"_blank\">fiscal year 2015",
+      "target=\"_blank\">fiscal year 2014",
+      "target=\"_blank\">fiscal year 2013",
+      "target=\"_blank\" class=\"additional-card\" >\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t2027 budget calendar\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\treview key dates and deadlines related to the county's 2027 budget planning process."
+    ],
+    "new_url_patterns": [
+      "/departments/adminstrative_building",
+      "/greensvilleva/fy%202027%20proposed%20budget%20calendar.pdf"
+    ]
+  }
+}

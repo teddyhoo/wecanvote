@@ -1,0 +1,45 @@
+{
+  "entity": {
+    "name": "ROANOKE VALLEY RESOURCE AUTHORITY",
+    "state": "VA",
+    "census_id": "140670"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Annual Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Jeff Harbin",
+      "type": "historic",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "about rvra",
+      "residential services learn more",
+      "asbestos procedures learn more",
+      "special waste disposal learn more",
+      "rvra board meeting",
+      "household hazardous waste collection event",
+      "closed in observance of christmas"
+    ],
+    "new_body_names": [
+      "annual budget",
+      "jeff harbin"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

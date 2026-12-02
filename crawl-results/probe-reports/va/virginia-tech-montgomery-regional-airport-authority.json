@@ -1,0 +1,80 @@
+{
+  "entity": {
+    "name": "VIRGINIA TECH-MONTGOMERY REGIONAL AIRPORT AUTHORITY",
+    "state": "VA",
+    "census_id": "196109"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "City Council",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 7,
+    "by_category": {
+      "agenda": 1,
+      "other": 6,
+      "zoning_permitting": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://vtmea.com/wp-content/uploads/2026/07/rfp-for-aviation-fuel-supply-contract-final.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": ">RFP For Aviation Fuel Supply Contract"
+    },
+    {
+      "url": "https://vtmea.com/wp-content/uploads/2026/10/agenda-topics-for-october-updated.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": ">AGENDA"
+    },
+    {
+      "url": "https://aeronav.faa.gov/content/aeronav/sectional_files/PDFs/Cincinnati_101_P.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Cincinnati"
+    },
+    {
+      "url": "https://vtmea.com/wp-content/uploads/2026/08/rules-regulations-final-approved-11-aug-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Regulations and Regulations"
+    },
+    {
+      "url": "http://www.vtmea.com/wp-content/uploads/2019/02/development_standards.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Development Standards"
+    },
+    {
+      "url": "http://www.vtmea.com/wp-content/uploads/2019/02/minimum-standards.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Minimum Standards"
+    },
+    {
+      "url": "https://vtmea.com/wp-content/uploads/2025/04/virginia-tech-montgomery-executive-airport-waitlist-policy-adopted-fin.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Hangar Wait-list Policy"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "meet our board members"
+    ],
+    "new_body_names": [],
+    "new_document_terms": [
+      ">rfp for aviation fuel supply contract"
+    ],
+    "new_url_patterns": []
+  }
+}

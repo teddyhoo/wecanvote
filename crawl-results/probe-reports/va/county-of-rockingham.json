@@ -1,0 +1,581 @@
+{
+  "entity": {
+    "name": "COUNTY OF ROCKINGHAM",
+    "state": "VA",
+    "census_id": "187857"
+  },
+  "platforms_detected": [
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Public Notice - Strategic Planning Work Session, December 3, 2026",
+      "type": "planning",
+      "meetings_found": 50
+    },
+    {
+      "name": "Public Notice - Board of Supervisors Joint Work Session, December 1, 2026",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Board of Supervisors Meeting - 3 PM",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Board of Supervisors Meeting - 3 PM Read on...",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Misdemeanor Appeals Day (Circuit Court)",
+      "type": "zoning",
+      "meetings_found": 50
+    },
+    {
+      "name": "Misdemeanor Appeals Day (Circuit Court) Read on...",
+      "type": "zoning",
+      "meetings_found": 50
+    },
+    {
+      "name": "This is the agenda for the November 12, 2026, Rockingham County Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda for the October 28, 2026, Rockingham County Board of Supervisors Meeting.",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda for the October 14, 2026, Rockingham County Board of Supervisors Meeting.",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda for the September 23, 2026, Rockingham County Board of Supervisors Meeting.",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda for the September 9, 2026, Rockingham County Board of Supervisors Meeting.",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda for the August 26, 2026 Rockingham County Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda for the July 22, 2026, Rockingham County Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda and minutes for the July 8, 2026, Rockingham County Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda and minutes for the June 24, 2026 Rockingham County Board of Supervisors Meeting.",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda and minutes for the June 10, 2026 Rockingham County Board of Supervisors Meeting.",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda and minutes for the May 27, 2026, Rockingham County Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda for the May 13, 2026 Rockingham County Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda for the April 22, 2026, Rockingham County Board of Supervisors Meeting.",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda for the April 8, 2026, Rockingham County Board of Supervisors Meeting.",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda packet for the Tuesday December 1, 2026 Planning Commission regular meeting.",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda packet for the Wednesday November 4, 2026 Planning Commission regular meeting.",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda packet for the Tuesday, October 6, 2026 Planning Commission regular meeting.",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda packet for the Tuesday, September 1, 2026 Planning Commission regular meeting.",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda packet for the Tuesday, August 4, 2026 Planning Commission regular meeting.",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda packet for the Tuesday, July 7, 2026 Planning Commission regular meeting.",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda packet for the Tuesday, June 2, 2026 Planning Commission regular meeting.",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda packet for the Tuesday, May 5, 2026 Planning Commission regular meeting.",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda packet for the Tuesday, April 7, 2026 Planning Commission regular meeting.",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda packet for the Tuesday, March 3, 2026 Planning Commission regular meeting.",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "This is the agenda packet for the Tuesday, January 6, 2026 Planning Commission regular meeting.",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 50
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 50
+    },
+    {
+      "name": "Historical Courthouse Information",
+      "type": "historic",
+      "meetings_found": 50
+    },
+    {
+      "name": "Board of Supervisors (1)",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Board of Supervisors (3)",
+      "type": "council",
+      "meetings_found": 50
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 54,
+    "by_category": {
+      "agenda": 54,
+      "meeting_minutes": 20
+    },
+    "by_body": {
+      "Public Notice - Strategic Planning Work Session, December 3, 2026": 54
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_11122026-986",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_11122026-986"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_10282026-983",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10282026-983"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_10142026-981",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10142026-981"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_09232026-978",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09232026-978"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_09092026-975",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09092026-975"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_08262026-972",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_08262026-972"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_07222026-968",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_07222026-968"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_07082026-965",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_07082026-965"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_07082026-965",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_07082026-965"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_06242026-963",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06242026-963"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_06242026-963",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06242026-963"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_06102026-961",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06102026-961"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_06102026-961",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06102026-961"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_05272026-957",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05272026-957"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_05272026-957",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05272026-957"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_05132026-953",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05132026-953"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_05132026-953",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05132026-953"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_04222026-950",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04222026-950"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_04222026-950",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04222026-950"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_04082026-948",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04082026-948"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_04082026-948",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04082026-948"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_03252026-945",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03252026-945"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_03252026-945",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03252026-945"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_03112026-942",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03112026-942"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_03112026-942",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03112026-942"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_02252026-940",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02252026-940"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_02252026-940",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02252026-940"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_02112026-934",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02112026-934"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_02112026-934",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02112026-934"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_01142026-927",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01142026-927"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_01142026-927",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01142026-927"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_09152026-976",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09152026-976"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_05192026-954",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05192026-954"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_03172026-943",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03172026-943"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_12012026-988",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_12012026-988"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_11042026-984",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_11042026-984"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_10062026-979",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10062026-979"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_09012026-973",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09012026-973"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_08042026-969",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_08042026-969"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_08042026-969",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_08042026-969"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_07072026-966",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_07072026-966"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_07072026-966",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_07072026-966"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_06022026-958",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06022026-958"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_06022026-958",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06022026-958"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_05052026-951",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05052026-951"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_05052026-951",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05052026-951"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_04072026-946",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04072026-946"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_04072026-946",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04072026-946"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_03032026-939",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03032026-939"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_03032026-939",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03032026-939"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_02032026-931",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02032026-931"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_02032026-931",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02032026-931"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Agenda/_01062026-926",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01062026-926"
+    },
+    {
+      "url": "http://www.rockinghamcountyva.gov/AgendaCenter/ViewFile/Minutes/_01062026-926",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01062026-926"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "board of supervisors meeting - 3 pm",
+      "holiday",
+      "motions day (circuit court)",
+      "misdemeanor appeals day (circuit court)",
+      "grand jury day (circuit court)",
+      "view all dates"
+    ],
+    "new_body_names": [
+      "public notice - strategic planning work session, december 3, 2026",
+      "public notice - board of supervisors joint work session, december 1, 2026",
+      "board of supervisors meeting - 3 pm",
+      "board of supervisors meeting - 3 pm read on...",
+      "misdemeanor appeals day (circuit court)",
+      "misdemeanor appeals day (circuit court) read on...",
+      "this is the agenda for the november 12, 2026, rockingham county board of supervisors meeting",
+      "this is the agenda for the october 28, 2026, rockingham county board of supervisors meeting.",
+      "this is the agenda for the october 14, 2026, rockingham county board of supervisors meeting.",
+      "this is the agenda for the september 23, 2026, rockingham county board of supervisors meeting.",
+      "this is the agenda for the september 9, 2026, rockingham county board of supervisors meeting.",
+      "this is the agenda for the august 26, 2026 rockingham county board of supervisors meeting",
+      "this is the agenda for the july 22, 2026, rockingham county board of supervisors meeting",
+      "this is the agenda and minutes for the july 8, 2026, rockingham county board of supervisors meeting",
+      "this is the agenda and minutes for the june 24, 2026 rockingham county board of supervisors meeting.",
+      "this is the agenda and minutes for the june 10, 2026 rockingham county board of supervisors meeting.",
+      "this is the agenda and minutes for the may 27, 2026, rockingham county board of supervisors meeting",
+      "this is the agenda for the may 13, 2026 rockingham county board of supervisors meeting",
+      "this is the agenda for the april 22, 2026, rockingham county board of supervisors meeting.",
+      "this is the agenda for the april 8, 2026, rockingham county board of supervisors meeting.",
+      "this is the agenda packet for the tuesday december 1, 2026 planning commission regular meeting.",
+      "this is the agenda packet for the wednesday november 4, 2026 planning commission regular meeting.",
+      "this is the agenda packet for the tuesday, october 6, 2026 planning commission regular meeting.",
+      "this is the agenda packet for the tuesday, september 1, 2026 planning commission regular meeting.",
+      "this is the agenda packet for the tuesday, august 4, 2026 planning commission regular meeting.",
+      "this is the agenda packet for the tuesday, july 7, 2026 planning commission regular meeting.",
+      "this is the agenda packet for the tuesday, june 2, 2026 planning commission regular meeting.",
+      "this is the agenda packet for the tuesday, may 5, 2026 planning commission regular meeting.",
+      "this is the agenda packet for the tuesday, april 7, 2026 planning commission regular meeting.",
+      "this is the agenda packet for the tuesday, march 3, 2026 planning commission regular meeting.",
+      "this is the agenda packet for the tuesday, january 6, 2026 planning commission regular meeting.",
+      "historical courthouse information",
+      "board of supervisors (3)"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

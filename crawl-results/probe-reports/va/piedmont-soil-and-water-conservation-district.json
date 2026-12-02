@@ -1,0 +1,53 @@
+{
+  "entity": {
+    "name": "PIEDMONT SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "158724"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Piedmont Soil & Water Conservation District",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Watershed Dams",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 2,
+    "by_category": {
+      "annual_report": 1,
+      "other": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://piedmontswcd.org/wp-content/uploads/2026/10/Piedmont-SWCD-Annual-Report-FY26-compressed.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" rel=\"noreferrer noopener\">here"
+    },
+    {
+      "url": "https://piedmontswcd.org/wp-content/uploads/2022/10/BMP-Brochure-FY22-23-copy-no-Brendon-1.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" rel=\"noopener\">Click here for the cost-share brochure!"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "piedmont soil & water conservation district",
+      "watershed dams"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

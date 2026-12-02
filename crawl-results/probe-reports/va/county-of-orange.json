@@ -1,0 +1,447 @@
+{
+  "entity": {
+    "name": "COUNTY OF ORANGE",
+    "state": "VA",
+    "census_id": "191746"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Planning Information View Planning Application & Project Statuses",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budgets View the Budget Roadmap",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Meeting Notification - Board of Supervisors' Regular Meeting:  December 1, 2026",
+      "type": "council",
+      "meetings_found": 4
+    },
+    {
+      "name": "Meeting Notification - December 3, 2026 Planning Commission Regular Meeting",
+      "type": "planning",
+      "meetings_found": 4
+    },
+    {
+      "name": "Board of Supervisors Regular Meeting",
+      "type": "council",
+      "meetings_found": 16
+    },
+    {
+      "name": "Planning Commission Regular Meeting",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "County Budget",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Vision",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Commissioner of the Revenue's Office",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Email the Commissioner's Office",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning and Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Email Planning and Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Email the Finance Department",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Barbara Miller",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Email Barbara Miller",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "John Watermolen",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Email John Watermolen",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "View the FY27 Adopted Budget Online",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Download a PDF Version of the FY27 Budget for Printing",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY27 One Page Budget Summary",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY27 Budget Adoption - Resolution May 12, 2026",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "View the FY26 Adopted Budget Online",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Download a PDF Version of the FY26 Budget for Printing",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "View the FY25 Adopted Budget Online",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Download a PDF Version of the FY25 Budget for Printing",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "View the FY24 Adopted Budget Online",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Download a PDF Version of the FY24 Budget for Printing",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "View the FY23 Adopted Budget Online",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Download a PDF Version of the FY23 Budget for Printing",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Distinguished Budget Presentation Award",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY27 Budget",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Previous Adopted Budgets",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "About the Orange County Budget",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "What is a fiscal year (FY)?",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Finance & Real Estate",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Assessment Reviews and Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "How are land use values determined?",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Meeting Notification - Board of Supervisors' Regular Meeting:  November 18, 2026",
+      "type": "council",
+      "meetings_found": 4
+    },
+    {
+      "name": "Press Release - Orange County Earns GFOA Distinguished Budget Presentation Award",
+      "type": "budget",
+      "meetings_found": 4
+    },
+    {
+      "name": "www.gfoa.org/budget-award",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "www.orangecountyva.gov/budget",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Meetings  (1)",
+      "type": "council",
+      "meetings_found": 28
+    },
+    {
+      "name": "Board of Supervisors Meetings",
+      "type": "council",
+      "meetings_found": 17
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 22,
+    "by_category": {
+      "agenda": 22,
+      "meeting_minutes": 11
+    },
+    "by_body": {
+      "Board of Supervisors Regular Meeting": 22
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Agenda/_05112021-689",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05112021-689"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Minutes/_05112021-689",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05112021-689"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Agenda/_04272021-686",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04272021-686"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Minutes/_04272021-686",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04272021-686"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Agenda/_04132021-682",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04132021-682"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Minutes/_04132021-682",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04132021-682"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Agenda/_03232021-679",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03232021-679"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Minutes/_03232021-679",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03232021-679"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Agenda/_03092021-676",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03092021-676"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Minutes/_03092021-676",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03092021-676"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Agenda/_02232021-673",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02232021-673"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Minutes/_02232021-673",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02232021-673"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Agenda/_02092021-670",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02092021-670"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Minutes/_02092021-670",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02092021-670"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Agenda/_01262021-668",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01262021-668"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Minutes/_01262021-668",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01262021-668"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Agenda/_01122021-666",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01122021-666"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Minutes/_01122021-666",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01122021-666"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Agenda/_05112021-690",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05112021-690"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Minutes/_05112021-690",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05112021-690"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Agenda/_04272021-687",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04272021-687"
+    },
+    {
+      "url": "http://www.orangecountyva.gov/AgendaCenter/ViewFile/Minutes/_04272021-687",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04272021-687"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "contact county staff",
+      "agendas & minutes access agendas & minutes",
+      "budgets view the budget roadmap",
+      "meeting notification - december 2, 2026 youth commission meeting",
+      "meeting notification - board of supervisors' regular meeting: december 1, 2026",
+      "meeting notification - december 3, 2026 planning commission regular meeting",
+      "view all meeting notices",
+      "view all press releases",
+      "parks & recreation tai chi fundamentals classes (sections i & ii)",
+      "public library - virtual author event with shelby forsythia",
+      "parks & recreation - gingerbread house contest entry form due date",
+      "parks & recreation - open play pickleball",
+      "parks & recreation - youth & adult karate classes",
+      "parks & recreation - women's pickleball clinic",
+      "email a staff member"
+    ],
+    "new_body_names": [
+      "planning information view planning application & project statuses",
+      "budgets view the budget roadmap",
+      "meeting notification - board of supervisors' regular meeting:  december 1, 2026",
+      "meeting notification - december 3, 2026 planning commission regular meeting",
+      "board of supervisors vision",
+      "commissioner of the revenue's office",
+      "email the commissioner's office",
+      "email planning and zoning",
+      "email the finance department",
+      "barbara miller",
+      "email barbara miller",
+      "john watermolen",
+      "email john watermolen",
+      "view the fy27 adopted budget online",
+      "download a pdf version of the fy27 budget for printing",
+      "fy27 one page budget summary",
+      "fy27 budget adoption - resolution may 12, 2026",
+      "view the fy26 adopted budget online",
+      "download a pdf version of the fy26 budget for printing",
+      "view the fy25 adopted budget online",
+      "download a pdf version of the fy25 budget for printing",
+      "view the fy24 adopted budget online",
+      "download a pdf version of the fy24 budget for printing",
+      "view the fy23 adopted budget online",
+      "download a pdf version of the fy23 budget for printing",
+      "distinguished budget presentation award",
+      "fy27 budget",
+      "previous adopted budgets",
+      "about the orange county budget",
+      "what is a fiscal year (fy)?",
+      "finance & real estate",
+      "assessment reviews and appeals",
+      "how are land use values determined?",
+      "meeting notification - board of supervisors' regular meeting:  november 18, 2026",
+      "press release - orange county earns gfoa distinguished budget presentation award",
+      "www.gfoa.org/budget-award",
+      "www.orangecountyva.gov/budget",
+      "board of supervisors meetings  (1)"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

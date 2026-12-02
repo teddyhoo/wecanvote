@@ -1,0 +1,72 @@
+{
+  "entity": {
+    "name": "COUNTY OF CRAIG",
+    "state": "VA",
+    "census_id": "187850"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Board of Supervisors  (1)",
+      "type": "council",
+      "meetings_found": 10
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 24
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 2,
+    "by_category": {
+      "agenda": 2,
+      "meeting_minutes": 1
+    },
+    "by_body": {
+      "Board of Supervisors Meeting": 2
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://va-craigcounty.civicplus.com/AgendaCenter/ViewFile/Agenda/_05072026-46",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05072026-46"
+    },
+    {
+      "url": "https://va-craigcounty.civicplus.com/AgendaCenter/ViewFile/Minutes/_05072026-46",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05072026-46"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "farmers market",
+      "tourism commission",
+      "craig county christmas parade",
+      "christmas eve- all county offices + transfer stations are closed",
+      "christmas day- all county offices + transfer stations are closed"
+    ],
+    "new_body_names": [
+      "board of supervisors  (1)"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

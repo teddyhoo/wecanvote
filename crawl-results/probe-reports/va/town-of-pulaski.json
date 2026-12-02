@@ -1,0 +1,268 @@
+{
+  "entity": {
+    "name": "TOWN OF PULASKI",
+    "state": "VA",
+    "census_id": "136042"
+  },
+  "platforms_detected": [
+    "Municode",
+    "Laserfiche",
+    "municode",
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Council Meetings & Agendas",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Applications and Resoures",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town of Pulaski Zoning Map",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Architectural Review Board",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer Service",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Garbage Collection",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Train Station Venue Rental",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Information",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Minutes & Agendas",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Public Hearing- Parks & Trails",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Applications",
+      "type": "zoning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 23,
+    "by_category": {
+      "other": 9,
+      "budget_finance": 7,
+      "department": 14,
+      "zoning_permitting": 1,
+      "audit": 3
+    },
+    "by_body": {
+      "Budget/Finance Section": 20
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/Rate and fee schedule.pdf?t=202608281026460",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Schedule of Rates/Fees - FY 2026-2027"
+    },
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/Documents/Departments/Finance/Town of Pulaski 6.30.2025.pdf?t=202602040958070",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 2025 Town of Pulaski Annual Financial Report"
+    },
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/Documents/Departments/Finance/Copy of FINAL RATES FOR 2025 2026.pdf?t=202507011308520",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Schedule of Rates/Fees - FY 2025-2026"
+    },
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/Documents/Departments/Finance/Rate and Fee Schedule FY25.pdf?t=202504080832070",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Schedule of Rates/Fees - FY 2024-2025"
+    },
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/TOP AUDIT FY2025.pdf?t=202607141526030",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Audit - Fiscal Year 2025"
+    },
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/Town of Pulaski 6.30.24.pdf?t=202607141526580",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Audit - Fiscal Year 2024"
+    },
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/Town of Pulaski 6.30.23.pdf?t=202607141527310",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Audit - Fiscal Year 2023"
+    },
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/Documents/Departments/Finance/New Virginia Local Transient Occupancy Tax Return 2025.pdf?t=202504080835490",
+      "priority": 8,
+      "category": "department",
+      "title": "target=\"_blank\">Transient Occupancy Form"
+    },
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/Documents/Departments/Building Permit Rates Fees/building-permit-rates-fees-2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Building Permit Rates & Fees"
+    },
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/Proposed 2023 Comp Plan (1).pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">ToP Comprehensive Plan"
+    },
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/Documents/Information/Phase II Environmental Site Assessment Report- Peak Creek.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Phase II Environmental Site Assessment Report- Peak Creek"
+    },
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/Documents/Departments/Finance/ACH PAYMENT AUTHORIZATION FORM.pdf?t=202506301206570",
+      "priority": 1,
+      "category": "department",
+      "title": "target=\"_blank\">Automatic Clearing House (ACH) Payment Authorization Form"
+    },
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/Documents/Departments/Finance/DISCONNECT SERVICE.pdf?t=202504080833460",
+      "priority": 1,
+      "category": "department",
+      "title": "target=\"_blank\">Utility Service Termination Form"
+    },
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/Documents/Departments/Finance/CHANGE OF ADDRESS-NAME.pdf?t=202504080834300",
+      "priority": 1,
+      "category": "department",
+      "title": "target=\"_blank\">Change of Address Form"
+    },
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/Documents/Departments/Finance/LEAK ADJUSTMENT FORM 112023.pdf?t=202504080836270",
+      "priority": 1,
+      "category": "department",
+      "title": "target=\"_blank\">Leak Adjustment Form"
+    },
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/Documents/Departments/Finance/meals tax form.pdf?t=202504080837110",
+      "priority": 1,
+      "category": "department",
+      "title": "target=\"_blank\">Meals Tax Form"
+    },
+    {
+      "url": "http://www.pulaskitown.org/departments/finance/Documents/Departments/Finance/TOWN OF PULASKI VIRGINIA CIGG TAX FORM.pdf?t=202504080837510",
+      "priority": 1,
+      "category": "department",
+      "title": "target=\"_blank\">Cigarette Tax Form"
+    },
+    {
+      "url": "http://www.pulaskitown.org/information/Documents/Departments/Building Permit Rates Fees/building-permit-rates-fees-2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Building Permit Rates & Fees"
+    },
+    {
+      "url": "http://www.pulaskitown.org/information/Proposed 2023 Comp Plan (1).pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">ToP Comprehensive Plan"
+    },
+    {
+      "url": "http://www.pulaskitown.org/information/Documents/Information/Phase II Environmental Site Assessment Report- Peak Creek.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Phase II Environmental Site Assessment Report- Peak Creek"
+    },
+    {
+      "url": "http://www.pulaskitown.org/Documents/Departments/Building Permit Rates Fees/building-permit-rates-fees-2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Building Permit Rates & Fees"
+    },
+    {
+      "url": "http://www.pulaskitown.org/Proposed 2023 Comp Plan (1).pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">ToP Comprehensive Plan"
+    },
+    {
+      "url": "http://www.pulaskitown.org/Documents/Information/Phase II Environmental Site Assessment Report- Peak Creek.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Phase II Environmental Site Assessment Report- Peak Creek"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "boards, commissions, and committees"
+    ],
+    "new_body_names": [
+      "council meetings & agendas",
+      "zoning applications and resoures",
+      "town of pulaski zoning map",
+      "historic train station venue rental",
+      "council minutes & agendas",
+      "town council public hearing- parks & trails"
+    ],
+    "new_document_terms": [
+      "target=\"_blank\">schedule of rates/fees - fy 2026-2027",
+      "target=\"_blank\">fy 2025 town of pulaski annual financial report",
+      "target=\"_blank\">schedule of rates/fees - fy 2025-2026",
+      "target=\"_blank\">schedule of rates/fees - fy 2024-2025",
+      "target=\"_blank\">transient occupancy form",
+      "target=\"_blank\">audit - fiscal year 2025",
+      "target=\"_blank\">audit - fiscal year 2024",
+      "target=\"_blank\">audit - fiscal year 2023"
+    ],
+    "new_url_patterns": []
+  }
+}

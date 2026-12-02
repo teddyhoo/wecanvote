@@ -1,0 +1,238 @@
+{
+  "entity": {
+    "name": "HAMPTON ROADS TRANSPORTATION ACCOUNTABILITY COMMISSION",
+    "state": "VA",
+    "census_id": "248949"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 3
+    },
+    {
+      "name": "September 17, 2026 Agenda Item 6F - Primary & Secondary Roads Legislation - Adopted Alternate Motion",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget and Finance",
+      "type": "budget",
+      "meetings_found": 3
+    },
+    {
+      "name": "Finance Committee",
+      "type": "budget",
+      "meetings_found": 40
+    },
+    {
+      "name": "Budget & Finance",
+      "type": "budget",
+      "meetings_found": 3
+    },
+    {
+      "name": "FY26 HRTAC Project and Administrative Budget - Amended June 12, 2025",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Hampton Roads Regional Transit Fund (HRRTF) 2045 Long Range Plan of Finance - Approved June 12, 2025",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY25 Administrative and Project Development Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY25-30 Plan of Finance Update - Hampton Roads Transit Fund and Hampton Roads Regional Transit Fund",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Approved FY24 HRTAC Administrative and Project Development Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY24-FY30 Plan of Finance Update - Six Year Operating and Capital Program of Projects - HRRTF",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Approved Fiscal Year 2023 HRTAC Administrative and Project Development Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "HRTAC 2045 Long Range Plan of Finance Update - Approved June 16, 2022 (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "HRTAC Fiscal Year 2023 to 2028 Funding Plan of Finance - Updated June 16, 2022 (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Approved Administrative and Project Development Budget - Amendment (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Approved Administrative and Project Development Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "HRTAC 2045 Long Range Plan of Finance (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "HRTAC 2045 Long Range Plan of Finance Amendment (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "HRTAC Fiscal Year 2020 to 2026 Plan of Finance - Amendment (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "HRTAC Operating Budget - Adopted (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "HRTAC Operating Budget - Amendment (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "HRTAC Fiscal Year 2019 to 2024 Plan of Finance - Amendment (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "HRTAC 2045 Long Range Plan of Finance Update - Adopted",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "HRTAC 2040 Long Range Plan of Finance - Update (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "HRTAC 2045 Long Range Plan of Finance - Adopted (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "HRTAC 2045 Long Range Plan of Finance - Amendment (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "HRTAC Fiscal Year 2018 to 2023 Long Range Plan of Finance - Update (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "HRTAC Fiscal Year 2019 to 2024 Plan of Finance - Adopted (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "HRTAC Operating Budget - Approved (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2017 HRTAC Operating Budget - Approved (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2016 HRTAC Operating Budget - Amendment (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2016 HRTAC Operating Budget - Approved (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2015 HRTAC Operating Budget - Approved (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2016-05: Endorsing Proposed Legislation (PDF)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "2014-01: Resolution to Clarify Actions Taken Approving the Fiscal Year 2015 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "about hrtac",
+      "september 17, 2026 agenda item 6f - primary & secondary roads legislation - adopted alternate motion",
+      "agenda 7b - vdot project updates - presentation",
+      "september 17, 2026 hrtac regular commission meeting agenda",
+      "november 30, 2026 hrtac special commission meeting - agenda"
+    ],
+    "new_body_names": [
+      "september 17, 2026 agenda item 6f - primary & secondary roads legislation - adopted alternate motion",
+      "budget and finance",
+      "fy26 hrtac project and administrative budget - amended june 12, 2025",
+      "hampton roads regional transit fund (hrrtf) 2045 long range plan of finance - approved june 12, 2025",
+      "fy25 administrative and project development budget",
+      "fy25-30 plan of finance update - hampton roads transit fund and hampton roads regional transit fund",
+      "approved fy24 hrtac administrative and project development budget",
+      "fy24-fy30 plan of finance update - six year operating and capital program of projects - hrrtf",
+      "approved fiscal year 2023 hrtac administrative and project development budget (pdf)",
+      "hrtac 2045 long range plan of finance update - approved june 16, 2022 (pdf)",
+      "hrtac fiscal year 2023 to 2028 funding plan of finance - updated june 16, 2022 (pdf)",
+      "approved administrative and project development budget - amendment (pdf)",
+      "approved administrative and project development budget (pdf)",
+      "hrtac 2045 long range plan of finance (pdf)",
+      "hrtac 2045 long range plan of finance amendment (pdf)",
+      "hrtac fiscal year 2020 to 2026 plan of finance - amendment (pdf)",
+      "hrtac operating budget - adopted (pdf)",
+      "hrtac operating budget - amendment (pdf)",
+      "hrtac fiscal year 2019 to 2024 plan of finance - amendment (pdf)",
+      "hrtac 2045 long range plan of finance update - adopted",
+      "hrtac 2040 long range plan of finance - update (pdf)",
+      "hrtac 2045 long range plan of finance - adopted (pdf)",
+      "hrtac 2045 long range plan of finance - amendment (pdf)",
+      "hrtac fiscal year 2018 to 2023 long range plan of finance - update (pdf)",
+      "hrtac fiscal year 2019 to 2024 plan of finance - adopted (pdf)",
+      "hrtac operating budget - approved (pdf)",
+      "fiscal year 2017 hrtac operating budget - approved (pdf)",
+      "2016 hrtac operating budget - amendment (pdf)",
+      "2016 hrtac operating budget - approved (pdf)",
+      "2015 hrtac operating budget - approved (pdf)",
+      "2016-05: endorsing proposed legislation (pdf)",
+      "2014-01: resolution to clarify actions taken approving the fiscal year 2015 budget (pdf)"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

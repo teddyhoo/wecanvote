@@ -1,0 +1,136 @@
+{
+  "entity": {
+    "name": "COUNTY OF ESSEX",
+    "state": "VA",
+    "census_id": "136007"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Budget Information",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Work Session",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Board of Supervisors Regular Meeting",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Adopted County Budgets",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Adoption Schedules",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Advertisements",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historical Budget Information",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Proposed New Fiscal Year County Government Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budgets & Audits",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2026 to 27 Budget Adoption Schedule (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2026 to 27 Budget Advertisement (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2026 to 27 Proposed Budget for Public Hearing (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Resolution 25-012 FY2026 Budget and Tax Rate Approval (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Contact the Finance Department",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance Department",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Organizational Meeting",
+      "type": "council",
+      "meetings_found": 33
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "essex county real estate and personal property taxes due december 7, 2026",
+      "board of supervisors work session",
+      "airport authority meeting"
+    ],
+    "new_body_names": [
+      "board of supervisors work session",
+      "adopted county budgets",
+      "budget adoption schedules",
+      "budget advertisements",
+      "historical budget information",
+      "proposed new fiscal year county government budget",
+      "budgets & audits",
+      "fy 2026 to 27 budget adoption schedule (pdf)",
+      "fy 2026 to 27 budget advertisement (pdf)",
+      "fy 2026 to 27 proposed budget for public hearing (pdf)",
+      "resolution 25-012 fy2026 budget and tax rate approval (pdf)",
+      "contact the finance department",
+      "finance department",
+      "board of supervisors organizational meeting"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "entity": {
+    "name": "TOWN OF ROCKY MOUNT",
+    "state": "VA",
+    "census_id": "136030"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "utility payments & billing Learn More",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Voluntary Water Conservation Request",
+      "type": "utility",
+      "meetings_found": 2
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Planning Commission Read On",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Zoning Appeals Read On",
+      "type": "zoning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Town Council Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Town Council Meeting Read On",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "UTILITY BILLS & PAYMENTS",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "utility@rockymountva.org",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Instructions to Register and Access Your Existing Utility Account Online (PDF)",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Permit/Zoning Compliance (PDF)",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Application for Rezoning/Special Use/Exception/Variance (PDF)",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning and Subdivision Ordinance (PDF)",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Map (PDF)",
+      "type": "zoning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "farmers market learn more",
+      "business learn more",
+      "utility payments & billing learn more",
+      "forms & applications learn more",
+      "interactive map learn more",
+      "christmas holiday solid waste schedule",
+      "view all spotlights",
+      "citizen announcements",
+      "solid waste collection"
+    ],
+    "new_body_names": [
+      "utility payments & billing learn more",
+      "voluntary water conservation request",
+      "planning commission read on",
+      "utility bills & payments",
+      "utility@rockymountva.org",
+      "instructions to register and access your existing utility account online (pdf)",
+      "zoning permit/zoning compliance (pdf)",
+      "application for rezoning/special use/exception/variance (pdf)",
+      "zoning and subdivision ordinance (pdf)",
+      "zoning map (pdf)"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

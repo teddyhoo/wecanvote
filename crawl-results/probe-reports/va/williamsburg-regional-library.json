@@ -1,0 +1,58 @@
+{
+  "entity": {
+    "name": "WILLIAMSBURG REGIONAL LIBRARY",
+    "state": "VA",
+    "census_id": "158757"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Trustees",
+      "type": "council",
+      "meetings_found": 4
+    },
+    {
+      "name": "WRL Board of Trustees",
+      "type": "council",
+      "meetings_found": 4
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 2,
+    "by_category": {
+      "agenda": 2,
+      "meeting_minutes": 1
+    },
+    "by_body": {
+      "Board of Trustees": 2
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://WWW.WRL.ORG/AgendaCenter/ViewFile/Agenda/_05272026-47",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05272026-47"
+    },
+    {
+      "url": "http://WWW.WRL.ORG/AgendaCenter/ViewFile/Minutes/_05272026-47",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05272026-47"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "reserve a room",
+      "fax, print, notary",
+      "sign up for a newsletter get emails about events, books, films and more"
+    ],
+    "new_body_names": [
+      "wrl board of trustees"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

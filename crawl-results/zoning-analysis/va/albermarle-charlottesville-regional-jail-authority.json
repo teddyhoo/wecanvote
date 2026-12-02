@@ -1,0 +1,351 @@
+{
+  "entity_slug": "albermarle-charlottesville-regional-jail-authority",
+  "state": "VA",
+  "matter_count": 7,
+  "matters": [
+    {
+      "matter_id": "t",
+      "alternate_ids": [],
+      "entity": {
+        "name": "ALBERMARLE-CHARLOTTESVILLE REGIONAL JAIL AUTHORITY",
+        "state": "VA",
+        "census_id": "195490"
+      },
+      "request_type": "subdivision",
+      "applicant": {},
+      "property": {
+        "parcel_id": "g"
+      },
+      "description": "AMENDED AND RESTATED ALBEMARLE-CHARLOTTESVILLE REGIONAL JAIL AUTHORITY SERVICE AGREEMENT By and Among THE COUNTY OF ALBEMARLE, THE COUNTY OF NELSON and THE CITY OF CHARLOTTESVILLE and THE ALBEMARLE-CH",
+      "events": [
+        {
+          "date": "",
+          "body": "",
+          "action_type": "other",
+          "description": "AMENDED AND RESTATED ALBEMARLE-CHARLOTTESVILLE REGIONAL JAIL AUTHORITY SERVICE AGREEMENT By and Among THE COUNTY OF ALBEMARLE, THE COUNTY OF NELSON and THE CITY OF CHARLOTTESVILLE and THE ALBEMARLE-CH",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.acrj.org/_files/ugd/98d94a_9b39437e17c94a169004c8327f781181.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.acrj.org/_files/ugd/98d94a_9b39437e17c94a169004c8327f781181.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.5
+    },
+    {
+      "matter_id": "FY",
+      "alternate_ids": [],
+      "entity": {
+        "name": "ALBERMARLE-CHARLOTTESVILLE REGIONAL JAIL AUTHORITY",
+        "state": "VA",
+        "census_id": "195490"
+      },
+      "request_type": "variance",
+      "applicant": {},
+      "property": {},
+      "description": "Albemarle \u2013 Charlottesville Regional Jail Community Meeting 3 Charlottesville, Virginia October 6, 2021",
+      "events": [
+        {
+          "date": "",
+          "body": "",
+          "action_type": "other",
+          "description": "Albemarle \u2013 Charlottesville Regional Jail Community Meeting 3 Charlottesville, Virginia October 6, 2021",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.acrj.org/_files/ugd/98d94a_32c57ccd033349e69fe2358a58928d87.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.acrj.org/_files/ugd/98d94a_32c57ccd033349e69fe2358a58928d87.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.5
+    },
+    {
+      "matter_id": "SYNTH-E9EDBB74",
+      "alternate_ids": [],
+      "entity": {
+        "name": "ALBERMARLE-CHARLOTTESVILLE REGIONAL JAIL AUTHORITY",
+        "state": "VA",
+        "census_id": "195490"
+      },
+      "request_type": "other",
+      "applicant": {
+        "name": "and an"
+      },
+      "property": {},
+      "description": "ENERGY SAVING PERFORMANCE CONTRACTING (ESPC) VIRGINIA ENERGY MANAGEMENT PROGRAM September 2026 PRESENTED BY: Mason Trimble VEMP Coordinator, Virginia Energy",
+      "events": [
+        {
+          "date": "",
+          "body": "",
+          "action_type": "other",
+          "description": "ENERGY SAVING PERFORMANCE CONTRACTING (ESPC) VIRGINIA ENERGY MANAGEMENT PROGRAM September 2026 PRESENTED BY: Mason Trimble VEMP Coordinator, Virginia Energy",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.acrj.org/_files/ugd/98d94a_0db792e01a3c477ea40f2769ce848397.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.acrj.org/_files/ugd/98d94a_0db792e01a3c477ea40f2769ce848397.pdf"
+        },
+        {
+          "date": "",
+          "body": "",
+          "action_type": "other",
+          "description": "Project Description Overview Expansion & Renovation We are pleased to provide the enclosed estimate of probable cost for the Albemarle Charlottesville Regional Jail project located in Charlottesville,",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.acrj.org/_files/ugd/98d94a_e4850f7b08754f668a2ad1ba948c6909.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.acrj.org/_files/ugd/98d94a_e4850f7b08754f668a2ad1ba948c6909.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.15
+    },
+    {
+      "matter_id": "SYNTH-EA2A8571",
+      "alternate_ids": [
+        "SYNTH-62F44DF1"
+      ],
+      "entity": {
+        "name": "ALBERMARLE-CHARLOTTESVILLE REGIONAL JAIL AUTHORITY",
+        "state": "VA",
+        "census_id": "195490"
+      },
+      "request_type": "rezoning",
+      "applicant": {
+        "name": "INFO: TMP 77-11A 07700-00-00-011A0",
+        "representative": "PERSON:MARTIN KUMER"
+      },
+      "property": {
+        "address": "160 PEREGORY LANE IN THE COUNTY OF ALBEMARLE, VIRGINIA. PUBLI",
+        "parcel_id": "PARCEL",
+        "current_zoning": "ORDINANCE,",
+        "acreage": 1.02
+      },
+      "description": "ALBEMARLE COUNTY REGIONAL JAIL SITE VICINITY MAP SCALE: 1\"=500' CIVIL ENGINEER 1001 BOULDERS PARKWAY, SUITE 300 CONTACT PERSON: THAD RICH RICHMOND, VIRGINIA 23225 PHONE: 804.200.6500 EMAIL: Thad.Rich@",
+      "events": [
+        {
+          "date": "",
+          "body": "",
+          "action_type": "other",
+          "description": "ALBEMARLE COUNTY REGIONAL JAIL SITE VICINITY MAP SCALE: 1\"=500' CIVIL ENGINEER 1001 BOULDERS PARKWAY, SUITE 300 CONTACT PERSON: THAD RICH RICHMOND, VIRGINIA 23225 PHONE: 804.200.6500 EMAIL: Thad.Rich@",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.acrj.org/_files/ugd/98d94a_e045c0dabc20454aa7f1f4329600489e.pdf",
+              "title": "18",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.acrj.org/_files/ugd/98d94a_e045c0dabc20454aa7f1f4329600489e.pdf"
+        },
+        {
+          "date": "",
+          "body": "",
+          "action_type": "other",
+          "description": "ALBEMARLE COUNTY REGIONAL JAIL SITE VICINITY MAP SCALE: 1\"=500' CIVIL ENGINEER 1001 BOULDERS PARKWAY, SUITE 300 CONTACT PERSON: THAD RICH RICHMOND, VIRGINIA 23225 PHONE: 804.200.6500 EMAIL: Thad.Rich@",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.acrj.org/_files/ugd/98d94a_f7e8e7d802ad4024bf4d4fabebc334aa.pdf",
+              "title": "Layout1 (4)",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.acrj.org/_files/ugd/98d94a_f7e8e7d802ad4024bf4d4fabebc334aa.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.5
+    },
+    {
+      "matter_id": "SYNTH-24A4D5DC",
+      "alternate_ids": [],
+      "entity": {
+        "name": "ALBERMARLE-CHARLOTTESVILLE REGIONAL JAIL AUTHORITY",
+        "state": "VA",
+        "census_id": "195490"
+      },
+      "request_type": "variance",
+      "applicant": {},
+      "property": {},
+      "description": "Albemarle-Charlottesville Regional Jail Statement of Revenues, Expenditures and Changes in Net Position Eleventh Month Period Ended May 31, 2024 (Unaudited) % Budget FY24 Projected Recognized Budget V",
+      "events": [
+        {
+          "date": "",
+          "body": "",
+          "action_type": "other",
+          "description": "Albemarle-Charlottesville Regional Jail Statement of Revenues, Expenditures and Changes in Net Position Eleventh Month Period Ended May 31, 2024 (Unaudited) % Budget FY24 Projected Recognized Budget V",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.acrj.org/_files/ugd/98d94a_3b0e846fea6f447f882e30579f0793b0.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.acrj.org/_files/ugd/98d94a_3b0e846fea6f447f882e30579f0793b0.pdf"
+        },
+        {
+          "date": "",
+          "body": "",
+          "action_type": "other",
+          "description": "R , F , C A , PLLC OBINSON ARMER OX SSOCIATES Certified Public Accountants Communication with Those Charged with Governance To the Board Members Albemarle-Charlottesville Regional Jail We have audited",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.acrj.org/_files/ugd/98d94a_ecfef31a86844d23b532d538a1a380cd.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.acrj.org/_files/ugd/98d94a_ecfef31a86844d23b532d538a1a380cd.pdf"
+        },
+        {
+          "date": "",
+          "body": "",
+          "action_type": "recommendation",
+          "description": "Upon being notified that the 25% reimbursement from the state had been approved, a Request for Proposal, RFP, was published for architecture and engineering services September 1, 2023. The RFP was iss",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.acrj.org/_files/ugd/98d94a_e29fc362a68140b8bcc66a876360d144.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.acrj.org/_files/ugd/98d94a_e29fc362a68140b8bcc66a876360d144.pdf"
+        },
+        {
+          "date": "",
+          "body": "",
+          "action_type": "other",
+          "description": "1.) Do you feel the pace of making the request for government funding has been appropriate? The pace of the ACRJ project is determined by the Community Based Corrections Plan (CBCP) timeline and the G",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.acrj.org/_files/ugd/98d94a_291ce6efb5854a9ab725def1b9298ae0.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.acrj.org/_files/ugd/98d94a_291ce6efb5854a9ab725def1b9298ae0.pdf"
+        },
+        {
+          "date": "",
+          "body": "",
+          "action_type": "work_session",
+          "description": "\u2022 This is the third in a series of annual reports generated by the Criminal Justice Planner, documenting trends in various key metrics at the Albemarle- Charlottesville Regional Jail (ACRJ). \u2022 These k",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.acrj.org/_files/ugd/98d94a_839c79a9359541cda500b6aad8a6b284.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.acrj.org/_files/ugd/98d94a_839c79a9359541cda500b6aad8a6b284.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.2
+    },
+    {
+      "matter_id": "SYNTH-26C1E0A6",
+      "alternate_ids": [],
+      "entity": {
+        "name": "ALBERMARLE-CHARLOTTESVILLE REGIONAL JAIL AUTHORITY",
+        "state": "VA",
+        "census_id": "195490"
+      },
+      "request_type": "rezoning",
+      "applicant": {
+        "name": "FF&E and other soft cost items"
+      },
+      "property": {},
+      "description": "Project Description Overview Expansion & Renovation We are pleased to provide the enclosed estimate of probable cost for the Albemarle Charlottesville Regional Jail project located in Charlottesville,",
+      "events": [
+        {
+          "date": "",
+          "body": "",
+          "action_type": "work_session",
+          "description": "Project Description Overview Expansion & Renovation We are pleased to provide the enclosed estimate of probable cost for the Albemarle Charlottesville Regional Jail project located in Charlottesville,",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.acrj.org/_files/ugd/98d94a_3bba5baa9dc646c4871dd1cd5cf1fdfb.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.acrj.org/_files/ugd/98d94a_3bba5baa9dc646c4871dd1cd5cf1fdfb.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.35
+    },
+    {
+      "matter_id": "SYNTH-DE726FBB",
+      "alternate_ids": [],
+      "entity": {
+        "name": "ALBERMARLE-CHARLOTTESVILLE REGIONAL JAIL AUTHORITY",
+        "state": "VA",
+        "census_id": "195490"
+      },
+      "request_type": "site_plan",
+      "applicant": {},
+      "property": {},
+      "description": "Facility Overview Preliminary Planning Forecast Preliminary Planning Forecast Renovation Preliminary Planning Forecast Multi-purpose Multi-purpose shared Budget VADOC PART I FORMULA LOW MEDIUM HIGH ME",
+      "events": [
+        {
+          "date": "",
+          "body": "",
+          "action_type": "other",
+          "description": "Facility Overview Preliminary Planning Forecast Preliminary Planning Forecast Renovation Preliminary Planning Forecast Multi-purpose Multi-purpose shared Budget VADOC PART I FORMULA LOW MEDIUM HIGH ME",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.acrj.org/_files/ugd/98d94a_b3480a27d6154d7993b7c9655170c42b.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.acrj.org/_files/ugd/98d94a_b3480a27d6154d7993b7c9655170c42b.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.2
+    }
+  ]
+}

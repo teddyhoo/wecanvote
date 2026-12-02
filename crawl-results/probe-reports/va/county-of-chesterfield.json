@@ -1,0 +1,322 @@
+{
+  "entity": {
+    "name": "COUNTY OF CHESTERFIELD",
+    "state": "VA",
+    "census_id": "194525"
+  },
+  "platforms_detected": [
+    "CivicClerk",
+    "civicclerk",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Active Development and Zoning Cases",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Ride the Clover Dale Zone LINK Microtransit",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Learn about Clover Dale Zone LINK Microtransit",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chesterfield and Better Housing Coalition Advance Plans for New Neighborhood at Windmill Ridge",
+      "type": "housing",
+      "meetings_found": 5
+    },
+    {
+      "name": "Henricus Historical Park to Temporarily Close for Dutch Gap Improvements",
+      "type": "historic",
+      "meetings_found": 4
+    },
+    {
+      "name": "Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Meeting Read On",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Read On",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chesterfield Emergency Planning Committee",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chesterfield Emergency Planning Committee Read On",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Audit and Finance Committee",
+      "type": "budget",
+      "meetings_found": 24
+    },
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 24
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "School Board",
+      "type": "school",
+      "meetings_found": 0
+    },
+    {
+      "name": "Email Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "zoning ordinance",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "how to petition or appeal to the BZA",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Emergency Planning and Community Right-to-Know Act (EPCRA)",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Appeals Panel Pursuant to Virginia Set-Off Debt",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Appomattox River Water Authority",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Audit and Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Building and Fire Code Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Citizens' Budget Advisory Committee",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Crater Planning District Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Personnel Appeals Board",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Preservation Committee",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Sawmill Community Development Authority Board",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "South Central Wastewater Authority",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Tri-Cities Area Metropolitan Planning Organization",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget and Performance Management",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Email Budget and Performance Management",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Email the Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Internal Audit",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Email Internal Audit",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historical Programs",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Community Development",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Housing Resources and Employment Support",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chesapeake Bay Preservation Areas",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Stormwater Management Program",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Quality",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Drinking Water and Water Resources",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Meter Technology - Track Water Usage, Cross-Connection, Backflow",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Utilities Water Outage Map",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Arboretum",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Strategic Technology Planning and Budgeting",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "History of the Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Business Taxes, Rates and Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "board of supervisors meeting",
+      "chesterfield emergency planning committee",
+      "parks and recreation advisory commission (prac)",
+      "public records (foia)"
+    ],
+    "new_body_names": [
+      "active development and zoning cases",
+      "ride the clover dale zone link microtransit",
+      "learn about clover dale zone link microtransit",
+      "chesterfield and better housing coalition advance plans for new neighborhood at windmill ridge",
+      "henricus historical park to temporarily close for dutch gap improvements",
+      "board of supervisors meeting",
+      "board of supervisors meeting read on",
+      "board of zoning appeals read on",
+      "chesterfield emergency planning committee",
+      "chesterfield emergency planning committee read on",
+      "audit and finance committee",
+      "email planning",
+      "how to petition or appeal to the bza",
+      "emergency planning and community right-to-know act (epcra)",
+      "appeals panel pursuant to virginia set-off debt",
+      "appomattox river water authority",
+      "audit and finance",
+      "board of building and fire code appeals",
+      "citizens' budget advisory committee",
+      "crater planning district commission",
+      "personnel appeals board",
+      "preservation committee",
+      "sawmill community development authority board",
+      "south central wastewater authority",
+      "tri-cities area metropolitan planning organization",
+      "budget and performance management",
+      "email budget and performance management",
+      "email the commissioner of the revenue",
+      "internal audit",
+      "email internal audit",
+      "historical programs",
+      "housing resources and employment support",
+      "chesapeake bay preservation areas",
+      "drinking water and water resources",
+      "meter technology - track water usage, cross-connection, backflow",
+      "utilities water outage map",
+      "arboretum",
+      "strategic technology planning and budgeting",
+      "history of the board of supervisors",
+      "business taxes, rates and appeals"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

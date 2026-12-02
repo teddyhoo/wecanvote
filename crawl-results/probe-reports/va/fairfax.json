@@ -67,7 +67,7 @@
     {
       "name": "Budget",
       "type": "budget",
-      "meetings_found": 5
+      "meetings_found": 50
     },
     {
       "name": "Housing Solutions",
@@ -212,7 +212,7 @@
     {
       "name": "Audit Committee",
       "type": "budget",
-      "meetings_found": 5
+      "meetings_found": 18
     },
     {
       "name": "Quarterly Auditor's Reports",
@@ -246,15 +246,16 @@
     }
   ],
   "document_inventory": {
-    "total_documents": 6,
+    "total_documents": 116,
     "by_category": {
-      "budget_finance": 4,
+      "budget_finance": 114,
+      "ordinance": 5,
       "agenda": 1,
       "zoning_permitting": 1,
       "other": 1
     },
     "by_body": {
-      "Budget": 3,
+      "Budget": 113,
       "Board of Supervisors Environmental Committee Meeting: Dec. 1, 2026": 1,
       "Budget/Finance Section": 2
     }
@@ -279,6 +280,666 @@
       "title": "fy2026-adopted-package.pdf"
     },
     {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/Documents/fy2026/fy2026-addon-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2026-addon-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/Documents/fy2025/fy2025-adopted-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2025-adopted-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/Documents/fy2025/Fiscal%20Year%202025%20Budget%20Mark-up%20Package%204-30-24.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Fiscal Year 2025 Budget Mark-up Package 4-30-24.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/Documents/fy2025/fy2025-addon-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2025-addon-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2024/2023-05-08_BOS_FY-2024-Adopted-Budget-Package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "2023-05-08_BOS_FY-2024-Adopted-Budget-Package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2024/Fiscal%20Year%202024%20Budget%20Mark-up%20Package%205-2-23.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Fiscal Year 2024 Budget Mark-up Package 5-2-23.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2024/fy2024-addon-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2024-addon-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2023/fy2023-adopted-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2023-adopted-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2022/Fiscal%20Year%202023%20Budget%20Mark-up%20Package%204-26-22.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Fiscal Year 2023 Budget Mark-up Package 4-26-22.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2023/fy2023-addon-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2023-addon-package.pdf"
+    },
+    {
+      "url": "https://www.fairfaxcounty.gov/budget/sites/budget/files/assets/documents/fy2022/fy2022-adopted-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2022-adopted-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2022/FY-2022-Budget-Mark-up.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2022-Budget-Mark-up.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2022/fy2022-addon-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2022-addon-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2021/fy-2021-adopted-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy-2021-adopted-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2021/adopted/fy-2021-budget-mark-up-final.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy-2021-budget-mark-up-final.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2020/FY-2020-Adopted-Package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2020-Adopted-Package.pdf"
+    },
+    {
+      "url": "https://www.fairfaxcounty.gov/budget/sites/budget/files/assets/documents/fy2020/adopted/fy-2020-budget-mark-up-final.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy-2020-budget-mark-up-final.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2020/fy2020-addon-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2020-addon-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2019/adopted/fy2019-budget-mark-up-package-final.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2019-budget-mark-up-package-final.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2019/fy2019-addon-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2019-addon-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2018/adopted/fy2018_adopted_budget_package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2018_adopted_budget_package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2018/adopted/fy2018-fy2019-budget-guidance.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2018-fy2019-budget-guidance.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2018/adopted/fy2018-budget-reductions.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2018-budget-reductions.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2018/advertised/citizens-guide.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "citizens-guide.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2018/adopted/fy2018-fy2019-tax-rates-fees.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2018-fy2019-tax-rates-fees.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2018/adopted/overview.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "overview.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2018/adopted/volume1.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "volume1.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2018/adopted/volume2.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "volume2.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2018/adopted/CIP.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "CIP.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2018/adopted/volume1/where_from_pie_chart.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "where_from_pie_chart.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2018/adopted/volume1/where_goes_pie_chart.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "where_goes_pie_chart.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2018/adopted/fy2018-budget-mark-up-package-final-04-25-2017.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2018-budget-mark-up-package-final-04-25-2017.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2018/adopted/fy2018-addon-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2018-addon-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2017/fy2017-adopted-budget-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2017-adopted-budget-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2017/fy2017-fy2018-budget-guidance.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2017-fy2018-budget-guidance.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2017/fy2017-fy2018-tax-rates-fees.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2017-fy2018-tax-rates-fees.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2017/adopted/overview.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "overview.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2017/adopted/volume1.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "volume1.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2017/adopted/volume2.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "volume2.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2017/adopted/cip.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "cip.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2017/adopted/volume1/where_from_pie_chart.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "where_from_pie_chart.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2017/adopted/volume1/where_goes_pie_chart.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "where_goes_pie_chart.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2017/fy2017-budget-mark-up-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2017-budget-mark-up-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2017/fy2017-addon-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2017-addon-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2016/fy2016-adopted-budget-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2016-adopted-budget-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2016/fy2016-fy2017-budget-guidance.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2016-fy2017-budget-guidance.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2016/adopted/fy2016-final-reduction-report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2016-final-reduction-report.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2016/fy2016-adopted-tax-rates-fees.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2016-adopted-tax-rates-fees.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2016/fy2016-adopted-tax-resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2016-adopted-tax-resolution.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2016/adopted/overview.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "overview.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2016/adopted/volume1.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "volume1.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2016/adopted/volume2.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "volume2.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2016/adopted/cip.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "cip.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2016/adopted/volume1/where_from_pie_chart.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "where_from_pie_chart.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2016/adopted/volume1/where_goes_pie_chart.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "where_goes_pie_chart.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2016/fy2016-budget-mark-up-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2016-budget-mark-up-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2016/fy2016-add-on-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2016-add-on-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2015/fy2015-adopted-budget-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2015-adopted-budget-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2015/fy2015-fy2016-board-budget-guidelines.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2015-fy2016-board-budget-guidelines.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2015/fy2015-adopted-tax-rates-fees.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2015-adopted-tax-rates-fees.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2015/fy2015-adopted-tax-resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2015-adopted-tax-resolution.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2015/adopted/overview.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "overview.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2015/adopted/volume1.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "volume1.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2015/adopted/volume2.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "volume2.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2015/adopted/cip.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "cip.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2015/adopted/volume1/where_from_pie_chart.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "where_from_pie_chart.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2015/adopted/volume1/where_goes_pie_chart.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "where_goes_pie_chart.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2015/fy2015-budget-markup-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2015-budget-markup-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2015/final_fy_2015_add-on_package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "final_fy_2015_add-on_package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2014/fy2014-adopted-budget-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2014-adopted-budget-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2014/fy2014_fy2015_board_budget_guidelines.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2014_fy2015_board_budget_guidelines.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2014/adopted/fy_2014_reductions.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy_2014_reductions.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2014/tax_and_fee_facts.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "tax_and_fee_facts.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2014/tax_rate_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "tax_rate_resolution.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2014/adopted/overview.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "overview.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2014/adopted/volume1.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "volume1.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2014/adopted/volume2.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "volume2.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2014/adopted/cip.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "cip.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2014/adopted/volume1/where_from_pie_chart.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "where_from_pie_chart.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2014/adopted/volume1/where_goes_pie_chart.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "where_goes_pie_chart.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2014/fy_2014_add_on_package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy_2014_add_on_package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2013/fy2013-adopted-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2013-adopted-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2013/fy2012_fy2013_budget_guidelines.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2012_fy2013_budget_guidelines.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2013/adopted/fy2013-budget-reductions.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2013-budget-reductions.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2013/tax-and-fee.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "tax-and-fee.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2013/fy2013-tax-rate-resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2013-tax-rate-resolution.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2013/adopted/overview_new.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "overview_new.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2013/adopted/volume1_new.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "volume1_new.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2013/adopted/volume2_new.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "volume2_new.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2013/adopted/cip.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "cip.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2013/adopted/volume1/where_from_pie_chart.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "where_from_pie_chart.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2013/adopted/volume1/where_goes_pie_chart.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "where_goes_pie_chart.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2013/fy2013-budget-remarks-and-markup-motions.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2013-budget-remarks-and-markup-motions.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2013/fy2013-addon-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2013-addon-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2012/fy2012-adopted-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2012-adopted-package.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2012/fy2012_fy2013_budget_guidelines.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2012_fy2013_budget_guidelines.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2012/adopted/fy2012_reductions.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2012_reductions.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2012/fy2012_tax_rates_fees.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2012_tax_rates_fees.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2012/fy2012_tax_rate_resolutions.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2012_tax_rate_resolutions.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2012/adopted/overview.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "overview.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2012/adopted/volume1.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "volume1.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2012/adopted/volume2.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "volume2.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2012/adopted/cip.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "cip.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2012/adopted/volume1/where_from_pie_chart.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "where_from_pie_chart.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2012/adopted/volume1/where_goes_pie_chart.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "where_goes_pie_chart.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2012/fy2012-mark-up-motions-chairmans-remarks.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2012-mark-up-motions-chairmans-remarks.pdf"
+    },
+    {
+      "url": "http://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2012/fy2012-addon-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2012-addon-package.pdf"
+    },
+    {
+      "url": "https://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2027/FY2027%20Add-On%20Package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY2027 Add-On Package.pdf"
+    },
+    {
+      "url": "https://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/Documents/fy2027/fy2027-adopted-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2027-adopted-package.pdf"
+    },
+    {
+      "url": "https://www.fairfaxcounty.gov/budget/sites/budget/files/Assets/documents/fy2026/fy2026-adopted-package.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "fy2026-adopted-package.pdf"
+    },
+    {
       "url": "https://www.fairfaxcounty.gov/budget/sites/budget/files/IRMA%20Letter%20Final%20REV%2009_03_2026.pdf",
       "priority": 10,
       "category": "budget_finance",
@@ -298,85 +959,9 @@
     }
   ],
   "vocabulary_contributions": {
-    "new_nav_patterns": [
-      "land records",
-      "vital records",
-      "mental health",
-      "military & veterans",
-      "climate action dashboard",
-      "small business",
-      "auditor",
-      "board members",
-      "boards, authorities & commissions",
-      "clerk services",
-      "committees",
-      "meetings & agendas",
-      "budget & finance",
-      "events calendar",
-      "public meetings calendar",
-      "board approves accessory living unit updates board approves accessory living unit updates",
-      "board approves new restrictions on automated license plate reader technology board approves new restrictions on automated license plate reader technology",
-      "meeting schedule",
-      "speak at a public hearing",
-      "more events"
-    ],
-    "new_body_names": [
-      "watersheds",
-      "land use & planning",
-      "parks planning",
-      "planning projects",
-      "property & housing",
-      "affordable housing",
-      "code & zoning",
-      "land use",
-      "auditor",
-      "budget & finance",
-      "budget",
-      "housing solutions",
-      "council of governments",
-      "historic records center",
-      "loudoun county circuit court historic records",
-      "fairfax food council",
-      "multicultural advisory council",
-      "housing",
-      "more about the board of supervisors",
-      "how our budget is built in fairfax county",
-      "land use cases",
-      "board of supervisors transportation committee meeting: dec. 1, 2026",
-      "board of supervisors environmental committee meeting: dec. 1, 2026",
-      "board of supervisors legislative committee meeting: dec. 1, 2026",
-      "board of supervisors budget policy committee joint with school board committee meeting: dec. 1, 2026",
-      "board of supervisors meeting: dec. 8, 2026",
-      "board of supervisors economic initiatives committee meeting: dec. 15, 2026",
-      "board of supervisors health and human services committee meeting: dec. 15, 2026",
-      "auditor of the board",
-      "draft 2027 legislative program",
-      "2026 general assembly final report to the board of supervisors - june 9, 2026",
-      "legislative report no. 4",
-      "legislative report no. 3 - board legislative committee meeting of feb. 27, 2026",
-      "legislative report no. 2 - board legislative committee meeting of feb. 13, 2026",
-      "legislative report no. 1 \u2013 board legislative committee meetings of jan. 23 and jan. 30, 2026",
-      "fairfax county 2026 legislative program - adopted dec. 9, 2025",
-      "2027 board legislative reports",
-      "2026 board legislative reports",
-      "board of supervisors alert:",
-      "quarterly auditor's reports",
-      "auditoroftheboard@fairfaxcounty.gov",
-      "office of financial & program audit",
-      "office of financial & program audit alert:",
-      "clerk for the board of supervisors",
-      "independent police auditor"
-    ],
-    "new_document_terms": [
-      "fy2027 add-on package.pdf",
-      "fy2027-adopted-package.pdf",
-      "fy2026-adopted-package.pdf",
-      "agenda-item-1_draft 7-7-2026-bosec-meeting-summary_a-1a.pdf",
-      "class=\"nav-link submenu-link\" >independently registered municipal advisor exemption letter"
-    ],
-    "new_url_patterns": [
-      "/budget/sites",
-      "/boardofsupervisors/sites"
-    ]
+    "new_nav_patterns": [],
+    "new_body_names": [],
+    "new_document_terms": [],
+    "new_url_patterns": []
   }
 }

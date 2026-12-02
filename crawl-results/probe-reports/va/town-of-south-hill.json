@@ -1,0 +1,174 @@
+{
+  "entity": {
+    "name": "TOWN OF SOUTH HILL",
+    "state": "VA",
+    "census_id": "176742"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Mayor & Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget & Audit Reports",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Clerk of Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Ordinance",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance & Administration",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance Forms & Applications",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Utility Rates",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "2025 Drinking Water Quality Report",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Application for Utility Service",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Opportunity Zone",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Virginia Enterprise Zone",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Attend a Town Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 12,
+    "by_category": {
+      "other": 12,
+      "zoning_permitting": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://www.southhillva.gov/Documents/Departments/Code Compliance/South Hill Comp Plan - Update 2022.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_new\">Comprehensive Plan"
+    },
+    {
+      "url": "https://www.southhillva.gov/Documents/Governments/Town Council/Town of South Hill Strategic Plan Draft 04302025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">2025-2028 Strategic Plan"
+    },
+    {
+      "url": "https://www.southhillva.gov/Documents/Governments/0 FOIA Rights & Responsibilities_September 2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Freedom of Information Act (FOIA)"
+    },
+    {
+      "url": "https://www.southhillva.gov/Customer Service Policy.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Customer Service Policy"
+    },
+    {
+      "url": "https://www.southhillva.gov/Methods of Payment_website.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Methods of Payment"
+    },
+    {
+      "url": "https://www.southhillva.gov/Documents/Departments/HR/Employee Handbook - updated 02-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Employee Handbook"
+    },
+    {
+      "url": "https://www.southhillva.gov/Documents/Departments/HR/Town of South Hill Benefits Overview - Updated 07-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Town Employee Benefits"
+    },
+    {
+      "url": "https://www.southhillva.gov/Documents/Departments/HR/South Hill PD Benefits Overview - updated 07-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Police Department Benefits"
+    },
+    {
+      "url": "https://www.southhillva.gov/Documents/Departments/Public Works/Water And Sewer/Microsoft Word - RRSA CCR 2025  for website.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">2025 Drinking Water Quality Report"
+    },
+    {
+      "url": "https://www.southhillva.org/Documents/Governments/0%20FOIA%20Rights%20&%20Responsibilities_September%202025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"qlink\">\r\n                                                                                                                                                         \r\n                                            \r\n                                                \r\n                                            \r\n                                            FOIA"
+    },
+    {
+      "url": "https://www.southhillva.org/So%20Informed_Summer%202026%20(1).pdf?t=202606230840510",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"news\">                                \r\n                                                                    \r\n                                                                                      \r\n                                        \r\n                                        \r\n                                            June 30, 2026\r\n                                            So Informed Quarterly Newsletter\r\n                                            \r\n                                                VIEW ARTICLE"
+    },
+    {
+      "url": "https://www.southhillva.gov/Documents/Governments/0%20FOIA%20Rights%20&%20Responsibilities_September%202025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\"  class=\"footer-link\">\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\tFOIA"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "budget & audit reports",
+      "finance & administration",
+      "finance forms & applications",
+      "utility rates",
+      "2025 drinking water quality report",
+      "application for utility service",
+      "opportunity zone",
+      "virginia enterprise zone",
+      "attend a town council meeting"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": [
+      "/documents/departments"
+    ]
+  }
+}

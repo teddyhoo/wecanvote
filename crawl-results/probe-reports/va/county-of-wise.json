@@ -1,0 +1,418 @@
+{
+  "entity": {
+    "name": "COUNTY OF WISE",
+    "state": "VA",
+    "census_id": "114537"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "County Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Building/Zoning Information",
+      "type": "zoning",
+      "meetings_found": 11
+    },
+    {
+      "name": "Contact the Board of Supervisors",
+      "type": "council",
+      "meetings_found": 11
+    },
+    {
+      "name": "View County Budget & Financials",
+      "type": "budget",
+      "meetings_found": 11
+    },
+    {
+      "name": "YouTube Link for Board of Supervisors Regular Meeting 10.8.26 at 6pm",
+      "type": "council",
+      "meetings_found": 16
+    },
+    {
+      "name": "Budget & Financial Information",
+      "type": "budget",
+      "meetings_found": 11
+    },
+    {
+      "name": "FY 2026-27 Approved Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2026-27 Proposed Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2025-26 Approved Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2025-26 Proposed Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2024-25 Approved Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2024-25 Proposed Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2023-24 Approved Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2023-24 Proposed Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2022-23 Approved Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2022-23 Proposed Budget REVISED (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2022-23 Proposed Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2021-22 Approved Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2021-22 Proposed Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2020 to 2021 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2019 to 2020 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2018 to 2019 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2017 to 2018 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2016 to 2017 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2015 to 2016 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2014 to 2015 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2013 to 2014 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2012 to 2013 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2011 to 2012 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2010 to 2011 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2009 to 2010 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2008 to 2009 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2007 to 2008 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2006 to 2007 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2005 to 2006 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2004 to 2005 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2003 to 2004 Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "BOS Recessed Meeting - Budget Workshop",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Recessed Meeting 03/05/26 at 6pm",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Agenda October 20, 2025",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Agenda August 18, 2025",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Agenda June 12, 2025",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Agenda April 21, 2025",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Agenda March 13, 2025",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Agenda January 21, 2025",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 11
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 11
+    },
+    {
+      "name": "Board of Supervisors Page",
+      "type": "council",
+      "meetings_found": 14
+    },
+    {
+      "name": "Andre' Villiard, County Finance Director",
+      "type": "budget",
+      "meetings_found": 11
+    },
+    {
+      "name": "Approved Budgets",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 21,
+    "by_category": {
+      "agenda": 21,
+      "meeting_minutes": 10
+    },
+    "by_body": {
+      "Building/Zoning Information": 21
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Agenda/_05142026-685",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05142026-685"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Minutes/_05142026-685",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05142026-685"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Agenda/_05062026-684",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05062026-684"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Minutes/_05062026-684",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05062026-684"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Agenda/_02172026-672",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02172026-672"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Minutes/_02172026-672",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02172026-672"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Agenda/_03032026-682",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03032026-682"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Minutes/_03032026-682",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03032026-682"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Agenda/_02102026-681",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02102026-681"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Minutes/_02102026-681",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02102026-681"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Agenda/_10202025-659",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10202025-659"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Agenda/_08182025-654",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_08182025-654"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Minutes/_08182025-654",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_08182025-654"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Agenda/_06122025-651",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06122025-651"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Minutes/_06122025-651",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06122025-651"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Agenda/_04212025-647",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04212025-647"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Minutes/_04212025-647",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04212025-647"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Agenda/_03132025-646",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03132025-646"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Minutes/_03132025-646",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03132025-646"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Agenda/_01212025-641",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01212025-641"
+    },
+    {
+      "url": "http://www.wisecounty.org/AgendaCenter/ViewFile/Minutes/_01212025-641",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01212025-641"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "contact the board of supervisors",
+      "view county budget & financials",
+      "apply for appointment to a board/commission",
+      "you tube link - bos regular meeting 11/12/26 at 6pm",
+      "notice - bos recessed meeting 10.13.26 at 10am",
+      "youtube link for board of supervisors regular meeting 10.8.26 at 6pm"
+    ],
+    "new_body_names": [
+      "building/zoning information",
+      "view county budget & financials",
+      "youtube link for board of supervisors regular meeting 10.8.26 at 6pm",
+      "board of supervisors page"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

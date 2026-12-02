@@ -4,20 +4,110 @@
     "state": "VA",
     "census_id": "245178"
   },
-  "platforms_detected": [],
+  "platforms_detected": [
+    "American Legal",
+    "generic"
+  ],
   "governing_bodies_found": [
     {
-      "name": "City Council",
+      "name": "Zoning Department",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "County Audits",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Lee County Board of Supervisors Proudly Serving the Citizens of Lee County",
       "type": "council",
       "meetings_found": 0
     }
   ],
   "document_inventory": {
-    "total_documents": 0,
-    "by_category": {},
-    "by_body": {}
+    "total_documents": 10,
+    "by_category": {
+      "budget_finance": 8,
+      "audit": 2,
+      "other": 2
+    },
+    "by_body": {
+      "Budget/Finance Section": 8
+    }
   },
-  "download_queue": [],
+  "download_queue": [
+    {
+      "url": "http://www.leecova.org/Audit/Audit%20Report%20FY2017.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noreferrer noopener\" class=\"es7p0F wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"FY 2017\">FY 2017"
+    },
+    {
+      "url": "http://www.leecova.org/Audit/Audit%20Report%2006-30-18.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noreferrer noopener\" class=\"es7p0F wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\" FY 2018\"> FY 2018"
+    },
+    {
+      "url": "https://www.leecova.com/_files/ugd/0fdb7d_152c7bc3f0944ad3aa33ee7b2ea82ca7.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"es7p0F wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\" FY 2019\"> FY 2019"
+    },
+    {
+      "url": "https://www.leecova.com/_files/ugd/0fdb7d_41c4d41920c641758224d7057cff92b3.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"es7p0F wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\" FY 2020\"> FY 2020"
+    },
+    {
+      "url": "https://www.leecova.com/_files/ugd/0fdb7d_bcb3a7551e17497282f3d7c154fe0837.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"es7p0F wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\" FY 2021\"> FY 2021"
+    },
+    {
+      "url": "https://www.leecova.com/_files/ugd/0fdb7d_03886d0af1bc404882e5a1651266b503.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"es7p0F wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\" FY 2022\"> FY 2022"
+    },
+    {
+      "url": "https://www.leecova.com/_files/ugd/0fdb7d_62247b93e01245d59ae3f241e19ec60f.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"es7p0F wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\" FY 2023\"> FY 2023"
+    },
+    {
+      "url": "https://www.leecova.com/_files/ugd/0fdb7d_d34ad8cfa26e4ba097e5b47d4820b7d3.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"es7p0F wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\" FY 2024\"> FY 2024"
+    },
+    {
+      "url": "https://www.leecova.com/_files/ugd/0394e7_0e27f6fd9f6649aeb1901b6820b4c61b.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FULL RFP-PROPOSALS INSURANCE CONSULTANT OR BROKER COUNTY OF LEE, VIRGINIA"
+    },
+    {
+      "url": "https://www.leecova.com/_files/ugd/0394e7_d621df55224d457c8cbbf777512923a0.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">&nbsp;2025 LEE COUNTY COMPREHENSIVE PLAN &nbsp;"
+    }
+  ],
   "vocabulary_contributions": {
     "new_nav_patterns": [],
     "new_body_names": [],

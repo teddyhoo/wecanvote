@@ -1,0 +1,170 @@
+{
+  "entity": {
+    "name": "COUNTY OF WARREN",
+    "state": "VA",
+    "census_id": "176703"
+  },
+  "platforms_detected": [
+    "CivicClerk",
+    "civicclerk",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 4
+    },
+    {
+      "name": "Board of Supervisors - Special Meeting to interview County Administrator candidates",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors - Special Meeting to interview County Administrator candidates Read On...",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors - Work Session",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors - Work Session Read On...",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Planning Commission Read On...",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "WC FY 24-25 Budget Advertisement",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 26 Budget Info .pptx",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 26 Budget.pptx",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Signed - FY 2025-2026 Budget Resolution.pdf",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Well Water Ordinance Presentation.pdf",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Protecting Warren County Groundwater - WCGPO.pdf",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "2026 Board of Supervisors Meeting Schedule",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meetings - Videos",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2023-2024 Budget Schedule (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2022-2023 Budget Book (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2027 Budget Presentation",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors - Regular Meeting",
+      "type": "council",
+      "meetings_found": 41
+    },
+    {
+      "name": "Finance / Audit Committee",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance & Purchasing",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Paul Barber",
+      "type": "historic",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "parks & recreation learn more",
+      "board of supervisors - special meeting to interview county administrator candidates",
+      "board of supervisors - work session"
+    ],
+    "new_body_names": [
+      "board of supervisors - special meeting to interview county administrator candidates",
+      "board of supervisors - special meeting to interview county administrator candidates read on...",
+      "board of supervisors - work session",
+      "board of supervisors - work session read on...",
+      "planning commission read on...",
+      "wc fy 24-25 budget advertisement",
+      "fy 26 budget info .pptx",
+      "fy 26 budget.pptx",
+      "signed - fy 2025-2026 budget resolution.pdf",
+      "well water ordinance presentation.pdf",
+      "protecting warren county groundwater - wcgpo.pdf",
+      "2026 board of supervisors meeting schedule",
+      "board of supervisors meetings - videos",
+      "fy 2023-2024 budget schedule (pdf)",
+      "fy 2022-2023 budget book (pdf)",
+      "fy 2027 budget presentation",
+      "finance / audit committee",
+      "finance & purchasing",
+      "paul barber"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

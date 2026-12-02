@@ -1,0 +1,338 @@
+{
+  "entity": {
+    "name": "CENTRAL VIRGINIA TRANSPORTATION AUTHORITY",
+    "state": "VA",
+    "census_id": "251599"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Audit Reporting",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FINANCE 03-10-27 Meeting Date: March 10, 2027 Agenda Minutes Recording Action Items & Presentations",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FINANCE 04-07-27 Meeting Date: April 7, 2027 Agenda Minutes Recording Action Items & Presentations",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FINANCE 05-12-27 Meeting Date: May 12, 2027 Agenda Minutes Recording Action Items & Presentations",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FINANCE 06-09-27 Meeting Date: June 9, 2027 Agenda Minutes Recording Action Items & Presentations",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Canceled \u2013 FINANCE 12-09-26",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FINANCE 01-13-27",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FINANCE 02-10-27",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FINANCE 03-10-27",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FINANCE 04-07-27",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FINANCE 05-12-27",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FINANCE 06-09-27",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Community Development",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Audit, Finance & Facilities",
+      "type": "budget",
+      "meetings_found": 2
+    },
+    {
+      "name": "Water Quality Planning / Chesapeake Bay",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Watershed Resource Mapping Program",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "The Watershed",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Land & Water Use",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 30,
+    "by_category": {
+      "agenda": 9,
+      "budget_finance": 4,
+      "audit": 4,
+      "other": 10,
+      "meeting_minutes": 5
+    },
+    "by_body": {
+      "Audit, Finance & Facilities": 23,
+      "Budget/Finance Section": 5
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://planrva.org/wp-content/uploads/FY-2026-Balance-Sheet_YTD-Q4-Unaudited-preliminary.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2026-Balance-Sheet_YTD-Q4-Unaudited-preliminary.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/FY-2026-Budget_YTD-Q4-Unaudited-preliminary.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2026-Budget_YTD-Q4-Unaudited-preliminary.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/FY-2027-Proposed-Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2027-Proposed-Budget.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/FY-2026-Q1-Budget-and-Balance-Sheet.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2026-Q1-Budget-and-Balance-Sheet.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/RRPDC-25-Audit-DRAFT.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "RRPDC-25-Audit-DRAFT.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/Cancellation-PlanRVA-Audit-Finance-Facilities-Committee-Meeting.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "Cancellation-PlanRVA-Audit-Finance-Facilities-Committee-Meeting.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/Agenda-Packet-AFFC-10-28-26.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-Packet-AFFC-10-28-26.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/Agenda-Packet-AFFC-8-5-26.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-Packet-AFFC-8-5-26.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/AFFC-Agenda-Packet-5-20-26.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "AFFC-Agenda-Packet-5-20-26.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/Agenda-Packet-AFFC-2.4.26.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-Packet-AFFC-2.4.26.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/Minutes-PlanRVA-AFFC-2-4-26.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-PlanRVA-AFFC-2-4-26.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/PlanRVA-AFFC-Agenda-Packet.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "PlanRVA-AFFC-Agenda-Packet.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/Minutes-PlanRVA-AFFC-11-5-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-PlanRVA-AFFC-11-5-25.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/Agenda-Packet-AFFC-8-6-25-draft.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-Packet-AFFC-8-6-25-draft.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/Agenda-Packet-AFFC-5-21-25-draft.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-Packet-AFFC-5-21-25-draft.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/Minutes-PlanRVA-AFFC-5-21-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-PlanRVA-AFFC-5-21-25.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/Agenda-Packet-AFFC-meeting-4-21-25.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-Packet-AFFC-meeting-4-21-25.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/Minutes-PlanRVA-AFFC-4-21-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-PlanRVA-AFFC-4-21-25.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/Agenda-Packet-AFFC-1-27-25.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-Packet-AFFC-1-27-25.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/Minutes-AFFC-1-27-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-AFFC-1-27-25.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/March-2026-Comparative-Balance-Sheet.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "March-2026-Comparative-Balance-Sheet.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/AFFC-2025-4-21_financials.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "AFFC-2025-4-21_financials.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/AFFC-2025-4-21_Slides.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "AFFC-2025-4-21_Slides.pdf"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/PlanRVA2025AirQualityPlan_12.10.2025ReportCompressed.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_self\" itemprop=\"url\">"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/PlanRVA2025AirQualityPlanAppendicesCompressed.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_self\" itemprop=\"url\">"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/CCAPCommunityReport-final.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_self\" itemprop=\"url\">"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/RichmondMSAPriorityClimateActionPlan.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_self\" itemprop=\"url\">"
+    },
+    {
+      "url": "https://planrva.org/wp-content/uploads/About-PlanRVA.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Download File"
+    },
+    {
+      "url": "https://cvtava.org/wp-content/uploads/2024/10/CVTA-Regional_Project-Selection_2023-Final-Revised-042823.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "data-x-effect=\"{&quot;durationBase&quot;:&quot;300ms&quot;}\" target=\"_blank\">Regional Prioritization Framework Understand how CVTA prioritizes projects to maximize regional impact."
+    },
+    {
+      "url": "https://cvtava.org/wp-content/uploads/2024/10/Final_Report_CVTA_Transit_Gov_Study_AECOM.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "data-x-effect=\"{&quot;durationBase&quot;:&quot;300ms&quot;}\" target=\"_blank\">Transit Governance Study Explore our analysis of transit governance and future regional transportation options."
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "board and committee members",
+      "bylaws, policies & guidance documents",
+      "funding & revenue",
+      "certification of local expenditures",
+      "audit reporting",
+      "committee login",
+      "learn more about cvta",
+      "see all upcoming meetings",
+      "access past meeting resources",
+      "access document library"
+    ],
+    "new_body_names": [
+      "audit reporting",
+      "finance 03-10-27 meeting date: march 10, 2027 agenda minutes recording action items & presentations",
+      "finance 04-07-27 meeting date: april 7, 2027 agenda minutes recording action items & presentations",
+      "finance 05-12-27 meeting date: may 12, 2027 agenda minutes recording action items & presentations",
+      "finance 06-09-27 meeting date: june 9, 2027 agenda minutes recording action items & presentations",
+      "canceled \u2013 finance 12-09-26",
+      "finance 01-13-27",
+      "finance 02-10-27",
+      "finance 03-10-27",
+      "finance 04-07-27",
+      "finance 05-12-27",
+      "finance 06-09-27",
+      "audit, finance & facilities",
+      "water quality planning / chesapeake bay",
+      "watershed resource mapping program",
+      "the watershed",
+      "land & water use"
+    ],
+    "new_document_terms": [
+      "fy-2026-balance-sheet_ytd-q4-unaudited-preliminary.pdf",
+      "fy-2026-budget_ytd-q4-unaudited-preliminary.pdf",
+      "fy-2027-proposed-budget.pdf",
+      "fy-2026-q1-budget-and-balance-sheet.pdf"
+    ],
+    "new_url_patterns": []
+  }
+}

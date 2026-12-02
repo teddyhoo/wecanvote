@@ -1,0 +1,196 @@
+{
+  "entity": {
+    "name": "COUNTY OF GOOCHLAND",
+    "state": "VA",
+    "census_id": "191745"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Goochland County Names Keri Ragland, CZO, CFM, as Director of Planning and Zoning",
+      "type": "planning",
+      "meetings_found": 2
+    },
+    {
+      "name": "Goochland County Invites Public Input on Proposed Cannabis Zoning Ordinance Amendments",
+      "type": "zoning",
+      "meetings_found": 2
+    },
+    {
+      "name": "Finance & Audit Committee - December 1, 2026",
+      "type": "budget",
+      "meetings_found": 2
+    },
+    {
+      "name": "Finance & Audit Committee - December 1, 2026 Read on...",
+      "type": "budget",
+      "meetings_found": 2
+    },
+    {
+      "name": "Budget and Capital Improvement Program",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Active Development and Zoning Cases",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Audit Committee",
+      "type": "budget",
+      "meetings_found": 50
+    },
+    {
+      "name": "Video of Past PC and Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Ordinance",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors - Quick Links",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "2026 Goochland County Board of Supervisors Adopted Legislative Agenda",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "2027 Goochland County Board of Supervisors Adopted Legislative Agenda",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Goochland County - Biosolids Legislative and Policy Activity",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission - Quick Links",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Bylaws and Rules of Procedure",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission 2026/2027 Meeting Schedule",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Building Code Appeals - Quick Links",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Appeals Request Forms",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Calendar",
+      "type": "council",
+      "meetings_found": 15
+    },
+    {
+      "name": "9:00 AM Board of Supervisors CIP Work Session, Conference Room 270, County Administration Building",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Planning - Zoning Calendar",
+      "type": "planning",
+      "meetings_found": 15
+    },
+    {
+      "name": "Planning Commission Training Workshop, Wednesday, December 9, 2026, 5:30PM",
+      "type": "planning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Planning Commission Meeting, Thursday, January 21, 2027, 6PM Public Hearings",
+      "type": "planning",
+      "meetings_found": 2
+    },
+    {
+      "name": "Board of Supervisors (1)",
+      "type": "council",
+      "meetings_found": 15
+    },
+    {
+      "name": "Board of Supervisors Regular Meeting",
+      "type": "council",
+      "meetings_found": 23
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 32
+    },
+    {
+      "name": "Planning Commission Training Workshop",
+      "type": "planning",
+      "meetings_found": 24
+    },
+    {
+      "name": "Planning Commission Regular Meeting",
+      "type": "planning",
+      "meetings_found": 24
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "watch county meetings",
+      "finance & audit committee - december 1, 2026",
+      "board of supervisors meeting december 1, 2026, 2:30 pm afternoon regular business meeting, 6pm public hearings",
+      "public notices, meetings, agendas & minutes",
+      "budget and capital improvement program",
+      "view and pay taxes",
+      "livestream meetings",
+      "past county recorded meetings"
+    ],
+    "new_body_names": [
+      "goochland county names keri ragland, czo, cfm, as director of planning and zoning",
+      "goochland county invites public input on proposed cannabis zoning ordinance amendments",
+      "finance & audit committee - december 1, 2026",
+      "finance & audit committee - december 1, 2026 read on...",
+      "budget and capital improvement program",
+      "video of past pc and board of zoning appeals",
+      "board of supervisors - quick links",
+      "2026 goochland county board of supervisors adopted legislative agenda",
+      "2027 goochland county board of supervisors adopted legislative agenda",
+      "goochland county - biosolids legislative and policy activity",
+      "planning commission - quick links",
+      "planning commission bylaws and rules of procedure",
+      "planning commission 2026/2027 meeting schedule",
+      "board of building code appeals - quick links",
+      "appeals request forms",
+      "board of supervisors calendar",
+      "9:00 am board of supervisors cip work session, conference room 270, county administration building",
+      "planning - zoning calendar",
+      "planning commission training workshop, wednesday, december 9, 2026, 5:30pm",
+      "planning commission meeting, thursday, january 21, 2027, 6pm public hearings",
+      "board of supervisors (1)",
+      "planning commission training workshop"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

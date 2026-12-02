@@ -1,0 +1,48 @@
+{
+  "entity_slug": "virginia-tech-montgomery-regional-airport-authority",
+  "state": "VA",
+  "matter_count": 1,
+  "matters": [
+    {
+      "matter_id": "s",
+      "alternate_ids": [],
+      "entity": {
+        "name": "VIRGINIA TECH-MONTGOMERY REGIONAL AIRPORT AUTHORITY",
+        "state": "VA",
+        "census_id": "196109"
+      },
+      "request_type": "subdivision",
+      "applicant": {
+        "representative": "Keith Holt, Executive Director, Virginia Tech/Montgomery"
+      },
+      "property": {},
+      "description": "VIRGINIA TECH/MONTGOMERY REGIONAL AIRPORT AUTHORITY - REQUEST FOR PROPOSALS RFP 2026-03 - Aviation Fuel Supply Contract DATE DUE: August 31, 2026, by 3:00 p.m. Issued by: Virginia Tech/Montgomery Regi",
+      "events": [
+        {
+          "date": "",
+          "body": "",
+          "action_type": "other",
+          "description": "VIRGINIA TECH/MONTGOMERY REGIONAL AIRPORT AUTHORITY - REQUEST FOR PROPOSALS RFP 2026-03 - Aviation Fuel Supply Contract DATE DUE: August 31, 2026, by 3:00 p.m. Issued by: Virginia Tech/Montgomery Regi",
+          "outcome": "",
+          "vote": {
+            "ayes": 43,
+            "nays": 12,
+            "abstentions": 0
+          },
+          "documents": [
+            {
+              "url": "https://vtmea.com/wp-content/uploads/2026/07/rfp-for-aviation-fuel-supply-contract-final.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://vtmea.com/wp-content/uploads/2026/07/rfp-for-aviation-fuel-supply-contract-final.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.6
+    }
+  ]
+}

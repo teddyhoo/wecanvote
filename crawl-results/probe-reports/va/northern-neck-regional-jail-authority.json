@@ -1,0 +1,37 @@
+{
+  "entity": {
+    "name": "NORTHERN NECK REGIONAL JAIL AUTHORITY",
+    "state": "VA",
+    "census_id": "196116"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "City Council",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "staff login",
+      "jail board",
+      "all announcements",
+      "view all announcements",
+      "october 2026 board meeting",
+      "september board meeting",
+      "august board meeting"
+    ],
+    "new_body_names": [],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

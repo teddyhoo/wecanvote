@@ -1,0 +1,147 @@
+{
+  "entity": {
+    "name": "TOWN OF ELKTON",
+    "state": "VA",
+    "census_id": "194175"
+  },
+  "platforms_detected": [
+    "eCode360",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Audit and Budget Reports",
+      "type": "budget",
+      "meetings_found": 9
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Planning and Community Development",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 39
+    },
+    {
+      "name": "Planning Commission Bylaws",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Summer Sewer Program",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Hauling",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Quality Report",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Utility Billing",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 25 Audit",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2024 Audit",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2023 Audit",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2022 Audit",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2021 Audit",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 4,
+    "by_category": {
+      "zoning_permitting": 2,
+      "other": 2
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://www.elktonva.gov/Files and Docs/Zoning/Comprehensive Plan 2024.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Comprehensive Plan"
+    },
+    {
+      "url": "https://www.elktonva.gov/Files and Docs/Zoning/Revised 1.2.2024 Planning Commission By-Laws.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Planning Commission Bylaws"
+    },
+    {
+      "url": "https://www.elktonva.gov/Departments/Public Works/Updated Service Lines.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Service Line Inventory"
+    },
+    {
+      "url": "https://www.elktonva.gov/Files and Docs/Treasurer Documents/TOE Rate FY27.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Town Rates"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "audit and budget reports",
+      "agendas, meetings, and minutes",
+      "foia request",
+      "planning commission bylaws"
+    ],
+    "new_body_names": [
+      "audit and budget reports",
+      "summer sewer program",
+      "water hauling",
+      "utility billing",
+      "fy 25 audit",
+      "fy 2024 audit",
+      "fy 2023 audit",
+      "fy 2022 audit",
+      "fy 2021 audit"
+    ],
+    "new_document_terms": [
+      "target=\"_new\">planning commission bylaws"
+    ],
+    "new_url_patterns": [
+      "/files and docs/zoning"
+    ]
+  }
+}

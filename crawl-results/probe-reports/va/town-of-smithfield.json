@@ -1,0 +1,155 @@
+{
+  "entity": {
+    "name": "TOWN OF SMITHFIELD",
+    "state": "VA",
+    "census_id": "212198"
+  },
+  "platforms_detected": [
+    "CivicClerk",
+    "civicclerk",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Historical Agendas & Minutes",
+      "type": "historic",
+      "meetings_found": 12
+    },
+    {
+      "name": "Town Council Meeting",
+      "type": "council",
+      "meetings_found": 4
+    },
+    {
+      "name": "Town Council Meeting Read On",
+      "type": "council",
+      "meetings_found": 4
+    },
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 4
+    },
+    {
+      "name": "Planning Commission Meeting Read On",
+      "type": "planning",
+      "meetings_found": 4
+    },
+    {
+      "name": "Board of Historic and Architectural Review Meeting",
+      "type": "historic",
+      "meetings_found": 4
+    },
+    {
+      "name": "Board of Historic and Architectural Review Meeting Read On",
+      "type": "historic",
+      "meetings_found": 4
+    },
+    {
+      "name": "Board of Zoning Appeals Meeting",
+      "type": "zoning",
+      "meetings_found": 4
+    },
+    {
+      "name": "Board of Zoning Appeals Meeting Read On",
+      "type": "zoning",
+      "meetings_found": 4
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Town Council Agendas",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Town Council Agendas and Minutes",
+      "type": "council",
+      "meetings_found": 6
+    },
+    {
+      "name": "Planning Commission Agendas and Minutes",
+      "type": "planning",
+      "meetings_found": 6
+    },
+    {
+      "name": "Board of Zoning Appeals Agendas and Minutes",
+      "type": "zoning",
+      "meetings_found": 6
+    },
+    {
+      "name": "Board of Historic and Architectural Review Agendas and Minutes",
+      "type": "historic",
+      "meetings_found": 6
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 6,
+    "by_category": {
+      "agenda": 6
+    },
+    "by_body": {
+      "Historical Agendas & Minutes": 6
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.smithfieldva.gov/AgendaCenter/ViewFile/Agenda/_05192026-978",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05192026-978"
+    },
+    {
+      "url": "http://www.smithfieldva.gov/AgendaCenter/ViewFile/Agenda/_05122026-977",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05122026-977"
+    },
+    {
+      "url": "http://www.smithfieldva.gov/AgendaCenter/ViewFile/Agenda/_05192025-927",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05192025-927"
+    },
+    {
+      "url": "https://www.smithfieldva.gov/AgendaCenter/ViewFile/Agenda/_05192026-978",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05192026-978"
+    },
+    {
+      "url": "https://www.smithfieldva.gov/AgendaCenter/ViewFile/Agenda/_05122026-977",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05122026-977"
+    },
+    {
+      "url": "https://www.smithfieldva.gov/AgendaCenter/ViewFile/Agenda/_05192025-927",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05192025-927"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "historical agendas & minutes",
+      "personal property taxes have been mailed",
+      "board of historic and architectural review meeting"
+    ],
+    "new_body_names": [
+      "historical agendas & minutes",
+      "board of historic and architectural review meeting",
+      "board of historic and architectural review meeting read on",
+      "board of zoning appeals meeting read on",
+      "town council agendas and minutes",
+      "planning commission agendas and minutes",
+      "board of zoning appeals agendas and minutes",
+      "board of historic and architectural review agendas and minutes"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

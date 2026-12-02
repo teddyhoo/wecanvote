@@ -1,0 +1,89 @@
+{
+  "entity_slug": "town-of-culpeper",
+  "state": "VA",
+  "matter_count": 2,
+  "matters": [
+    {
+      "matter_id": "SYNTH-8443699B",
+      "alternate_ids": [],
+      "entity": {
+        "name": "TOWN OF CULPEPER",
+        "state": "VA",
+        "census_id": "176720"
+      },
+      "request_type": "rezoning",
+      "applicant": {
+        "name": "classification. A property owner may \uf0b7 As part of a rezoning, should should schedule a",
+        "representative": "the"
+      },
+      "property": {
+        "address": "400 S. Main",
+        "current_zoning": "of",
+        "proposed_zoning": "and"
+      },
+      "description": "Town of Culpeper Rezoning Application Information A REZONING occurs when the \uf0b7 Are there any characteristics of the current zoning of a parcel is changed property which are incompatible to a different",
+      "events": [
+        {
+          "date": "",
+          "body": "",
+          "action_type": "public_hearing",
+          "description": "Town of Culpeper Rezoning Application Information A REZONING occurs when the \uf0b7 Are there any characteristics of the current zoning of a parcel is changed property which are incompatible to a different",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "http://www.culpeperva.gov/Document_Center/Government/Planning_Community Development_GIS/rezoning-app.pdf",
+              "title": "Town of Culpeper",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.culpeperva.gov/Document_Center/Government/Planning_Community Development_GIS/rezoning-app.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.5
+    },
+    {
+      "matter_id": "SYNTH-7042A07F",
+      "alternate_ids": [],
+      "entity": {
+        "name": "TOWN OF CULPEPER",
+        "state": "VA",
+        "census_id": "176720"
+      },
+      "request_type": "conditional_use_permit",
+      "applicant": {},
+      "property": {
+        "parcel_id": "g"
+      },
+      "description": "Town of Culpeper Section 27-31 Land Use Chart Land Use Chart Approved by Council 2/13/18 Chapter 27, Zoning Land Use Chart T A - T o w n A gri c ult ur al R E - R e si d e nti a E l st at e s R 1 - R ",
+      "events": [
+        {
+          "date": "",
+          "body": "",
+          "action_type": "other",
+          "description": "Town of Culpeper Section 27-31 Land Use Chart Land Use Chart Approved by Council 2/13/18 Chapter 27, Zoning Land Use Chart T A - T o w n A gri c ult ur al R E - R e si d e nti a E l st at e s R 1 - R ",
+          "outcome": "",
+          "vote": {
+            "ayes": 27,
+            "nays": 30,
+            "abstentions": 0
+          },
+          "documents": [
+            {
+              "url": "http://www.culpeperva.gov/Document_Center/Government/Planning_Community Development_GIS/Permitted-Uses-Table.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.culpeperva.gov/Document_Center/Government/Planning_Community Development_GIS/Permitted-Uses-Table.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.3
+    }
+  ]
+}

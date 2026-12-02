@@ -1,0 +1,120 @@
+{
+  "entity": {
+    "name": "CENTRAL VIRGINIA REGIONAL JAIL AUTHORITY",
+    "state": "VA",
+    "census_id": "225508"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Vendors Reports | Audits | RFPs",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 12,
+    "by_category": {
+      "audit": 3,
+      "budget_finance": 5,
+      "other": 4
+    },
+    "by_body": {
+      "Budget/Finance Section": 12
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.cvrj.org/pdf/reports/budget-2022.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2022"
+    },
+    {
+      "url": "http://www.cvrj.org/pdf/reports/budget-2021.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2021"
+    },
+    {
+      "url": "http://www.cvrj.org/pdf/reports/budget-2020.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2020"
+    },
+    {
+      "url": "http://www.cvrj.org/pdf/reports/budget-2018.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2018"
+    },
+    {
+      "url": "http://www.cvrj.org/pdf/reports/budget-2017.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year 2017"
+    },
+    {
+      "url": "http://www.cvrj.org/pdf/reports/audit-2021.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "target=\"_blank\">Financial Audit 2021"
+    },
+    {
+      "url": "http://www.cvrj.org/pdf/reports/audit-2020.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "target=\"_blank\">Financial Audit 2020"
+    },
+    {
+      "url": "http://www.cvrj.org/pdf/reports/audit-2019.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "target=\"_blank\">Financial Audit 2019"
+    },
+    {
+      "url": "http://www.cvrj.org/pdf/rfp.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">REQUEST FOR PHYSICIAN, PSYCHIATRIST & DENTAL SERVICES"
+    },
+    {
+      "url": "http://www.cvrj.org/pdf/notice-of-contract-award-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">NOTICE OF CONTRACT AWARD"
+    },
+    {
+      "url": "http://www.cvrj.org/pdf/invitation-to-bid-south-side.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">INVITATION FOR BID PLUMBING RENOVATION - SOUTH SIDE - Cover Letter"
+    },
+    {
+      "url": "http://www.cvrj.org/pdf/ifb-cover.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">INVITATION FOR BID PLUMBING RENOVATION - SOUTH SIDE"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "vendors reports | audits | rfps"
+    ],
+    "new_body_names": [
+      "vendors reports | audits | rfps"
+    ],
+    "new_document_terms": [
+      "target=\"_blank\">fiscal year 2022",
+      "target=\"_blank\">fiscal year 2021",
+      "target=\"_blank\">fiscal year 2020",
+      "target=\"_blank\">fiscal year 2018",
+      "target=\"_blank\">fiscal year 2017"
+    ],
+    "new_url_patterns": [
+      "/pdf/reports"
+    ]
+  }
+}

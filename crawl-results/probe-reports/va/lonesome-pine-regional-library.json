@@ -1,0 +1,92 @@
+{
+  "entity": {
+    "name": "LONESOME PINE REGIONAL LIBRARY",
+    "state": "VA",
+    "census_id": "136083"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "School Yearbooks",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "WPA Historic Houses Drawings Collection",
+      "type": "historic",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 6,
+    "by_category": {
+      "annual_report": 6
+    },
+    "by_body": {
+      "Budget/Finance Section": 6
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.lprlibrary.org/wp-content/uploads/2026/03/LPRL-Annual-Report-2024-2025.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2024-2025 Annual Report"
+    },
+    {
+      "url": "https://www.lprlibrary.org/wp-content/uploads/2025/12/Annual-Report-2023-2024-3.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2023-2024 Annual Report"
+    },
+    {
+      "url": "https://www.lprlibrary.org/wp-content/uploads/2024/02/2022-2023-Annual-Report.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2022-2023 Annual Report"
+    },
+    {
+      "url": "https://www.lprlibrary.org/wp-content/uploads/2023/01/2021-2022-Annual-Report.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2021-2022 Annual Report"
+    },
+    {
+      "url": "https://www.lprlibrary.org/wp-content/uploads/2022/03/2020-2021-Annual-Report.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2020-2021 Annual Report"
+    },
+    {
+      "url": "https://www.lprlibrary.org/wp-content/uploads/2021/05/Annual-Report.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2019-2020 Annual Report"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "big stone gap library calendar",
+      "clintwood library calendar",
+      "coeburn library calendar",
+      "gate city library calendar",
+      "haysi library calendar",
+      "pennington gap library calendar",
+      "rose hill library calendar",
+      "st. paul library calendar",
+      "wise library calendar",
+      "online events",
+      "library board",
+      "staff directory",
+      "agendas"
+    ],
+    "new_body_names": [
+      "school yearbooks",
+      "wpa historic houses drawings collection"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

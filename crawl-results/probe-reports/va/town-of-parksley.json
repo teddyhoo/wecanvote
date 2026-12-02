@@ -1,0 +1,70 @@
+{
+  "entity": {
+    "name": "TOWN OF PARKSLEY",
+    "state": "VA",
+    "census_id": "209690"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Water / Sewage Ordinance",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Condemnation of property behind the Water Works SystemResolution 07-08-1996",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Resolution About Water Works System",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Resolution of Zoning Ordinances 04-12-1993",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals \u200bZoning Ordinance 04-11-1994",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "\u200bBoard of Zoning Appeals Zoning Ordinance Resolution 09-14-1992",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "August 2023 PH- Zoning",
+      "type": "zoning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "message from the mayor",
+      "town ordinances"
+    ],
+    "new_body_names": [
+      "water / sewage ordinance",
+      "condemnation of property behind the water works systemresolution 07-08-1996",
+      "resolution about water works system",
+      "resolution of zoning ordinances 04-12-1993",
+      "board of zoning appeals \u200bzoning ordinance 04-11-1994",
+      "\u200bboard of zoning appeals zoning ordinance resolution 09-14-1992",
+      "august 2023 ph- zoning"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

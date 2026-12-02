@@ -1,0 +1,57 @@
+{
+  "entity": {
+    "name": "TOWN OF JONESVILLE",
+    "state": "VA",
+    "census_id": "205573"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "MAYOR & COUNCIL",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "ANNUAL WATER REPORT",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "ORDINANCES & ZONING",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "WATER USER AGREEMENT",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "AUDIT REPORT",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "ordinances & zoning",
+      "audit report"
+    ],
+    "new_body_names": [
+      "annual water report",
+      "ordinances & zoning",
+      "water user agreement",
+      "audit report"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

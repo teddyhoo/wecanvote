@@ -1,0 +1,79 @@
+{
+  "entity": {
+    "name": "ALLEGHANY HIGHLANDS REGIONAL LIBRARY",
+    "state": "VA",
+    "census_id": "158744"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Finances and accounting",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Business planning and strategy",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budgeting and Financial Planning: A Comprehensive Guide for Small Businesses in Virginia",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Understanding Zoning and Land Use Regulations in Virginia",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "The Benefits of Financial Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "The Importance of Budgeting",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "finances and accounting",
+      "exclusive auto transport discounts for military personnel: tips and providers",
+      "networking and relationship building: a key to success for small businesses in virginia",
+      "how to boost your small business with digital marketing strategies",
+      "how to effectively utilize social media marketing for small businesses in virginia",
+      "maximizing time management and productivity: a guide for small business owners in virginia",
+      "a complete guide to tax preparation for small businesses in virginia",
+      "budgeting and financial planning: a comprehensive guide for small businesses in virginia",
+      "the importance of business review websites for small businesses in virginia",
+      "a comprehensive guide to bookkeeping software for small businesses in virginia",
+      "how to develop strong leadership skills for small business success in virginia",
+      "how to utilize email marketing for small businesses in virginia",
+      "a comprehensive guide to small business loans in virginia",
+      "networking events and workshops in virginia: a guide for local businesses",
+      "regional business associations: supporting and growing small businesses in virginia",
+      "how to utilize professional services for small businesses in virginia",
+      "all you need to know about payroll processing for small businesses in virginia"
+    ],
+    "new_body_names": [
+      "finances and accounting",
+      "business planning and strategy",
+      "budgeting and financial planning: a comprehensive guide for small businesses in virginia",
+      "understanding zoning and land use regulations in virginia",
+      "the benefits of financial planning",
+      "the importance of budgeting"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

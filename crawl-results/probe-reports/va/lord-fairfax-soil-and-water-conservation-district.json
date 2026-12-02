@@ -1,0 +1,40 @@
+{
+  "entity": {
+    "name": "LORD FAIRFAX SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "158710"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "WHAT ARE SOIL AND WATER CONSERVATION DISTRICTS?",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 1,
+    "by_category": {
+      "annual_report": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://www.lfswcd.org/_files/ugd/5e444e_4d386f240eb64630acfa32a292e8ee32.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"\" tabindex=\"-1\">Annual Report"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "what are soil and water conservation districts?"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

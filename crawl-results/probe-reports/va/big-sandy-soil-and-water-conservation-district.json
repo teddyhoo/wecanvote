@@ -1,0 +1,33 @@
+{
+  "entity": {
+    "name": "BIG SANDY SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "195260"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Big Sandy Soil & Water Conservation District",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "board meeting minutes"
+    ],
+    "new_body_names": [
+      "big sandy soil & water conservation district"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

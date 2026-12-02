@@ -1,0 +1,117 @@
+{
+  "entity": {
+    "name": "TOWN OF STANLEY",
+    "state": "VA",
+    "census_id": "136040"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Mayor & Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Sewer & Public Works",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Meetings",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Mayor & Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "September 2026 Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "AUGUST 2026 COUNCIL MEETING",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "PUBLIC HEARING AND COUNCIL MEETING JULY 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget and Regular Council Meeting June 2026",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "May Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "APRIL 2026 COUNCIL MEETING",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "march 2026 council meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "February 2026 Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "January Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "DECEMBER COUNCIL MEETING",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "forms & reports",
+      "stanley events sponsors, thank you!",
+      "town of stanley council meeting august 12th at 7:30 pm at the stanley town office 278 east main street",
+      "meetings minutes & agendas",
+      "meeting details"
+    ],
+    "new_body_names": [
+      "sewer & public works",
+      "september 2026 council meeting",
+      "august 2026 council meeting",
+      "public hearing and council meeting july 2026",
+      "budget and regular council meeting june 2026",
+      "may council meeting",
+      "april 2026 council meeting",
+      "march 2026 council meeting",
+      "february 2026 council meeting",
+      "january council meeting",
+      "december council meeting"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

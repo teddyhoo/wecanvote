@@ -1,0 +1,118 @@
+{
+  "entity": {
+    "name": "TOWN OF INDEPENDENCE",
+    "state": "VA",
+    "census_id": "176729"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "The Historic 1908 Courthouse",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Minutes",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Committee Minutes",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Virginia Carolina Water Authority",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water, Sewer, and Trash",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Construction and Zoning",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "water, sewer, and trash information here.",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Courthouse",
+      "type": "historic",
+      "meetings_found": 2
+    },
+    {
+      "name": "Application for Vacant Council Seat",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Nov 2025 Council Meeting Minutes",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "11.18.2025 Council Packet",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "10.14.2025 Council Packet",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "09 Sep 2025 Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "12 Aug 2025 Council Meeting Minutes",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "council committee minutes",
+      "boards & commissions minutes",
+      "taxes & fees"
+    ],
+    "new_body_names": [
+      "the historic 1908 courthouse",
+      "council minutes",
+      "council committee minutes",
+      "virginia carolina water authority",
+      "water, sewer, and trash",
+      "construction and zoning",
+      "water, sewer, and trash information here.",
+      "historic courthouse",
+      "application for vacant council seat",
+      "nov 2025 council meeting minutes",
+      "11.18.2025 council packet",
+      "10.14.2025 council packet",
+      "09 sep 2025 council meeting",
+      "12 aug 2025 council meeting minutes"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

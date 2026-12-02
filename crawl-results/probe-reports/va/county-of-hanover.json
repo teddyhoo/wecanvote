@@ -1,0 +1,51 @@
+{
+  "entity": {
+    "name": "COUNTY OF HANOVER",
+    "state": "VA",
+    "census_id": "136009"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Historical Commission Committee",
+      "type": "historic",
+      "meetings_found": 2
+    },
+    {
+      "name": "Finance Committee Meeting",
+      "type": "budget",
+      "meetings_found": 2
+    },
+    {
+      "name": "Stillwater Village",
+      "type": "utility",
+      "meetings_found": 2
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 2
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "pay taxes"
+    ],
+    "new_body_names": [],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

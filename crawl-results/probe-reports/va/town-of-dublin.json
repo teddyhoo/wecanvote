@@ -1,0 +1,54 @@
+{
+  "entity": {
+    "name": "TOWN OF DUBLIN",
+    "state": "VA",
+    "census_id": "176754"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Minutes",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Council Agenda 2026 2 documents",
+      "type": "council",
+      "meetings_found": 50
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "taxes/decals",
+      "full calendar"
+    ],
+    "new_body_names": [
+      "council agenda 2026 2 documents"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

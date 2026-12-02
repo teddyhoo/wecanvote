@@ -1,0 +1,131 @@
+{
+  "entity": {
+    "name": "COUNTY OF GLOUCESTER",
+    "state": "VA",
+    "census_id": "202736"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Mandatory Water Conservation Restrictions for Utilities Customers",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "200 Series Budget & Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "400 Series Community Development",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Comments for School Board meetings are handled via an alternate method set by the School Board:",
+      "type": "school",
+      "meetings_found": 0
+    },
+    {
+      "name": "Submitting Comments for School Board meetings",
+      "type": "school",
+      "meetings_found": 0
+    },
+    {
+      "name": "Tax and Land Use",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Manufactured Housing Regulations Consumer Guide (PDF)",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Virginia Form ARH (Affordable Rental Housing) 2025 - Fillable (PDF)",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Tax & Land Use",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Review & Appeals Process",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Gloucester County Commissioner of Accounts",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 4,
+    "by_category": {
+      "other": 4
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://pub.gloco-sitedocs.com/CEPI/Releases/Gloucester+Issues+Mandatory+Water+Restrictions+(PDF).pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\"\n      >"
+    },
+    {
+      "url": "https://pub.gloco-sitedocs.com/Admin/ARPA+FUND+Reconciliation+11.8.26.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element\"\n    data-sqsp-button\n    target=\"_blank\"\n  >\n    American Rescue Plan Act (ARPA) Fund Reconciliation as of November 8, 2026"
+    },
+    {
+      "url": "https://pub.gloco-sitedocs.com/Admin/Board+meeting+date+listing.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"sqs-block-button-element--medium sqs-button-element--primary sqs-block-button-element\"\n    data-sqsp-button\n    target=\"_blank\"\n  >\n    Board meeting date listing"
+    },
+    {
+      "url": "https://pub.gloco-sitedocs.com/CEPI/2026+Winter+Beehive.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Winter 2026"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "meeting portal",
+      "real estate assessment"
+    ],
+    "new_body_names": [
+      "mandatory water conservation restrictions for utilities customers",
+      "200 series budget & finance",
+      "400 series community development",
+      "comments for school board meetings are handled via an alternate method set by the school board:",
+      "submitting comments for school board meetings",
+      "tax and land use",
+      "manufactured housing regulations consumer guide (pdf)",
+      "virginia form arh (affordable rental housing) 2025 - fillable (pdf)",
+      "tax & land use",
+      "review & appeals process",
+      "gloucester county commissioner of accounts"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

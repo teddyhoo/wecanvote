@@ -1,0 +1,101 @@
+{
+  "entity": {
+    "name": "COUNTY OF NORTHUMBERLAND",
+    "state": "VA",
+    "census_id": "176689"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budgets",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Audits",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Building & Zoning",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Building & Zoning Forms",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Electrical Permit Application",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Permit Application",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Category: Northumberland Meetings Calendar",
+      "type": "zoning",
+      "meetings_found": 15
+    },
+    {
+      "name": "Board of Supervisors Meeting Category: Northumberland Meetings Calendar",
+      "type": "council",
+      "meetings_found": 15
+    },
+    {
+      "name": "Planning Commission Meeting Category: Northumberland Meetings Calendar",
+      "type": "planning",
+      "meetings_found": 15
+    },
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 15
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "upcoming events",
+      "2026 real estate and personal property tax payment extension",
+      "wetlands board meeting",
+      "election board meeting"
+    ],
+    "new_body_names": [
+      "building & zoning",
+      "building & zoning forms",
+      "electrical permit application",
+      "board of zoning appeals category: northumberland meetings calendar",
+      "board of supervisors meeting category: northumberland meetings calendar",
+      "planning commission meeting category: northumberland meetings calendar"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

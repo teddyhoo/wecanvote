@@ -1,0 +1,287 @@
+{
+  "entity": {
+    "name": "COUNTY OF MECKLENBURG",
+    "state": "VA",
+    "census_id": "209687"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "VIEW ZONING ORDINANCE",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Monthly Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Monthly Meeting (PDF)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals agenda packet for November 24, 2026.",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals meeting packet",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "January 27, 2026 Board of Zoning Appeals packet meeting canceled due to weather",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "November 19, 2026 Planning Commission packet",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "October 15, 2026, Planning Commission packet",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "September 17, 2026, Planning Commission packet",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "August 20,2026, Planning Commission meeting packet",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "July 16, 2026, Planning Commission Packet",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "June 18, 2026, Planning Commission packet",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission packet for May 21, 2026",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "April 16, 2026 Planning Commission Agenda Packet",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "March 19, 2026 ,Planning Commission packet",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission meeting packet for February 19, 2026",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "January 15, 2026 Planning Commission meeting packet",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Monthly Meetings",
+      "type": "council",
+      "meetings_found": 13
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 13
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 13
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 22,
+    "by_category": {
+      "agenda": 22,
+      "meeting_minutes": 9
+    },
+    "by_body": {
+      "Board of Supervisors Monthly Meetings": 22
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_05112026-226",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05112026-226"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Minutes/_05112026-226",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05112026-226"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_11242026-245",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_11242026-245"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_01272026-211",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01272026-211"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_11192026-248",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_11192026-248"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_10152026-241",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10152026-241"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_09172026-236",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09172026-236"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Minutes/_09172026-236",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_09172026-236"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_07162026-231",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_07162026-231"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Minutes/_07162026-231",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_07162026-231"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_06182026-230",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06182026-230"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Minutes/_06182026-230",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06182026-230"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_05212026-225",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05212026-225"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Minutes/_05212026-225",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05212026-225"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_04162026-221",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04162026-221"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Minutes/_04162026-221",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04162026-221"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_03192026-219",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03192026-219"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Minutes/_03192026-219",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03192026-219"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_02192026-218",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02192026-218"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Minutes/_02192026-218",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02192026-218"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Agenda/_01152026-213",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01152026-213"
+    },
+    {
+      "url": "http://www.mecklenburgva.com/AgendaCenter/ViewFile/Minutes/_01152026-213",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01152026-213"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "public notice 2026 board of equalization notice view notice",
+      "view reassessment information",
+      "michelle gregory gordon clerk \u2013 va deed alert to help protect property owners from deed fraud",
+      "close date - christmas eve",
+      "close date - christmas day"
+    ],
+    "new_body_names": [
+      "view zoning ordinance",
+      "board of supervisors monthly meeting",
+      "board of supervisors monthly meeting (pdf)",
+      "board of zoning appeals agenda packet for november 24, 2026.",
+      "board of zoning appeals meeting packet",
+      "january 27, 2026 board of zoning appeals packet meeting canceled due to weather",
+      "november 19, 2026 planning commission packet",
+      "october 15, 2026, planning commission packet",
+      "september 17, 2026, planning commission packet",
+      "august 20,2026, planning commission meeting packet",
+      "july 16, 2026, planning commission packet",
+      "june 18, 2026, planning commission packet",
+      "planning commission packet for may 21, 2026",
+      "april 16, 2026 planning commission agenda packet",
+      "march 19, 2026 ,planning commission packet",
+      "planning commission meeting packet for february 19, 2026",
+      "january 15, 2026 planning commission meeting packet",
+      "board of supervisors monthly meetings"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

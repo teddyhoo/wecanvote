@@ -1,0 +1,59 @@
+{
+  "entity_slug": "town-of-gordonsville",
+  "state": "VA",
+  "matter_count": 1,
+  "matters": [
+    {
+      "matter_id": "SYNTH-87CEDC50",
+      "alternate_ids": [],
+      "entity": {
+        "name": "TOWN OF GORDONSVILLE",
+        "state": "VA",
+        "census_id": "136039"
+      },
+      "request_type": "rezoning",
+      "applicant": {},
+      "property": {
+        "current_zoning": "status",
+        "proposed_zoning": "amendment;"
+      },
+      "description": "Town of Gordonsville Land Development Ordinance Revised Copy Original text adopted June, 1993",
+      "events": [
+        {
+          "date": "",
+          "body": "",
+          "action_type": "public_hearing",
+          "description": "Town of Gordonsville Land Development Ordinance Revised Copy Original text adopted June, 1993",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "http://www.townofgordonsville.org/document_center/Planning & Zoning/Land Development Ordinance with Zoning Map (as amended 3-21-2022).pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.townofgordonsville.org/document_center/Planning & Zoning/Land Development Ordinance with Zoning Map (as amended 3-21-2022).pdf"
+        },
+        {
+          "date": "",
+          "body": "",
+          "action_type": "public_hearing",
+          "description": "Town of Gordonsville Land Development Ordinance Revised Copy Original text adopted June, 1993",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "http://www.townofgordonsville.org/document_center/Planning & Zoning/Land Development Ordinance.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.townofgordonsville.org/document_center/Planning & Zoning/Land Development Ordinance.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.2
+    }
+  ]
+}

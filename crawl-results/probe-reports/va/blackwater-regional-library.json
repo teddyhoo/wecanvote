@@ -1,0 +1,186 @@
+{
+  "entity": {
+    "name": "BLACKWATER REGIONAL LIBRARY",
+    "state": "VA",
+    "census_id": "207312"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Trustees",
+      "type": "council",
+      "meetings_found": 24
+    },
+    {
+      "name": "FY2026 Operating Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2025 Audit",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "BRLBoard@blackwaterlib.org",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "November 19, 2025 Budget Workshop",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 21,
+    "by_category": {
+      "meeting_minutes": 20,
+      "other": 1
+    },
+    "by_body": {
+      "Board of Trustees": 20
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2023/10/Minutes-7.19.2023.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-7.19.2023.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2023/10/Minutes-9.20.2023.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-9.20.2023.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2023/11/Minutes-10.18.2023.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-10.18.2023.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2024/01/Minutes-11.15.2023bn.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-11.15.2023bn.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2024/02/Minutes-1.17.2024bn.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-1.17.2024bn.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2024/03/Minutes-2.21.2024.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-2.21.2024.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2024/06/Minutes-3.20.2024bn.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-3.20.2024bn.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2024/06/Minutes-4.17.2024.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-4.17.2024.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2024/06/Minutes-5.15.2024.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-5.15.2024.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2022/07/Minutes-6.15.2022bn.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-6.15.2022bn.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2022/09/Minutes-7.20.2022-orientation.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-7.20.2022-orientation.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2022/10/Minutes-9.21.22-Board-retreat.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-9.21.22-Board-retreat.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2022/11/Minutes-10.19.2022-bn.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-10.19.2022-bn.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2023/01/Minutes-11.16.2022-002.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-11.16.2022-002.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2023/02/Minutes-1.18.2023-bn-notes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-1.18.2023-bn-notes.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2023/03/Minutes-2.15.2023.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-2.15.2023.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2023/04/Minutes-3.15.2023bn-updates.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-3.15.2023bn-updates.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2023/05/Minutes-4.19.2023.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-4.19.2023.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2023/06/Minutes-5.17.2023.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-5.17.2023.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2023/07/Minutes-6.21.2023amended.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-6.21.2023amended.pdf"
+    },
+    {
+      "url": "https://blackwaterlib.org/wp-content/uploads/sites/46/2025/05/Privacy-Statement-for-Website.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Privacy Statement for Notifications"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "fy2026 operating budget",
+      "fy2025 audit",
+      "brlboard@blackwaterlib.org",
+      "november 19, 2025 budget workshop"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

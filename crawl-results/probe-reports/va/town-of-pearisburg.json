@@ -1,0 +1,89 @@
+{
+  "entity": {
+    "name": "TOWN OF PEARISBURG",
+    "state": "VA",
+    "census_id": "176728"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Monthly Town Council Meeting Tuesday, December 8th, 2026 Read On...",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Regular Meeting",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Monthly Town Council Meeting Tuesday, December 8th, 2026",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Council Meeting Agenda",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Special Council Meeting Agenda",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 1
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 2,
+    "by_category": {
+      "agenda": 2,
+      "meeting_minutes": 1
+    },
+    "by_body": {
+      "Monthly Town Council Meeting Tuesday, December 8th, 2026 Read On...": 2
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.pearisburg.org/AgendaCenter/ViewFile/Agenda/_05122026-60",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05122026-60"
+    },
+    {
+      "url": "http://www.pearisburg.org/AgendaCenter/ViewFile/Minutes/_05122026-60",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05122026-60"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "monthly town council meeting tuesday, december 8th, 2026 read on...",
+      "committee meetings",
+      "christmas parade",
+      "council meeting"
+    ],
+    "new_body_names": [
+      "monthly town council meeting tuesday, december 8th, 2026 read on...",
+      "council meeting",
+      "town council regular meeting",
+      "monthly town council meeting tuesday, december 8th, 2026",
+      "council meeting agenda",
+      "special council meeting agenda"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

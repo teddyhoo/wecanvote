@@ -1,0 +1,65 @@
+{
+  "entity": {
+    "name": "HEADWATERS SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "158697"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Headwaters Soil & Water Conservation District",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Stream Fencing and Alternative Watering Systems",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Rainwater Harvesting",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 3,
+    "by_category": {
+      "other": 2,
+      "annual_report": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://headwatersswcd.org/wp-content/uploads/2025/08/EmailVersion2025-2026-Annual-Report.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "data-type=\"link\" data-id=\"https://headwatersswcd.org/wp-content/uploads/2025/08/EmailVersion2025-2026-Annual-Report.pdf\">2025-2026 Annual Report"
+    },
+    {
+      "url": "https://headwatersswcd.org/wp-content/uploads/2026/09/CurrentsFall2026-2.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "data-type=\"attachment\" data-id=\"5266\">Fall 2026 E-Newsletter"
+    },
+    {
+      "url": "https://headwatersswcd.org/wp-content/uploads/2024/12/2026-Board-Meetings-Notice.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "data-type=\"link\" data-id=\"https://headwatersswcd.org/wp-content/uploads/2024/12/2026-Board-Meetings-Notice.pdf\">2026 Monthly Board Meetings"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "headwaters soil & water conservation district",
+      "stream fencing and alternative watering systems",
+      "rainwater harvesting"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

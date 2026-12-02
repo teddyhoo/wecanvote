@@ -1,0 +1,526 @@
+{
+  "entity": {
+    "name": "COUNTY OF FRANKLIN",
+    "state": "VA",
+    "census_id": "136008"
+  },
+  "platforms_detected": [
+    "Municode",
+    "OpenGov",
+    "municode",
+    "opengov",
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Zoning Ordinance Update",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Building/Zoning Permit",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 26-27 Budget",
+      "type": "budget",
+      "meetings_found": 11
+    },
+    {
+      "name": "Board of Zoning Appeals Meeting - CANCELLED",
+      "type": "zoning",
+      "meetings_found": 9
+    },
+    {
+      "name": "Board of Zoning Appeals Meeting - CANCELLED Read On...",
+      "type": "zoning",
+      "meetings_found": 9
+    },
+    {
+      "name": "Planning Commission Zoning Ordinance Work Session",
+      "type": "planning",
+      "meetings_found": 9
+    },
+    {
+      "name": "Planning Commission Zoning Ordinance Work Session Read On...",
+      "type": "planning",
+      "meetings_found": 9
+    },
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 9
+    },
+    {
+      "name": "Planning Commission Meeting Read On...",
+      "type": "planning",
+      "meetings_found": 9
+    },
+    {
+      "name": "Board of Supervisors Regular Meeting",
+      "type": "council",
+      "meetings_found": 9
+    },
+    {
+      "name": "Board of Supervisors Regular Meeting Read On...",
+      "type": "council",
+      "meetings_found": 9
+    },
+    {
+      "name": "Board of Supervisors Regular Work Session",
+      "type": "council",
+      "meetings_found": 9
+    },
+    {
+      "name": "Board of Supervisors Regular Work Session Read On...",
+      "type": "council",
+      "meetings_found": 9
+    },
+    {
+      "name": "Franklin County Board of Supervisors Name Brian Carter as Interim County Administrator",
+      "type": "council",
+      "meetings_found": 10
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 12
+    },
+    {
+      "name": "Budget Items",
+      "type": "budget",
+      "meetings_found": 4
+    },
+    {
+      "name": "Commissioner of Revenue",
+      "type": "council",
+      "meetings_found": 8
+    },
+    {
+      "name": "email the Commissioner of Revenue Office (Link)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Visit Franklin County Planning and Community Development (Link)",
+      "type": "planning",
+      "meetings_found": 8
+    },
+    {
+      "name": "Land Use",
+      "type": "planning",
+      "meetings_found": 8
+    },
+    {
+      "name": "Personal Property Appeals",
+      "type": "zoning",
+      "meetings_found": 8
+    },
+    {
+      "name": "Real Estate Appeals",
+      "type": "zoning",
+      "meetings_found": 8
+    },
+    {
+      "name": "Board of Supervisors Special Called Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Work Session",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Budget Work Session",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Budget Public Hearings",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Budget Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Regular Work Session/Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Joint Meeting: Board of Supervisors and School Board",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meeting with School Board (Benjamin Franklin Middle School)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Regular Meetings",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Organizational Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Meeting Materials (PDF)",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Local Board of Building Code Appeals Meeting Materials (PDF)",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Local Board of Building Code Appeals Meeting Materials 10.26.23 (PDF)",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Meeting Materials (PDF)",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Work Session",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Meeting Material (PDF)",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 7
+    },
+    {
+      "name": "Building Code Appeals",
+      "type": "zoning",
+      "meetings_found": 7
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 7
+    },
+    {
+      "name": "Adopted FY26-27 Adopted Budget Book(PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Capital Improvement Plan FY27-31 Adopted Budget Book (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Budget for FY26-27 Franklin County Line Items by Department (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Franklin County FY26-27 Proposed Budget Book (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Franklin County Public Schools Proposed Budget Book (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Calendar for Fiscal Year 2026 to 2027 (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "School Board FY26-27 Budget Presentation to the Board of Supervisors 03-17-2026 (PDF)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Franklin County Proposed FY26-27 Budget Presentation 03-17-2026 (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 32,
+    "by_category": {
+      "agenda": 32,
+      "meeting_minutes": 14
+    },
+    "by_body": {
+      "FY 26-27 Budget": 16,
+      "Board of Zoning Appeals Meeting - CANCELLED": 16
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05212026-785",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05212026-785"
+    },
+    {
+      "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Minutes/_05212026-785",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05212026-785"
+    },
+    {
+      "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05192026-783",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05192026-783"
+    },
+    {
+      "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Minutes/_05192026-783",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05192026-783"
+    },
+    {
+      "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05132026-781",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05132026-781"
+    },
+    {
+      "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Minutes/_05132026-781",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05132026-781"
+    },
+    {
+      "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05042026-780",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05042026-780"
+    },
+    {
+      "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Minutes/_05042026-780",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05042026-780"
+    },
+    {
+      "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05052026-776",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05052026-776"
+    },
+    {
+      "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Minutes/_05052026-776",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05052026-776"
+    },
+    {
+      "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05122026-782",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05122026-782"
+    },
+    {
+      "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Minutes/_05122026-782",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05122026-782"
+    },
+    {
+      "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05262026-807?html=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05262026-807"
+    },
+    {
+      "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Minutes/_05262026-807",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05262026-807"
+    },
+    {
+      "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05262026-807",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05262026-807"
+    },
+    {
+      "url": "https://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05262026-807?packet=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05262026-807"
+    },
+    {
+      "url": "http://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05212026-785",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05212026-785"
+    },
+    {
+      "url": "http://www.franklincountyva.gov/AgendaCenter/ViewFile/Minutes/_05212026-785",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05212026-785"
+    },
+    {
+      "url": "http://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05192026-783",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05192026-783"
+    },
+    {
+      "url": "http://www.franklincountyva.gov/AgendaCenter/ViewFile/Minutes/_05192026-783",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05192026-783"
+    },
+    {
+      "url": "http://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05132026-781",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05132026-781"
+    },
+    {
+      "url": "http://www.franklincountyva.gov/AgendaCenter/ViewFile/Minutes/_05132026-781",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05132026-781"
+    },
+    {
+      "url": "http://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05042026-780",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05042026-780"
+    },
+    {
+      "url": "http://www.franklincountyva.gov/AgendaCenter/ViewFile/Minutes/_05042026-780",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05042026-780"
+    },
+    {
+      "url": "http://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05052026-776",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05052026-776"
+    },
+    {
+      "url": "http://www.franklincountyva.gov/AgendaCenter/ViewFile/Minutes/_05052026-776",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05052026-776"
+    },
+    {
+      "url": "http://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05122026-782",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05122026-782"
+    },
+    {
+      "url": "http://www.franklincountyva.gov/AgendaCenter/ViewFile/Minutes/_05122026-782",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05122026-782"
+    },
+    {
+      "url": "http://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05262026-807?html=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05262026-807"
+    },
+    {
+      "url": "http://www.franklincountyva.gov/AgendaCenter/ViewFile/Minutes/_05262026-807",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05262026-807"
+    },
+    {
+      "url": "http://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05262026-807",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05262026-807"
+    },
+    {
+      "url": "http://www.franklincountyva.gov/AgendaCenter/ViewFile/Agenda/_05262026-807?packet=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05262026-807"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "business registration",
+      "fy 26-27 budget",
+      "board of zoning appeals meeting - cancelled",
+      "planning commission zoning ordinance work session",
+      "board of supervisors regular work session",
+      "cpmt monthly meeting",
+      "offices closed - christmas",
+      "freedom of information act (foia)"
+    ],
+    "new_body_names": [
+      "zoning ordinance update",
+      "building/zoning permit",
+      "fy 26-27 budget",
+      "board of zoning appeals meeting - cancelled",
+      "board of zoning appeals meeting - cancelled read on...",
+      "planning commission zoning ordinance work session",
+      "planning commission zoning ordinance work session read on...",
+      "board of supervisors regular meeting read on...",
+      "board of supervisors regular work session",
+      "board of supervisors regular work session read on...",
+      "franklin county board of supervisors name brian carter as interim county administrator",
+      "budget items",
+      "email the commissioner of revenue office (link)",
+      "visit franklin county planning and community development (link)",
+      "personal property appeals",
+      "real estate appeals",
+      "board of supervisors budget work session",
+      "board of supervisors budget public hearings",
+      "board of supervisors budget meeting",
+      "board of supervisors regular work session/meeting",
+      "joint meeting: board of supervisors and school board",
+      "board of supervisors meeting with school board (benjamin franklin middle school)",
+      "board of supervisors regular meetings",
+      "board of zoning appeals meeting materials (pdf)",
+      "local board of building code appeals meeting materials (pdf)",
+      "local board of building code appeals meeting materials 10.26.23 (pdf)",
+      "planning commission meeting materials (pdf)",
+      "planning commission work session",
+      "planning commission meeting material (pdf)",
+      "building code appeals",
+      "adopted fy26-27 adopted budget book(pdf)",
+      "capital improvement plan fy27-31 adopted budget book (pdf)",
+      "adopted budget for fy26-27 franklin county line items by department (pdf)",
+      "franklin county fy26-27 proposed budget book (pdf)",
+      "franklin county public schools proposed budget book (pdf)",
+      "budget calendar for fiscal year 2026 to 2027 (pdf)",
+      "school board fy26-27 budget presentation to the board of supervisors 03-17-2026 (pdf)",
+      "franklin county proposed fy26-27 budget presentation 03-17-2026 (pdf)"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

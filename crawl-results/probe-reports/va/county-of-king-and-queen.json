@@ -1,0 +1,246 @@
+{
+  "entity": {
+    "name": "COUNTY OF KING AND QUEEN",
+    "state": "VA",
+    "census_id": "209685"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning and Zoning",
+      "type": "planning",
+      "meetings_found": 21
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 21
+    },
+    {
+      "name": "Zoning Information",
+      "type": "zoning",
+      "meetings_found": 21
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 21
+    },
+    {
+      "name": "Planning Commission Meeting 242 Allen's Circle, King and Queen Court House",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Work Session 242 Allens Circle Conf Room A/B King and Queen Court House",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meeting Dates for 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "County Administrator\u2019s Proposed FY2027 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY27 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY26 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY25 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY24 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY23 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY22 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY21 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY20 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY19 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budgets",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Fee Schedule",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning District Change",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Text Change",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Building Zoning, and Land Disturbance Permit Application",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "WQIA (Water Quality Impact Assessment) Application",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Meeting Monday, Nov. 2nd",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board Of Supervisors Regular Monthly Meeting TUESDAY",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Joint Board of Supervisors and School Board meeting Monday, September 28th",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Location Change- Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "May Board of Supervisors Monthly Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Public Hearing",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Garden Week",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Regular Budget Workshop Meeting Takes Place February 23",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "School Board Office",
+      "type": "school",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning & Planning Department",
+      "type": "planning",
+      "meetings_found": 21
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "view forms and permits",
+      "view our calendar",
+      "visit the community calendar here"
+    ],
+    "new_body_names": [
+      "planning and zoning",
+      "zoning information",
+      "planning commission meeting 242 allen's circle, king and queen court house",
+      "board of supervisors work session 242 allens circle conf room a/b king and queen court house",
+      "board of supervisors meeting dates for 2026",
+      "county administrator\u2019s proposed fy2027 budget",
+      "fy27 adopted budget",
+      "fy25 adopted budget",
+      "fy24 adopted budget",
+      "fy23 adopted budget",
+      "fy22 adopted budget",
+      "fy21 adopted budget",
+      "fy20 adopted budget",
+      "fy19 adopted budget",
+      "budgets",
+      "zoning fee schedule",
+      "zoning district change",
+      "zoning text change",
+      "building zoning, and land disturbance permit application",
+      "wqia (water quality impact assessment) application",
+      "planning commission meeting monday, nov. 2nd",
+      "board of supervisors regular monthly meeting tuesday",
+      "joint board of supervisors and school board meeting monday, september 28th",
+      "location change- planning commission meeting",
+      "may board of supervisors monthly meeting",
+      "budget public hearing",
+      "historic garden week",
+      "board of supervisors regular budget workshop meeting takes place february 23",
+      "school board office",
+      "zoning & planning department"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "entity": {
+    "name": "COUNTY OF RAPPAHANNOCK",
+    "state": "VA",
+    "census_id": "136015"
+  },
+  "platforms_detected": [
+    "BoardDocs",
+    "eCode360",
+    "boarddocs",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Historic Properties",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning Administration",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer Authority",
+      "type": "utility",
+      "meetings_found": 1
+    },
+    {
+      "name": "Active Zoning & Subdivision Permitting Information",
+      "type": "zoning",
+      "meetings_found": 6
+    },
+    {
+      "name": "Rappahannock Historical Society",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Permits",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Active Zoning & Subdivision Information",
+      "type": "zoning",
+      "meetings_found": 6
+    },
+    {
+      "name": "2026 Well Water Testing",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Meetings",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Library Board of Trustees",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2028 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2027 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2026 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2025 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Responses to Budget Questions",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2024 Budget Questions",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2025 Budget Questions",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2026 Budget Questions",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2027 Budget Questions",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2028 Budget Questions",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2024 Budget Questions/Responses",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Land Use",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning / Zoning Administration",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Land Use Program",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning Administration webpage",
+      "type": "planning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 6,
+    "by_category": {
+      "budget_finance": 4,
+      "other": 2
+    },
+    "by_body": {
+      "Budget/Finance Section": 4
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.rappahannockcountyva.gov/government/budget/FINAL DOCUMENT - Historic Properties in Rappahannock County, Virginia - PDF.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Historic Properties"
+    },
+    {
+      "url": "http://www.rappahannockcountyva.gov/government/budget/Document Center/Residents/Voter Information/Rappahannock County Adopted Voting Districts 2022.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Voting Districts Map"
+    },
+    {
+      "url": "http://www.rappahannockcountyva.gov/government/departments/commissioner_of_the_revenue/FINAL DOCUMENT - Historic Properties in Rappahannock County, Virginia - PDF.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Historic Properties"
+    },
+    {
+      "url": "http://www.rappahannockcountyva.gov/government/departments/commissioner_of_the_revenue/Document Center/Residents/Voter Information/Rappahannock County Adopted Voting Districts 2022.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Voting Districts Map"
+    },
+    {
+      "url": "http://www.rappahannockcountyva.gov/FINAL DOCUMENT - Historic Properties in Rappahannock County, Virginia - PDF.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Historic Properties"
+    },
+    {
+      "url": "http://www.rappahannockcountyva.gov/Document Center/Residents/Voter Information/Rappahannock County Adopted Voting Districts 2022.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Voting Districts Map"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "about us: history & more",
+      "meeting schedules",
+      "board & committee meeting schedules",
+      "active zoning & subdivision permitting information",
+      "important deadlines & tax dates",
+      "links of local interest",
+      "annual events",
+      "licenses, permits & taxes",
+      "find/learn about",
+      "notices and documents",
+      "active zoning & subdivision information",
+      "oct 23, 2026 2027 community shred events!"
+    ],
+    "new_body_names": [
+      "historic properties",
+      "planning & zoning administration",
+      "active zoning & subdivision permitting information",
+      "rappahannock historical society",
+      "active zoning & subdivision information",
+      "2026 well water testing",
+      "budget meetings",
+      "fy 2028 budget",
+      "fy 2027 budget",
+      "fy 2026 budget",
+      "fy 2025 budget",
+      "responses to budget questions",
+      "fy 2024 budget questions",
+      "fy 2025 budget questions",
+      "fy 2026 budget questions",
+      "fy 2027 budget questions",
+      "fy 2028 budget questions",
+      "fy 2024 budget questions/responses",
+      "planning / zoning administration",
+      "land use program",
+      "planning & zoning administration webpage"
+    ],
+    "new_document_terms": [
+      "target=\"_new\">historic properties",
+      "target=\"_new\">voting districts map"
+    ],
+    "new_url_patterns": [
+      "/government/budget",
+      "/government/departments"
+    ]
+  }
+}

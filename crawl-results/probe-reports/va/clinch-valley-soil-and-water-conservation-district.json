@@ -1,0 +1,34 @@
+{
+  "entity": {
+    "name": "CLINCH VALLEY SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "158731"
+  },
+  "platforms_detected": [
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Clinch Valley Soil & Water Conservation District",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "events & announcements"
+    ],
+    "new_body_names": [
+      "clinch valley soil & water conservation district"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "entity": {
+    "name": "TOWN OF BOYDTON",
+    "state": "VA",
+    "census_id": "136037"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Boydton\u2019s Historic Renaissance",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "historic Boyd Tavern",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "01-13 Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "02-10 Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "03-10 Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "04-14 Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "05-12 Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "06-09 Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "07-14 Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "08-11 Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "09-08 Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "10-13 Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "01-14 Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "02-11 Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "03-11 Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 5,
+    "by_category": {
+      "other": 3,
+      "ordinance": 1,
+      "press_release": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "http://WWW.BOYDTON.ORG/s/Ordinances-for-Environment.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": ">CHAPTER 14 - ENVIRONMENT, CODE OF ORDINANCES"
+    },
+    {
+      "url": "http://WWW.BOYDTON.ORG/s/Environment-Letter.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">LETTER FROM THE MAYOR"
+    },
+    {
+      "url": "http://WWW.BOYDTON.ORG/s/boydton-public-notice.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Click here"
+    },
+    {
+      "url": "http://WWW.BOYDTON.ORG/s/2025ccr.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Click here"
+    },
+    {
+      "url": "http://WWW.BOYDTON.ORG/s/Dominion-Press-Release.pdf",
+      "priority": 1,
+      "category": "press_release",
+      "title": ">Dominion Press Release"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "about boydton",
+      "monthly minutes",
+      "chapter 14 - environment, code of ordinances"
+    ],
+    "new_body_names": [
+      "boydton\u2019s historic renaissance",
+      "historic boyd tavern",
+      "01-13 council meeting",
+      "02-10 council meeting",
+      "03-10 council meeting",
+      "04-14 council meeting",
+      "05-12 council meeting",
+      "06-09 council meeting",
+      "07-14 council meeting",
+      "08-11 council meeting",
+      "09-08 council meeting",
+      "10-13 council meeting",
+      "01-14 council meeting",
+      "02-11 council meeting",
+      "03-11 council meeting"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": [
+      "/s/ordinances-for-environment.pdf"
+    ]
+  }
+}

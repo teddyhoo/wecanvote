@@ -1,0 +1,31 @@
+{
+  "entity": {
+    "name": "LOUDOUN SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "191757"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "MWEE (Meaningful Watershed Educational Experience)",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "mwee (meaningful watershed educational experience)"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

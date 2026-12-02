@@ -1,0 +1,32 @@
+{
+  "entity": {
+    "name": "HANDLEY REGIONAL LIBRARY",
+    "state": "VA",
+    "census_id": "140685"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "City Council",
+      "type": "council",
+      "meetings_found": 16
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "board",
+      "view more - staff picks"
+    ],
+    "new_body_names": [],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

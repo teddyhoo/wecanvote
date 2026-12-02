@@ -1,0 +1,222 @@
+{
+  "entity": {
+    "name": "COUNTY OF ALLEGHANY",
+    "state": "VA",
+    "census_id": "136002"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning and Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 13
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 13
+    },
+    {
+      "name": "Water and Sewer",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water and Sewer Commission",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Land Use Taxation",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Enterprise Zone Map",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Real Estate/Housing",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Available Housing/Real Estate",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Housing Programs/Fair Housing",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Enterprise Zone Map Viewer",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Joint Comprehensive Planning Process",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Alleghany County Historical Highway Markers",
+      "type": "historic",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 12,
+    "by_category": {
+      "other": 12,
+      "zoning_permitting": 2
+    },
+    "by_body": {
+      "Budget/Finance Section": 12
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.co.alleghany.va.us/wp-content/uploads/2025/06/Transient-Occupancy-Tax-Form-Hotels.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "class=\"mtli_attachment mtli_pdf\">Transient Occupancy Tax Form-Hotels"
+    },
+    {
+      "url": "https://www.co.alleghany.va.us/wp-content/uploads/2025/06/Transient-Occupancy-Tax-Form-Homes.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "class=\"mtli_attachment mtli_pdf\">Transient Occupancy Tax Form-Homes"
+    },
+    {
+      "url": "https://www.co.alleghany.va.us/wp-content/uploads/2026/02/Government-Offices-of-Alleghany-County-Va-brochure-02-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">County Brochure"
+    },
+    {
+      "url": "https://www.co.alleghany.va.us/wp-content/uploads/2026/02/Alleghany-County-Virginia-Comprehensive-Plan-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Comprehensive Plan"
+    },
+    {
+      "url": "https://www.co.alleghany.va.us/wp-content/uploads/2023/12/Business-License-Application-Form.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"mtli_attachment mtli_pdf\">Business License Application"
+    },
+    {
+      "url": "https://www.co.alleghany.va.us/wp-content/uploads/2025/01/Frequently-Asked-Questions.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"mtli_attachment mtli_pdf\">Frequently Asked Questions"
+    },
+    {
+      "url": "https://www.co.alleghany.va.us/wp-content/uploads/2025/12/Meals-Tax-Return.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"mtli_attachment mtli_pdf\">Meals Tax Return"
+    },
+    {
+      "url": "http://www.co.alleghany.va.us/wp-content/uploads/2019/04/Real-Estate-Tax-Exemption-Requirements-1.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"mtli_attachment mtli_pdf\">Real Estate Tax Exemption Requirements"
+    },
+    {
+      "url": "https://www.co.alleghany.va.us/wp-content/uploads/2023/12/PERSONAL-PROPERTY-address-change-form.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"mtli_attachment mtli_pdf\">Personal Property Change of Address/Name Form"
+    },
+    {
+      "url": "https://www.co.alleghany.va.us/wp-content/uploads/2025/03/Personal-Property-Declaration-Form.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"mtli_attachment mtli_pdf\">Personal Property Declaration Form"
+    },
+    {
+      "url": "https://www.co.alleghany.va.us/wp-content/uploads/2023/12/REAL-ESTATE-address-change-form.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"mtli_attachment mtli_pdf\">Real Estate Change of Address/Name Form"
+    },
+    {
+      "url": "https://www.co.alleghany.va.us/wp-content/uploads/2023/12/Exemption-Application-Form.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"mtli_attachment mtli_pdf\">Application for Real Estate Tax Exemption"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "events and other links",
+      "about the board",
+      "boiling springs district \u2013 shannon p. cox",
+      "miller brantley \u2013 clifton forge east district",
+      "courtney howard \u2013 clifton forge west district",
+      "james m. griffith \u2013 covington district",
+      "g. matt garten \u2013 falling spring district",
+      "stephen a. bennett \u2013 jackson river district",
+      "cletus w. nicley \u2013 sharon district",
+      "by laws",
+      "county code",
+      "boards and commissions",
+      "contact a board of supervisor",
+      "water and sewer commission",
+      "commissioner of revenue",
+      "business licenses",
+      "income taxes",
+      "real estate",
+      "land use taxation",
+      "real estate tax relief for the elderly and disabled",
+      "personal property tax relief act (pptra)",
+      "tax rates",
+      "due dates",
+      "forms",
+      "links",
+      "contact us"
+    ],
+    "new_body_names": [
+      "zoning and planning",
+      "water and sewer",
+      "water and sewer commission",
+      "land use taxation",
+      "enterprise zone map",
+      "real estate/housing",
+      "available housing/real estate",
+      "housing programs/fair housing",
+      "enterprise zone map viewer",
+      "joint comprehensive planning process",
+      "alleghany county historical highway markers"
+    ],
+    "new_document_terms": [
+      "class=\"mtli_attachment mtli_pdf\">transient occupancy tax form-hotels",
+      "class=\"mtli_attachment mtli_pdf\">transient occupancy tax form-homes"
+    ],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "entity": {
+    "name": "LAKE COUNTRY AREA AGENCY ON AGING",
+    "state": "VA",
+    "census_id": "197045"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "City Council",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 4,
+    "by_category": {
+      "other": 4
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://lcaaa.org/wp-content/uploads/2023/05/HIPPA.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" rel=\"noopener\">HIPPA Compliance"
+    },
+    {
+      "url": "https://lcaaa.org/wp-content/uploads/2023/05/Lake-Country-Title-VI-New-Updated-10-19-21.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" rel=\"noopener\">Title VI Plan and Procedures"
+    },
+    {
+      "url": "https://lcaaa.org/wp-content/uploads/2023/05/T6-notice.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" rel=\"noopener\">Title VI Public Notice"
+    },
+    {
+      "url": "https://lcaaa.org/wp-content/uploads/2023/05/ADA-Discrimination-Complaint-Form.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" rel=\"noopener\">ADA Discrimination Complaint Form"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

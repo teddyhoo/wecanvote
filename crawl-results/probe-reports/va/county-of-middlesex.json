@@ -1,0 +1,395 @@
+{
+  "entity": {
+    "name": "COUNTY OF MIDDLESEX",
+    "state": "VA",
+    "census_id": "136012"
+  },
+  "platforms_detected": [
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors Regular Meeting",
+      "type": "council",
+      "meetings_found": 25
+    },
+    {
+      "name": "Board of Supervisors Regular Meeting Read On",
+      "type": "council",
+      "meetings_found": 25
+    },
+    {
+      "name": "Board of Supervisors Work Session",
+      "type": "council",
+      "meetings_found": 25
+    },
+    {
+      "name": "Board of Supervisors Work Session Read On",
+      "type": "council",
+      "meetings_found": 25
+    },
+    {
+      "name": "Middlesex Water Authority",
+      "type": "utility",
+      "meetings_found": 25
+    },
+    {
+      "name": "Middlesex Water Authority Read On",
+      "type": "utility",
+      "meetings_found": 25
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 25
+    },
+    {
+      "name": "Board of Zoning Appeals Read On",
+      "type": "zoning",
+      "meetings_found": 25
+    },
+    {
+      "name": "Board of Supervisors Regular Meeting and Public Hearing",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Joint Board of Supervisors & School Board Work Session",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Budget Public Hearing - Deliberation and Adoption",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Budget Public Hearing",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Budget Work Session",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Joint Board of Supervisors and School Board Work Session",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Budget Kick-off Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Public Hearing October 19, 2026",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals April 20, 2026",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals March 16, 2026 Meeting Cancelled Due to Weather",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals January 20, 2026",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "CANCELED- No Quorum-Middlesex Water Authority Regular Meeting Agenda and Packet",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Middlesex Water Authority Regular Meeting Agenda and Packet",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Packett",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Packet",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Meeting cancelled due to weather",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 24
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 34,
+    "by_category": {
+      "agenda": 34,
+      "meeting_minutes": 10
+    },
+    "by_body": {
+      "Board of Supervisors Regular Meeting": 34
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_05282026-744",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05282026-744"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Minutes/_05282026-744",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05282026-744"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_05212026-742",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05212026-742"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Minutes/_05212026-742",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05212026-742"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_05052026-739",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05052026-739"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Minutes/_05052026-739",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05052026-739"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_05042026-736",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05042026-736"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Minutes/_05042026-736",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05042026-736"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_04072026-728",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04072026-728"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Minutes/_04072026-728",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04072026-728"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_10192026-773",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10192026-773"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_04202026-727",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04202026-727"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_03162026-723",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03162026-723"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_01202026-698",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01202026-698"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Minutes/_01202026-698",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01202026-698"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_05112026-740",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05112026-740"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Minutes/_05112026-740",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05112026-740"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_05152026-741",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05152026-741"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Minutes/_05152026-741",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05152026-741"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_04212026-732",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04212026-732"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Minutes/_04212026-732",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04212026-732"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_12082026-782",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_12082026-782"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_11102026-776",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_11102026-776"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_10132026-769",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10132026-769"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_09082026-763",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09082026-763"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_08112026-752",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_08112026-752"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_07142026-748",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_07142026-748"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_05122026-734",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05122026-734"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_04142026-726",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04142026-726"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_03102026-718",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03102026-718"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_02102026-707",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02102026-707"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_01132026-697",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01132026-697"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Minutes/_01132026-697",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01132026-697"
+    },
+    {
+      "url": "http://www.co.middlesex.va.us/AgendaCenter/ViewFile/Agenda/_12012026-783#categoryList",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_12012026-783"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "learn about reassessment... read on...",
+      "middlesex county wetlands board meeting",
+      "middlesex water authority",
+      "watch board meetings"
+    ],
+    "new_body_names": [
+      "board of supervisors regular meeting read on",
+      "board of supervisors work session read on",
+      "middlesex water authority",
+      "middlesex water authority read on",
+      "board of supervisors regular meeting and public hearing",
+      "joint board of supervisors & school board work session",
+      "board of supervisors budget public hearing - deliberation and adoption",
+      "board of supervisors budget public hearing",
+      "joint board of supervisors and school board work session",
+      "board of supervisors budget kick-off meeting",
+      "board of zoning appeals public hearing october 19, 2026",
+      "board of zoning appeals april 20, 2026",
+      "board of zoning appeals march 16, 2026 meeting cancelled due to weather",
+      "board of zoning appeals january 20, 2026",
+      "canceled- no quorum-middlesex water authority regular meeting agenda and packet",
+      "middlesex water authority regular meeting agenda and packet",
+      "planning commission packett",
+      "planning commission packet",
+      "planning commission meeting cancelled due to weather"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

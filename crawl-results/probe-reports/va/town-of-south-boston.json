@@ -1,0 +1,133 @@
+{
+  "entity": {
+    "name": "TOWN OF SOUTH BOSTON",
+    "state": "VA",
+    "census_id": "191750"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance Dept",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning/Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Housing",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Map",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Community Development",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Sites",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Mayor & Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Agendas & Minutes",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning and Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance Department",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water (HCSA)",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Progress and Preservation in hometown Virginia",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Draft Budget for 2025\u20132026",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Agendas and Minutes",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 1,
+    "by_category": {
+      "zoning_permitting": 1
+    },
+    "by_body": {
+      "Budget/Finance Section": 1
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.southboston.com/zoning map.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Zoning Map"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "records / foia request",
+      "finance dept",
+      "obtain amount/pay taxes",
+      "community bulletin board",
+      "forms and documents",
+      "council agendas & minutes",
+      "archives"
+    ],
+    "new_body_names": [
+      "finance dept",
+      "planning/zoning",
+      "historic sites",
+      "council agendas & minutes",
+      "water (hcsa)",
+      "progress and preservation in hometown virginia",
+      "draft budget for 2025\u20132026",
+      "council agendas and minutes"
+    ],
+    "new_document_terms": [
+      "target=\"_new\">zoning map"
+    ],
+    "new_url_patterns": [
+      "/zoning map.pdf"
+    ]
+  }
+}

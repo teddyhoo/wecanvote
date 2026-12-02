@@ -1,0 +1,590 @@
+{
+  "entity": {
+    "name": "TRANSPORTATION DISTRICT COMMISSION OF HAMPTON ROADS",
+    "state": "VA",
+    "census_id": "136086"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Audit / Budget Review Committee",
+      "type": "budget",
+      "meetings_found": 7
+    },
+    {
+      "name": "External / Legislative Affairs Committee",
+      "type": "council",
+      "meetings_found": 18
+    },
+    {
+      "name": "Planning & New Starts Committee",
+      "type": "planning",
+      "meetings_found": 2
+    },
+    {
+      "name": "Finance / Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Development",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "External / Legislative Affairs Committee (ELAC)",
+      "type": "council",
+      "meetings_found": 18
+    },
+    {
+      "name": "Planning and New Starts Development Committee",
+      "type": "planning",
+      "meetings_found": 2
+    },
+    {
+      "name": "Commissioner Patricia P. Woodbury",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 77,
+    "by_category": {
+      "agenda": 21,
+      "meeting_minutes": 21,
+      "other": 6,
+      "budget_finance": 29,
+      "audit": 14
+    },
+    "by_body": {
+      "Audit / Budget Review Committee": 12,
+      "External / Legislative Affairs Committee": 31,
+      "Planning & New Starts Committee": 4,
+      "Budget/Finance Section": 30
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2026/11/FY2027-Budget-Book-Final.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2027 Budget Book"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2025/12/FY2026-Budget-Book-Final-12.10.25-compressed.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2026 Budget Book"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2025/04/FY2025BudgetBookFinal4.10.25-compressed.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2025 Budget Book"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2024/08/FY2024-Budget-Book-Final-8.29.24_1-compressed.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2024 Budget Book"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2023/06/FY2023-Operating-Budget-Book-Final_c.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2023 Budget Book"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2022/05/FY2022-Budget-Book.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2022 Budget Book"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2021/07/FY2021-Operating-Budget-Book.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2021 Budget Book"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2019/07/FY2020-Budget-Book.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2020 Budget Book"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2019/05/FY2019-Budget-Book.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2019 Budget Book"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2018/08/FY2018-Budget-Book.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2018 Budget Book"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2018/08/FY2018-Budget-In-Brief.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2018 Budget-in-Brief"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2018/08/FY2017-Budget-Book.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2017 Budget Book"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2018/08/FY2017-Budget-In-Brief.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2017 Budget-in-Brief"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2018/08/FY2016-Budget-Book.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2016 Budget Book"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2018/08/FY2016-Budget-In-Brief.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2016 Budget-in-Brief"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2025/10/0__Transportation-District-Commission-of-Hampton-Roads-2024-FINAL.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2024 Annual Financial Audit"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2025/04/0__Transportation-District-Commission-of-Hampton-Roads-2023-FINAL.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2023 Annual Financial Audit"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2025/04/0__Transportation-District-Commission-of-Hampton-Roads-2022-FINAL.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2022 Annual Financial Audit"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2025/04/0__Hampton-Roads-Transit-2021-Financials-FINAL.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2021 Annual Financial Audit"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2022/04/FY2020-Annual-Financial-Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2020 Annual Financial Audit"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2022/04/FY2019-Annual-Financial-Statement.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2019 Annual Financial Statement"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2019/04/FY-2018-Annual-Financial-Statement.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2018 Annual Financial Statement"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2018/08/FY2017-Audit-Report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2017 Annual Financial Statement"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2018/08/FY2016-Audit-Report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2016 Annual Financial Statement"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2018/08/FY2015-Audit-Report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2015 Annual Financial Statement"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2018/08/FY2014-Audit-Report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2014 Annual Financial Statement"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2018/08/FY2013-Audit-Report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2013 Annual Financial Statement"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2018/08/FY2012-Audit-Report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2012 Annual Financial Statement"
+    },
+    {
+      "url": "http://www.gohrt.com/wp-content/uploads/2018/08/FY2011-Audit-Report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">FY2011 Annual Financial Statement"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2026/09/0__ABRC_MFAC-Meeting-Agenda-09.21.26.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "0__ABRC_MFAC-Meeting-Agenda-09.21.26.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2026/01/Joint-MFAC-and-ABRC-Meeting-Minutes-September-21_-2026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Joint-MFAC-and-ABRC-Meeting-Minutes-September-21_-2026.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2026/07/ABRC-Meeting-Minutes-July-2026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ABRC-Meeting-Minutes-July-2026.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2026/04/ABRC-Meeting-Minutes-May-2026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ABRC-Meeting-Minutes-May-2026.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2026/01/0__ABRC-Meeting-Agenda-02.23.26.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "0__ABRC-Meeting-Agenda-02.23.26.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/10/ABRC-Agenda-11.10.2025.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "ABRC-Agenda-11.10.2025.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/10/0__ABRC-Meeting-Minutes-November-2025-3.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "0__ABRC-Meeting-Minutes-November-2025-3.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/01/0__ABRC-Agenda-10.23.25.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "0__ABRC-Agenda-10.23.25.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/0__ELAC-Agenda-December-2nd-2026-.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "0__ELAC-Agenda-December-2nd-2026-.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/ELAC-Agenda-October-21st-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "ELAC-Agenda-October-21st-2026.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/0__ELAC-October-2026-minutes-.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "0__ELAC-October-2026-minutes-.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/ELAC-Agenda-September-16th-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "ELAC-Agenda-September-16th-2026.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/ELAC-September-2026-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ELAC-September-2026-minutes.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/ELAC-Agenda-August-19th-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "ELAC-Agenda-August-19th-2026.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/ELAC-August-19th-2026-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ELAC-August-19th-2026-Minutes.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/ELAC-July-2026-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ELAC-July-2026-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/ELAC-Agenda-June-17th-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "ELAC-Agenda-June-17th-2026.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/0__ELAC-June-2026-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "0__ELAC-June-2026-minutes.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/0__ELAC-Agenda-April-15th-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "0__ELAC-Agenda-April-15th-2026.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/ELAC-April-2026-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ELAC-April-2026-minutes.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/0__ELAC-Agenda-March-18th-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "0__ELAC-Agenda-March-18th-2026.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/0__ELAC-March-2026-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "0__ELAC-March-2026-minutes.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/0__ELAC-Agenda-February-18th-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "0__ELAC-Agenda-February-18th-2026.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/0__ELAC-Minutes_February-18th-2026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "0__ELAC-Minutes_February-18th-2026.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/0__ELAC-Agenda-January-14th-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "0__ELAC-Agenda-January-14th-2026.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/202601-ELAC-minutes-updated.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "202601-ELAC-minutes-updated.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/01/0__ELAC-Agenda-December-3rd-2025-.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "0__ELAC-Agenda-December-3rd-2025-.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/01/0__ELAC-December-2025-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "0__ELAC-December-2025-minutes.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/01/0__Agenda_ELAC-November-5th-2025.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "0__Agenda_ELAC-November-5th-2025.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/01/0__ELAC-November-5th-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "0__ELAC-November-5th-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/01/0__Agenda_ELAC-October-15th2025.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "0__Agenda_ELAC-October-15th2025.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/01/0__ELAC-Meeting-October-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "0__ELAC-Meeting-October-minutes.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/01/0__Agenda_ELAC-September-17th-2025.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "0__Agenda_ELAC-September-17th-2025.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/01/0__ELAC-Meeting-September-2025-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "0__ELAC-Meeting-September-2025-minutes.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/01/0__Agenda_ELAC-August-20th-2025.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "0__Agenda_ELAC-August-20th-2025.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/01/0__ELAC-Meeting-August-2025-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "0__ELAC-Meeting-August-2025-minutes.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/01/1__Agenda_ELAC-July-16th-2025.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "1__Agenda_ELAC-July-16th-2025.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/01/0__ELAC-Meeting-July-2025-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "0__ELAC-Meeting-July-2025-minutes.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2026/05/Agenda-5-28-26-final-5-14-28.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-5-28-26-final-5-14-28.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2026/05/Planning-and-New-Starts-Meeting-Minutes-1-22-26-final-2-19-26.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Planning-and-New-Starts-Meeting-Minutes-1-22-26-final-2-19-26.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2026/01/Agenda_1-22-26.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda_1-22-26.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2026/01/Planning-and-New-Starts-Meeting-Minutes-1-23-25-final.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Planning-and-New-Starts-Meeting-Minutes-1-23-25-final.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2026/07/ABRC-Meeting-Package-07.20.26.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "ABRC-Meeting-Package-07.20.26.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2026/04/ABRC-Meeting-Package-05.26.26.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "ABRC-Meeting-Package-05.26.26.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2026/01/0__7-January-2026-Presentation.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "0__7-January-2026-Presentation.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/01/0__MFAC-Financial-Report-September-2025-2.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "0__MFAC-Financial-Report-September-2025-2.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2025/12/ELAC-October-21-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "ELAC-October-21-2026.pdf"
+    },
+    {
+      "url": "https://gohrt.com/wp-content/uploads/2023/06/FIN-303-Fare-Policy-effective-07-01-2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Fare Policy"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "governing board & committees",
+      "transportation district commission",
+      "audit / budget review committee",
+      "external / legislative affairs committee",
+      "management / financial advisory committee",
+      "operations & oversight committee",
+      "paratransit advisory committee",
+      "planning & new starts committee",
+      "smart cities & innovation committee",
+      "transit riders advisory committee",
+      "finance / budget",
+      "about hrt",
+      "public comment"
+    ],
+    "new_body_names": [
+      "audit / budget review committee",
+      "external / legislative affairs committee",
+      "planning & new starts committee",
+      "finance / budget",
+      "external / legislative affairs committee (elac)",
+      "planning and new starts development committee",
+      "commissioner patricia p. woodbury"
+    ],
+    "new_document_terms": [
+      "target=\"_blank\" rel=\"noopener\">fy2027 budget book",
+      "target=\"_blank\" rel=\"noopener\">fy2026 budget book",
+      "target=\"_blank\" rel=\"noopener\">fy2025 budget book",
+      "target=\"_blank\" rel=\"noopener\">fy2024 budget book",
+      "target=\"_blank\" rel=\"noopener\">fy2023 budget book",
+      "target=\"_blank\" rel=\"noopener\">fy2022 budget book",
+      "target=\"_blank\" rel=\"noopener\">fy2021 budget book",
+      "target=\"_blank\" rel=\"noopener\">fy2020 budget book",
+      "target=\"_blank\" rel=\"noopener\">fy2019 budget book",
+      "target=\"_blank\" rel=\"noopener\">fy2018 budget book",
+      "target=\"_blank\" rel=\"noopener\">fy2018 budget-in-brief",
+      "target=\"_blank\" rel=\"noopener\">fy2017 budget book",
+      "target=\"_blank\" rel=\"noopener\">fy2017 budget-in-brief",
+      "target=\"_blank\" rel=\"noopener\">fy2016 budget book",
+      "target=\"_blank\" rel=\"noopener\">fy2016 budget-in-brief",
+      "target=\"_blank\" rel=\"noopener\">fy2024 annual financial audit",
+      "target=\"_blank\" rel=\"noopener\">fy2023 annual financial audit",
+      "target=\"_blank\" rel=\"noopener\">fy2022 annual financial audit",
+      "target=\"_blank\" rel=\"noopener\">fy2021 annual financial audit",
+      "target=\"_blank\" rel=\"noopener\">fy2020 annual financial audit",
+      "target=\"_blank\" rel=\"noopener\">fy2019 annual financial statement",
+      "target=\"_blank\" rel=\"noopener\">fy2018 annual financial statement",
+      "target=\"_blank\" rel=\"noopener\">fy2017 annual financial statement",
+      "target=\"_blank\" rel=\"noopener\">fy2016 annual financial statement",
+      "target=\"_blank\" rel=\"noopener\">fy2015 annual financial statement",
+      "target=\"_blank\" rel=\"noopener\">fy2014 annual financial statement",
+      "target=\"_blank\" rel=\"noopener\">fy2013 annual financial statement",
+      "target=\"_blank\" rel=\"noopener\">fy2012 annual financial statement",
+      "target=\"_blank\" rel=\"noopener\">fy2011 annual financial statement"
+    ],
+    "new_url_patterns": []
+  }
+}

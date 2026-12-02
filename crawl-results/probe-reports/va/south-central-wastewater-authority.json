@@ -1,0 +1,40 @@
+{
+  "entity": {
+    "name": "SOUTH CENTRAL WASTEWATER AUTHORITY",
+    "state": "VA",
+    "census_id": "192305"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Wastewater Treatment",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 1,
+    "by_category": {
+      "other": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://scwwa.org/wp-content/uploads/2026/11/2026-11-19-SCWWA_BOD_PACKAGE.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">ARWA/SCWWA Board of Directors Meetings, November 19, 2026"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "wastewater treatment"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

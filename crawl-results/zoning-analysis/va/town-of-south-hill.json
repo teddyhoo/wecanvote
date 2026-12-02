@@ -1,0 +1,43 @@
+{
+  "entity_slug": "town-of-south-hill",
+  "state": "VA",
+  "matter_count": 1,
+  "matters": [
+    {
+      "matter_id": "SYNTH-0C330025",
+      "alternate_ids": [],
+      "entity": {
+        "name": "TOWN OF SOUTH HILL",
+        "state": "VA",
+        "census_id": "176742"
+      },
+      "request_type": "rezoning",
+      "applicant": {},
+      "property": {
+        "current_zoning": "would"
+      },
+      "description": "2022-2042 Comprehensive Plan Town of South Hill, Virginia 1",
+      "events": [
+        {
+          "date": "",
+          "body": "",
+          "action_type": "public_hearing",
+          "description": "2022-2042 Comprehensive Plan Town of South Hill, Virginia 1",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.southhillva.gov/Documents/Departments/Code Compliance/South Hill Comp Plan - Update 2022.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.southhillva.gov/Documents/Departments/Code Compliance/South Hill Comp Plan - Update 2022.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.2
+    }
+  ]
+}

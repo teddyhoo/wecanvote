@@ -1,0 +1,76 @@
+{
+  "entity": {
+    "name": "DANIEL BOONE SOIL CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "136071"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Daniel Boone Soil and Water Conservation District",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "North Fork Powell River Watershed (PL-566) Project",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 5,
+    "by_category": {
+      "annual_report": 5
+    },
+    "by_body": {
+      "Budget/Finance Section": 5
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.danielbooneswcd.com/uploads/4/7/8/4/4784816/annual_report_2025-2026.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">"
+    },
+    {
+      "url": "http://www.danielbooneswcd.com/uploads/4/7/8/4/4784816/annual_report_2024-2025.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">"
+    },
+    {
+      "url": "http://www.danielbooneswcd.com/uploads/4/7/8/4/4784816/annual_report_2023-2024.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">"
+    },
+    {
+      "url": "http://www.danielbooneswcd.com/uploads/4/7/8/4/4784816/annual_report_2022-2023.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">"
+    },
+    {
+      "url": "http://www.danielbooneswcd.com/uploads/4/7/8/4/4784816/2021-2022_annual_report.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "minutes of meeting"
+    ],
+    "new_body_names": [
+      "daniel boone soil and water conservation district",
+      "north fork powell river watershed (pl-566) project"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": [
+      "/uploads/4"
+    ]
+  }
+}

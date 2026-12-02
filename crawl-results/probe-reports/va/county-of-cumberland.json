@@ -1,0 +1,319 @@
+{
+  "entity": {
+    "name": "COUNTY OF CUMBERLAND",
+    "state": "VA",
+    "census_id": "176675"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Planning Commission Regular Meeting",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Planning Commission Regular Meeting Read On...",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Public Hearings",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Notice of District 2 Board of Supervisors Vacancy and Appointment Process",
+      "type": "council",
+      "meetings_found": 4
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Regular Monthly Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Public Hearing",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Workshop",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors/Planning Commission Site Visit",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Special Called Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Joint Workshop with Economic Development Authority",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors VDOT Worksession and Budget Adoption Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Joint Budget Workshop with School Board",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Budget Workshop",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Joint Workshop with Planning Commission and Economic Development Authority",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Public Hearing",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Joint Workshop with Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Joint Workshop with Board of Supervisors and Planning Commission",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Public Hearing",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Special Called Meeting - Site Visit",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Workshop",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Meeting Agenda",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Regular meeting Agenda",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Regular Meeting - POSTPONED until 3/23/26",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 10
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 10
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 10
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 19,
+    "by_category": {
+      "agenda": 19,
+      "meeting_minutes": 9
+    },
+    "by_body": {
+      "Board of Supervisors": 19
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_05272026-759",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05272026-759"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05272026-759",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05272026-759"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_05212026-758",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05212026-758"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05212026-758",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05212026-758"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_05202026-757",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05202026-757"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05202026-757",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05202026-757"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_05122026-755",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05122026-755"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05122026-755",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05122026-755"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_05052026-751",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05052026-751"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05052026-751",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05052026-751"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_05192026-756",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05192026-756"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05192026-756",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05192026-756"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_06062023-599",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06062023-599"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_06062023-599",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06062023-599"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_05162023-600",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05162023-600"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_05022023-595",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05022023-595"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05022023-595",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05022023-595"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Agenda/_05182026-753",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05182026-753"
+    },
+    {
+      "url": "https://www.cumberlandcounty.virginia.gov/AgendaCenter/ViewFile/Minutes/_05182026-753",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05182026-753"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "personal property taxes",
+      "real estate taxes",
+      "minutes & agendas",
+      "local events",
+      "board of supervisor monthly meeting",
+      "recreation: senior lounge day",
+      "planning commission regular meeting",
+      "about cumberland county"
+    ],
+    "new_body_names": [
+      "planning commission regular meeting",
+      "planning commission regular meeting read on...",
+      "board of supervisors public hearings",
+      "notice of district 2 board of supervisors vacancy and appointment process",
+      "board of supervisors regular monthly meeting",
+      "board of supervisors public hearing",
+      "board of supervisors workshop",
+      "board of supervisors/planning commission site visit",
+      "board of supervisors special called meeting",
+      "board of supervisors joint workshop with economic development authority",
+      "board of supervisors vdot worksession and budget adoption meeting",
+      "board of supervisors joint budget workshop with school board",
+      "board of supervisors budget workshop",
+      "board of supervisors joint workshop with planning commission and economic development authority",
+      "board of zoning appeals public hearing",
+      "joint workshop with board of supervisors",
+      "joint workshop with board of supervisors and planning commission",
+      "planning commission public hearing",
+      "planning commission special called meeting - site visit",
+      "planning commission workshop",
+      "planning commission meeting agenda",
+      "planning commission regular meeting agenda",
+      "planning commission regular meeting - postponed until 3/23/26"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

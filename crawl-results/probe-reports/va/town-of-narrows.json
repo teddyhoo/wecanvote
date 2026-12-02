@@ -1,0 +1,91 @@
+{
+  "entity": {
+    "name": "TOWN OF NARROWS",
+    "state": "VA",
+    "census_id": "136031"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Town Council & Mayor",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Meeting Minutes",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Comprehensive Plan and Town Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Real Estate and Housing Information",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "VA Fair Housing",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Comprehensive Plan & Budget",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 2,
+    "by_category": {
+      "other": 2
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://townofnarrows.org/wp-content/uploads/2024/12/BUSINESS-LICENSE-APPLICATION-UPDATED.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Business License Application"
+    },
+    {
+      "url": "https://townofnarrows.org/wp-content/uploads/2016/08/Giles-VG-2015-16.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "town council & mayor",
+      "council meeting minutes",
+      "comprehensive plan and town budget",
+      "real estate and housing information",
+      "va fair housing",
+      "comprehensive plan & budget"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,614 @@
+{
+  "entity": {
+    "name": "NEW RIVER VALLEY REGIONAL JAIL AUTHORITY",
+    "state": "VA",
+    "census_id": "195489"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Audit Reports",
+      "type": "budget",
+      "meetings_found": 20
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2025",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2024",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2023",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2022",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2021",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2020",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2019",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2018",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2017",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2016",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2015",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2014",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2013",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2012",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2011",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2010",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2009",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2008",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2007",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year ended June 30, 2006",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2026 \u2013 2027",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2025-2026",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2024-2025",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2023-2024",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2022-2023",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2021-2022",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2020-2021",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2019-2020",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2018-2019",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2017-2018",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2016-2017",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2015-2016",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2014-2015",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2013-2014",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2012-2013",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2011-2012",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2010-2011",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2010",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2008",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 52,
+    "by_category": {
+      "audit": 15,
+      "budget_finance": 19,
+      "other": 18
+    },
+    "by_body": {
+      "Audit Reports": 20,
+      "Budget/Finance Section": 32
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/Fiscal-Year-ended-June-30-2024.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Fiscal-Year-ended-June-30-2024.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/Fiscal-Year-ended-June-30-2023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Fiscal-Year-ended-June-30-2023.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/Fiscal-Year-ended-June-30-2016.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Fiscal-Year-ended-June-30-2016.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/Budget-2023-2024.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"839\" download=\"Budget-2023-2024.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/FY-2025-2026-Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"812\" download=\"FY-2025-2026-Budget.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/Budget-2024-2025.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"811\" download=\"Budget-2024-2025.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/Fiscal-Year-2022-2023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"808\" download=\"Fiscal-Year-2022-2023.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/Budget-2021-2022.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"807\" download=\"Budget-2021-2022.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/Budget-2020-2021.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"806\" download=\"Budget-2020-2021.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/Budget-FY-2019-2020.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"805\" download=\"Budget-FY-2019-2020.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/Budget-FY-2018-2019.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"804\" download=\"Budget-FY-2018-2019.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/Budget-FY-2017-2018.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"803\" download=\"Budget-FY-2017-2018.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/Budget-FY-2016-2017-1.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"801\" download=\"Budget-FY-2016-2017-1.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjbudget2015-2016.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"800\" download=\"nrvrjbudget2015-2016.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjbudget2014-2015.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"799\" download=\"nrvrjbudget2014-2015.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjbudget2013-2014.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"798\" download=\"nrvrjbudget2013-2014.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjbudget2012-2013.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"797\" download=\"nrvrjbudget2012-2013.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjbudget2011-2012.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"796\" download=\"nrvrjbudget2011-2012.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjbudget2010-2011.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"777\" download=\"nrvrjbudget2010-2011.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/NRV-Regional-Jail-Financial-Statements-6.30.25.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "NRV-Regional-Jail-Financial-Statements-6.30.25.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/2022-Financial-Audit-.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "2022-Financial-Audit-.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/NRV-Regional-Jail-Authority-Audit-6.30.21.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "NRV-Regional-Jail-Authority-Audit-6.30.21.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/NRV-Jail-Audit-6.30.20.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "NRV-Jail-Audit-6.30.20.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/2017-Audit.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "2017-Audit.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjaudit2015.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "nrvrjaudit2015.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjaudit2014.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "nrvrjaudit2014.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjaudit2013.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "nrvrjaudit2013.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjaudit2012.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "nrvrjaudit2012.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjaudit2011.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "nrvrjaudit2011.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjaudit2010.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "nrvrjaudit2010.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjaudit09.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "nrvrjaudit09.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjaudit08.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "nrvrjaudit08.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjaudit07.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "nrvrjaudit07.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjaudit06.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "nrvrjaudit06.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/NRVRJ-Financial-Report-FYE-June-30-2019-2.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "NRVRJ-Financial-Report-FYE-June-30-2019-2.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/New-River-Valley-Regional-Jail-Authority-06-30-18.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "New-River-Valley-Regional-Jail-Authority-06-30-18.pdf"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/summary-of-statements-of-financial-condition-2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"840\" download=\"summary-of-statements-of-financial-condition-2024.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/summary-of-statements-of-financial-condition-2022.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"838\" download=\"summary-of-statements-of-financial-condition-2022.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/summary-of-statements-of-financial-condition-2021.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"837\" download=\"summary-of-statements-of-financial-condition-2021.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/summary-of-statements-of-financial-condition-2020.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"836\" download=\"summary-of-statements-of-financial-condition-2020.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/summary-of-statements-of-financial-condition-2019.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"835\" download=\"summary-of-statements-of-financial-condition-2019.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/Summary-of-Statements-of-Financial-Condition-2018.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"834\" download=\"Summary-of-Statements-of-Financial-Condition-2018.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/Summary-Statement-of-Financial-Condition-June-30-2017.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"833\" download=\"Summary-Statement-of-Financial-Condition-June-30-2017.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/Summary-of-Statements-of-Financial-Condition-2016.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"832\" download=\"Summary-of-Statements-of-Financial-Condition-2016.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/SSFC6-30-2015.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"831\" download=\"SSFC6-30-2015.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/SSFC6-30-2014.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"830\" download=\"SSFC6-30-2014.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/SSFC6-30-2013.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"829\" download=\"SSFC6-30-2013.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/SSFC6-30-12.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"828\" download=\"SSFC6-30-12.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/SSFC6-30-11.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"813\" download=\"SSFC6-30-11.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/fy10jailcostreport.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"841\" download=\"fy10jailcostreport.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/fy08jailcostreport.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"844\" download=\"fy08jailcostreport.pdf\" type=\"application/pdf\">Download"
+    },
+    {
+      "url": "https://www.nrvrj.org/app/uploads/2026/07/nrvrjVML2010_2011.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"845\" download=\"nrvrjVML2010_2011.pdf\" type=\"application/pdf\">Download"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "meeting minutes",
+      "audit reports"
+    ],
+    "new_body_names": [
+      "fiscal year ended june 30, 2025",
+      "fiscal year ended june 30, 2024",
+      "fiscal year ended june 30, 2023",
+      "fiscal year ended june 30, 2022",
+      "fiscal year ended june 30, 2021",
+      "fiscal year ended june 30, 2020",
+      "fiscal year ended june 30, 2019",
+      "fiscal year ended june 30, 2018",
+      "fiscal year ended june 30, 2017",
+      "fiscal year ended june 30, 2016",
+      "fiscal year ended june 30, 2015",
+      "fiscal year ended june 30, 2014",
+      "fiscal year ended june 30, 2013",
+      "fiscal year ended june 30, 2012",
+      "fiscal year ended june 30, 2011",
+      "fiscal year ended june 30, 2010",
+      "fiscal year ended june 30, 2009",
+      "fiscal year ended june 30, 2008",
+      "fiscal year ended june 30, 2007",
+      "fiscal year ended june 30, 2006",
+      "fiscal year 2026 \u2013 2027",
+      "fiscal year 2025-2026",
+      "fiscal year 2024-2025",
+      "fiscal year 2023-2024",
+      "fiscal year 2022-2023",
+      "fiscal year 2021-2022",
+      "fiscal year 2020-2021",
+      "fiscal year 2019-2020",
+      "fiscal year 2018-2019",
+      "fiscal year 2017-2018",
+      "fiscal year 2016-2017",
+      "fiscal year 2015-2016",
+      "fiscal year 2014-2015",
+      "fiscal year 2013-2014",
+      "fiscal year 2012-2013",
+      "fiscal year 2011-2012",
+      "fiscal year 2010-2011",
+      "fiscal year 2010",
+      "fiscal year 2008"
+    ],
+    "new_document_terms": [
+      "fiscal-year-ended-june-30-2024.pdf",
+      "fiscal-year-ended-june-30-2023.pdf",
+      "fiscal-year-ended-june-30-2016.pdf",
+      "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"839\" download=\"budget-2023-2024.pdf\" type=\"application/pdf\">download",
+      "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"812\" download=\"fy-2025-2026-budget.pdf\" type=\"application/pdf\">download",
+      "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"811\" download=\"budget-2024-2025.pdf\" type=\"application/pdf\">download",
+      "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"808\" download=\"fiscal-year-2022-2023.pdf\" type=\"application/pdf\">download",
+      "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"807\" download=\"budget-2021-2022.pdf\" type=\"application/pdf\">download",
+      "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"806\" download=\"budget-2020-2021.pdf\" type=\"application/pdf\">download",
+      "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"805\" download=\"budget-fy-2019-2020.pdf\" type=\"application/pdf\">download",
+      "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"804\" download=\"budget-fy-2018-2019.pdf\" type=\"application/pdf\">download",
+      "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"803\" download=\"budget-fy-2017-2018.pdf\" type=\"application/pdf\">download",
+      "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"801\" download=\"budget-fy-2016-2017-1.pdf\" type=\"application/pdf\">download",
+      "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"800\" download=\"nrvrjbudget2015-2016.pdf\" type=\"application/pdf\">download",
+      "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"799\" download=\"nrvrjbudget2014-2015.pdf\" type=\"application/pdf\">download",
+      "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"798\" download=\"nrvrjbudget2013-2014.pdf\" type=\"application/pdf\">download",
+      "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"797\" download=\"nrvrjbudget2012-2013.pdf\" type=\"application/pdf\">download",
+      "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"796\" download=\"nrvrjbudget2011-2012.pdf\" type=\"application/pdf\">download",
+      "class=\"dlp-download-link dlp-download-button document-library-pro-button button btn\" data-download-id=\"777\" download=\"nrvrjbudget2010-2011.pdf\" type=\"application/pdf\">download"
+    ],
+    "new_url_patterns": [
+      "/app/uploads"
+    ]
+  }
+}

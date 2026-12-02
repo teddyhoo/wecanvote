@@ -1,0 +1,44 @@
+{
+  "entity": {
+    "name": "RAPPAHANNOCK REGIONAL JAIL AUTHORITY",
+    "state": "VA",
+    "census_id": "191759"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "City Council",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 2,
+    "by_category": {
+      "other": 2
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://rrj.state.va.us/_files/ugd/da18c7_e52a15467aca43d2a1333df49345b46b.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"StylableButton2545352419__root StylableButton2545352419__forcedColorsBackground style-mltsd9q21__root wixui-button StylableButton2545352419__link\" aria-label=\"READ NOTICE\">READ NOTICE"
+    },
+    {
+      "url": "https://rrj.state.va.us/_files/ugd/aa81d4_87bf097e4b9b43f09fb787f43eff075b.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">FOIA Information and Instructions"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

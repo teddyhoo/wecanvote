@@ -1,0 +1,209 @@
+{
+  "entity": {
+    "name": "MAURY SERVICE AUTHORITY",
+    "state": "VA",
+    "census_id": "140678"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "WATER",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "WASTEWATER",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "MSA provided Water Stations for runners in the Run 4 Woods Creek Race",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "MSA WTP 2025 Office of Drinking Water Gold Award",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 24,
+    "by_category": {
+      "other": 17,
+      "audit": 1,
+      "budget_finance": 7
+    },
+    "by_body": {
+      "Budget/Finance Section": 24
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1781905503_FY25_Maury_Service_Authority_Final_Audit.pdf",
+      "priority": 10,
+      "category": "audit",
+      "title": ">Annual Financial Report"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1630415243_210616_Adopted_W_FY22_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Water FY Adopted Rates"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1624975158_210616_Proposed_FY_22_Budget_WW.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Wastewater FY Adopted Rates"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1644061005_200325_Adopted_W_FY21_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Water FY Adopted Rates"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1644065911_200325_Adopted_FY_21_Budget_WW.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Wastewater FY Adopted Rates"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1622108289_190326_Proposed-W-FY20-Budgetr1.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Water FY Adopted Rates"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1622108324_190326_Proposed-FY-20-Budget_WW.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Wastewater FY Adopted Rates"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1723045025_240807_Adopted_FY25_Wtr_Rates_Devel_Report_final.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Water FY25 Rate Development Report"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1723044978_240724_FY_25_Rate_Development_Report_WW_final.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Wastewater FY25 Rate Development Report"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1775768508_2163550_MSA_CCR_2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Annual Quality Drinking Water Report"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1687182550_230425_Adopted_FY_24_Rates_Devel_Report_WW.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Wastewater FY24 Rates Development Report"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1687182454_230425_Adopted_FY24_Wtr_Rates_Devel_Report.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Water FY24 Rates Development Report"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1742595949_2163550_MSA_CCR_2024_SENT_(002)_Draft.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Annual Quality Drinking Water Report"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1742753516_Maury_Service_Authority-2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Annual Financial Compliance"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1670931165_220616_Adopted_FY_23_Rates_Devel_Report_WW.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Wastewater FY23 Adopted Rates"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1669986737_220506_Addopted_FY23_Wtr_Rates_Devel_Report.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Water FY23 Adopted Rates"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1710172125_2163550_MSA_CCR-23_r.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Annual Quality Drinking Water Report"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1719497727_Maury_Service_Authority_Financial_Report_2023_Website.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Annual Financial Compliance"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1678479629_2163550_MSA_CCR-22.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Annual Quality Drinking Water Report"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1678478837_Maury_Service_Authority-2022_website.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Annual Financial Compliance"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1648578094_220329__2163550_MSA_CCR-21.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Annual Quality Drinking Water Report"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1649359802_FY21_Section_30-140_Compliance_Financial_Condition.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Annual Financial Compliance"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1622108355_210408_MSA-2020-Consumer-Confidendence-Report_R1.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Annual Quality Drinking Water Report"
+    },
+    {
+      "url": "http://www.mauryserviceauthority.com/uploads/report_images/1622108344_Web_FY20-Section-30-140-Compliance-Financial-Condition.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Annual Financial Compliance"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "board meetings & minutes",
+      "work sessions & minutes"
+    ],
+    "new_body_names": [
+      "water",
+      "wastewater",
+      "msa provided water stations for runners in the run 4 woods creek race",
+      "msa wtp 2025 office of drinking water gold award"
+    ],
+    "new_document_terms": [
+      ">annual financial report",
+      ">water fy adopted rates",
+      ">wastewater fy adopted rates"
+    ],
+    "new_url_patterns": [
+      "/uploads/report_images"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "entity": {
+    "name": "ROCKBRIDGE REGIONAL LIBRARY",
+    "state": "VA",
+    "census_id": "205583"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Trustees",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Rockbridge Regional Library Board of Trustees",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Governing Board of Trustees",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "RRLS Board of Trustees Meetings",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "rockbridge regional library board of trustees",
+      "governing board of trustees",
+      "rrls board of trustees meetings"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

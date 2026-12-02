@@ -78,7 +78,7 @@
     {
       "name": "Former Council Members",
       "type": "council",
-      "meetings_found": 5
+      "meetings_found": 46
     },
     {
       "name": "Legislative Delegation Listing (PDF)",
@@ -128,7 +128,7 @@
     {
       "name": "Historic Preservation Commission",
       "type": "historic",
-      "meetings_found": 5
+      "meetings_found": 14
     },
     {
       "name": "Planning Department",
@@ -148,7 +148,7 @@
     {
       "name": "Chesapeake Historic Preservation Commission",
       "type": "historic",
-      "meetings_found": 5
+      "meetings_found": 14
     },
     {
       "name": "Board of Historic & Architectural Review",
@@ -183,7 +183,7 @@
     {
       "name": "Local Board of Building Code Appeals",
       "type": "zoning",
-      "meetings_found": 5
+      "meetings_found": 15
     },
     {
       "name": "Local Emergency Planning Committee",
@@ -262,64 +262,215 @@
     }
   ],
   "document_inventory": {
-    "total_documents": 0,
-    "by_category": {},
-    "by_body": {}
+    "total_documents": 32,
+    "by_category": {
+      "agenda": 32,
+      "meeting_minutes": 14
+    },
+    "by_body": {
+      "Board of Zoning Appeals": 3,
+      "Chesapeake Board of Historic & Architectural Review": 2,
+      "Historic Preservation Commission": 21,
+      "Chesapeake City Council Audit Committee": 6
+    }
   },
-  "download_queue": [],
+  "download_queue": [
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_05282026-839?html=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05282026-839"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_05282026-839",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05282026-839"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_05282026-839?packet=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05282026-839"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_05072026-838",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05072026-838"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Minutes/_05072026-838",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05072026-838"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_11122026-944",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_11122026-944"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_10082026-935",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10082026-935"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Minutes/_10082026-935",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_10082026-935"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_09102026-934",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09102026-934"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Minutes/_09102026-934",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_09102026-934"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_08132026-933",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_08132026-933"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Minutes/_08132026-933",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_08132026-933"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_07092026-932",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_07092026-932"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Minutes/_07092026-932",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_07092026-932"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_06112026-931",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06112026-931"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Minutes/_06112026-931",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06112026-931"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_05142026-929",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05142026-929"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Minutes/_05142026-929",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05142026-929"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_04092026-925",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04092026-925"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Minutes/_04092026-925",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04092026-925"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_03122026-880",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03122026-880"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Minutes/_03122026-880",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03122026-880"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_02122026-836",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02122026-836"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Minutes/_02122026-836",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02122026-836"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_01082026-835",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01082026-835"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Minutes/_01082026-835",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01082026-835"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_04272026-844",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04272026-844"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Minutes/_04272026-844",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04272026-844"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_03232026-843",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03232026-843"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Minutes/_03232026-843",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03232026-843"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Agenda/_01262026-805",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01262026-805"
+    },
+    {
+      "url": "https://www.cityofchesapeake.net/AgendaCenter/ViewFile/Minutes/_01262026-805",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01262026-805"
+    }
+  ],
   "vocabulary_contributions": {
-    "new_nav_patterns": [
-      "custom404",
-      "city council agenda & meetings",
-      "government meetings"
-    ],
-    "new_body_names": [
-      "apply for residential water service",
-      "city council agenda & meetings",
-      "garbarge drop-off site",
-      "city council agendas",
-      "city council members",
-      "addressing the city council",
-      "city council rules of order & procedure (pdf)",
-      "legislative program",
-      "request for mayor / city council member at a special event",
-      "zoning ordinances",
-      "who is my legislator",
-      "council & mayoral elections",
-      "former council members",
-      "legislative delegation listing (pdf)",
-      "city council meetings",
-      "planning commission meetings",
-      "school board meetings",
-      "bza applications",
-      "filing for a zoning appeal or variance",
-      "chesapeake bay preservation area board (cbpa)",
-      "chesapeake board of historic & architectural review",
-      "planning department",
-      "chesapeake city council audit committee",
-      "chesapeake environmental improvement council",
-      "chesapeake historic preservation commission",
-      "board of historic & architectural review",
-      "chesapeake other post employment benefits (opeb) finance board",
-      "chesapeake redevelopment & housing authority",
-      "fire prevention code appeals board",
-      "hampton roads planning district commission",
-      "hampton roads transportation planning organization",
-      "local emergency planning committee",
-      "planning commissions members",
-      "stormwater committee",
-      "tidewater community college board",
-      "tidewater youth services commission (formerly tidewater regional group home commission)",
-      "utility review board",
-      "city budget",
-      "operating & capital improvement budgets",
-      "city code & zoning ordinances",
-      "commissioner of revenue",
-      "audit services",
-      "department audits & special audits",
-      "budget department",
-      "city council priority projects"
-    ],
+    "new_nav_patterns": [],
+    "new_body_names": [],
     "new_document_terms": [],
     "new_url_patterns": []
   }

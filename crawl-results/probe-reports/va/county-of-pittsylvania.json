@@ -1,0 +1,88 @@
+{
+  "entity": {
+    "name": "COUNTY OF PITTSYLVANIA",
+    "state": "VA",
+    "census_id": "176691"
+  },
+  "platforms_detected": [
+    "NextRequest",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Boil Water Notice - Robin Ct Read On...",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town of Chatham, Virginia, has declared a Stage 2 Water Emergency - Drought Warning Read On...",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Meeting Read on...",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Meeting",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Meeting Read on...",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Work Session",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Work Session Read on...",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Business Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Business Meeting Read on...",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "gis / real estate",
+      "public notices",
+      "reassessment 2028",
+      "pittsylvania county calendar",
+      "lepc meeting",
+      "staunton river rifa meeting"
+    ],
+    "new_body_names": [
+      "boil water notice - robin ct read on...",
+      "town of chatham, virginia, has declared a stage 2 water emergency - drought warning read on...",
+      "board of zoning appeals meeting read on...",
+      "board of supervisors work session read on...",
+      "board of supervisors business meeting read on..."
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

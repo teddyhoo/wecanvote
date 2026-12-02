@@ -81,24 +81,9 @@
     }
   ],
   "vocabulary_contributions": {
-    "new_nav_patterns": [
-      "facts about pfas",
-      "capital improvements capital improvements program \u21e8",
-      "the upper occoquan service authority learn about our history \u21e8"
-    ],
-    "new_body_names": [
-      "finance",
-      "water treatment",
-      "typical water product quality",
-      "global connections map by watereuse",
-      "potable water reuse at uosa",
-      "imagine a day without water 2025",
-      "making clean water see how we do it \u21e8",
-      "learn about uosa\u2019s water treatment process"
-    ],
-    "new_document_terms": [
-      "target=\"_blank\">capital improvement plan"
-    ],
+    "new_nav_patterns": [],
+    "new_body_names": [],
+    "new_document_terms": [],
     "new_url_patterns": []
   }
 }

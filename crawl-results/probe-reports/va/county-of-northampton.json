@@ -1,0 +1,639 @@
+{
+  "entity": {
+    "name": "COUNTY OF NORTHAMPTON",
+    "state": "VA",
+    "census_id": "176688"
+  },
+  "platforms_detected": [
+    "PowerSchool",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance Department",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning, Permitting & Enforcement",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "School Board",
+      "type": "school",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Information",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chesapeake/Atlantic Preservation Act",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Housing",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Ordinance",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Bills",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Department",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Accomack-Northampton Planning District Commission",
+      "type": "planning",
+      "meetings_found": 34
+    },
+    {
+      "name": "Forms/Licenses - Commissioner of Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chesapeake Bay Preservation Act",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Permit",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Property Records",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Inspection",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Dec 01 Planning Commission Work Session December 01, 3:00PM - 5:00PM",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Comprehensive Plan",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of Revenue Forms",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Legislative Agenda",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Work Session",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "School Board Meeting",
+      "type": "school",
+      "meetings_found": 0
+    },
+    {
+      "name": "ESVA Ground Water Committee",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Northampton County Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Court Green",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of Revenue - Forms",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "MEMBER SCHOOL BOARD AT LARGE",
+      "type": "school",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY26 Northampton County Budget-Final",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Preparation",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 62,
+    "by_category": {
+      "other": 51,
+      "budget_finance": 11,
+      "zoning_permitting": 4
+    },
+    "by_body": {
+      "Budget/Finance Section": 60
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Comm%20of%20Revenue/APPLICATION%20FOR%20PARTIAL%20TAX%20EXEMPTION%20FOR%20REHABILITATED%20STRUCTURES.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"pdf\">TAX EXEMPTION ON REHABILITATED STRUCTURES APPLICATION"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Comm%20of%20Revenue/Transient%20Occupancy%20Registration%20Form.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"pdf\">TRANSIENT OCCUPANCY TAX FORM"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Comm%20of%20Revenue/Food%20and%20Bev.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"pdf\">FOOD AND BEVERAGE TAX FORM"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Comm%20of%20Revenue/BPOL%20Registration%20Form.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"pdf\">Business Professional and Occupational License"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Comm%20of%20Revenue/2026%20Paperwork%20List.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">ELDERLY AND/OR HANDICAPPED PAPERWORK"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Comm%20of%20Revenue/2026%20Elderly%20&amp;%20Handicap%20Application.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"pdf\">ELDERLY AND/OR HANDICAPPED APPLICATION"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Comm of Revenue/2024 Disabled Vet  Tax Relief Forms/DISABLED VET APPLICATION - MOTOR VEHICLE.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"pdf\">Disabled Veterans Personal Property Tax Relief Form"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Comm of Revenue/VA Form 21-4138.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">VA Form 21-4138"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Comm%20of%20Revenue/Disabled%20Vet%20%20Tax%20Relief%20Forms/DISABLED%20VET%20APPLICATION%20-%20REAL%20ESTATE.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Completed Application (download here)"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Comm%20of%20Revenue/Disabled%20Vet%20%20Tax%20Relief%20Forms/AFFIDAVIT%20FOR%20EXEMPTION%20-%20VETERAN.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Affidavit for Disabled Veteran (download here)"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Comm%20of%20Revenue/Disabled%20Vet%20%20Tax%20Relief%20Forms/AFFIDAVIT%20FOR%20EXEMPTION%20-%20SURVIVING%20SPOUSE.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Affidavit for Surviving Spouse of Disabled Veteran (download here)"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Business/Services/Business License/Business Professional and Occupational License/GUIDELINES%20FOR%20THE%20APPLICATION%20OF%20MEALS.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\">GUIDELINES FOR THE APPLICATION OF MEALS (FOOD AND BEVERAGE) TAX"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Business/Services/Business License/Business Professional and Occupational License/Real%20Estate%20Exemption%20for%20Disabled%20Veterans.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\">Completed Application (download here)"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/ClearGov%20tutorial.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202026/jan%2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">January 2026"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202026/Feb%2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">February 2026"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202026/March%2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">March 2026&nbsp;"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202026/April%2026%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">April 2026"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202026/526%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">May 2026"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202026/June%2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">June 2026"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202026/726%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">July 2026"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202026/Aug%2026%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">August 2026"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202026/9-30-26%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">September 2026"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202026/Oct%202026%20Pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">October 2026"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202025/Jan%2025%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\" style=\"letter-spacing: 0.3px; background-color: rgb(255, 255, 255);\">January 2025"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202025/Feb%2025%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">February 2025"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202025/march%2025%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">March 2025"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202025/april%2025%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">April 2025"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202025/may%2025%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">May 2025"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202025/june%2025%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">June 2025"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202025/July%2025%20Payment%20Register.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">July 2025"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202025/Aug%2025%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">August 2025"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202025/Sept%2025%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">September 2025"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202025/1025%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">October 2025"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202025/1125%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">November 2025"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202025/Dec25%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">December 2025"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2024/jan 2024 PaymentRegister.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">January 2024"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2024/FEB 2024 pmt register.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">February 2024"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2024/MARCH 24  PaymentRegister.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">March 2024"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2024/April 24 PaymentRegister.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">April 2024"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2024/5 24 pmt reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">May 2024&nbsp;"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2024/6 30 24 pmt register.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">June 2024&nbsp;"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2024/july 24  rptPaymentRegister (15).pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">July 2024"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2024/aug 24.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">August 2024"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2024/Sept 24 payment register.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">September 2024"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202024/103124%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">October 2024"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202024/11%2024%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">November 2024"
+    },
+    {
+      "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Finance%20Department/Payment%20Registers/PR%202024/1224%20pmt%20reg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">December 2024"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2023/January 2023 Payment Register.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2023/PaymentRegister - February 2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">February 2023"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2023/March 2023 Payment Register.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">March 2023&nbsp;"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2023/PaymentRegister - April 2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">April 2023"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2023/May 2023 PaymentRegister.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">May 2023&nbsp;"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2023/June 2023 Payment Register.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">June 2023"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2023/July 2023 PaymentRegister (59).pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">July 2023"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2023/August 23 PaymentRegister.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">August 2023"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2023/Sept 2023 Payment Register.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">September 2023"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2023/October 2023 Payment Register.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">October 2023"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2023/Nov 23 PaymentRegister.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">November 2023"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected Offices/Finance Department/Payment Registers/PR 2023/December 2023 Payment Register.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"pdf\">December 2023"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Business/Business%20Guide-2021.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "title=\"Starting a Business in Northampton County \">Starting a Business in Northampton County"
+    },
+    {
+      "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Business/Doing%20Business%20with%20the%20County/How%20to%20do%20Business/Purchasing_Info.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "title=\"Doing Business in Northampton County\">Doing Business in Northampton County"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "clerk of court",
+      "finance department",
+      "911 commission",
+      "public meetings' agendas and minutes",
+      "meeting audio files",
+      "cafr (comprehensive annual financial report)",
+      "court records",
+      "property records",
+      "recycling and solid waste",
+      "titles / deeds",
+      "es community services board",
+      "taxes & payments",
+      "real estate and personal property tax",
+      "real estate records",
+      "accomack-northampton planning district commission",
+      "forms, permits & licenses",
+      "forms/licenses - commissioner of revenue",
+      "forms/licenses - building",
+      "about northampton county",
+      "find information about my property",
+      "learn about business licenses",
+      "look up recycling and solid waste information",
+      "learn about...",
+      "real estate valuation",
+      "genealogical records",
+      "historic property records",
+      "birth records",
+      "death records",
+      "divorce records",
+      "county taxes",
+      "calendar of events",
+      "beware of email scams for fake permit invoices & public hearing fees how to protect yourself ... read more",
+      "dec 01 planning commission work session december 01, 3:00pm - 5:00pm",
+      "dec 03 electoral board meeting december 03, 10:30am - 11:30am",
+      "commissioner of revenue forms"
+    ],
+    "new_body_names": [
+      "planning, permitting & enforcement",
+      "chesapeake/atlantic preservation act",
+      "water bills",
+      "accomack-northampton planning district commission",
+      "forms/licenses - commissioner of revenue",
+      "chesapeake bay preservation act",
+      "historic property records",
+      "zoning inspection",
+      "dec 01 planning commission work session december 01, 3:00pm - 5:00pm",
+      "planning comprehensive plan",
+      "commissioner of revenue forms",
+      "legislative agenda",
+      "school board meeting",
+      "esva ground water committee",
+      "northampton county board of supervisors",
+      "historic court green",
+      "commissioner of revenue - forms",
+      "member school board at large",
+      "fy26 northampton county budget-final",
+      "budget preparation"
+    ],
+    "new_document_terms": [
+      "target=\"_blank\" title=\"pdf\">tax exemption on rehabilitated structures application",
+      "target=\"_blank\" title=\"pdf\">transient occupancy tax form",
+      "target=\"_blank\">guidelines for the application of meals (food and beverage) tax",
+      "target=\"_blank\" title=\"pdf\">food and beverage tax form",
+      "target=\"_blank\" title=\"pdf\">business professional and occupational license",
+      "target=\"_blank\">elderly and/or handicapped paperwork",
+      "target=\"_blank\" title=\"pdf\">elderly and/or handicapped application",
+      "target=\"_blank\" title=\"pdf\">disabled veterans personal property tax relief form",
+      "target=\"_blank\">va form 21-4138",
+      "target=\"_blank\">completed application (download here)",
+      "target=\"_blank\">affidavit for disabled veteran (download here)",
+      "target=\"_blank\">affidavit for surviving spouse of disabled veteran (download here)"
+    ],
+    "new_url_patterns": []
+  }
+}

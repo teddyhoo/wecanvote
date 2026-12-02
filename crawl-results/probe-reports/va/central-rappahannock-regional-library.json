@@ -1,0 +1,394 @@
+{
+  "entity": {
+    "name": "CENTRAL RAPPAHANNOCK REGIONAL LIBRARY",
+    "state": "VA",
+    "census_id": "158745"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Teen Council Presents Winter Wonderland Movie Night",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Historical Fiction",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "The Board of Trustees",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "The Library Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "August 10, 2026 Budget Work Session Minutes",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Q4 / FY26",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY27 Budget Update",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "The Library Board of Trustees",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Library Board of Trustees",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2028",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2027",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2026",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2025 , opens a new window",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2024",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2023",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year\u00a02022",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2021",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2020",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2019",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2018",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2025",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2022",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2023 , opens a new window",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget & Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "The Budget Process",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "The Library Budget & Financal Reports",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Library Board of Trustees Approved Budgets",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 28,
+    "by_category": {
+      "budget_finance": 28,
+      "audit": 7
+    },
+    "by_body": {
+      "Budget/Finance Section": 28
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2026/09/FY28-Operating-Budget-Proposal.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/09\\/FY28-Operating-Budget-Proposal.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/09\\/FY28-Operating-Budget-Proposal.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2028"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2025/09/FY27-Budget-and-Capital-Request-Proposal-.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2025\\/09\\/FY27-Budget-and-Capital-Request-Proposal-.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2025\\/09\\/FY27-Budget-and-Capital-Request-Proposal-.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2027"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2024/09/FY26-Budget-PROPOSAL-v-1-BOARD-approved-090924.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2024\\/09\\/FY26-Budget-PROPOSAL-v-1-BOARD-approved-090924.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2024\\/09\\/FY26-Budget-PROPOSAL-v-1-BOARD-approved-090924.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2026"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2023/09/FY25-Budget-PROPOSAL-v-1-BOARD-approved-91123.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2023\\/09\\/FY25-Budget-PROPOSAL-v-1-BOARD-approved-91123.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2023\\/09\\/FY25-Budget-PROPOSAL-v-1-BOARD-approved-91123.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2025, opens a new window"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2022/11/FY24-Budget-Proposal-v1-Board-approved.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/FY24-Budget-Proposal-v1-Board-approved.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/FY24-Budget-Proposal-v1-Board-approved.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2024"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2022/11/FY23-Budget-PROPOSAL-Board-adopted.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/FY23-Budget-PROPOSAL-Board-adopted.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/FY23-Budget-PROPOSAL-Board-adopted.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2023"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2021/03/23151126/FY22-V3-Proposed-Budget-Updated-0221.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2021\\/03\\/23151126\\/FY22-V3-Proposed-Budget-Updated-0221.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2021\\/03\\/23151126\\/FY22-V3-Proposed-Budget-Updated-0221.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year\u00a02022"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2020/10/22152003/BoardApprovedBudgetRequest-FY21.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22152003\\/BoardApprovedBudgetRequest-FY21.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22152003\\/BoardApprovedBudgetRequest-FY21.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2021"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2020/10/22152000/BoardApprovedBudgetRequest-FY20.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22152000\\/BoardApprovedBudgetRequest-FY20.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22152000\\/BoardApprovedBudgetRequest-FY20.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2020"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2020/10/22151956/BoardApprovedBudgetRequest-FY19.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151956\\/BoardApprovedBudgetRequest-FY19.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151956\\/BoardApprovedBudgetRequest-FY19.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2019"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2020/10/22151950/BoardApprovedBudgetRequest-FY18.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151950\\/BoardApprovedBudgetRequest-FY18.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151950\\/BoardApprovedBudgetRequest-FY18.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2018"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2026/09/FY27v3-Operating-Budget-Proposal.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/09\\/FY27v3-Operating-Budget-Proposal.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/09\\/FY27v3-Operating-Budget-Proposal.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2027"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2026/06/FY26v4-Budget-approved-6.8.26.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/06\\/FY26v4-Budget-approved-6.8.26.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/06\\/FY26v4-Budget-approved-6.8.26.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2026"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2024/06/FY25v3-Budget-Update.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2024\\/06\\/FY25v3-Budget-Update.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2024\\/06\\/FY25v3-Budget-Update.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2025"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2023/06/v-3-FY24-Budget-Proposal.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2023\\/06\\/v-3-FY24-Budget-Proposal.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2023\\/06\\/v-3-FY24-Budget-Proposal.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2024"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2022/11/FY23-Budget-FINAL.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/FY23-Budget-FINAL.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/FY23-Budget-FINAL.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2023"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2022/11/FY22-FINAL-budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/FY22-FINAL-budget.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/FY22-FINAL-budget.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2022"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2020/10/22151939/ApprovedFunding-FY21.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151939\\/ApprovedFunding-FY21.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151939\\/ApprovedFunding-FY21.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2021"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2020/10/22151934/ApprovedFunding-FY20.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151934\\/ApprovedFunding-FY20.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151934\\/ApprovedFunding-FY20.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2020"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2020/10/22151930/ApprovedFunding-FY19.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151930\\/ApprovedFunding-FY19.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151930\\/ApprovedFunding-FY19.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2019"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2020/10/22151925/ApprovedFunding-FY18.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151925\\/ApprovedFunding-FY18.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151925\\/ApprovedFunding-FY18.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2018"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2026/03/CRRL-Financial-Statement-6-30-25-FINAL.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/03\\/CRRL-Financial-Statement-6-30-25-FINAL.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/03\\/CRRL-Financial-Statement-6-30-25-FINAL.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2025"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2026/01/CRRL-Financial-Statements-6-30-24-FINAL.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/01\\/CRRL-Financial-Statements-6-30-24-FINAL.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/01\\/CRRL-Financial-Statements-6-30-24-FINAL.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2024"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2024/06/Financial-Statement-6-30-2023-FINAL.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2024\\/06\\/Financial-Statement-6-30-2023-FINAL.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2024\\/06\\/Financial-Statement-6-30-2023-FINAL.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2023, opens a new window"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2023/03/Auditors-Report-FY22.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2023\\/03\\/Auditors-Report-FY22.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2023\\/03\\/Auditors-Report-FY22.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2022"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2022/11/Audited-Financial-Statements-Final-6-31-21.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/Audited-Financial-Statements-Final-6-31-21.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/Audited-Financial-Statements-Final-6-31-21.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2021"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2022/11/Financial-Statement-6-30-20-FINAL.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/Financial-Statement-6-30-20-FINAL.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/Financial-Statement-6-30-20-FINAL.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2020"
+    },
+    {
+      "url": "https://cdn-web-main.bibliocms.com/wp-content/uploads/sites/60/2020/10/22144221/AuditedFinancialStatements-063019.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.fileDownload\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-file-download\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22144221\\/AuditedFinancialStatements-063019.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}},{\"event\":\"bc.outboundLinkClick\",\"payload\":{\"gtmCategory\":\"v2-page-interactions\",\"gtmAction\":\"v2-outbound-link-click\",\"gtmLabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22144221\\/AuditedFinancialStatements-063019.pdf\",\"gtmValue\":1,\"gtmContentType\":\"\",\"gtmContainerName\":\"\",\"gtmContentCreator\":\"\",\"gtmCreatorType\":\"\",\"gtmCardTitle\":\"\"}}]'>Fiscal Year 2019"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "meeting rooms, study rooms, or privacy pods",
+      "notary services",
+      "latest staff recommendations",
+      "the board of trustees",
+      "the library budget"
+    ],
+    "new_body_names": [
+      "teen council presents winter wonderland movie night",
+      "historical fiction",
+      "the board of trustees",
+      "the library budget",
+      "august 10, 2026 budget work session minutes",
+      "fiscal q4 / fy26",
+      "fy27 budget update",
+      "the library board of trustees",
+      "fiscal year 2028",
+      "fiscal year 2027",
+      "fiscal year 2026",
+      "fiscal year 2025 , opens a new window",
+      "fiscal year 2024",
+      "fiscal year 2023",
+      "fiscal year\u00a02022",
+      "fiscal year 2021",
+      "fiscal year 2020",
+      "fiscal year 2019",
+      "fiscal year 2018",
+      "fiscal year 2025",
+      "fiscal year 2022",
+      "fiscal year 2023 , opens a new window",
+      "the budget process",
+      "the library budget & financal reports",
+      "library board of trustees approved budgets"
+    ],
+    "new_document_terms": [
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/09\\/fy28-operating-budget-proposal.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/09\\/fy28-operating-budget-proposal.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2028",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2025\\/09\\/fy27-budget-and-capital-request-proposal-.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2025\\/09\\/fy27-budget-and-capital-request-proposal-.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2027",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2024\\/09\\/fy26-budget-proposal-v-1-board-approved-090924.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2024\\/09\\/fy26-budget-proposal-v-1-board-approved-090924.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2026",
+      "target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2023\\/09\\/fy25-budget-proposal-v-1-board-approved-91123.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2023\\/09\\/fy25-budget-proposal-v-1-board-approved-91123.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2025, opens a new window",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/fy24-budget-proposal-v1-board-approved.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/fy24-budget-proposal-v1-board-approved.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2024",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/fy23-budget-proposal-board-adopted.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/fy23-budget-proposal-board-adopted.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2023",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2021\\/03\\/23151126\\/fy22-v3-proposed-budget-updated-0221.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2021\\/03\\/23151126\\/fy22-v3-proposed-budget-updated-0221.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year\u00a02022",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22152003\\/boardapprovedbudgetrequest-fy21.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22152003\\/boardapprovedbudgetrequest-fy21.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2021",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22152000\\/boardapprovedbudgetrequest-fy20.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22152000\\/boardapprovedbudgetrequest-fy20.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2020",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151956\\/boardapprovedbudgetrequest-fy19.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151956\\/boardapprovedbudgetrequest-fy19.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2019",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151950\\/boardapprovedbudgetrequest-fy18.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151950\\/boardapprovedbudgetrequest-fy18.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2018",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/09\\/fy27v3-operating-budget-proposal.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/09\\/fy27v3-operating-budget-proposal.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2027",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/06\\/fy26v4-budget-approved-6.8.26.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/06\\/fy26v4-budget-approved-6.8.26.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2026",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2024\\/06\\/fy25v3-budget-update.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2024\\/06\\/fy25v3-budget-update.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2025",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2023\\/06\\/v-3-fy24-budget-proposal.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2023\\/06\\/v-3-fy24-budget-proposal.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2024",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/fy23-budget-final.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/fy23-budget-final.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2023",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/fy22-final-budget.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/fy22-final-budget.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2022",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151939\\/approvedfunding-fy21.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151939\\/approvedfunding-fy21.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2021",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151934\\/approvedfunding-fy20.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151934\\/approvedfunding-fy20.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2020",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151930\\/approvedfunding-fy19.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151930\\/approvedfunding-fy19.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2019",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151925\\/approvedfunding-fy18.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22151925\\/approvedfunding-fy18.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2018",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/03\\/crrl-financial-statement-6-30-25-final.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/03\\/crrl-financial-statement-6-30-25-final.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2025",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/01\\/crrl-financial-statements-6-30-24-final.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2026\\/01\\/crrl-financial-statements-6-30-24-final.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2024",
+      "target=\"_blank\" rel=\"noopener noreferrer\" class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2024\\/06\\/financial-statement-6-30-2023-final.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2024\\/06\\/financial-statement-6-30-2023-final.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2023, opens a new window",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2023\\/03\\/auditors-report-fy22.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2023\\/03\\/auditors-report-fy22.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2022",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/audited-financial-statements-final-6-31-21.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/audited-financial-statements-final-6-31-21.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2021",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/financial-statement-6-30-20-final.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2022\\/11\\/financial-statement-6-30-20-final.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2020",
+      "class=\"c-link--secondary\" data-analytics='[{\"event\":\"bc.filedownload\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-file-download\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22144221\\/auditedfinancialstatements-063019.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}},{\"event\":\"bc.outboundlinkclick\",\"payload\":{\"gtmcategory\":\"v2-page-interactions\",\"gtmaction\":\"v2-outbound-link-click\",\"gtmlabel\":\"https:\\/\\/cdn-web-main.bibliocms.com\\/wp-content\\/uploads\\/sites\\/60\\/2020\\/10\\/22144221\\/auditedfinancialstatements-063019.pdf\",\"gtmvalue\":1,\"gtmcontenttype\":\"\",\"gtmcontainername\":\"\",\"gtmcontentcreator\":\"\",\"gtmcreatortype\":\"\",\"gtmcardtitle\":\"\"}}]'>fiscal year 2019"
+    ],
+    "new_url_patterns": []
+  }
+}

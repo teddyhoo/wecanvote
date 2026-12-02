@@ -1,0 +1,128 @@
+{
+  "entity": {
+    "name": "THOMAS JEFFERSON SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "158691"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Impaired Waterways & TMDLs",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Six things you can do right now to protect our soil and water",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Conserve Water",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Education and Water Resources Committee",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 12,
+    "by_category": {
+      "annual_report": 12
+    },
+    "by_body": {
+      "Budget/Finance Section": 12
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.tjswcd.org/wp-content/uploads/2026/11/FY26-TJSWCD-Annual-Report-3.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2025-2026 Annual Report\n2024-2025 Annual Report"
+    },
+    {
+      "url": "https://www.tjswcd.org/wp-content/uploads/2024/12/TJSWCD-FY24-Annual-Report_updated-112024-1.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2023-2024 Annual Report"
+    },
+    {
+      "url": "https://www.tjswcd.org/wp-content/uploads/2023/10/x-FY23-TJSWCD-Annual-Report_Final.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2022-2023 Annual Report"
+    },
+    {
+      "url": "https://www.tjswcd.org/wp-content/uploads/2022/09/TJSWCD-2022-Annual-Report.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2021-2022 Annual Report"
+    },
+    {
+      "url": "https://www.tjswcd.org/wp-content/uploads/2021/09/TJSWCD-2021-Annual-Report.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2020-2021 Annual Report"
+    },
+    {
+      "url": "https://www.tjswcd.org/wp-content/uploads/2020/11/TJSWCD-2020-Annual-Report_FINAL.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2019-2020 Annual Report"
+    },
+    {
+      "url": "https://www.tjswcd.org/wp-content/uploads/2019/10/TJSWCD-2019-Annual-Report.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2018-2019 Annual Report"
+    },
+    {
+      "url": "https://www.tjswcd.org/wp-content/uploads/2019/04/2018_Annual-report.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2017-2018 Annual Report"
+    },
+    {
+      "url": "https://www.tjswcd.org/wp-content/uploads/2017/12/2016-2017_Annual_Report.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2016-2017 Annual Report"
+    },
+    {
+      "url": "https://www.tjswcd.org/wp-content/uploads/2017/12/2015-2016_Annual_Report.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2015-2016 Annual Report"
+    },
+    {
+      "url": "https://www.tjswcd.org/wp-content/uploads/2017/12/2014-2015_Annual_Report.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2014-2015 Annual Report"
+    },
+    {
+      "url": "https://www.tjswcd.org/wp-content/uploads/2017/12/2013-2014_Annual_Report.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2013-2014 Annual Report"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "board of directors"
+    ],
+    "new_body_names": [
+      "impaired waterways & tmdls",
+      "six things you can do right now to protect our soil and water",
+      "conserve water",
+      "education and water resources committee"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

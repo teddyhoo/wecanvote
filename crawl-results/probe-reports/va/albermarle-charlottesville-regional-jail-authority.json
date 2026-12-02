@@ -1,0 +1,881 @@
+{
+  "entity": {
+    "name": "ALBERMARLE-CHARLOTTESVILLE REGIONAL JAIL AUTHORITY",
+    "state": "VA",
+    "census_id": "195490"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "FINANCE",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2025 AUDIT COMMUNICATION",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY025 AUDIT MANAGEMENT LETTER",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2024 AUDIT COMMUNICATION",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2024 AUDIT MANAGEMENT LETTER",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2023 AUDIT COMMUNICATON",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2023 AUDIT MANAGEMENT LETTER",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2021 AUDIT COMMUNICATION",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FINANCE@ACRJ.ORG",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 127,
+    "by_category": {
+      "other": 118,
+      "budget_finance": 7,
+      "audit": 7,
+      "zoning_permitting": 32,
+      "meeting_minutes": 1
+    },
+    "by_body": {
+      "Budget/Finance Section": 16
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_e2fed139ca984405b73994f28781d0df.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"AVxir3 wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"FY2025 AUDIT COMMUNICATION\">FY2025 AUDIT COMMUNICATION"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_3246562a7b7342748d53999f444d6e0b.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"AVxir3 wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"FY2024 AUDIT COMMUNICATION\">FY2024 AUDIT COMMUNICATION"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_5ad0ebc6be2b4ae78081e5e204d2c0b2.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"AVxir3 wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"FY2024 AUDIT MANAGEMENT LETTER\">FY2024 AUDIT MANAGEMENT LETTER"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_fb6a7d4442eb4133a6b9f2ec15070806.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"AVxir3 wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"FY2023 AUDIT COMMUNICATON\">FY2023 AUDIT COMMUNICATON"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_5b82331f764647b08b3264e8d29e67ca.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"AVxir3 wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"FY2023 AUDIT MANAGEMENT LETTER\">FY2023 AUDIT MANAGEMENT LETTER"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_0cdad25e5ad04291a5110c0e115f9f28.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"AVxir3 wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"FY2021 AUDIT COMMUNICATION\">FY2021 AUDIT COMMUNICATION"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_1645dc7ee4044385ab16bd71a41b2b95.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">ACRJ BOARD AUTHORITY REMOTE PARTICIPATION POLICY"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_0db792e01a3c477ea40f2769ce848397.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporing Document 1"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_0a9412da89e743dab869a4db5c97f772.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">3. Supporting Document 2"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_e045c0dabc20454aa7f1f4329600489e.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">\u200b2. Supporting Document 1"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_f7e8e7d802ad4024bf4d4fabebc334aa.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">3. Supporting Document 2"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_aa223e05ace345f4bbab104c0629852b.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Document"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_bdeaa7d0d98b4640b09ac43d77a9f607.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Document"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_3b0e846fea6f447f882e30579f0793b0.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">No Meeting - Supporting Documents"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_4f19cb8ef96c4d69b69430bd30bba6ca.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Supporting Document 1"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_e4850f7b08754f668a2ad1ba948c6909.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Supporting Document 2"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_3bba5baa9dc646c4871dd1cd5cf1fdfb.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Supporting Documents"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_68a59fcd2b2b4f0cb6463e9a32dfc0dd.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Document"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_6b7d4a59cb4a4025ae2efdbce409120c.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Document"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_ecfef31a86844d23b532d538a1a380cd.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Documents"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_e29fc362a68140b8bcc66a876360d144.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Documents"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_bb025ec0268b431fade81b81f91ecd86.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Document"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_5aa432589fac4bdcab132aca824e4c32.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Document"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_291ce6efb5854a9ab725def1b9298ae0.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Documents"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_9b39437e17c94a169004c8327f781181.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Documents"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_839c79a9359541cda500b6aad8a6b284.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Documents"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_dc60e35e51be4bb8a384a8581a46b07c.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Documents"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_74ab85f7c0fd4c87851a3389d2385e9a.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Documents"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_b3480a27d6154d7993b7c9655170c42b.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Documents"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_fb4a5c67f94c49cf9b070be3bc79390b.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Work Session Supporting Document"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_32c57ccd033349e69fe2358a58928d87.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Documents"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_7f7b4c94ea3d46f089c4f3dc695638ec.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Document"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_071ba25a791743e2afab655d50b6cb7f.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Document"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_a65d97643cf243c6a5c129b223d19efd.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Documents"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_52e17896385e4e30aad8316a498addf8.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Documents"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_0e4659a0f781457ba4b0211446decc91.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Supporting Document"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_40aee98dce574675959298e174574422.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Supporting Documents"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_b508fe7d10b2411d986a003ca0eae922.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Supporting Documents"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_e8a20b25e47642a68ba4d0688a977086.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Supporting Documents"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_210447b81bb44a1bbbbf6c835062b9c3.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "target=\"_blank\" class=\"AVxir3 wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"FY025 AUDIT MANAGEMENT LETTER\">FY025 AUDIT MANAGEMENT LETTER"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_6c88c86727bc4714a1b1a1945c40e8cb.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">August 2024 Amended Draft Minutes"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_41a0bdc4d0cd4416849636953ffded3d.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"qMvpu5\">VOLUNTEERS"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_6dd3bce69e534b05bba1c668218c8583.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"AVxir3 wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"YEAR ENDING JUNE 30, 2025\">YEAR ENDING JUNE 30, 2025"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_648fa4efd1154c26893e6bccc715b696.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"AVxir3 wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"YEAR ENDING JUNE 30, 2024\">YEAR ENDING JUNE 30, 2024"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_93702d964a5b46ed99b3df3804b1bedb.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"AVxir3 wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"YEAR ENDING JUNE 30, 2023\">YEAR ENDING JUNE 30, 2023"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_e2393a11e5c74c73bbd27daebfef35da.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"AVxir3 wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"YEAR ENDING JUNE 30, 2022\">YEAR ENDING JUNE 30, 2022"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_0fde1b99644a459b9073c6f335f00aa0.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"AVxir3 wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"YEAR ENDING JUNE 30, 2021\">YEAR ENDING JUNE 30, 2021"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_394558a82f0c42428e8d59b247ef9494.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"AVxir3 wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"YEAR ENDING JUNE 30, 2020\">YEAR ENDING JUNE 30, 2020"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_75bae666e9dc4370b6fd73161fa2d584.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"AVxir3 wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"YEAR ENDING JUNE 30, 2019\">YEAR ENDING JUNE 30, 2019"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_52b3b8cff40646e380311485980988ff.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"AVxir3 wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"YEAR ENDING JUNE 30, 2018\">YEAR ENDING JUNE 30, 2018"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_04c3cca42288450b90a563fdaf01c796.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Updated Rates for Inmate Telephone/Video Visitation"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_dc83b3266f554c82bd62e6c2fdce6389.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2025 Annual Jail Report"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_1dc055fd66334a97a225863cf1513660.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Inmate Mail Process"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_3bbdc7d8733c4e81b86e197117994fcc.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Public information for Smart Communications"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_8dab71c07e834ad1b5e26bb85bdc8ae4.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Attorney/Professional Visitor Information for Smart Communications"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_2bc23619aeb648d4bebbace6aad162b3.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Visitation Update"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_964e05162a52474c93d740a7505218d1.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">ACRJ BOARD AUTHORITY SERVICE AGREEMENT"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_cd0898995b0c4231831879fb688094bb.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">ACRJ BOARD AUTHORITY BYLAWS"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_96940bc8b836413db939bf0373b9aaec.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_4f0d23d5d4464905a4105ad8d9cb88c6.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_4632a40652af4cc483d4c41e0a3bc9c2.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_81382ecc08954210a05e322e67dc893a.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_c67cad0506cf466591ad2aa660589c1f.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_3b977d867bd347b18fd5a73b9dda5f67.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_202dff82206c4baf9226435843471fe7.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_512a85d524664c91b832b185a2197ba1.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_bb279e7b5d4044d5aa0cebf7b2e54636.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_543290083f8f468f83268800099dbc07.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_acee6208b34a44d7a5a5e9fd7f1361a6.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_c2b8d16c22cb48a390c5753a9bb3da7e.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_87bec3573ce344e4bcb556ded5f8a3b3.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_32f17a1c13934607a0a25f18a2949066.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_7feeac75ae0c48c1bf108fd91fdf12df.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_ce093b299cee4218aed78d02c33d5153.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_f2123b6ae6f043e596549f0580f5cd9e.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_1dd402dec6b244b4bc4b5c985cfe98d6.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_437c39f817cf439a9b9e2fa10e34fee3.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_3277ba15b90f4751a3a1946f8e7e91b9.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_ec2b25e0ff6745e38404a711f37fd1a6.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_23debfcbbea94fdfba343d705c4f88dc.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_d10513816cd14b308155547ea3943198.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_2053ef855a49408daa0fb1b903ebeaec.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_ec2efa44c7ab44518178fd96be2d6a12.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_6ddb78f0c314484488594d8658095202.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_1d645b8c77e94faf989cc65761683a21.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_e03d873859054e75b85c8fa185563186.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_fd236b043e8842eab7377bc2d87f3b23.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_9a72171b830e47028718258c197b7091.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_0a53884015c84ffb98db605559871dde.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_d33c47c818a448998f4669b91d654756.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_a55382a580d04eba9c0af253b272c864.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_3461570c2ebd46288f66767b79b23c1a.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_bfaecace00184ef0ba0c8e63b69eca2d.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_fe6a3c9cf78741c2bcd7861056f93e90.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_63f945a0da544022a511fa7637e37d85.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_96fc05e1c8974b6c996f6114e00f1292.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_7ba78c6b034647e086ebc4da49acca95.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_d034c74534b544d58dd126a0944231a7.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_b75a8ae88a92412eb6e0800b1bdeefe0.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_7ba9d8f0e9404a8a91b26c2ac0ff8cee.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_69dbd33c01cc4deb85fb8cf8be42ab47.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_a0eff803af9044aa91066fcc56c20f42.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_198346c3084c4b6296dadb4c1fb5f735.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Work Session Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_df7a6e740d344f3b933f77d21003fd38.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_4bdc5eda395c47a6b378c0aa63c2d0d6.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_bd9efca6d78947c697acabb7e8aca182.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_4d709ca07af842b2b9328c63a1713699.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_ab48246a79464c69be2441d90167c7d4.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_fb37ed4a07304688bbd52495a88ce337.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_4b950371cd554b88bd62020e983168a4.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">2. Cancellation Notice"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_7b8af7537c854655a2c6e67b3cc92b7e.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_8f51ce224fba4342be4aece3c11790bb.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_5bf5d68e6a31471d8a90726bf35d249b.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_dc4ef02e44a34d9aafaaa615ff342073.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/60e573_e138135c5b284a39919534c7055512cb.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_6ebac4e564f24598a8979498912bb9ba.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_2c710c5310a0476e962033ea7e077e6d.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_716c267b41f543faa78cb50bf4e82d0f.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_2fc4d69185284cb5bc01d96eb81997e9.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_d2561e5ac4e04c448f0fb31be971e990.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_3aee1de476a94a34aeda96572d8141ba.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_fbb0bb6e016745c49edc683ca16a5050.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">1. Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_6c3fd75d606648e080f11fea0056b848.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_c92d577e0ee442379f6668d5e72a2641.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_718f614ae99240a2a8d93cd542d9a61a.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet&nbsp;"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_63fd2450ebc0441dac69789b00863667.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet&nbsp;"
+    },
+    {
+      "url": "https://www.acrj.org/_files/ugd/98d94a_4c8224b1044f48b196f8daae09752368.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Board Packet"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "medical / mental health",
+      "acrj board authority service agreement",
+      "acrj board authority bylaws",
+      "acrj board authority remote participation policy",
+      "1. board packet",
+      "board packet",
+      "no meeting - supporting documents",
+      "august 2024 amended draft minutes",
+      "supporting documents",
+      "1. board",
+      "2. supporting documents",
+      "1. work session board packet",
+      "2. work session supporting document"
+    ],
+    "new_body_names": [
+      "fy2025 audit communication",
+      "fy025 audit management letter",
+      "fy2024 audit communication",
+      "fy2024 audit management letter",
+      "fy2023 audit communicaton",
+      "fy2023 audit management letter",
+      "fy2021 audit communication",
+      "finance@acrj.org"
+    ],
+    "new_document_terms": [
+      "target=\"_blank\" class=\"avxir3 wixui-button zhvejq\" aria-disabled=\"false\" aria-label=\"fy2025 audit communication\">fy2025 audit communication",
+      "target=\"_blank\" class=\"avxir3 wixui-button zhvejq\" aria-disabled=\"false\" aria-label=\"fy2024 audit communication\">fy2024 audit communication",
+      "target=\"_blank\" class=\"avxir3 wixui-button zhvejq\" aria-disabled=\"false\" aria-label=\"fy2024 audit management letter\">fy2024 audit management letter",
+      "target=\"_blank\" class=\"avxir3 wixui-button zhvejq\" aria-disabled=\"false\" aria-label=\"fy2023 audit communicaton\">fy2023 audit communicaton",
+      "target=\"_blank\" class=\"avxir3 wixui-button zhvejq\" aria-disabled=\"false\" aria-label=\"fy2023 audit management letter\">fy2023 audit management letter",
+      "target=\"_blank\" class=\"avxir3 wixui-button zhvejq\" aria-disabled=\"false\" aria-label=\"fy2021 audit communication\">fy2021 audit communication",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">acrj board authority remote participation policy",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">2. supporing document 1",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">3. supporting document 2",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">\u200b2. supporting document 1",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">2. supporting document",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">no meeting - supporting documents",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">supporting document 1",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">supporting document 2",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">supporting documents",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">2. supporting documents",
+      "target=\"_blank\" class=\"wixui-rich-text__text\">2. work session supporting document"
+    ],
+    "new_url_patterns": []
+  }
+}

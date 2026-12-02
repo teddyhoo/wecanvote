@@ -1,0 +1,1329 @@
+{
+  "entity": {
+    "name": "COUNTY OF LANCASTER",
+    "state": "VA",
+    "census_id": "194529"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Housing Choice Voucher Program",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Land Use Office",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Building Code Appeals Board",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Resources Commision",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Northern Neck Planning District Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "The Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "2026 Board of Supervisors Meeting Dates",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Christ Church",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Lancaster County Historical Highway Marker Database",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Lancaster Virginia Historical Society",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Morattico Waterfront Museum",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Northern Neck Soil and Water Conservation District",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Northern Neck Tourism Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Code of Performance",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Strategic Plan",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Minutes Archive",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Board of Supervisors 2026 Meeting Dates",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 169,
+    "by_category": {
+      "meeting_minutes": 73,
+      "other": 32,
+      "zoning_permitting": 7,
+      "ordinance": 28,
+      "budget_finance": 57,
+      "audit": 17,
+      "press_release": 1,
+      "addendum": 1
+    },
+    "by_body": {
+      "Board of Supervisors Minutes Archive": 73,
+      "Budget/Finance Section": 96
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.lancova.com/documents/CY19_tax_levy_ord.pdf",
+      "priority": 10,
+      "category": "ordinance",
+      "title": ">CY 2019 Tax Rate Ordinance"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY09Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2009 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY10Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2010 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY11Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2011 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY11Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2011 Approved Budget"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY12Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2012 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY12Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2012 Approved Budget"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY13Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2013 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY13Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2013 Approved Budget"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY14Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2014 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY14Budget_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2014 Budget Adoption Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY14Budget_appr_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2014 Budget Appropriation Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY15Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2015 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY15Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2015 Approved Budget"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY15Budget_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2015 Budget Adoption Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY15Budget_appr_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2015 Budget Appropriation Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY16Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2016 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY16Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2016 Approved Budget"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY16Budget_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2016 Budget Adoption Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY16Budget_appr_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2016 Budget Appropriation Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY17Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2017 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY17Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2017 Approved Budget"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY17Budget_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2017 Budget Adoption Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY17Budget_appr_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2017 Budget Appropriation Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY18Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2018 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY18Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2018 Approved Budget"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY19Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2019 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY19Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2019 Approved Budget"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY19Budget_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2019 Budget Adoption Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY19Budget_appr_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2019 Budget Appropriation Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY20Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2020 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY20Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2020 Approved Budget"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY20Budget_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2020 Budget Adoption Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY20Budget_appr_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2020 Budget Appropriation Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY21Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2021 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY21Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2021 Approved Budget"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY21Budget_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2021 Budget Adoption Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY21Budget_appr_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2021 Budget Appropriation Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY22Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2022 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY22Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2022 Approved Budget"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY22Budget_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2022 Budget Adoption Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY22Budget_appr_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2022 Budget Appropriation Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY23Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2023 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY23Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2023 Approved Budget"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY23Budget_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2023 Budget Adoption Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY23Budget_appr_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2023 Budget Appropriation Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY24Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2024 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY24Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2024 Approved Budget"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY24Budget_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2024 Budget Adoption Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY24Budget_appr_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2024 Budget Appropriation Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY25Audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2025 Annual Financial Report"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY25Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2025 Approved Budget"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY25Budget_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2025 Budget Adoption Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY25Budget_appr_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2025 Budget Appropriation Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY26Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2026 Approved Budget"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY26Budget_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2026 Budget Adoption Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/FY26Budget_appr_resolution.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 2026 Budget Appropriation Resolution"
+    },
+    {
+      "url": "http://www.lancova.com/documents/transient_occ_tax_return_10202023.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": ">Virginia Transient Occupancy Tax Return"
+    },
+    {
+      "url": "http://www.lancova.com/documents/BOS_code_performance_02282019.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": ">Board of Supervisors Code of Performance"
+    },
+    {
+      "url": "http://www.lancova.com/documents/BOS_strategic_plan_02282019.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": ">Board of Supervisors Strategic Plan"
+    },
+    {
+      "url": "http://www.lancova.com/documents/rezoning_app_05222024.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": ">Application for Change of Zoning District Classification"
+    },
+    {
+      "url": "http://www.lancova.com/documents/special_exception_app_05222024.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": ">Application for Special Exception"
+    },
+    {
+      "url": "http://www.lancova.com/documents/zo_var_app_05222024.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": ">Application for Zoning Ordinance Variance"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bldgpmt_pkg_04292025.pdf",
+      "priority": 8,
+      "category": "addendum",
+      "title": ">Building Permit Supplemental Information Package"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes121020.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes121020.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes121020a.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes121020a.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes111920.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes111920.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes102920.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes102920.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes092420.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes092420.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes082720.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes082720.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes073020.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes073020.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes062520.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes062520.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes052820.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes052820.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes050720.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes050720.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes043020.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes043020.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes040120.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes040120.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes031220.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes031220.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes022720a.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes022720a.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes022720.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes022720.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes013020.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes013020.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes121219a.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes121219a.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes121219.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes121219.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes121219b.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes121219b.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes112119a.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes112119a.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes112119.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes112119.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes103119.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes103119.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes092619.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes092619.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes082919.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes082919.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes072519.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes072519.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes062719.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes062719.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes061319.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes061319.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes053019.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes053019.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes052219.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes052219.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes050719.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes050719.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes042519.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes042519.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes041119.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes041119.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes040919.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes040919.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes032819.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes032819.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes032619.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes032619.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes031819.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes031819.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes031419.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes031419.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes022819.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes022819.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes022219.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes022219.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes021919.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes021919.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes013119.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes013119.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes121318.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes121318.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes121318a.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes121318a.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes120418.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes120418.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes111918.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes111918.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes111518.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes111518.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes110118.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes110118.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes102518.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes102518.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes092718.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes092718.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes083018.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes083018.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes080718.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes080718.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes072618.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes072618.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes072018.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes072018.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes071218.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes071218.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes062818.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes062818.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes061418.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes061418.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes060518.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes060518.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes053118.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes053118.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes050818.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes050818.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes050318.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes050318.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes042618.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes042618.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes042318.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes042318.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes041918.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes041918.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes041118.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes041118.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes041118a.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes041118a.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes032918a.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes032918a.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes032918.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes032918.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes032018.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes032018.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes031318.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes031318.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes022218a.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes022218a.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes022218.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes022218.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes012518.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes012518.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bosminutes/minutes011118.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "minutes011118.pdf"
+    },
+    {
+      "url": "http://www.lancova.com/documents/CY15_tax_levy_ord.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": ">CY 2015 Tax Levy Ordinance"
+    },
+    {
+      "url": "http://www.lancova.com/documents/CY16_tax_levy_ord.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": ">CY 2016 Tax Levy Ordinance"
+    },
+    {
+      "url": "http://www.lancova.com/documents/CY17_tax_levy_ord.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": ">CY 2017 Tax Levy Ordinance"
+    },
+    {
+      "url": "http://www.lancova.com/documents/parcel_mapbook.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Complete Parcel Map Book"
+    },
+    {
+      "url": "http://www.lancova.com/documents/Special_Tax_Assess_Ad_10112022.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Notice of Special Tax Assessment for Agricultural and Forested Lands"
+    },
+    {
+      "url": "http://www.lancova.com/documents/2023_HMP.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">2023 Northern Neck Regional Hazard Mitigation Plan"
+    },
+    {
+      "url": "http://www.lancova.com/documents/smokealarms_chimneys.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Chimney and Smoke Alarm Information"
+    },
+    {
+      "url": "http://www.lancova.com/documents/deckguide_01312025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Deck Construction Guidelines"
+    },
+    {
+      "url": "http://www.lancova.com/documents/fire.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Fire and Drought Information"
+    },
+    {
+      "url": "http://www.lancova.com/documents/comp_plan_complete.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Lancaster County Comprehensive Plan - 2024 Update"
+    },
+    {
+      "url": "http://www.lancova.com/documents/lancaster_county_strategic_plan_05152024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Lancaster County Strategic Plan"
+    },
+    {
+      "url": "http://www.lancova.com/documents/MH_faqs_v2.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Manufactured Homes FAQ Sheet"
+    },
+    {
+      "url": "http://www.lancova.com/documents/YellowDot.pdf",
+      "priority": 1,
+      "category": "press_release",
+      "title": ">News Release - Yellow Dot Program"
+    },
+    {
+      "url": "http://www.lancova.com/documents/Route_3_Northern_Neck_Study_May_2016.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Route 3 Northern Neck Corridor Improvement Study"
+    },
+    {
+      "url": "http://www.lancova.com/documents/permitinfo.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">When is a Building Permit Required?"
+    },
+    {
+      "url": "http://www.lancova.com/documents/agmt_ilp_04122024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Agreement In Lieu of Erosion and Sediment Control Plan"
+    },
+    {
+      "url": "http://www.lancova.com/documents/agmt_ilsmp_04122024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Agreement In Lieu of Stormwater Management Plan"
+    },
+    {
+      "url": "http://www.lancova.com/documents/subd_app_05222024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Application to Subdivide Property"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bldgpmt_comm.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Building Permit Application - Commercial"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bldgpmt_demo.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Building Permit Application - Demolition"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bldgpmt_resi.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Building Permit Application - Residential"
+    },
+    {
+      "url": "http://www.lancova.com/documents/EDA_grant_request_criteria_05182021.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">EDA Grant Request Criteria"
+    },
+    {
+      "url": "http://www.lancova.com/documents/EDA_grant_request_05032021.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">EDA Grant Request Form"
+    },
+    {
+      "url": "http://www.lancova.com/documents/eandspmt_07162024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Erosion and Sediment Control/Land Disturbance Permit Application"
+    },
+    {
+      "url": "http://www.lancova.com/documents/jpaprocess.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Joint Permit Application Process"
+    },
+    {
+      "url": "http://www.lancova.com/documents/jobapp.PDF",
+      "priority": 1,
+      "category": "other",
+      "title": ">Lancaster County Employment Application"
+    },
+    {
+      "url": "http://www.lancova.com/documents/special_inspections.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Statement of Special Inspections"
+    },
+    {
+      "url": "http://www.lancova.com/documents/bmpagree.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Stormwater Managment & BMP Facilities Maintenance Agreement"
+    },
+    {
+      "url": "http://www.lancova.com/documents/address_06202019.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Street Address Request Form"
+    },
+    {
+      "url": "http://www.lancova.com/documents/wqialp_agreement_06122024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Water Quality Impact Assessment & Landscape Plan Agreement"
+    },
+    {
+      "url": "http://www.lancova.com/documents/road_map_color.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Lancaster County Road Map"
+    },
+    {
+      "url": "http://www.lancova.com/documents/Voting_Districts_2022.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Voting Districts Map"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "building code appeals board",
+      "nn/mp community services board",
+      "northern neck planning district commission",
+      "rappahannock community college board",
+      "rappahannock river basin advisory committee",
+      "wetlands board",
+      "the board of supervisors",
+      "county administration staff",
+      "lancaster county government office holiday closing schedule",
+      "due date for personal property and real estate taxes moved to jan. 4, 2027",
+      "research county ordinances & land development codes?",
+      "download forms, financial reports and other public records?",
+      "request public records through the virginia freedom of information act?",
+      "access instructions & public hearing ad for dec. 10th wetlands board meeting",
+      "real property records w/ building detail now available",
+      "2026 board of supervisors meeting dates",
+      "new format for access to public meetings",
+      "view all news & upcoming events",
+      "read more about lancaster county",
+      "boards, commissions & committees"
+    ],
+    "new_body_names": [
+      "housing choice voucher program",
+      "planning & land use office",
+      "building code appeals board",
+      "historic resources commision",
+      "northern neck planning district commission",
+      "the board of supervisors",
+      "2026 board of supervisors meeting dates",
+      "historic christ church",
+      "lancaster county historical highway marker database",
+      "lancaster virginia historical society",
+      "morattico waterfront museum",
+      "northern neck soil and water conservation district",
+      "northern neck tourism council",
+      "board of supervisors code of performance",
+      "board of supervisors strategic plan",
+      "board of supervisors minutes archive",
+      "board of supervisors 2026 meeting dates"
+    ],
+    "new_document_terms": [
+      ">virginia transient occupancy tax return",
+      ">cy 2019 tax rate ordinance",
+      ">fy 2009 annual financial report",
+      ">fy 2010 annual financial report",
+      ">fy 2011 annual financial report",
+      ">fy 2011 approved budget",
+      ">fy 2012 annual financial report",
+      ">fy 2012 approved budget",
+      ">fy 2013 annual financial report",
+      ">fy 2013 approved budget",
+      ">fy 2014 annual financial report",
+      ">fy 2014 budget adoption resolution",
+      ">fy 2014 budget appropriation resolution",
+      ">fy 2015 annual financial report",
+      ">fy 2015 approved budget",
+      ">fy 2015 budget adoption resolution",
+      ">fy 2015 budget appropriation resolution",
+      ">fy 2016 annual financial report",
+      ">fy 2016 approved budget",
+      ">fy 2016 budget adoption resolution",
+      ">fy 2016 budget appropriation resolution",
+      ">fy 2017 annual financial report",
+      ">fy 2017 approved budget",
+      ">fy 2017 budget adoption resolution",
+      ">fy 2017 budget appropriation resolution",
+      ">fy 2018 annual financial report",
+      ">fy 2018 approved budget",
+      ">fy 2019 annual financial report",
+      ">fy 2019 approved budget",
+      ">fy 2019 budget adoption resolution",
+      ">fy 2019 budget appropriation resolution",
+      ">fy 2020 annual financial report",
+      ">fy 2020 approved budget",
+      ">fy 2020 budget adoption resolution",
+      ">fy 2020 budget appropriation resolution",
+      ">fy 2021 annual financial report",
+      ">fy 2021 approved budget",
+      ">fy 2021 budget adoption resolution",
+      ">fy 2021 budget appropriation resolution",
+      ">fy 2022 annual financial report",
+      ">fy 2022 approved budget",
+      ">fy 2022 budget adoption resolution",
+      ">fy 2022 budget appropriation resolution",
+      ">fy 2023 annual financial report",
+      ">fy 2023 approved budget",
+      ">fy 2023 budget adoption resolution",
+      ">fy 2023 budget appropriation resolution",
+      ">fy 2024 annual financial report",
+      ">fy 2024 approved budget",
+      ">fy 2024 budget adoption resolution",
+      ">fy 2024 budget appropriation resolution",
+      ">fy 2025 annual financial report",
+      ">fy 2025 approved budget",
+      ">fy 2025 budget adoption resolution",
+      ">fy 2025 budget appropriation resolution",
+      ">fy 2026 approved budget",
+      ">fy 2026 budget adoption resolution",
+      ">fy 2026 budget appropriation resolution",
+      ">board of supervisors code of performance",
+      ">board of supervisors strategic plan",
+      ">application for change of zoning district classification",
+      ">application for special exception",
+      ">application for zoning ordinance variance",
+      ">building permit supplemental information package"
+    ],
+    "new_url_patterns": [
+      "/documents/bosminutes",
+      "/documents/transient_occ_tax_return_10202023.pdf",
+      "/documents/cy15_tax_levy_ord.pdf",
+      "/documents/cy16_tax_levy_ord.pdf",
+      "/documents/cy17_tax_levy_ord.pdf",
+      "/documents/cy19_tax_levy_ord.pdf",
+      "/documents/fy09audit.pdf",
+      "/documents/fy10audit.pdf",
+      "/documents/fy11audit.pdf",
+      "/documents/fy11budget.pdf",
+      "/documents/fy12audit.pdf",
+      "/documents/fy12budget.pdf",
+      "/documents/fy13audit.pdf",
+      "/documents/fy13budget.pdf",
+      "/documents/fy14audit.pdf",
+      "/documents/fy14budget_resolution.pdf",
+      "/documents/fy14budget_appr_resolution.pdf",
+      "/documents/fy15audit.pdf",
+      "/documents/fy15budget.pdf",
+      "/documents/fy15budget_resolution.pdf",
+      "/documents/fy15budget_appr_resolution.pdf",
+      "/documents/fy16audit.pdf",
+      "/documents/fy16budget.pdf",
+      "/documents/fy16budget_resolution.pdf",
+      "/documents/fy16budget_appr_resolution.pdf",
+      "/documents/fy17audit.pdf",
+      "/documents/fy17budget.pdf",
+      "/documents/fy17budget_resolution.pdf",
+      "/documents/fy17budget_appr_resolution.pdf",
+      "/documents/fy18audit.pdf",
+      "/documents/fy18budget.pdf",
+      "/documents/fy19audit.pdf",
+      "/documents/fy19budget.pdf",
+      "/documents/fy19budget_resolution.pdf",
+      "/documents/fy19budget_appr_resolution.pdf",
+      "/documents/fy20audit.pdf",
+      "/documents/fy20budget.pdf",
+      "/documents/fy20budget_resolution.pdf",
+      "/documents/fy20budget_appr_resolution.pdf",
+      "/documents/fy21audit.pdf",
+      "/documents/fy21budget.pdf",
+      "/documents/fy21budget_resolution.pdf",
+      "/documents/fy21budget_appr_resolution.pdf",
+      "/documents/fy22audit.pdf",
+      "/documents/fy22budget.pdf",
+      "/documents/fy22budget_resolution.pdf",
+      "/documents/fy22budget_appr_resolution.pdf",
+      "/documents/fy23audit.pdf",
+      "/documents/fy23budget.pdf",
+      "/documents/fy23budget_resolution.pdf",
+      "/documents/fy23budget_appr_resolution.pdf",
+      "/documents/fy24audit.pdf",
+      "/documents/fy24budget.pdf",
+      "/documents/fy24budget_resolution.pdf",
+      "/documents/fy24budget_appr_resolution.pdf",
+      "/documents/fy25audit.pdf",
+      "/documents/fy25budget.pdf",
+      "/documents/fy25budget_resolution.pdf",
+      "/documents/fy25budget_appr_resolution.pdf",
+      "/documents/fy26budget.pdf",
+      "/documents/fy26budget_resolution.pdf",
+      "/documents/fy26budget_appr_resolution.pdf",
+      "/documents/bos_code_performance_02282019.pdf",
+      "/documents/bos_strategic_plan_02282019.pdf",
+      "/documents/rezoning_app_05222024.pdf",
+      "/documents/special_exception_app_05222024.pdf",
+      "/documents/zo_var_app_05222024.pdf",
+      "/documents/bldgpmt_pkg_04292025.pdf"
+    ]
+  }
+}

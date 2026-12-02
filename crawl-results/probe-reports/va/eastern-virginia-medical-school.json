@@ -49,15 +49,8 @@
     }
   ],
   "vocabulary_contributions": {
-    "new_nav_patterns": [
-      "military students",
-      "academic calendar",
-      "military connection center"
-    ],
-    "new_body_names": [
-      "strategic planning & initiatives",
-      "housing & residence life"
-    ],
+    "new_nav_patterns": [],
+    "new_body_names": [],
     "new_document_terms": [],
     "new_url_patterns": []
   }

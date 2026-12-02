@@ -1,0 +1,42 @@
+{
+  "entity": {
+    "name": "COUNTY OF NELSON",
+    "state": "VA",
+    "census_id": "114524"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Event Planning Locations",
+      "type": "planning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 1,
+    "by_category": {
+      "other": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://ik.imagekit.io/OE/nelson-county/Nelson-County-Visitor-Card.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" style=\"width:100%;opacity:0.7\">Visitor PDF"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "meeting spaces"
+    ],
+    "new_body_names": [
+      "event planning locations"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

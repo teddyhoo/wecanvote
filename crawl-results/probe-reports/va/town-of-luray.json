@@ -1,0 +1,125 @@
+{
+  "entity": {
+    "name": "TOWN OF LURAY",
+    "state": "VA",
+    "census_id": "176748"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Hawksbill Creek Water Quality",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water &\u00a0Sewer",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "ANNUAL DRINKING WATER REPORT",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Bulk Water",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commercial Utility Application",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water, Sewer, Refuse Service Application & Information",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water, Sewer, Refuse Service Application & Information  (Spanish Language)",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Clearance Application",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Rezoning Application",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Application",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Permit Application",
+      "type": "zoning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 1,
+    "by_category": {
+      "other": 1
+    },
+    "by_body": {
+      "Budget/Finance Section": 1
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://cdn.prod.website-files.com/61dc332c33b0ee647890b03b/62864317c81b7fc68d1aa9a3_Citizens%20Guide%20-%20Welcome%20Packet.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"dropdown-link w-dropdown-link\">welcome packet"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "archived meetings",
+      "links & resources"
+    ],
+    "new_body_names": [
+      "hawksbill creek water quality",
+      "water &\u00a0sewer",
+      "annual drinking water report",
+      "bulk water",
+      "commercial utility application",
+      "water, sewer, refuse service application & information",
+      "water, sewer, refuse service application & information  (spanish language)",
+      "zoning clearance application",
+      "board of zoning appeals application"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

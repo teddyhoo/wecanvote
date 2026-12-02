@@ -1,0 +1,42 @@
+{
+  "entity": {
+    "name": "CAPITAL REGION AIRPORT COMMISSION",
+    "state": "VA",
+    "census_id": "207308"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Economic Impact/Foreign Trade Zone",
+      "type": "zoning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 1,
+    "by_category": {
+      "other": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "http://assets.ctfassets.net/bl80lbgmg8kp/6CZii2WOxlVjuTD0AV5II1/4aef4777ed56d3afff01d151a2b90c3b/CRAC_Rules_and_Regulations_30APR19_FINAL.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Rules and Regulations"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "shop and dine at ric learn more"
+    ],
+    "new_body_names": [
+      "economic impact/foreign trade zone"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

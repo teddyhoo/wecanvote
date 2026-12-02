@@ -1,0 +1,213 @@
+{
+  "entity": {
+    "name": "TOWN OF CREWE",
+    "state": "VA",
+    "census_id": "211472"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Zoning",
+      "type": "zoning",
+      "meetings_found": 8
+    },
+    {
+      "name": "Water Survey",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Conservation FAQs",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Ongoing Water Issues (11/10/26)",
+      "type": "utility",
+      "meetings_found": 8
+    },
+    {
+      "name": "Boil Water Notice and FAQs (11/8/26)",
+      "type": "utility",
+      "meetings_found": 8
+    },
+    {
+      "name": "Water Conservation Status",
+      "type": "utility",
+      "meetings_found": 8
+    },
+    {
+      "name": "Historic Minutes",
+      "type": "historic",
+      "meetings_found": 8
+    },
+    {
+      "name": "Planning Commission Regular Meeting Materials",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Regular Meeting Agenda (PDF)",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Regular Meeting (No Agenda)",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "11/9/26 Town Council Regular Meeting Agenda",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "10/13/26 Town Council Regular Meeting Agenda",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Regular Meeting Agenda (PDF)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "8/3/2026 Town Council Regular Meeting Agenda (PDF)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "7/13/2026 Town Council Regular Meeting Agenda (PDF)",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 15,
+    "by_category": {
+      "agenda": 15,
+      "meeting_minutes": 7
+    },
+    "by_body": {
+      "Zoning": 15
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.townofcrewe.com/AgendaCenter/ViewFile/Agenda/_08032026-49",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_08032026-49"
+    },
+    {
+      "url": "http://www.townofcrewe.com/AgendaCenter/ViewFile/Agenda/_07132026-48",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_07132026-48"
+    },
+    {
+      "url": "http://www.townofcrewe.com/AgendaCenter/ViewFile/Minutes/_07132026-48",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_07132026-48"
+    },
+    {
+      "url": "http://www.townofcrewe.com/AgendaCenter/ViewFile/Agenda/_06082026-47",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06082026-47"
+    },
+    {
+      "url": "http://www.townofcrewe.com/AgendaCenter/ViewFile/Minutes/_06082026-47",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06082026-47"
+    },
+    {
+      "url": "http://www.townofcrewe.com/AgendaCenter/ViewFile/Agenda/_05112026-46",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05112026-46"
+    },
+    {
+      "url": "http://www.townofcrewe.com/AgendaCenter/ViewFile/Minutes/_05112026-46",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05112026-46"
+    },
+    {
+      "url": "http://www.townofcrewe.com/AgendaCenter/ViewFile/Agenda/_04132026-45",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04132026-45"
+    },
+    {
+      "url": "http://www.townofcrewe.com/AgendaCenter/ViewFile/Minutes/_04132026-45",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04132026-45"
+    },
+    {
+      "url": "http://www.townofcrewe.com/AgendaCenter/ViewFile/Agenda/_03092026-44",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03092026-44"
+    },
+    {
+      "url": "http://www.townofcrewe.com/AgendaCenter/ViewFile/Minutes/_03092026-44",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03092026-44"
+    },
+    {
+      "url": "http://www.townofcrewe.com/AgendaCenter/ViewFile/Agenda/_02092026-43",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02092026-43"
+    },
+    {
+      "url": "http://www.townofcrewe.com/AgendaCenter/ViewFile/Minutes/_02092026-43",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02092026-43"
+    },
+    {
+      "url": "http://www.townofcrewe.com/AgendaCenter/ViewFile/Agenda/_01122026-42",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01122026-42"
+    },
+    {
+      "url": "http://www.townofcrewe.com/AgendaCenter/ViewFile/Minutes/_01122026-42",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01122026-42"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "water conservation faqs",
+      "news and announcements",
+      "community calendar"
+    ],
+    "new_body_names": [
+      "water survey",
+      "water conservation faqs",
+      "ongoing water issues (11/10/26)",
+      "boil water notice and faqs (11/8/26)",
+      "water conservation status",
+      "historic minutes",
+      "planning commission regular meeting materials",
+      "planning commission regular meeting agenda (pdf)",
+      "planning commission regular meeting (no agenda)",
+      "11/9/26 town council regular meeting agenda",
+      "10/13/26 town council regular meeting agenda",
+      "8/3/2026 town council regular meeting agenda (pdf)",
+      "7/13/2026 town council regular meeting agenda (pdf)"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

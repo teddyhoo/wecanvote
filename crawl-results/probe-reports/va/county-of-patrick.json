@@ -1,0 +1,784 @@
+{
+  "entity": {
+    "name": "COUNTY OF PATRICK",
+    "state": "VA",
+    "census_id": "176690"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Budgets & Audits",
+      "type": "budget",
+      "meetings_found": 50
+    },
+    {
+      "name": "Tourism Advisory Council Meeting",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Tourism Advisory Council Meeting Read On",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Board of Supervisors Meeting Read On",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Planning Commission Regular Business Meeting",
+      "type": "planning",
+      "meetings_found": 50
+    },
+    {
+      "name": "Planning Commission Regular Business Meeting Read On",
+      "type": "planning",
+      "meetings_found": 50
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Board of Supervisors Meeting Agenda - November 16, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meeting Agenda - October 19, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meeting Agenda - September 28, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meeting Agenda - September 14, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Special Called Meeting Agenda - August 31, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meeting Agenda - August 10, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meeting Agenda - July 13, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meeting Agenda - June 8, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Work Session Agenda",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meeting Agenda - May 11, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meeting Agenda - April 13, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Planning Retreat",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meeting Agenda - March 9, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Special Called Meeting - February 20, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meeting - February 9, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Patrick County Board of Supervisors Meeting Agenda - January 12, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 50
+    },
+    {
+      "name": "Tourism Advisory Council (TAC)",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 50
+    },
+    {
+      "name": "Annual Audited Financial Statements",
+      "type": "budget",
+      "meetings_found": 50
+    },
+    {
+      "name": "Annual Budget Documents",
+      "type": "budget",
+      "meetings_found": 50
+    },
+    {
+      "name": "Tourism Advisory Council",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Commissioner of Revenue",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Erosion & Sediment Control, Stormwater Management",
+      "type": "utility",
+      "meetings_found": 50
+    },
+    {
+      "name": "Stormwater Management",
+      "type": "utility",
+      "meetings_found": 50
+    },
+    {
+      "name": "School Board Office",
+      "type": "school",
+      "meetings_found": 50
+    },
+    {
+      "name": "Soil & Water Conservation",
+      "type": "utility",
+      "meetings_found": 50
+    },
+    {
+      "name": "Utility Consumer's Tax",
+      "type": "utility",
+      "meetings_found": 50
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 90,
+    "by_category": {
+      "agenda": 90,
+      "meeting_minutes": 42
+    },
+    "by_body": {
+      "Budgets & Audits": 90
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_11162026-509",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_11162026-509"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_10192026-499",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10192026-499"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_10192026-499",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_10192026-499"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_09282026-497",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09282026-497"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_09282026-497",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_09282026-497"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_09142026-493",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09142026-493"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_09142026-493",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_09142026-493"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_08312026-484",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_08312026-484"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_08312026-484",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_08312026-484"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_08102026-477",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_08102026-477"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_08102026-477",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_08102026-477"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_07132026-472",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_07132026-472"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_07132026-472",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_07132026-472"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_06082026-466",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06082026-466"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_06082026-466",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06082026-466"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_05262026-464",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05262026-464"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_05262026-464",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05262026-464"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_05112026-459",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05112026-459"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_05112026-459",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05112026-459"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_04132026-453",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04132026-453"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_04132026-453",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04132026-453"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_03092026-447",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03092026-447"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_03092026-447",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03092026-447"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_02202026-446",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02202026-446"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_02202026-446",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02202026-446"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_02092026-440",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02092026-440"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_02092026-440",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02092026-440"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_01122026-430",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01122026-430"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_01122026-430",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01122026-430"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_11182026-510",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_11182026-510"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_10212026-501",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10212026-501"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_10212026-501",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_10212026-501"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_09162026-494",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09162026-494"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_09162026-494",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_09162026-494"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_08192026-480",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_08192026-480"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_08192026-480",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_08192026-480"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_07152026-486",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_07152026-486"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_07152026-486",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_07152026-486"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_06172026-491",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06172026-491"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_06172026-491",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06172026-491"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_05202026-488",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05202026-488"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_05202026-488",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05202026-488"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_04152026-490",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04152026-490"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_04152026-490",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04152026-490"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_03182026-489",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03182026-489"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_03182026-489",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03182026-489"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_02182026-443",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02182026-443"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_02182026-443",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02182026-443"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_01212026-436",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01212026-436"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_01212026-436",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01212026-436"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_05192026-463",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05192026-463"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_05192026-463",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05192026-463"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_11122026-508",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_11122026-508"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_10282026-502",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10282026-502"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_10282026-502",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_10282026-502"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_09212026-495",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09212026-495"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_09212026-495",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_09212026-495"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_08272026-482",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_08272026-482"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_08272026-482",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_08272026-482"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_07302026-475",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_07302026-475"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_07302026-475",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_07302026-475"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_06242026-469",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06242026-469"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_06242026-469",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06242026-469"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_05272026-465",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05272026-465"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_05272026-465",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05272026-465"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_04222026-457",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04222026-457"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_04222026-457",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04222026-457"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_03252026-452",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03252026-452"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_03252026-452",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03252026-452"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_02252026-445",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02252026-445"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_02252026-445",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02252026-445"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_01282026-438",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01282026-438"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_01282026-438",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01282026-438"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_01052026-428",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01052026-428"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_01052026-428",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01052026-428"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_05042026-458",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05042026-458"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_11192026-511",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_11192026-511"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_06182026-468",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06182026-468"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_06182026-468",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06182026-468"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_05212026-462",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05212026-462"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_04162026-455",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04162026-455"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_04162026-455",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04162026-455"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_03192026-451",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03192026-451"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_03192026-451",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03192026-451"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_02272026-439",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02272026-439"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_02272026-439",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02272026-439"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_02192026-444",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02192026-444"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_02192026-444",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02192026-444"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Agenda/_01152026-433",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01152026-433"
+    },
+    {
+      "url": "http://www.co.patrick.va.us/AgendaCenter/ViewFile/Minutes/_01152026-433",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01152026-433"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "budgets & audits",
+      "tourism advisory council meeting",
+      "planning commission regular business meeting",
+      "request for records"
+    ],
+    "new_body_names": [
+      "tourism advisory council meeting",
+      "tourism advisory council meeting read on",
+      "planning commission regular business meeting",
+      "planning commission regular business meeting read on",
+      "board of supervisors meeting agenda - november 16, 2026",
+      "board of supervisors meeting agenda - october 19, 2026",
+      "board of supervisors meeting agenda - september 28, 2026",
+      "board of supervisors meeting agenda - september 14, 2026",
+      "board of supervisors special called meeting agenda - august 31, 2026",
+      "board of supervisors meeting agenda - august 10, 2026",
+      "board of supervisors meeting agenda - july 13, 2026",
+      "board of supervisors meeting agenda - june 8, 2026",
+      "board of supervisors work session agenda",
+      "board of supervisors meeting agenda - may 11, 2026",
+      "board of supervisors meeting agenda - april 13, 2026",
+      "board of supervisors planning retreat",
+      "board of supervisors meeting agenda - march 9, 2026",
+      "board of supervisors special called meeting - february 20, 2026",
+      "board of supervisors meeting - february 9, 2026",
+      "patrick county board of supervisors meeting agenda - january 12, 2026",
+      "tourism advisory council (tac)",
+      "annual audited financial statements",
+      "annual budget documents",
+      "tourism advisory council",
+      "erosion & sediment control, stormwater management",
+      "stormwater management",
+      "soil & water conservation",
+      "utility consumer's tax"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

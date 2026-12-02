@@ -1,0 +1,213 @@
+{
+  "entity": {
+    "name": "TOWN OF HILLSVILLE",
+    "state": "VA",
+    "census_id": "194172"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Attention Utility Customers! Sign up for SMS Alerts Here! Read On...",
+      "type": "utility",
+      "meetings_found": 3
+    },
+    {
+      "name": "Hillsville Town Council Meeting",
+      "type": "council",
+      "meetings_found": 4
+    },
+    {
+      "name": "Historic Hillsville Chili Shootout",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Mount Rogers Planning District Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Audits",
+      "type": "budget",
+      "meetings_found": 3
+    },
+    {
+      "name": "There will be no council session at 7pm on November, 23, 2026.",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Regular Meeting Agenda",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "There will be no Council Session on October 12, 2026 due to Columbus Day",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Session for September 28, 2026 has been cancelled",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Regular Meeting Agenda (PDF)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Hillsville Town Council",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Utility Account SMS Text Alert Sign Up Form",
+      "type": "utility",
+      "meetings_found": 3
+    },
+    {
+      "name": "Water Service Line Self-Identification Form",
+      "type": "utility",
+      "meetings_found": 3
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 16,
+    "by_category": {
+      "agenda": 16,
+      "meeting_minutes": 2
+    },
+    "by_body": {
+      "Attention Utility Customers! Sign up for SMS Alerts Here! Read On...": 8,
+      "Hillsville Town Council Meeting": 8
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.townofhillsville.com/AgendaCenter/ViewFile/Agenda/_10122026-54?html=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10122026-54"
+    },
+    {
+      "url": "https://www.townofhillsville.com/AgendaCenter/ViewFile/Agenda/_10122026-54",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10122026-54"
+    },
+    {
+      "url": "https://www.townofhillsville.com/AgendaCenter/ViewFile/Agenda/_10122026-54?packet=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10122026-54"
+    },
+    {
+      "url": "https://www.townofhillsville.com/AgendaCenter/ViewFile/Agenda/_09282026-53?html=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09282026-53"
+    },
+    {
+      "url": "https://www.townofhillsville.com/AgendaCenter/ViewFile/Agenda/_09282026-53",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09282026-53"
+    },
+    {
+      "url": "https://www.townofhillsville.com/AgendaCenter/ViewFile/Agenda/_09282026-53?packet=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09282026-53"
+    },
+    {
+      "url": "https://www.townofhillsville.com/AgendaCenter/ViewFile/Agenda/_05112026-34",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05112026-34"
+    },
+    {
+      "url": "https://www.townofhillsville.com/AgendaCenter/ViewFile/Minutes/_05112026-34",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05112026-34"
+    },
+    {
+      "url": "http://www.townofhillsville.com/AgendaCenter/ViewFile/Agenda/_10122026-54?html=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10122026-54"
+    },
+    {
+      "url": "http://www.townofhillsville.com/AgendaCenter/ViewFile/Agenda/_10122026-54",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10122026-54"
+    },
+    {
+      "url": "http://www.townofhillsville.com/AgendaCenter/ViewFile/Agenda/_10122026-54?packet=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10122026-54"
+    },
+    {
+      "url": "http://www.townofhillsville.com/AgendaCenter/ViewFile/Agenda/_09282026-53?html=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09282026-53"
+    },
+    {
+      "url": "http://www.townofhillsville.com/AgendaCenter/ViewFile/Agenda/_09282026-53",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09282026-53"
+    },
+    {
+      "url": "http://www.townofhillsville.com/AgendaCenter/ViewFile/Agenda/_09282026-53?packet=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09282026-53"
+    },
+    {
+      "url": "http://www.townofhillsville.com/AgendaCenter/ViewFile/Agenda/_05112026-34",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05112026-34"
+    },
+    {
+      "url": "http://www.townofhillsville.com/AgendaCenter/ViewFile/Minutes/_05112026-34",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05112026-34"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "events & tourism",
+      "other links",
+      "friends of hillsville meeting",
+      "merry on main - a hillsville christmas celebration",
+      "heart of hillsville meeting",
+      "hillsville town council meeting",
+      "christmas office closure"
+    ],
+    "new_body_names": [
+      "attention utility customers! sign up for sms alerts here! read on...",
+      "hillsville town council meeting",
+      "historic hillsville chili shootout",
+      "mount rogers planning district commission",
+      "there will be no council session at 7pm on november, 23, 2026.",
+      "town council regular meeting agenda",
+      "there will be no council session on october 12, 2026 due to columbus day",
+      "town council session for september 28, 2026 has been cancelled",
+      "town council regular meeting agenda (pdf)",
+      "hillsville town council",
+      "utility account sms text alert sign up form",
+      "water service line self-identification form"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

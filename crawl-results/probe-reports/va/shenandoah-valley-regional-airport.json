@@ -1,0 +1,150 @@
+{
+  "entity": {
+    "name": "SHENANDOAH VALLEY REGIONAL AIRPORT",
+    "state": "VA",
+    "census_id": "202754"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Ann Arbor (MI), ARB",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Benton Harbour (MI), BEH",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Blackwater, BLT",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Coffs Harbour, CFS",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Dutch Harbor (AK), DUT",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Govenors Harbour, GHB",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Harbin (Haerbin), HRB",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Harrington Harbour, PQ, YHR",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Longyearbyen - Svalbard, LYR",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Lourdes/Tarbes, LDE",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Marsh Harbour, MHH",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Phoenix (AZ) - Sky Harbor International, PHX",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Saarbruecken, SCN",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Santa Barbara (CA), SBA",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Scarborough - Crown Point International, TAB",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Shute Harbour, JHQ",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Tallinn - Pirita Harbour, QUF",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Waterloo IA, ALO",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Watertown (SD), ATY",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 1,
+    "by_category": {
+      "other": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "http://www.flyshd.com/wp-content/uploads/2021/08/SHD-Emergency-Contingency-Plan-3-28-17.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "title=\"Tarmac Delay Contingency Plan PDF\">Tarmac Delay Contingency Plan"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "commission information"
+    ],
+    "new_body_names": [
+      "ann arbor (mi), arb",
+      "benton harbour (mi), beh",
+      "blackwater, blt",
+      "coffs harbour, cfs",
+      "dutch harbor (ak), dut",
+      "govenors harbour, ghb",
+      "harbin (haerbin), hrb",
+      "harrington harbour, pq, yhr",
+      "longyearbyen - svalbard, lyr",
+      "lourdes/tarbes, lde",
+      "marsh harbour, mhh",
+      "phoenix (az) - sky harbor international, phx",
+      "saarbruecken, scn",
+      "santa barbara (ca), sba",
+      "scarborough - crown point international, tab",
+      "shute harbour, jhq",
+      "tallinn - pirita harbour, quf",
+      "waterloo ia, alo",
+      "watertown (sd), aty"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,1908 @@
+{
+  "entity": {
+    "name": "TOWN OF ACCOMAC",
+    "state": "VA",
+    "census_id": "176705"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Town Council Members",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Meeting Minutes",
+      "type": "council",
+      "meetings_found": 16
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 2
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Accomac Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Members",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Administrator",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "WATER SUPPLY",
+      "type": "utility",
+      "meetings_found": 5
+    },
+    {
+      "name": "ZONING ORDINANCES",
+      "type": "zoning",
+      "meetings_found": 4
+    },
+    {
+      "name": "ZONING PERMIT APPLICATION",
+      "type": "zoning",
+      "meetings_found": 4
+    },
+    {
+      "name": "REZONING APPLICATION",
+      "type": "zoning",
+      "meetings_found": 4
+    },
+    {
+      "name": "APPEAL TO THE BOARD OF ZONING APPEALS",
+      "type": "zoning",
+      "meetings_found": 4
+    },
+    {
+      "name": "CONTACT PLANNING COMMISSION",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "CONTACT THE BOARD OF ZONING APPEALS",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "PERMIT AND APPEALS APPLICATION FORMS",
+      "type": "zoning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 268,
+    "by_category": {
+      "meeting_minutes": 183,
+      "other": 71,
+      "ordinance": 6,
+      "zoning_permitting": 2,
+      "budget_finance": 6
+    },
+    "by_body": {
+      "Town Council Meeting Minutes": 174,
+      "Planning Commission": 8,
+      "Board of Zoning Appeals": 6,
+      "WATER SUPPLY": 5,
+      "ZONING ORDINANCES": 3,
+      "Budget/Finance Section": 72
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.accomac.org/s/Balance-Sheet.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Fiscal year balance sheet"
+    },
+    {
+      "url": "http://www.accomac.org/s/Profit-and-Loss.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Fiscal year profit and loss"
+    },
+    {
+      "url": "http://www.accomac.org/s/20250922-Town-of-Accomac-VA-BalanceSheetSept2024-Aug2025.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Fiscal year balance sheet"
+    },
+    {
+      "url": "http://www.accomac.org/s/20250922-Town-of-Accomac-VA-Profit-and-Loss-Sept-2024-Aug-2025.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Fiscal year profit and loss"
+    },
+    {
+      "url": "http://www.accomac.org/s/2024_Town_of_Accpmac_Fiscal-Year-Balance-Sheet-with-Comparison.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Fiscal year balance sheet"
+    },
+    {
+      "url": "http://www.accomac.org/s/2024_Town_of_Accomac_Fiscal-Year-Profit-and-Loss.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Fiscal year profit and loss"
+    },
+    {
+      "url": "http://www.accomac.org/s/Town-of-Accomac-VA-resolutions-Water-Supply-Resolution.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "Town-of-Accomac-VA-resolutions-Water-Supply-Resolution.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20130123-OrdinancesZoningTownofAccomac.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "20130123-OrdinancesZoningTownofAccomac.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Meeting-Minutes-27-Jan-26.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Meeting-Minutes-27-Jan-26.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Meeting-Minutes-3-Feb-2026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Meeting-Minutes-3-Feb-2026.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Meeting-Minutes-24-Feb-2026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Meeting-Minutes-24-Feb-2026.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Meeting-Minutes-24-March-2026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Meeting-Minutes-24-March-2026.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Meeting-Minutes-28-April-2026-wwg5.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Meeting-Minutes-28-April-2026-wwg5.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Meeting-Minutes-26-May-2026-p972.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Meeting-Minutes-26-May-2026-p972.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Meeting-Minutes-23-June-2026-wfbk.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Meeting-Minutes-23-June-2026-wfbk.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Meeting-Minutes-28-July-26.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Meeting-Minutes-28-July-26.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2025-01-29-Accomac-Town-Council-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2025-01-29-Accomac-Town-Council-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2025-02-25-Accomac-Town-Council-Meeting-Minutes-5xma.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2025-02-25-Accomac-Town-Council-Meeting-Minutes-5xma.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/MarchMeetingMinutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "MarchMeetingMinutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/April-22-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "April-22-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Meeting-Minutes-from-May-27-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Meeting-Minutes-from-May-27-2025.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Meeting-Minutes-24-June-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Meeting-Minutes-24-June-2025.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20250707-Accomac-Town-Council-Meeting-Minutes-for-July-7.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20250707-Accomac-Town-Council-Meeting-Minutes-for-July-7.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20250714-Accomac-Town-Council-Meeting-Minutes-14-July-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20250714-Accomac-Town-Council-Meeting-Minutes-14-July-2025.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20250722-Accomac-Town-Council-Meeting-Minutes-22-July-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20250722-Accomac-Town-Council-Meeting-Minutes-22-July-2025.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20250804-Accomac-Meeting-Minutes-4-Aug-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20250804-Accomac-Meeting-Minutes-4-Aug-2025.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20250826-ACCOMAC-Meeting-Minutes-26-Aug-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20250826-ACCOMAC-Meeting-Minutes-26-Aug-2025.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20250903TownofAccomacMeetingMinutesSept3.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20250903TownofAccomacMeetingMinutesSept3.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20250916-Town-of-Accomac-Minutes-of-Council-Special-Meeting-16-Sept-2025docx.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20250916-Town-of-Accomac-Minutes-of-Council-Special-Meeting-16-Sept-2025docx.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20250923-Town-of-Accomac-Minutes-of-Council-Meeting-23-Sept-2025docx.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20250923-Town-of-Accomac-Minutes-of-Council-Meeting-23-Sept-2025docx.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20251020-Town-Council-of-Accomac-Special-Meeting-Minutes-20-Oct-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20251020-Town-Council-of-Accomac-Special-Meeting-Minutes-20-Oct-2025.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20251028-Town-Council-of-Accomac-Meeting-Minutes-28-Oct-2025-as4w.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20251028-Town-Council-of-Accomac-Meeting-Minutes-28-Oct-2025-as4w.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20251118-Town-Council-of-Accomac-Meeting-Minutes-18-November-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20251118-Town-Council-of-Accomac-Meeting-Minutes-18-November-2025.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Meeting-Minutes-16-Dec-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Meeting-Minutes-16-Dec-2025.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2024-01-24-Accomac-Town-Council-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2024-01-24-Accomac-Town-Council-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2024-02-28-Accomac-Town-Council-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2024-02-28-Accomac-Town-Council-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2024-03-27-Accomac-Town-Council-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2024-03-27-Accomac-Town-Council-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2024-04-24-Accomac-Town-Council-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2024-04-24-Accomac-Town-Council-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2024-05-22-Accomac-Town-Council-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2024-05-22-Accomac-Town-Council-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2024-06-24-Accomac-Town-Council-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2024-06-24-Accomac-Town-Council-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240711_Town_of_Accommac_Meeting_Minutes_from_July_11_Special_Meeting-lfyp.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20240711_Town_of_Accommac_Meeting_Minutes_from_July_11_Special_Meeting-lfyp.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2024-07-24-Accomac-Town-Council-Meeting-Minutes-9e4l.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2024-07-24-Accomac-Town-Council-Meeting-Minutes-9e4l.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2024-08-28-Accomac-Town-Council-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2024-08-28-Accomac-Town-Council-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2024-09-25-Accomac-Town-Council-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2024-09-25-Accomac-Town-Council-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2024-10-23-Accomac-Town-Council-Meeting-Minutes-7j6w.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2024-10-23-Accomac-Town-Council-Meeting-Minutes-7j6w.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2024-11-20-Accomac-Town-Council-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2024-11-20-Accomac-Town-Council-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2024-12-10-Accomac-Town-Council-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2024-12-10-Accomac-Town-Council-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2023-01-Accomac-Town-Council-meeting-minutes-Town-Hall-Meetings-Jan-25-2023.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2023-01-Accomac-Town-Council-meeting-minutes-Town-Hall-Meetings-Jan-25-2023.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2023-02-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes-22-Feb-23.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2023-02-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes-22-Feb-23.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2023-03-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes-22-Mar-23.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2023-03-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes-22-Mar-23.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2023-04-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes-26-Apr-23.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2023-04-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes-26-Apr-23.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2023-05-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes-24-May-23.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2023-05-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes-24-May-23.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2023-06-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes28-Jun-23.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2023-06-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes28-Jun-23.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2023-07-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes-28-Jul-23.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2023-07-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes-28-Jul-23.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2023-08-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes-23-Aug-23.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2023-08-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes-23-Aug-23.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2023-09-27-Accomac-Town-Council-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2023-09-27-Accomac-Town-Council-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2023-10-25-Accomac-Town-Council-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2023-10-25-Accomac-Town-Council-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2023-11-29-Accomac-Town-Council-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2023-11-29-Accomac-Town-Council-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2022-01-Accomac-Town-Council-meeting-minutes-Meeting-Cancellation-Signed01262022.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2022-01-Accomac-Town-Council-meeting-minutes-Meeting-Cancellation-Signed01262022.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2022-02-Accomac-Town-Council-meeting-minutes-Meeting-Minutes-Signed02232022.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2022-02-Accomac-Town-Council-meeting-minutes-Meeting-Minutes-Signed02232022.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2022-03-Accomac-Town-Council-meeting-minutes-Meeting-Minutes-Signed03232022.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2022-03-Accomac-Town-Council-meeting-minutes-Meeting-Minutes-Signed03232022.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2022-04-Accomac-Town-Council-meeting-minutes-Meeting-Minutes-Signed04272022.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2022-04-Accomac-Town-Council-meeting-minutes-Meeting-Minutes-Signed04272022.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2022-05-10-Accomac-Town-Council-meeting-minutes-Meeting-Minutes-Signed05102022.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2022-05-10-Accomac-Town-Council-meeting-minutes-Meeting-Minutes-Signed05102022.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2022-05-25-Accomac-Town-Council-meeting-minutes-Meeting-Minutes-Signed05252022.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2022-05-25-Accomac-Town-Council-meeting-minutes-Meeting-Minutes-Signed05252022.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2022-06-Accomac-Town-Council-meeting-minutes-Meeting-Minutes-Signed06222022.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2022-06-Accomac-Town-Council-meeting-minutes-Meeting-Minutes-Signed06222022.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2022-07-Accomac-Town-Council-meeting-minutes-Meeting-Minutes-Signed072722.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2022-07-Accomac-Town-Council-meeting-minutes-Meeting-Minutes-Signed072722.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2023-08-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes-23-Aug-23-2n6x.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2023-08-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes-23-Aug-23-2n6x.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2022-09-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes-28-Sep-22.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2022-09-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes-28-Sep-22.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2022-10-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes102622.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2022-10-Accomac-Town-Council-meeting-minutes-Town-Hall-Meeting-Minutes102622.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2022-11-30-Accomac-Town-Council-Meeting-Minutes-9kmn.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2022-11-30-Accomac-Town-Council-Meeting-Minutes-9kmn.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2021-01-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2021-01-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2021-02-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2021-02-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2021-03-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2021-03-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2021-04-Accomac-Town-Council-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2021-04-Accomac-Town-Council-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2021-05-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2021-05-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2021-06-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2021-06-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2021-07-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2021-07-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2021-08-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2021-08-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2021-09-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2021-09-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2021-10-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2021-10-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2021-12-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2021-12-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2020-01-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2020-01-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2020-02-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2020-02-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2020-03-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2020-03-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2020-04-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2020-04-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2020-05-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2020-05-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2020-06-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2020-06-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2020-07-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2020-07-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2020-08-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2020-08-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2020-09-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2020-09-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2020-10-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2020-10-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2019-01-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2019-01-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2019-02-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2019-02-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2019-03-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2019-03-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2019-04-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2019-04-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2019-05-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2019-05-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2019-06-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2019-06-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2019-07-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2019-07-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2019-08-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2019-08-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2019-09-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2019-09-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2019-10-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2019-10-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2019-11-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2019-11-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2018-01-24-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2018-01-24-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2018-02-28-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2018-02-28-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2018-03-28-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2018-03-28-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2018-04-25-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2018-04-25-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2018-05-23-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2018-05-23-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2018-06-27-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2018-06-27-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2018-07-25-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2018-07-25-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2018-08-22-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2018-08-22-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2018-09-26-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2018-09-26-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2018-10-24-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2018-10-24-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2017-01-25-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2017-01-25-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2017-02-22-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2017-02-22-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2017-03-22-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2017-03-22-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2017-04-26-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2017-04-26-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2017-05-24-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2017-05-24-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2017-06-28-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2017-06-28-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2017-07-28-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2017-07-28-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2017-08-23-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2017-08-23-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2017-09-27-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2017-09-27-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2017-10-25-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2017-10-25-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2016-01-27-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2016-01-27-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2016-02-24-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2016-02-24-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2016-03-23-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2016-03-23-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2016-04-27-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2016-04-27-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2016-05-25-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2016-05-25-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2016-06-22-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2016-06-22-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2016-07-27-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2016-07-27-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2016-08-24-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2016-08-24-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2016-09-28-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2016-09-28-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2016-10-26-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2016-10-26-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2015-01-28-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2015-01-28-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2015-02-25-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2015-02-25-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2015-03-25-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2015-03-25-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2015-04-22-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2015-04-22-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2015-05-27-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2015-05-27-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2015-06-24-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2015-06-24-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2015-07-22-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2015-07-22-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2015-08-26-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2015-08-26-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2015-09-23-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2015-09-23-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2015-10-28-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2015-10-28-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2014-02-26-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2014-02-26-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2014-03-26-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2014-03-26-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2014-04-23-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2014-04-23-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2014-05-28-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2014-05-28-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2014-06-25-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2014-06-25-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2014-07-23-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2014-07-23-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2014-08-27-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2014-08-27-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2014-09-24-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2014-09-24-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2014-10-22-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2014-10-22-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2013-01-23-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2013-01-23-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2013-02-27-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2013-02-27-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2013-03-27-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2013-03-27-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2013-04-24-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2013-04-24-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2013-05-22-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2013-05-22-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2013-06-26-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2013-06-26-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2013-07-24-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2013-07-24-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2013-08-28-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2013-08-28-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2013-09-25-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2013-09-25-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2013-10-23-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2013-10-23-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2012-01-25-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2012-01-25-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2012-02-22-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2012-02-22-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2012-03-28-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2012-03-28-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2012-04-25-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2012-04-25-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2012-05-23-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2012-05-23-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2012-06-27-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2012-06-27-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2012-07-25-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2012-07-25-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2012-08-22-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2012-08-22-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2012-09-26-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2012-09-26-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2012-10-24-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2012-10-24-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2011-01-26-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2011-01-26-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2011-02-23-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2011-02-23-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2011-03-23-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2011-03-23-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2011-04-27-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2011-04-27-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2011-05-25-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2011-05-25-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2011-06-22-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2011-06-22-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2011-07-27-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2011-07-27-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2011-08-24-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2011-08-24-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2011-09-28-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2011-09-28-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/2011-10-26-Accomac-Town-Council-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2011-10-26-Accomac-Town-Council-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Accomac-Planning-Commission-Minutes-July-14-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Accomac-Planning-Commission-Minutes-July-14-2025.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Town-of-Accomac-Planning-Commission-Meeting-Minutes-Aug-11-2025-1.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Town-of-Accomac-Planning-Commission-Meeting-Minutes-Aug-11-2025-1.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Town-of-Accomac-Planning-Commission-Minutes-Sept-15-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Town-of-Accomac-Planning-Commission-Minutes-Sept-15-2025.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20260407-Town-of-Accomac_planning-commission-meeting-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20260407-Town-of-Accomac_planning-commission-meeting-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/BOZA-1-15-26-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOZA-1-15-26-minutes.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/BOZA-MInutes-2-11-26-corrected.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOZA-MInutes-2-11-26-corrected.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/BOZA-2-18-26-minutes-final_.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOZA-2-18-26-minutes-final_.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20260225-Town-of-Accomac-BOZA-Meeting-minutes-for-2-25-26_-9w63.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20260225-Town-of-Accomac-BOZA-Meeting-minutes-for-2-25-26_-9w63.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/BOZA-minutes-3-23-26.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOZA-minutes-3-23-26.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Boza-Minutes-2-25-26.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Boza-Minutes-2-25-26.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Town-of-Accomac-VA-resolutions-Fees.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": "Town-of-Accomac-VA-resolutions-Fees.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Town-of-Accomac-VA-resolutions-Flood.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": "Town-of-Accomac-VA-resolutions-Flood.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Town-of-Accomac-VA-resolutions-Brooks-Allen.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": "Town-of-Accomac-VA-resolutions-Brooks-Allen.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Town-of-Accomac-VA-resolutions-Town-Hall.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": "Town-of-Accomac-VA-resolutions-Town-Hall.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Ordinance-Town-Plan-Town-of-Accomac.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": "Ordinance-Town-Plan-Town-of-Accomac.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20250916-Accomac-Traffic-Ordinance.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": "20250916-Accomac-Traffic-Ordinance.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240507_Formal_Statement-by-Mary-Dahlke-at-the-May-7th-public-meeting-held-at-the-Town-Hall-of-the.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "20240507_Formal_Statement-by-Mary-Dahlke-at-the-May-7th-public-meeting-held-at-the-Town-Hall-of-the.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Town-of-Accomac-Planning-Commission-Oct-13-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Town-of-Accomac-Planning-Commission-Oct-13-2025.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Town-of-Accomac-Planning-Commission-Nov-17-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Town-of-Accomac-Planning-Commission-Nov-17-2025.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20260119-TownofAccomacPlanningCommissiondocx-6e6j.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "20260119-TownofAccomacPlanningCommissiondocx-6e6j.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/20260317-TownofAccomacPlanningCommissiondocx.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "20260317-TownofAccomacPlanningCommissiondocx.pdf"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-Reconcicliation-31-Jan-26.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Money-Market-Reconciliation-31-Jan-26.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-Reconciliation-28-Feb-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Money-Market-Reconciliation-28-Feb-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-Reconciliation-March-31-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Money-Market-Reconciliation-31-March-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-Reconciliation-30-April-2026-ehgc.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Money-Market-Reconciliation-April-30-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-reconciliation-31-May-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Money-Market-reconciliation-31-May-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-Reconciliation-30-June-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Money-Market-Reconciliation-30-June-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-reconcile-31-July-26.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Money-Market-reconcile-31-July-26.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-Transactions.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Money-Market-Reconciliation-31-Aug-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Balance-Sheet-Comparison.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Balance sheet comparison"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-Reconciliation-30-Sept-26.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Money-Market-Reconciliation-30-Sept-26.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Town-of-Accomac-Taylor-Bank-Jan-2025-Checking-Reconciliation.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Town-of-Accomac-Taylor-Bank-Money-Market-Jan-2025-Reconciliation.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-Reconciliation-28-Feb-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Money-Market-Reconciliation-28-Feb-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-March-Reconciliation.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Money-Market-March-Reconciliation.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-Reconciliation-April.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Money-Market-Reconciliation-for-April.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-Reconciliation-May-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Money-Market-Reconciliation-May-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-Reconciliation-June-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Money-Market-Reconciliation-for-June-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-Reconciliation-July-31-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Money-Market-Reconciliation-July-31-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/20250922-Town-of-Accomac-VA-Taylor-Bank-Checking-Reconciliation-31-Aug-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/20250922-Town-of-Accomac-VA-Taylor-Bank-Money-Market-Reconciliation-31-Aug-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/2025-Town-of-Accomac-Taylor-Bank-Checking-Bank-Reconciliation-Sept-30-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/2025-Town-of-Accomac-Taylor-Bank-Money-Market-Reconciliation-30-Sept-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/20251031-Town-of-Accomac-Taylor-Bank-Checking-Reconciliation-10-31-25.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/20251031-Town-of-Accomac-Money-Market-Reconciliation-Oct-31-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-Reconciliation-30-Nov-25.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Money-Market-Reconciliation-30-Nov-25.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Checking-Reconciliation-31-Dec-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Taylor-Bank-Money-Market-Reconciliation-31-Dec-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240131_Town_of_Accomac_Taylor_Bank_Checking_Account_Reconciliation_Report_Period_Ending_31_January.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240131_Town_of_Accomac_Taylor_Bank_Money_Market_Reconciliation_Report_Period_Ending_31_January_202-cp26.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240331_Town_of_Accomac_Taylor_Bank_Checking_Account_Period_Ending_31_March_2024-bmej.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240320_Town_of_Accomac_Taylor_Bank_Money_Market_Deposit_Statement_Period_Ending_29_February_2024-x6y5.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240331_Town_of_Accomac_Taylor_Bank_Checking_Account_Period_Ending_31_March_2024-29p2.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240430_Town_of_Accomac_Taylor_Bank_Checking_Account_Period_Ending_30_April_2024-9xjg.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240531_Town_of_Accomac_Taylor_Bank_Checking_Account_Reconciliaton_Report_Period_Ending_31_May_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240531_Town_of_Accomac_Taylor_Bank_Money_Market_Reconciliaton_Report_Period_Ending_31_May_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240630_Town_of_Accomac_Taylor_Bank_Checking_Account_Period_Ending_30_June_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240630_Town_of_Accomac_Taylor_Bank_Money_Market_Reconciliaton_Report_Period_Ending_30_June_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240731_Town_of_Accomac_Taylor_Bank_Checking_Account_Reconciliation_Report_Period_Ending_31_July_20.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240731_Town_of_Accomac_Taylor_Bank_Money_Market_Reconciliation_Report_Period_Ending_31_July_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240831_Town_of_Accomac_Taylor_Bank_Checking_Account_Reconciliation_Report_Period_Ending_31_August_.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240831_Town_of_Accomac_Taylor_Bank_Money_Market_Reconciliation_Report_Period_Ending_31_August_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240930_Town_of_Accomac_Taylor_Bank_Checking_Account_Reconciliation_Report_Period_Ending_30_Sep_202.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/20240930_Town_of_Accomac_Taylor_Bank_Money_Market_Reconciliation_Report_Period_Ending_30_Sep_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/20241003_Town_of_Accomac_Taylor_Bank_CD1150_CD1151_Reconciliation_Quarterly_Period_Ending_03_Oct_202.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">CD Accounts"
+    },
+    {
+      "url": "http://www.accomac.org/s/20241031_Town_of_Accomac_Taylor_Bank_Checking_Account_Reconciliation_Report_Period_Ending_31_OCT_202.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/20241031_Town_of_Accomac_Taylor_Bank_Money_Market_Reconciliation_Report_Period_Ending_31_Oct_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Town_of_Accomac_Taylor-Bank-Checking-Reconciliation-Dec-2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Town_of_Accomac_Taylor-Bank-Money-Market-Reconciliation-Dec-2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    },
+    {
+      "url": "http://www.accomac.org/s/Town_of_Accomac_Taylor-Bank-checking-reconciliation-31-Dec-24.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Checking account"
+    },
+    {
+      "url": "http://www.accomac.org/s/Town_of_Accomac_Taylor-Bank-money-Market-Reconciliation-31-Dec-24.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Money Market"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "meetings and committees",
+      "town council members",
+      "town council meeting minutes",
+      "ordinances & application forms",
+      "upcoming meetings & events",
+      "permit application forms",
+      "taxes and fees",
+      "contact the town of accomac"
+    ],
+    "new_body_names": [
+      "town council members",
+      "town council meeting minutes",
+      "accomac town council",
+      "council members",
+      "water supply",
+      "rezoning application",
+      "appeal to the board of zoning appeals",
+      "contact planning commission",
+      "contact the board of zoning appeals",
+      "permit and appeals application forms"
+    ],
+    "new_document_terms": [
+      "town-of-accomac-va-resolutions-water-supply-resolution.pdf",
+      "20130123-ordinanceszoningtownofaccomac.pdf",
+      ">fiscal year balance sheet",
+      ">fiscal year profit and loss"
+    ],
+    "new_url_patterns": [
+      "/s/meeting-minutes-27-jan-26.pdf",
+      "/s/meeting-minutes-3-feb-2026.pdf",
+      "/s/meeting-minutes-24-feb-2026.pdf",
+      "/s/meeting-minutes-24-march-2026.pdf",
+      "/s/meeting-minutes-28-april-2026-wwg5.pdf",
+      "/s/meeting-minutes-26-may-2026-p972.pdf",
+      "/s/meeting-minutes-23-june-2026-wfbk.pdf",
+      "/s/meeting-minutes-28-july-26.pdf",
+      "/s/2025-01-29-accomac-town-council-meeting-minutes.pdf",
+      "/s/2025-02-25-accomac-town-council-meeting-minutes-5xma.pdf",
+      "/s/marchmeetingminutes.pdf",
+      "/s/april-22-meeting-minutes.pdf",
+      "/s/meeting-minutes-from-may-27-2025.pdf",
+      "/s/meeting-minutes-24-june-2025.pdf",
+      "/s/20250804-accomac-meeting-minutes-4-aug-2025.pdf",
+      "/s/20250826-accomac-meeting-minutes-26-aug-2025.pdf",
+      "/s/20250903townofaccomacmeetingminutessept3.pdf",
+      "/s/meeting-minutes-16-dec-2025.pdf",
+      "/s/2024-01-24-accomac-town-council-meeting-minutes.pdf",
+      "/s/2024-02-28-accomac-town-council-meeting-minutes.pdf",
+      "/s/2024-03-27-accomac-town-council-meeting-minutes.pdf",
+      "/s/2024-04-24-accomac-town-council-meeting-minutes.pdf",
+      "/s/2024-05-22-accomac-town-council-meeting-minutes.pdf",
+      "/s/2024-06-24-accomac-town-council-meeting-minutes.pdf",
+      "/s/2024-07-24-accomac-town-council-meeting-minutes-9e4l.pdf",
+      "/s/2024-08-28-accomac-town-council-meeting-minutes.pdf",
+      "/s/2024-09-25-accomac-town-council-meeting-minutes.pdf",
+      "/s/2024-10-23-accomac-town-council-meeting-minutes-7j6w.pdf",
+      "/s/2024-11-20-accomac-town-council-meeting-minutes.pdf",
+      "/s/2024-12-10-accomac-town-council-meeting-minutes.pdf",
+      "/s/2023-09-27-accomac-town-council-meeting-minutes.pdf",
+      "/s/2023-10-25-accomac-town-council-meeting-minutes.pdf",
+      "/s/2023-11-29-accomac-town-council-meeting-minutes.pdf",
+      "/s/2022-11-30-accomac-town-council-meeting-minutes-9kmn.pdf",
+      "/s/2021-01-accomac-town-council-meeting-minutes.pdf",
+      "/s/2021-02-accomac-town-council-meeting-minutes.pdf",
+      "/s/2021-03-accomac-town-council-meeting-minutes.pdf",
+      "/s/2021-04-accomac-town-council-meeting-minutes.pdf",
+      "/s/2021-05-accomac-town-council-meeting-minutes.pdf",
+      "/s/2021-06-accomac-town-council-meeting-minutes.pdf",
+      "/s/2021-07-accomac-town-council-meeting-minutes.pdf",
+      "/s/2021-08-accomac-town-council-meeting-minutes.pdf",
+      "/s/2021-09-accomac-town-council-meeting-minutes.pdf",
+      "/s/2021-10-accomac-town-council-meeting-minutes.pdf",
+      "/s/2021-12-accomac-town-council-meeting-minutes.pdf",
+      "/s/2020-01-accomac-town-council-meeting-minutes.pdf",
+      "/s/2020-02-accomac-town-council-meeting-minutes.pdf",
+      "/s/2020-03-accomac-town-council-meeting-minutes.pdf",
+      "/s/2020-04-accomac-town-council-meeting-minutes.pdf",
+      "/s/2020-05-accomac-town-council-meeting-minutes.pdf",
+      "/s/2020-06-accomac-town-council-meeting-minutes.pdf",
+      "/s/2020-07-accomac-town-council-meeting-minutes.pdf",
+      "/s/2020-08-accomac-town-council-meeting-minutes.pdf",
+      "/s/2020-09-accomac-town-council-meeting-minutes.pdf",
+      "/s/2020-10-accomac-town-council-meeting-minutes.pdf",
+      "/s/2019-01-accomac-town-council-meeting-minutes.pdf",
+      "/s/2019-02-accomac-town-council-meeting-minutes.pdf",
+      "/s/2019-03-accomac-town-council-meeting-minutes.pdf",
+      "/s/2019-04-accomac-town-council-meeting-minutes.pdf",
+      "/s/2019-05-accomac-town-council-meeting-minutes.pdf",
+      "/s/2019-06-accomac-town-council-meeting-minutes.pdf",
+      "/s/2019-07-accomac-town-council-meeting-minutes.pdf",
+      "/s/2019-08-accomac-town-council-meeting-minutes.pdf",
+      "/s/2019-09-accomac-town-council-meeting-minutes.pdf",
+      "/s/2019-10-accomac-town-council-meeting-minutes.pdf",
+      "/s/2019-11-accomac-town-council-meeting-minutes.pdf",
+      "/s/2018-01-24-accomac-town-council-meeting-minutes.pdf",
+      "/s/2018-02-28-accomac-town-council-meeting-minutes.pdf",
+      "/s/2018-03-28-accomac-town-council-meeting-minutes.pdf",
+      "/s/2018-04-25-accomac-town-council-meeting-minutes.pdf",
+      "/s/2018-05-23-accomac-town-council-meeting-minutes.pdf",
+      "/s/2018-06-27-accomac-town-council-meeting-minutes.pdf",
+      "/s/2018-07-25-accomac-town-council-meeting-minutes.pdf",
+      "/s/2018-08-22-accomac-town-council-meeting-minutes.pdf",
+      "/s/2018-09-26-accomac-town-council-meeting-minutes.pdf",
+      "/s/2018-10-24-accomac-town-council-meeting-minutes.pdf",
+      "/s/2017-01-25-accomac-town-council-meeting-minutes.pdf",
+      "/s/2017-02-22-accomac-town-council-meeting-minutes.pdf",
+      "/s/2017-03-22-accomac-town-council-meeting-minutes.pdf",
+      "/s/2017-04-26-accomac-town-council-meeting-minutes.pdf",
+      "/s/2017-05-24-accomac-town-council-meeting-minutes.pdf",
+      "/s/2017-06-28-accomac-town-council-meeting-minutes.pdf",
+      "/s/2017-07-28-accomac-town-council-meeting-minutes.pdf",
+      "/s/2017-08-23-accomac-town-council-meeting-minutes.pdf",
+      "/s/2017-09-27-accomac-town-council-meeting-minutes.pdf",
+      "/s/2017-10-25-accomac-town-council-meeting-minutes.pdf",
+      "/s/2016-01-27-accomac-town-council-meeting-minutes.pdf",
+      "/s/2016-02-24-accomac-town-council-meeting-minutes.pdf",
+      "/s/2016-03-23-accomac-town-council-meeting-minutes.pdf",
+      "/s/2016-04-27-accomac-town-council-meeting-minutes.pdf",
+      "/s/2016-05-25-accomac-town-council-meeting-minutes.pdf",
+      "/s/2016-06-22-accomac-town-council-meeting-minutes.pdf",
+      "/s/2016-07-27-accomac-town-council-meeting-minutes.pdf",
+      "/s/2016-08-24-accomac-town-council-meeting-minutes.pdf",
+      "/s/2016-09-28-accomac-town-council-meeting-minutes.pdf",
+      "/s/2016-10-26-accomac-town-council-meeting-minutes.pdf",
+      "/s/2015-01-28-accomac-town-council-meeting-minutes.pdf",
+      "/s/2015-02-25-accomac-town-council-meeting-minutes.pdf",
+      "/s/2015-03-25-accomac-town-council-meeting-minutes.pdf",
+      "/s/2015-04-22-accomac-town-council-meeting-minutes.pdf",
+      "/s/2015-05-27-accomac-town-council-meeting-minutes.pdf",
+      "/s/2015-06-24-accomac-town-council-meeting-minutes.pdf",
+      "/s/2015-07-22-accomac-town-council-meeting-minutes.pdf",
+      "/s/2015-08-26-accomac-town-council-meeting-minutes.pdf",
+      "/s/2015-09-23-accomac-town-council-meeting-minutes.pdf",
+      "/s/2015-10-28-accomac-town-council-meeting-minutes.pdf",
+      "/s/2014-02-26-accomac-town-council-meeting-minutes.pdf",
+      "/s/2014-03-26-accomac-town-council-meeting-minutes.pdf",
+      "/s/2014-04-23-accomac-town-council-meeting-minutes.pdf",
+      "/s/2014-05-28-accomac-town-council-meeting-minutes.pdf",
+      "/s/2014-06-25-accomac-town-council-meeting-minutes.pdf",
+      "/s/2014-07-23-accomac-town-council-meeting-minutes.pdf",
+      "/s/2014-08-27-accomac-town-council-meeting-minutes.pdf",
+      "/s/2014-09-24-accomac-town-council-meeting-minutes.pdf",
+      "/s/2014-10-22-accomac-town-council-meeting-minutes.pdf",
+      "/s/2013-01-23-accomac-town-council-meeting-minutes.pdf",
+      "/s/2013-02-27-accomac-town-council-meeting-minutes.pdf",
+      "/s/2013-03-27-accomac-town-council-meeting-minutes.pdf",
+      "/s/2013-04-24-accomac-town-council-meeting-minutes.pdf",
+      "/s/2013-05-22-accomac-town-council-meeting-minutes.pdf",
+      "/s/2013-06-26-accomac-town-council-meeting-minutes.pdf",
+      "/s/2013-07-24-accomac-town-council-meeting-minutes.pdf",
+      "/s/2013-08-28-accomac-town-council-meeting-minutes.pdf",
+      "/s/2013-09-25-accomac-town-council-meeting-minutes.pdf",
+      "/s/2013-10-23-accomac-town-council-meeting-minutes.pdf",
+      "/s/2012-01-25-accomac-town-council-meeting-minutes.pdf",
+      "/s/2012-02-22-accomac-town-council-meeting-minutes.pdf",
+      "/s/2012-03-28-accomac-town-council-meeting-minutes.pdf",
+      "/s/2012-04-25-accomac-town-council-meeting-minutes.pdf",
+      "/s/2012-05-23-accomac-town-council-meeting-minutes.pdf",
+      "/s/2012-06-27-accomac-town-council-meeting-minutes.pdf",
+      "/s/2012-07-25-accomac-town-council-meeting-minutes.pdf",
+      "/s/2012-08-22-accomac-town-council-meeting-minutes.pdf",
+      "/s/2012-09-26-accomac-town-council-meeting-minutes.pdf",
+      "/s/2012-10-24-accomac-town-council-meeting-minutes.pdf",
+      "/s/2011-01-26-accomac-town-council-meeting-minutes.pdf",
+      "/s/2011-02-23-accomac-town-council-meeting-minutes.pdf",
+      "/s/2011-03-23-accomac-town-council-meeting-minutes.pdf",
+      "/s/2011-04-27-accomac-town-council-meeting-minutes.pdf",
+      "/s/2011-05-25-accomac-town-council-meeting-minutes.pdf",
+      "/s/2011-06-22-accomac-town-council-meeting-minutes.pdf",
+      "/s/2011-07-27-accomac-town-council-meeting-minutes.pdf",
+      "/s/2011-08-24-accomac-town-council-meeting-minutes.pdf",
+      "/s/2011-09-28-accomac-town-council-meeting-minutes.pdf",
+      "/s/2011-10-26-accomac-town-council-meeting-minutes.pdf",
+      "/s/accomac-planning-commission-minutes-july-14-2025.pdf",
+      "/s/boza-1-15-26-minutes.pdf",
+      "/s/boza-minutes-2-11-26-corrected.pdf",
+      "/s/boza-2-18-26-minutes-final_.pdf",
+      "/s/boza-minutes-3-23-26.pdf",
+      "/s/boza-minutes-2-25-26.pdf",
+      "/s/town-of-accomac-va-resolutions-fees.pdf",
+      "/s/town-of-accomac-va-resolutions-flood.pdf",
+      "/s/town-of-accomac-va-resolutions-brooks-allen.pdf",
+      "/s/town-of-accomac-va-resolutions-town-hall.pdf",
+      "/s/20130123-ordinanceszoningtownofaccomac.pdf",
+      "/s/ordinance-town-plan-town-of-accomac.pdf",
+      "/s/20250916-accomac-traffic-ordinance.pdf",
+      "/s/balance-sheet.pdf",
+      "/s/profit-and-loss.pdf",
+      "/s/2024_town_of_accomac_fiscal-year-profit-and-loss.pdf"
+    ]
+  }
+}

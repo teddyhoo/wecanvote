@@ -1,0 +1,196 @@
+{
+  "entity_slug": "county-of-lancaster",
+  "state": "VA",
+  "matter_count": 5,
+  "matters": [
+    {
+      "matter_id": "SYNTH-455C34A1",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF LANCASTER",
+        "state": "VA",
+        "census_id": "194529"
+      },
+      "request_type": "other",
+      "applicant": {
+        "name": "Name* Physical Address*"
+      },
+      "property": {},
+      "description": "Virginia Local Transient Occupancy Tax Return INSTRUCTIONS Complete Sections A, B, and C. To avoid penalty and/or interest, this return must be filed and paid on or before the 20th day of the followin",
+      "events": [
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "Virginia Local Transient Occupancy Tax Return INSTRUCTIONS Complete Sections A, B, and C. To avoid penalty and/or interest, this return must be filed and paid on or before the 20th day of the followin",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "http://www.lancova.com/documents/transient_occ_tax_return_10202023.pdf",
+              "title": "Virginia Local Transient Occupancy Tax Return v 10/20/2023",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.lancova.com/documents/transient_occ_tax_return_10202023.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.15
+    },
+    {
+      "matter_id": "SYNTH-9DC41EC2",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF LANCASTER",
+        "state": "VA",
+        "census_id": "194529"
+      },
+      "request_type": "subdivision",
+      "applicant": {
+        "name": "Name(s):_____________________________________________________________________",
+        "representative": "____________________________________________________________"
+      },
+      "property": {
+        "parcel_id": "Number",
+        "current_zoning": "__________________________",
+        "proposed_zoning": "________________________"
+      },
+      "description": "LANCASTER COUNTY, VIRGINIA Department of Planning and Land Use Applica(cid:415)on for Change of Zoning District Classifica(cid:415)on Tax Map Number:_______________________ Date:______________________",
+      "events": [
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "public_hearing",
+          "description": "LANCASTER COUNTY, VIRGINIA Department of Planning and Land Use Applica(cid:415)on for Change of Zoning District Classifica(cid:415)on Tax Map Number:_______________________ Date:______________________",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "http://www.lancova.com/documents/rezoning_app_05222024.pdf",
+              "title": "Microsoft Word - Rezoning Application",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.lancova.com/documents/rezoning_app_05222024.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.35
+    },
+    {
+      "matter_id": "SYNTH-2CAB53E8",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF LANCASTER",
+        "state": "VA",
+        "census_id": "194529"
+      },
+      "request_type": "site_plan",
+      "applicant": {
+        "name": "Name(s):_____________________________________________________________________"
+      },
+      "property": {
+        "parcel_id": "Number"
+      },
+      "description": "LANCASTER COUNTY, VIRGINIA Department of Planning and Land Use Applica\ufffdon for Special Excep\ufffdon Tax Map Number:______________________ Date:________________________________________ Applicant Name(s):___",
+      "events": [
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "LANCASTER COUNTY, VIRGINIA Department of Planning and Land Use Applica\ufffdon for Special Excep\ufffdon Tax Map Number:______________________ Date:________________________________________ Applicant Name(s):___",
+          "outcome": "approved",
+          "documents": [
+            {
+              "url": "http://www.lancova.com/documents/special_exception_app_05222024.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.lancova.com/documents/special_exception_app_05222024.pdf"
+        }
+      ],
+      "current_status": "approved",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.35
+    },
+    {
+      "matter_id": "SYNTH-A1FF0565",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF LANCASTER",
+        "state": "VA",
+        "census_id": "194529"
+      },
+      "request_type": "variance",
+      "applicant": {
+        "name": "Name(s):_____________________________________________________________________"
+      },
+      "property": {
+        "parcel_id": "Number"
+      },
+      "description": "LANCASTER COUNTY, VIRGINIA Department of Planning and Land Use Applica(cid:415)on for Zoning Ordinance Variance Tax Map Number:_____________ Zoning District:______________ Date:_______________ Applica",
+      "events": [
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "LANCASTER COUNTY, VIRGINIA Department of Planning and Land Use Applica(cid:415)on for Zoning Ordinance Variance Tax Map Number:_____________ Zoning District:______________ Date:_______________ Applica",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "http://www.lancova.com/documents/zo_var_app_05222024.pdf",
+              "title": "Microsoft Word - Zoning Ordinance Variance Application",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.lancova.com/documents/zo_var_app_05222024.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.35
+    },
+    {
+      "matter_id": "SYNTH-499448B7",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF LANCASTER",
+        "state": "VA",
+        "census_id": "194529"
+      },
+      "request_type": "rezoning",
+      "applicant": {
+        "name": "ship of the property if ownership is different than as"
+      },
+      "property": {},
+      "description": "Lancaster County Virginia Building & Land Use 8311 Mary Ball Road Lancaster, VA 22503 804.462.5480 \u2013 Phone 804.462.0031 \u2013 Fax build@lancova.com \u2013 email www.lancova.com Applica(cid:415)on Check List fo",
+      "events": [
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "Lancaster County Virginia Building & Land Use 8311 Mary Ball Road Lancaster, VA 22503 804.462.5480 \u2013 Phone 804.462.0031 \u2013 Fax build@lancova.com \u2013 email www.lancova.com Applica(cid:415)on Check List fo",
+          "outcome": "approved",
+          "documents": [
+            {
+              "url": "http://www.lancova.com/documents/bldgpmt_pkg_04292025.pdf",
+              "title": "Building Permit Supplemental Information Package April 2024",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.lancova.com/documents/bldgpmt_pkg_04292025.pdf"
+        }
+      ],
+      "current_status": "approved",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.35
+    }
+  ]
+}

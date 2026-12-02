@@ -1,0 +1,27 @@
+{
+  "entity": {
+    "name": "JAMES CITY SERVICE AUTHORITY",
+    "state": "VA",
+    "census_id": "158715"
+  },
+  "platforms_detected": [],
+  "governing_bodies_found": [
+    {
+      "name": "City Council",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

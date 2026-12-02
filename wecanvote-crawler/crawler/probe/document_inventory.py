@@ -267,7 +267,7 @@ class DocumentInventory:
 
 
 def _file_type(url: str) -> str:
-    """Guess file type from URL extension."""
+    """Guess file type from URL extension or URL pattern."""
     path = urllib.parse.urlparse(url).path.lower()
     if path.endswith(".pdf"):
         return "pdf"
@@ -275,6 +275,9 @@ def _file_type(url: str) -> str:
         return "doc"
     if path.endswith((".xls", ".xlsx")):
         return "xls"
+    # CivicEngage AgendaCenter serves PDFs without extension
+    if "/agendacenter/viewfile/" in path:
+        return "pdf"
     return "html"
 
 

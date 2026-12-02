@@ -1,0 +1,1370 @@
+{
+  "entity": {
+    "name": "TOWN OF CULPEPER",
+    "state": "VA",
+    "census_id": "176720"
+  },
+  "platforms_detected": [
+    "BoardDocs",
+    "Municode",
+    "municode",
+    "boarddocs",
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Rockwater Park Donation Application",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Rockwater Park Donation Policy",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Rockwater Park Storymap",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget and Reports",
+      "type": "budget",
+      "meetings_found": 11
+    },
+    {
+      "name": "Mayor and Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Meeting Schedule",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Email All Council Members",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Bios",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance and Treasurer",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning and Community Development & GIS",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budgets and Reports",
+      "type": "budget",
+      "meetings_found": 11
+    },
+    {
+      "name": "Budget Billing",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Electric Rates",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water and Sewer Rates",
+      "type": "utility",
+      "meetings_found": 1
+    },
+    {
+      "name": "Culpeper Cents Utility Relief Fund",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 198,
+    "by_category": {
+      "other": 115,
+      "zoning_permitting": 10,
+      "budget_finance": 47,
+      "annual_report": 6,
+      "audit": 6,
+      "plan": 12,
+      "addendum": 18
+    },
+    "by_body": {
+      "Budget/Finance Section": 179
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/FY27 Adopted Budget with revised LGS.pdf?t=202607060921110",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Adopted Budget"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/FY26 Adopted Budget.pdf?t=202505141710430",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY26 Adopted Budget"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/FY25 Adopted Budget.pdf?t=202405170913000",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY25 Adopted Budget"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/FY24 Adopted Budget.pdf?t=202305111142010",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY24"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/FY23_Adopted_Budget.pdf?t=202205120750020",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY23"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/Budgets/FY22_Adopted_Budget.pdf?t=202606020748460",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY22"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/Budgets/FY21_Amended_Budget.pdf?t=202606020748400",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY21"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Planning_Community Development_GIS/2025-2029 CIP Plan.pdf?t=202408071647490",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2025-2029 CIP PLAN"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/FY2024-FY2028 CIP Approved.pdf?t=202306151106360",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2024-2028 CIP PLAN"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/Capital Improvement Plan/CIP_FY23-27.pdf?t=202606020749120",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2023-2027"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/Capital Improvement Plan/FY22-26 CIP_ Approved.pdf?t=202606020749220",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2022-2026"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/Capital Improvement Plan/FY21-25 CIP_Approved.pdf?t=202606020749170",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2021-2025"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Financial Statements 6-30-25.pdf?t=202512111508380",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year Ending June 30, 2025"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Town of Culpeper, Virginia 06 30 2024 Financial Statements - as issued.pdf?t=202412050915190",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year Ending June 30, 2024"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Town of Culpeper 6 30 2023 Annual Comprehensive Financial Report as issued.pdf?t=202312050800100",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year Ending June 30, 2023"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Town of Culpeper 6 30 2022 Annual Comprehensive Financial Report - as issued.pdf?t=202212121539280",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year Ending June 30, 2022"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Town of Culpeper 6 30 2021 Annual Comprehensive Financial Report -as issued.pdf?t=202112161707080",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year Ending June 30, 2021"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/COMPREHENSIVE PLAN/ParksGreenways-MasterPlan.pdf?t=202606020749590",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Parks and Greenways Master Plan"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/COMPREHENSIVE PLAN/FINAL_Culpeper_UDA_Master_Plan.pdf?t=202606020749540",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Urban Development Area Master Plan"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/COMPREHENSIVE PLAN/CompPlan_2_26_18.pdf?t=202606020749380",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2018 Comprehensive Plan"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/COMPREHENSIVE PLAN/CompPlan_4_11_16.pdf?t=202606020749440",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2016"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/COMPREHENSIVE PLAN/2013_Comp_Plan_web.pdf?t=202606020749330",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2013"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/COMPREHENSIVE PLAN/Comprehensive_Plan_2010.pdf?t=202606020749490",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2010"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Government/Finance_and_Treasurer/Utilities/Budget Billing pamphlet.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" >Budget Billing Payment Form"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/FY27 Adopted Budget with revised LGS.pdf?t=202607060921110",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Adopted Budget"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/FY26 Adopted Budget.pdf?t=202505141710430",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY26 Adopted Budget"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/FY25 Adopted Budget.pdf?t=202405170913000",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY25 Adopted Budget"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/FY24 Adopted Budget.pdf?t=202305111142010",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY24"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/FY23_Adopted_Budget.pdf?t=202205120750020",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY23"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/Budgets/FY22_Adopted_Budget.pdf?t=202606020748460",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY22"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/Budgets/FY21_Amended_Budget.pdf?t=202606020748400",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY21"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Planning_Community Development_GIS/2025-2029 CIP Plan.pdf?t=202408071647490",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2025-2029 CIP PLAN"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/FY2024-FY2028 CIP Approved.pdf?t=202306151106360",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2024-2028 CIP PLAN"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/Capital Improvement Plan/CIP_FY23-27.pdf?t=202606020749120",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2023-2027"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/Capital Improvement Plan/FY22-26 CIP_ Approved.pdf?t=202606020749220",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2022-2026"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/Capital Improvement Plan/FY21-25 CIP_Approved.pdf?t=202606020749170",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2021-2025"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Financial Statements 6-30-25.pdf?t=202512111508380",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year Ending June 30, 2025"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Town of Culpeper, Virginia 06 30 2024 Financial Statements - as issued.pdf?t=202412050915190",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year Ending June 30, 2024"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Town of Culpeper 6 30 2023 Annual Comprehensive Financial Report as issued.pdf?t=202312050800100",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year Ending June 30, 2023"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Town of Culpeper 6 30 2022 Annual Comprehensive Financial Report - as issued.pdf?t=202212121539280",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year Ending June 30, 2022"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Town of Culpeper 6 30 2021 Annual Comprehensive Financial Report -as issued.pdf?t=202112161707080",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fiscal Year Ending June 30, 2021"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/COMPREHENSIVE PLAN/ParksGreenways-MasterPlan.pdf?t=202606020749590",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Parks and Greenways Master Plan"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/COMPREHENSIVE PLAN/FINAL_Culpeper_UDA_Master_Plan.pdf?t=202606020749540",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Urban Development Area Master Plan"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/COMPREHENSIVE PLAN/CompPlan_2_26_18.pdf?t=202606020749380",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2018 Comprehensive Plan"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/COMPREHENSIVE PLAN/CompPlan_4_11_16.pdf?t=202606020749440",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2016"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/COMPREHENSIVE PLAN/2013_Comp_Plan_web.pdf?t=202606020749330",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2013"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/Budgets_and_Reports/COMPREHENSIVE PLAN/Comprehensive_Plan_2010.pdf?t=202606020749490",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">2010"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Official_Town_Zoning_Map.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Official Zoning Map"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Planning_Community Development_GIS/rezoning-app.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Rezoning Application"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Official_Town_Zoning_Map.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Official Zoning Map"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Government/Planning_Community Development_GIS/rezoning-app.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Rezoning Application"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/Official_Town_Zoning_Map.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Official Zoning Map"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/Government/Planning_Community Development_GIS/rezoning-app.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Rezoning Application"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Official_Town_Zoning_Map.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Official Zoning Map"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Planning_Community Development_GIS/rezoning-app.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Rezoning Application"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/Official_Town_Zoning_Map.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Official Zoning Map"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/Government/Planning_Community Development_GIS/rezoning-app.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Rezoning Application"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/FIN-19-12081-Auditing_Services.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "target=\"_blank\">FIN-19-12081"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/NOTICE_OF_INTENT_TO_AWARD-Audit.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "target=\"_blank\">Notice of Intent to Award"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/FY26 TOC Annual Report.pdf?t=202609161605340",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\">FY26"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/FY25 TOC Annual Report.pdf?t=202512111447430",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\">FY25"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/FY24 ToC Annual Report.pdf?t=202409261444450",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\">FY24"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/FY26 TOC Annual Report.pdf?t=202609161605340",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\">FY26"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/FY25 TOC Annual Report.pdf?t=202512111447430",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\">FY25"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/FY24 ToC Annual Report.pdf?t=202409261444450",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\">FY24"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Community/Parks/Disc-Golf-Map.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Disc Golf Map"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Community/Parks/ParksGreenways-MasterPlan.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Parks and Greenways Master Plan"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Community/Parks/rockwaterparkapp.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Rockwater Park Donation Application"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Community/Parks/rockwaterparkdonation.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Rockwater Park Donation Policy"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/fine_and_fee_schedule.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Fine and Fee Schedule"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Mayor_and_Council/Council-Calendar.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Council Meeting Schedule"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Human_Resources/ADAComplaintProcedure.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">ADA Complaint Form"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/TOCpersonnelpolicies.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Employee Handbook"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Light_and_Power/Solar_Net_Metering_Policy.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Solar Net Metering Policy"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Planning_Community Development_GIS/FacilitiesStandardsManual.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Facilities Standards Manual"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Planning_Community Development_GIS/Permitted-Uses-Table.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Land Use Chart"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Planning_Community Development_GIS/Parking Brochure Jan 2017.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Parking Brochure"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/AWQR.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Annual Water Quality Report"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/AdmissionsTaxForm.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Admission Tax"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/lodgingtaxform.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Lodging Tax"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/meals_tax.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Meals Tax"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/DisconnectRequest.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Disconnect"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Community/Parks/Disc-Golf-Map.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Disc Golf Map"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Community/Parks/ParksGreenways-MasterPlan.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Parks and Greenways Master Plan"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Community/Parks/rockwaterparkapp.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Rockwater Park Donation Application"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Community/Parks/rockwaterparkdonation.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Rockwater Park Donation Policy"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Government/Finance_and_Treasurer/fine_and_fee_schedule.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Fine and Fee Schedule"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Government/Mayor_and_Council/Council-Calendar.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Council Meeting Schedule"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Government/Human_Resources/ADAComplaintProcedure.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">ADA Complaint Form"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Government/TOCpersonnelpolicies.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Employee Handbook"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Government/Light_and_Power/Solar_Net_Metering_Policy.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Solar Net Metering Policy"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Government/Planning_Community Development_GIS/FacilitiesStandardsManual.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Facilities Standards Manual"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Government/Planning_Community Development_GIS/Permitted-Uses-Table.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Land Use Chart"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Government/Planning_Community Development_GIS/Parking Brochure Jan 2017.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Parking Brochure"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/AWQR.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Annual Water Quality Report"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/AdmissionsTaxForm.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Admission Tax"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/lodgingtaxform.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Lodging Tax"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/meals_tax.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Meals Tax"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/DisconnectRequest.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Disconnect"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Government/Finance_and_Treasurer/Utilities/AuthorizeAutoPayments.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" >Authorization Agreement of Direct Payments Brochure"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Utility Service Disconnect Request.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" >Disconnect Service"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Government/Finance_and_Treasurer/Utilities/Utilities_Business_Application.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" >Utility Services - Business Account Application"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Government/Finance_and_Treasurer/Utilities/Utilities_Residential_Application.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" >Utility Services - Residential Account Application"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Utility Account Deposit Release Request.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" >Utility Deposit Refund Release Form"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Government/Public_Services/Environmental_Services/water-sewer-line-responsibility.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" >Water and Sewer Line Responsibility"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/utilities/Document_Center/Government/Public_Services/Environmental_Services/Water and Sewer Line Responsibility_Spanish.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" >Water and Sewer Line Responsibility (en Espa\u00f1ol)"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/Community/Parks/Disc-Golf-Map.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Disc Golf Map"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/Community/Parks/ParksGreenways-MasterPlan.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Parks and Greenways Master Plan"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/Community/Parks/rockwaterparkapp.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Rockwater Park Donation Application"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/Community/Parks/rockwaterparkdonation.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Rockwater Park Donation Policy"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/Government/Finance_and_Treasurer/fine_and_fee_schedule.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Fine and Fee Schedule"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/Government/Mayor_and_Council/Council-Calendar.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Council Meeting Schedule"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/Government/Human_Resources/ADAComplaintProcedure.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">ADA Complaint Form"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/Government/TOCpersonnelpolicies.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Employee Handbook"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/Government/Light_and_Power/Solar_Net_Metering_Policy.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Solar Net Metering Policy"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/Government/Planning_Community Development_GIS/FacilitiesStandardsManual.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Facilities Standards Manual"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/Government/Planning_Community Development_GIS/Permitted-Uses-Table.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Land Use Chart"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/Government/Planning_Community Development_GIS/Parking Brochure Jan 2017.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Parking Brochure"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/AWQR.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Annual Water Quality Report"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/AdmissionsTaxForm.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Admission Tax"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/lodgingtaxform.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Lodging Tax"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/meals_tax.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Meals Tax"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/DisconnectRequest.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Disconnect"
+    },
+    {
+      "url": "http://www.culpeperva.gov/government/finance_and_treasurer/procurement/Document_Center/Government/Finance_and_Treasurer/Procurement/VendorInformationSheet.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" >Vendor Information Sheet"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/overlay_and_milling_schedule.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Overlay &amp; Milling Schedule"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/IFB-22028-Screen-House.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">IFB: #220028"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/IFB-220228-ProjectPlan.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Project Plan"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/ADDENDUM1-ScreenHouseAlterations.pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Addendum #1"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/screen_house_alteration_bids.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Bids"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/Screen_House_Rejection_of_Bids.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Rejection of Bids"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/IFB_UPC_111395.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">IFB: UPC #111395"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/111395_Sunset-Madison_Project_Manual-12-9-20.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Sunset/Madison Project Manual"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/111395_Sunset-Madison%20_Plans.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Sunset/Madison Plans"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/Addendum%20_1(UPC%20111395).pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Addendum 1"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/Bid-Addendum-2%20(UPC111395).pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Addendum 2"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/111394_N_Main_Project_Manual.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">IFB: UPC #111394"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/N_Main_Project_Manual_12-9-20.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">N. Main Project Manual"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/N_Main_Street_Plans.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">N. Main Street Plans"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/Sidewalk-Addendum1-(UPC%20111394).pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Addendum 1"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/RFP_DES-21-48001-WW-Sludge.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">RFP DES-21-48801"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/Addendum-No.1-48001.pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Addendum 1"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/Pedestrian-Bicycle-Safety-Improvements.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">UPC#109573"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/Bid_Addendum_1-UPC_109573.pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Addendum#1"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/BA2UPC-111394-111395-RBF.pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Bid Addendum#2-UPC 11394 and 111395 Revised Bid Form"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/BA2-UPC111394-111395.pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Bid Addendum 2-UPC 111394 and 11395"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/BA2UPC-109573-RBF.pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Bid Addendum 2-UPC 109573 Revised Bid Form"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/BA2-UPC109573.pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Bid Addendum 2-UPC 109573"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/BA3UPC109573-RevisedLightingPlans.pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Bid Addendum 3-UPC 109573 Revised Lighting Plans"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/BA3-UPC109573-RBF.pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Bid Addendum 3-UPC 109573 Revised Bid Form"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/BA3UPC109573.pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Bid Addendum 3-UPC 109573"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/Bid_Opening_Summary.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Bid Opening Summary"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/109573-US522-Project-Manual.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">US522 Project Manual"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/RFP_PW-20-71081.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">PW-20-71081"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/Rejection_of_Proposal.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Rejection of Proposal"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/IFB-Sidewalks.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">UPC# 111394/111395"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/Bid_Addendum_1UPC_111394_and111395.pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Addendum #1"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/BA2-UPC_111394_and_111395.pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Addendum #2"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/BA2-UPC_111394_and_111395Revised_Bid_Form.pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Addendum #2-Revised Bid Form"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/rejectionofbids.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Rejection of Bids&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/DES-20-38001.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">DES-20-38001"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/Addenda_2.pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Addendum #2"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/Past_Bid_Tabulation.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Past Bid Tabulation"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/Addenda_1_FIN-19-12081.pdf",
+      "priority": 1,
+      "category": "addendum",
+      "title": "target=\"_blank\">Addendum"
+    },
+    {
+      "url": "https://dev.culpeperva.gov/documents/Proposals_Received.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Proposals Received"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Community/Parks/Disc-Golf-Map.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Disc Golf Map"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Community/Parks/ParksGreenways-MasterPlan.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Parks and Greenways Master Plan"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Community/Parks/rockwaterparkapp.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Rockwater Park Donation Application"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Community/Parks/rockwaterparkdonation.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Rockwater Park Donation Policy"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Finance_and_Treasurer/fine_and_fee_schedule.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Fine and Fee Schedule"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Mayor_and_Council/Council-Calendar.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Council Meeting Schedule"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Human_Resources/ADAComplaintProcedure.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">ADA Complaint Form"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/TOCpersonnelpolicies.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Employee Handbook"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Light_and_Power/Solar_Net_Metering_Policy.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Solar Net Metering Policy"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Planning_Community Development_GIS/FacilitiesStandardsManual.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Facilities Standards Manual"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Planning_Community Development_GIS/Permitted-Uses-Table.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Land Use Chart"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/Government/Planning_Community Development_GIS/Parking Brochure Jan 2017.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Parking Brochure"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/AWQR.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Annual Water Quality Report"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/AdmissionsTaxForm.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Admission Tax"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/lodgingtaxform.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Lodging Tax"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/meals_tax.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Meals Tax"
+    },
+    {
+      "url": "https://www.culpeperva.gov/government/finance_and_treasurer/Document_Center/DisconnectRequest.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Disconnect"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/Community/Parks/Disc-Golf-Map.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Disc Golf Map"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/Community/Parks/ParksGreenways-MasterPlan.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Parks and Greenways Master Plan"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/Community/Parks/rockwaterparkapp.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Rockwater Park Donation Application"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/Community/Parks/rockwaterparkdonation.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Rockwater Park Donation Policy"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/Government/Finance_and_Treasurer/fine_and_fee_schedule.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Fine and Fee Schedule"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/Government/Mayor_and_Council/Council-Calendar.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Council Meeting Schedule"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/Government/Human_Resources/ADAComplaintProcedure.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">ADA Complaint Form"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/Government/TOCpersonnelpolicies.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Employee Handbook"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/Government/Light_and_Power/Solar_Net_Metering_Policy.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Solar Net Metering Policy"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/Government/Planning_Community Development_GIS/FacilitiesStandardsManual.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Facilities Standards Manual"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/Government/Planning_Community Development_GIS/Permitted-Uses-Table.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Land Use Chart"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/Government/Planning_Community Development_GIS/Parking Brochure Jan 2017.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Parking Brochure"
+    },
+    {
+      "url": "http://www.culpeperva.gov/AWQR.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Annual Water Quality Report"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/AdmissionsTaxForm.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Admission Tax"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/lodgingtaxform.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Lodging Tax"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/meals_tax.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Meals Tax"
+    },
+    {
+      "url": "http://www.culpeperva.gov/Document_Center/DisconnectRequest.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Disconnect"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "about the town",
+      "budget and reports",
+      "documents center",
+      "forms center",
+      "authorities boards and commissions",
+      "mayor and council",
+      "council meeting schedule",
+      "town council bios",
+      "fairview cemetery",
+      "finance and treasurer",
+      "budget billing",
+      "festivals and events",
+      "find / learn about",
+      "documents center view",
+      "forms center view",
+      "learn more budget and reports budget and reports",
+      "learn more documents center documents center",
+      "holiday trash schedule"
+    ],
+    "new_body_names": [
+      "rockwater park donation application",
+      "rockwater park donation policy",
+      "rockwater park storymap",
+      "budget and reports",
+      "mayor and council",
+      "council meeting schedule",
+      "email all council members",
+      "town council bios",
+      "finance and treasurer",
+      "planning and community development & gis",
+      "budgets and reports",
+      "budget billing",
+      "electric rates",
+      "water and sewer rates",
+      "culpeper cents utility relief fund"
+    ],
+    "new_document_terms": [
+      "target=\"_new\">official zoning map",
+      "target=\"_new\">rezoning application",
+      "target=\"_blank\">fy27 adopted budget",
+      "target=\"_blank\">fy26 adopted budget",
+      "target=\"_blank\">fy25 adopted budget",
+      "target=\"_blank\">fy24",
+      "target=\"_blank\">fy23",
+      "target=\"_blank\">fy22",
+      "target=\"_blank\">fy21",
+      "target=\"_blank\">2025-2029 cip plan",
+      "target=\"_blank\">2024-2028 cip plan",
+      "target=\"_blank\">2023-2027",
+      "target=\"_blank\">2022-2026",
+      "target=\"_blank\">2021-2025",
+      "target=\"_blank\">fiscal year ending june 30, 2025",
+      "target=\"_blank\">fiscal year ending june 30, 2024",
+      "target=\"_blank\">fiscal year ending june 30, 2023",
+      "target=\"_blank\">fiscal year ending june 30, 2022",
+      "target=\"_blank\">fiscal year ending june 30, 2021",
+      "target=\"_blank\">parks and greenways master plan",
+      "target=\"_blank\">urban development area master plan",
+      "target=\"_blank\">2018 comprehensive plan",
+      "target=\"_blank\">2016",
+      "target=\"_blank\">2013",
+      "target=\"_blank\">2010",
+      "target=\"_blank\" >budget billing payment form"
+    ],
+    "new_url_patterns": [
+      "/government/finance_and_treasurer",
+      "/documents/fin-19-12081-auditing_services.pdf",
+      "/documents/notice_of_intent_to_award-audit.pdf",
+      "/document_center/official_town_zoning_map.pdf"
+    ]
+  }
+}

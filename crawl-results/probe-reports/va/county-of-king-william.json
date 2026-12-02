@@ -1,0 +1,110 @@
+{
+  "entity": {
+    "name": "COUNTY OF KING WILLIAM",
+    "state": "VA",
+    "census_id": "176684"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "County Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Regular Meeting",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Land Use",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 4
+    },
+    {
+      "name": "Historic Preservation & Architectural Board",
+      "type": "historic",
+      "meetings_found": 10
+    },
+    {
+      "name": "King William County Library System\u00a0Board of Trustees",
+      "type": "council",
+      "meetings_found": 4
+    },
+    {
+      "name": "Local Board of Building Code Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 4
+    },
+    {
+      "name": "VA250 Planning Committee",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Master Utility Plan",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Utility Standards",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors - Regular Meeting",
+      "type": "council",
+      "meetings_found": 28
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "citizen's comments & hearings",
+      "boards & commission vacancy's",
+      "applications for board of equalization are being accepted.",
+      "recreation commission board meeting (meets in the even months)"
+    ],
+    "new_body_names": [
+      "historic preservation & architectural board",
+      "king william county library system\u00a0board of trustees",
+      "va250 planning committee",
+      "master utility plan",
+      "utility standards"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

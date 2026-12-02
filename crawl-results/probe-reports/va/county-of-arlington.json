@@ -1,0 +1,1110 @@
+{
+  "entity": {
+    "name": "COUNTY OF ARLINGTON",
+    "state": "VA",
+    "census_id": "176669"
+  },
+  "platforms_detected": [
+    "Granicus",
+    "granicus",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Budget and Finance",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Proposed Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Local Board of Building Code Appeals (LBBCA)",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "School Board",
+      "type": "school",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Community Planning, Housing and Development",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Management and Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Enforcement and Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Stormwater",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Places",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water and Sewer",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Utilities",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2027 Budget Information",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2027 Adopted Budget Document",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2026 Adopted Budget Information",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Guide to Arlington County's FY 2026 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Gu\u00eda para el presupuesto aprovado para el\u00a0a\u00f1o fiscal 2026 del condado de Arlington",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2026 Adopted Budget Document (PDF,\u00a026MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "June 2025 Fiscal Update (6/18/2025) (PDF,\u00a0894KB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Arlington County Budget Archives",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Breaking Down the Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Learn how the County Manager develops a balanced budget.",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "https://www.arlingtonva.us/Government/Programs/Budget-Finance/Bonds/2026-Bond-Referenda",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Archives",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Arlington Public Schools Budget",
+      "type": "budget",
+      "meetings_found": 31
+    },
+    {
+      "name": "Budget & Finance",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Budget by Fiscal Year",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Understand the County Budget Process",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "FY 2027 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "FY 2026 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "County Budget 101",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "County Finances",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "About the Budget",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "February: Proposed Budget Release",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "April: County Board Adopts the Annual Budget",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Read the FY 2025 Adopted All-in-One Budget (PDF,\u00a014MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Budget Press Release",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "FY 2025 Adopted Budget Press Release",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "FY 2025 Board Adopted Budget Guidance (PDF,\u00a0225KB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2025 Budget Work Sessions",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2025 Budget Follow-Up Work Sessions",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Guide to Reading the Budget (PDF,\u00a0376KB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Summaries (PDF,\u00a04MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Department of Management and Finance (PDF,\u00a0410KB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Department of Community Planning, Housing and Development (PDF,\u00a0559KB)",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Office of the Commissioner of Revenue (PDF,\u00a0369KB)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Housing and Community Development Fund (PDF,\u00a0612KB)",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Housing Choice Voucher Fund (PDF,\u00a0575KB)",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Stormwater Management Fund (PDF,\u00a0501KB)",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 106,
+    "by_category": {
+      "budget_finance": 105,
+      "other": 1,
+      "zoning_permitting": 3,
+      "addendum": 1
+    },
+    "by_body": {
+      "Budget and Finance": 1,
+      "Arlington Public Schools Budget": 30,
+      "Budget/Finance Section": 75
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/june-update-presentation-to-cb-6.18.25-final.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "june-update-presentation-to-cb-6.18.25-final.pdf"
+    },
+    {
+      "url": "https://go.boarddocs.com/vsba/arlington/Board.nsf/files/DF4HG74862C9/$file/Budget%20Work%20Session%20%231%20and%20%232%20Presentation%20(Revised%20032525%20908%20am).pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Budget Work Session #1 and #2 Presentation (Revised 032525 908 am).pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2024/04/Budget-Work-Session-1-Presentation-March-19_final.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Budget-Work-Session-1-Presentation-March-19_final.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2023/05/FY-2024-Budget-Work-Session-1-02232023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2024-Budget-Work-Session-1-02232023.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2023/05/FY-2024-Budget-Work-Session-2-03072023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2024-Budget-Work-Session-2-03072023.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2023/05/FY-2024-Budget-Work-Session-3-03142023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2024-Budget-Work-Session-3-03142023.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2023/05/FY-2024-Budget-Work-Session-4-03212023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2024-Budget-Work-Session-4-03212023.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2023/05/FY-2024-Budget-Work-Session-5-04182023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2024-Budget-Work-Session-5-04182023.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2023/05/FY-2024-Budget-Work-Session-5-04182023_printer-friendly.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2024-Budget-Work-Session-5-04182023_printer-friendly.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2023/05/FY-2024-Budget-Work-Session-6-05042023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2024-Budget-Work-Session-6-05042023.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2023/05/FY-2024-Budget-Work-Session-6-05042023_printer-friendly.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2024-Budget-Work-Session-6-05042023_printer-friendly.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2025/03/FY26-SB-Budget-Questions-and-Responses_03212025.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY26-SB-Budget-Questions-and-Responses_03212025.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2025/04/FY26-SB-Budget-Questions-and-Responses_03282025.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY26-SB-Budget-Questions-and-Responses_03282025.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2025/04/FY26-SB-Budget-Questions-and-Responses_04042025.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY26-SB-Budget-Questions-and-Responses_04042025.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2025/04/FY26-SB-Budget-Questions-and-Responses_04112025.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY26-SB-Budget-Questions-and-Responses_04112025.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2025/05/FY26-SB-Budget-Questions-and-Responses_04252025.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY26-SB-Budget-Questions-and-Responses_04252025.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2025/05/FY26-SB-Budget-Questions-and-Responses_05092025.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY26-SB-Budget-Questions-and-Responses_05092025.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2025/05/FY26-SB-Budget-Questions-and-Responses_05132025.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY26-SB-Budget-Questions-and-Responses_05132025.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2024/04/FY-2025-School-Board-Budget-Questions-and-Responses_distributed-March-15-2024.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2025-School-Board-Budget-Questions-and-Responses_distributed-March-15-2024.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2024/04/FY-2025-School-Board-Budget-Questions-and-Responses_distributed-March-18-2024.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2025-School-Board-Budget-Questions-and-Responses_distributed-March-18-2024.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2024/04/FY-2025-School-Board-Budget-Questions-and-Responses_distributed-April-5-2024.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2025-School-Board-Budget-Questions-and-Responses_distributed-April-5-2024.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2024/04/FY-2025-School-Board-Budget-Questions-and-Responses_distributed-April-9-2024.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2025-School-Board-Budget-Questions-and-Responses_distributed-April-9-2024.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2024/04/FY-2025-School-Board-Budget-Questions-and-Responses_distributed-April-12-2024.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY-2025-School-Board-Budget-Questions-and-Responses_distributed-April-12-2024.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2023/05/FY24-SB-Budget-Questions-List_distributed-March-3-2023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY24-SB-Budget-Questions-List_distributed-March-3-2023.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2023/05/FY24-SB-Budget-Questions-List_distributed-March-17-2023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY24-SB-Budget-Questions-List_distributed-March-17-2023.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2023/05/FY24-SB-Budget-Questions-List_distributed-March-24-2023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY24-SB-Budget-Questions-List_distributed-March-24-2023.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2023/05/FY24-SB-Budget-Questions-List_distributed-March-28-2023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY24-SB-Budget-Questions-List_distributed-March-28-2023.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2023/05/FY24-SB-Budget-Questions-List_distributed-March-31-2023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY24-SB-Budget-Questions-List_distributed-March-31-2023.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2023/05/FY24-SB-Budget-Questions-List_distributed-April-14-2023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY24-SB-Budget-Questions-List_distributed-April-14-2023.pdf"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2023/05/FY24-SB-Budget-Questions-List_distributed-April-20-2023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY24-SB-Budget-Questions-List_distributed-April-20-2023.pdf"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2026/fy-2026-adopted/guide-to-arlington-countys-fy-2026-adopted-budget_final.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Guide to Arlington County's FY 2026 Adopted Budget"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2026/fy-2026-adopted/guide-to-arlington-countys-fy-2026-adopted-budget_final-espanol.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Gu&iacute;a para el presupuesto aprovado para el&nbsp;a&ntilde;o fiscal 2026 del condado de Arlington"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/5/budget/documents/fy-2026/fy-2026-adopted/fy-2026-adopted-all-in-one_v2-web.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" class=\"document ext-pdf\">FY 2026 Adopted Budget Document(PDF,&nbsp;26MB)"
+    },
+    {
+      "url": "https://arlingtonva.s3.amazonaws.com/wp-content/uploads/sites/18/2018/05/Annual-Budget-Cycle.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" aria-describedby=\"new-window-0\">annual cycle"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/3/budget/documents/fy-2025/fy-2025-adopted/fy-2025-adopted-all-in-one-budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"FY 2025 Adopted All-In-One-Budget.pdf\" class=\"styled-button-calltoaction document ext-pdf\">Read the FY 2025 Adopted All-in-One Budget(PDF,&nbsp;14MB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/3/budget/documents/fy-2025/fy-2025-adopted/guide-to-the-fy-2025-adopted-budget_final.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"Guide to the FY 2025 Adopted Budget\" class=\"document ext-pdf\">English(PDF,&nbsp;7MB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/spanish-adopted-fy-2025-budget-one-pager-final-04.30.24.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"Spanish-Adopted-FY-2025-Budget-One-Pager-FINAL-04.30.24.pdf\" class=\"document ext-pdf\">Espa&ntilde;ol(PDF,&nbsp;1MB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/county-board/documents/budget/v7-fy25-budget-guidance-final-as-amended.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"V7-FY25-Budget-Guidance-FINAL-as-amended.pdf\" class=\"document ext-pdf\">FY 2025 Board Adopted Budget Guidance(PDF,&nbsp;225KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/1-fy25a-arlington-county-profile.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"1 - FY25A - Arlington County Profile.pdf\" class=\"document ext-pdf\">Arlington County Profile(PDF,&nbsp;782KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/2-fy25a-guide-to-reading-the-budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"2 - FY25A - Guide to Reading the Budget.pdf\" class=\"document ext-pdf\">Guide to Reading the Budget(PDF,&nbsp;376KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/3-fy25a-county-board-chair-message.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"3 - FY25A - County Board Chair Message.pdf\" class=\"document ext-pdf\">County Board Chair Message(PDF,&nbsp;431KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/fy25a-budget-summaries.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"FY25A - Budget Summaries.pdf\" class=\"document ext-pdf\">Budget Summaries(PDF,&nbsp;4MB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/fy25a-compensation-summary.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"FY25A - Compensation Summary.pdf\" class=\"document ext-pdf\">Compensation Summary(PDF,&nbsp;1MB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/fy25a-revenue-summary.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"FY25A - Revenue Summary.pdf\" class=\"document ext-pdf\">Revenue Summary(PDF,&nbsp;6MB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/1-fy25a-cbo.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"1 - FY25A - CBO.pdf\" class=\"document ext-pdf\">Office of the County Board(PDF,&nbsp;468KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/2-fy25a-cmo.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"2 - FY25A - CMO.pdf\" class=\"document ext-pdf\">Office of the County Manager(PDF,&nbsp;493KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/3-fy25a-dmf.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"3 - FY25A - DMF.pdf\" class=\"document ext-pdf\">Department of Management and Finance(PDF,&nbsp;410KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/4-fy25a-dts.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"4 - FY25A - DTS.pdf\" class=\"document ext-pdf\">Department of Technology Services(PDF,&nbsp;520KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/5-fy25a-hrd.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"5 - FY25A - HRD.pdf\" class=\"document ext-pdf\">Human Resources Department(PDF,&nbsp;554KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/6-fy25a-cao.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"6 - FY25A - CAO.pdf\" class=\"document ext-pdf\">Office of the County Attorney(PDF,&nbsp;560KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/21-fy25a-des.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"21 - FY25A - DES.pdf\" class=\"document ext-pdf\">Department of Environmental Services(PDF,&nbsp;771KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/22-fy25a-dhs.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"22 - FY25A - DHS.pdf\" class=\"document ext-pdf\">Department of Human Services(PDF,&nbsp;1001KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/23-fy25a-lib.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"23 - FY25A - LIB.pdf\" class=\"document ext-pdf\">Department of Libraries(PDF,&nbsp;505KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/24-fy25a-dpr.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"24 - FY25A - DPR.pdf\" class=\"document ext-pdf\">Department of Parks and Recreation(PDF,&nbsp;635KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/25-fy25a-aed.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"25 - FY25A - AED.pdf\" class=\"document ext-pdf\">Arlington Economic Development(PDF,&nbsp;559KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/26-fy25a-cphd.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"26 - FY25A - CPHD.pdf\" class=\"document ext-pdf\">Department of Community Planning, Housing and Development(PDF,&nbsp;559KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/7-fy25a-cct.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"7-FY25A-CCT.pdf\" class=\"document ext-pdf\">Circuit Court(PDF,&nbsp;457KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/8-fy25a-clerk-of-cct.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"8 - FY25A - Clerk of CCT.pdf\" class=\"document ext-pdf\">Clerk of the Circuit Court(PDF,&nbsp;515KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/9-fy25a-gdc.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"9 - FY25A - GDC.pdf\" class=\"document ext-pdf\">General District Court(PDF,&nbsp;433KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/10-fy25a-jdr.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"10 - FY25A - JDR.pdf\" class=\"document ext-pdf\">Juvenile and Domestic Relations Court(PDF,&nbsp;493KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/11-fy25a-mag.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"11 - FY25A - MAG.pdf\" class=\"document ext-pdf\">Office of the Magistrate(PDF,&nbsp;312KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/12-fy25a-public-defender.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"12 - FY25A - Public Defender.pdf\" class=\"document ext-pdf\">Office of the Public Defender(PDF,&nbsp;332KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/13-fy25a-cwa.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"13 - FY25A - CWA.pdf\" class=\"document ext-pdf\">Office of the Commonwealth&rsquo;s Attorney(PDF,&nbsp;519KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/14-fy25a-srf.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"14 - FY25A - SRF.pdf\" class=\"document ext-pdf\">Arlington County Sheriff&rsquo;s Office(PDF,&nbsp;559KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/15-fy25a-cor.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"15 - FY25A - COR.pdf\" class=\"document ext-pdf\">Office of the Commissioner of Revenue(PDF,&nbsp;369KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/16-fy25a-trs.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"16 - FY25A - TRS.pdf\" class=\"document ext-pdf\">Office of the Treasurer(PDF,&nbsp;456KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/17-fy25a-reg.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"17 - FY25A - REG.pdf\" class=\"document ext-pdf\">Office of the Electoral Board and Voter Registration(PDF,&nbsp;484KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/18-fy25a-dpscem.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"18 - FY25A - DPSCEM.pdf\" class=\"document ext-pdf\">Department of Public Safety Communications and Emergency Management(PDF,&nbsp;534KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/19-fy25a-police.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"19 - FY25A - POLICE.pdf\" class=\"document ext-pdf\">Police Department(PDF,&nbsp;599KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/20-fy25a-fire.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"20 - FY25A - FIRE.pdf\" class=\"document ext-pdf\">Fire Department(PDF,&nbsp;520KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/27-fy25a-non-departmental.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"27 - FY25A - Non-Departmental.pdf\" class=\"document ext-pdf\">Non-Departmental(PDF,&nbsp;404KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/28-fy25a-debt-service.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"28 - FY25A - Debt Service.pdf\" class=\"document ext-pdf\">Debt Service(PDF,&nbsp;392KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/29-fy25a-regionals-contributions.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"29 - FY25A - Regionals-Contributions.pdf\" class=\"document ext-pdf\">Regionals/Contributions(PDF,&nbsp;422KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/30-fy25a-wmata-metro.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"30 - FY25A - WMATA-Metro.pdf\" class=\"document ext-pdf\">Washington Metropolitan Area Transit Authority (METRO)(PDF,&nbsp;318KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of1-fy25a-ballston-quarter-tif.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF1- FY25A - Ballston Quarter TIF.pdf\" class=\"document ext-pdf\">Ballston Quarter Tax Increment Financing Fund(PDF,&nbsp;447KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of2-fy25a-tot.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF2- FY25A - TOT.pdf\" class=\"document ext-pdf\">Travel and Tourism Promotion Fund(PDF,&nbsp;462KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of3-fy25a-ballston-bid.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF3- FY25A - Ballston BID.pdf\" class=\"document ext-pdf\">Ballston Business Improvement District(PDF,&nbsp;416KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of4-fy25a-rosslyn-bid.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF4- FY25A - Rosslyn BID.pdf\" class=\"document ext-pdf\">Rosslyn Business Improvement District(PDF,&nbsp;418KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of5-fy25a-national-landing-bid.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF5- FY25A - National Landing BID.pdf\" class=\"document ext-pdf\">National Landing Business Improvement District(PDF,&nbsp;439KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of6-fy25a-housing-and-cd-fund.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF6- FY25A - Housing and CD Fund.pdf\" class=\"document ext-pdf\">Housing and Community Development Fund(PDF,&nbsp;612KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of7-fy25a-hcv-fund.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF7- FY25A - HCV Fund.pdf\" class=\"document ext-pdf\">Housing Choice Voucher Fund(PDF,&nbsp;575KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of8-fy25a-stormwater-management-fund.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF8- FY25A - Stormwater Management Fund.pdf\" class=\"document ext-pdf\">Stormwater Management Fund(PDF,&nbsp;501KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of9-fy25a-transportation-capital-fund.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF9- FY25A - Transportation Capital Fund.pdf\" class=\"document ext-pdf\">Transportation Capital Fund(PDF,&nbsp;599KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of10-fy25a-cc-py-pc-tif.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF10- FY25A - CC-PY-PC TIF.pdf\" class=\"document ext-pdf\">Crystal City, Potomac Yard, and Pentagon City Tax Increment Financing Fund(PDF,&nbsp;563KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of11-fy25a-columbia-pike-tif.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF11- FY25A - Columbia Pike TIF.pdf\" class=\"document ext-pdf\">Columbia Pike Tax Increment Financing Fund(PDF,&nbsp;398KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of12-fy25a-utilities-fund.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF12- FY25A - Utilities Fund.pdf\" class=\"document ext-pdf\">Utilities Fund(PDF,&nbsp;595KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of13-fy25a-ballston-garage-1-7-fund.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF13- FY25A - Ballston Garage 1-7 Fund.pdf\" class=\"document ext-pdf\">Ballston Public Parking Garage Fund(PDF,&nbsp;436KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of14-fy25a-ballston-garage-level-8-fund.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF14- FY25A - Ballston Garage Level 8 Fund.pdf\" class=\"document ext-pdf\">Ballston Public Parking Garage 8th Level Fund(PDF,&nbsp;398KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of15-fy25a-cphd-development-fund.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF15- FY25A - CPHD Development Fund.pdf\" class=\"document ext-pdf\">CPHD Development Fund(PDF,&nbsp;577KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of16-fy25a-auto-equipment-fund.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF16- FY25A - Auto Equipment Fund.pdf\" class=\"document ext-pdf\">Automotive Equipment Fund(PDF,&nbsp;522KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/of17-fy25a-printing-fund.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"OF17- FY25A - Printing Fund.pdf\" class=\"document ext-pdf\">Printing Fund(PDF,&nbsp;475KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/fy25a-payg-and-st-financing.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"FY25A - PAYG and ST Financing.pdf\" class=\"document ext-pdf\">Pay-As-You-Go Capital and Short-term Financing(PDF,&nbsp;2MB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2025/fy-2025-adopted/fy25a-pay-plan-for-county-employees.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"FY25A - Pay Plan for County Employees.pdf\" class=\"document ext-pdf\">Pay Plan for County Employees(PDF,&nbsp;2MB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/2/budget/documents/fy-2025/fy-2025-adopted/fy25a-glossary-and-appendix.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"FY25A - Glossary and Appendix.pdf\" class=\"document ext-pdf\">Glossary and Appendices(PDF,&nbsp;7MB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/county-board/documents/budget/fy26-budget-guidance.-final.-amended.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">supplemental budget guidance"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/3/budget/documents/fy-2026/fy-2026-adopted/fy-2026-adopted-budget-infographic-english-final-rev.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" class=\"styled-button-calltoaction document ext-pdf\">INFOGRAPHIC: ARLINGTON COUNTY&rsquo;S ADOPTED FY 2026 BUDGET(PDF,&nbsp;441KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2026/fy-2026-adopted/fy-2026-mid-year-report-to-county-board-march-27-2026.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"FY 2026 Mid Year report to County Board March 27, 2026.pdf\" class=\"document ext-pdf\">Mid-Year Review of Fiscal Year 2026 (03/27/26)(PDF,&nbsp;477KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/2/county-board/documents/budget/chairs-mark-up-fy-2026-final.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">County Board Chair's Mark-up"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2026/fy-2026-proposed/cmo-presentation-fy-2026-proposed-budget-overview_final-v3-as-of-02242025.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"CMO Presentation - FY 2026 Proposed Budget Overview_FINAL v3 as of 02242025.pdf\" class=\"document ext-pdf\">County Manager's Proposed FY 2026 Budget - Overview(PDF,&nbsp;758KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/3/budget/documents/fy-2026/fy-2026-proposed/final-fy-2026-budget-proposal-infographic-updated.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" class=\"document ext-pdf\">FY 2026 Proposed Budget Overview(PDF,&nbsp;537KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/2/budget/documents/fy-2026/fy-2026-proposed/fy-2026-infograf\u00eda-del-presupuesto-propuesto.updated.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" class=\"document ext-pdf\">infograf&iacute;a(PDF,&nbsp;592KB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/17/budget/documents/fy-2026/fy-2026-proposed/fy-2026-proposed-budget-new-updated-02262025.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"FY 2026 Proposed Budget - NEW updated 02262025.pdf\" class=\"document ext-pdf\">(PDF,&nbsp;27MB)"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/departments/documents/budget/engagement-analysis-for-fy-2026-budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" class=\"styled-button-calltoaction document ext-pdf\">View the complete FY 2026 Budget Engagement Analysis(PDF,&nbsp;1MB)"
+    },
+    {
+      "url": "https://meetings.arlingtonva.us/CountyBoard/Documents/DownloadFileBytes/_2%20-%20Item%20Attachment%20-%20BUDGET%20GUIDANCE%20-%2028278678.pdf?documentType=1&amp;meetingId=2477&amp;itemId=54125&amp;publishId=58774&amp;isSection=False&amp;isAttachment=True&amp;_gl=1*we03yw*_ga*MTA4OTQ5NDE5Ni4xNzI0Nzg4NjUy*_ga_BSNCGMV709*MTczNjc4OTExMy4xMzU2LjEuMTczNjc4OTM0MC42MC4wLjUzNDYwMDk4Mw..",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">directed"
+    },
+    {
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/budget/documents/fy-2026/fy-2026-proposed/public-presentation-fy-2026-preliminary-projections.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" class=\"document ext-pdf\">FY 2026 Budget Planning Projections(PDF,&nbsp;2MB)"
+    },
+    {
+      "url": "https://www.apsva.us/wp-content/uploads/sites/57/2024/04/County-Board-and-School-Board-Work-Session-Presentation-March-22-2024_final.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "County-Board-and-School-Board-Work-Session-Presentation-March-22-2024_final.pdf"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "budget and finance",
+      "capital improvement plan (cip)",
+      "commissions and advisory groups",
+      "commission on aging: age-friendly arlington",
+      "community services board",
+      "biophilic arlington",
+      "social services advisory board",
+      "lgbtqia+ advisory committee",
+      "local board of building code appeals (lbbca)",
+      "county board",
+      "about the county board",
+      "county board members",
+      "meetings and agendas",
+      "board actions",
+      "get involved",
+      "examination of arlington\u2019s county board structure and performance",
+      "school board",
+      "kim klingler",
+      "paul ferguson",
+      "management and finance",
+      "about arlington",
+      "events listing",
+      "march 2026 county board meeting agenda highlights",
+      "codes and ordinances",
+      "real estate taxes and payments",
+      "tax payment due dates",
+      "01 dec 2026 resume basics: create your first draft december 01, 2026 learn the key steps to create a clear, professional, and effective first draft of your resume.",
+      "01 dec 2026 public convocation to convene in a closed session december 01, 2026 public convocation to convene in a closed session",
+      "01 dec 2026 planning commission hearing (hybrid) december 01, 2026 the planning commission (pc) is a citizen advisory board authorized by the virginia state code. it promotes the orderly development o",
+      "12 dec 2026 county board regular meeting december 12, 2026 regular meeting of the arlington county board",
+      "15 dec 2026 county board recessed meeting december 15, 2026 recessed meeting of the arlington county board",
+      "view more events"
+    ],
+    "new_body_names": [
+      "adopted budget",
+      "proposed budget",
+      "local board of building code appeals (lbbca)",
+      "community planning, housing and development",
+      "management and finance",
+      "enforcement and appeals",
+      "historic places",
+      "water & utilities",
+      "fy 2027 budget information",
+      "fy 2027 adopted budget document",
+      "fy 2026 adopted budget information",
+      "guide to arlington county's fy 2026 adopted budget",
+      "gu\u00eda para el presupuesto aprovado para el\u00a0a\u00f1o fiscal 2026 del condado de arlington",
+      "fy 2026 adopted budget document (pdf,\u00a026mb)",
+      "june 2025 fiscal update (6/18/2025) (pdf,\u00a0894kb)",
+      "arlington county budget archives",
+      "breaking down the budget",
+      "learn how the county manager develops a balanced budget.",
+      "https://www.arlingtonva.us/government/programs/budget-finance/bonds/2026-bond-referenda",
+      "budget archives",
+      "arlington public schools budget",
+      "budget by fiscal year",
+      "understand the county budget process",
+      "fy 2027 adopted budget",
+      "fy 2026 adopted budget",
+      "county budget 101",
+      "county finances",
+      "about the budget",
+      "february: proposed budget release",
+      "april: county board adopts the annual budget",
+      "read the fy 2025 adopted all-in-one budget (pdf,\u00a014mb)",
+      "adopted budget press release",
+      "fy 2025 adopted budget press release",
+      "fy 2025 board adopted budget guidance (pdf,\u00a0225kb)",
+      "fy 2025 budget work sessions",
+      "fy 2025 budget follow-up work sessions",
+      "guide to reading the budget (pdf,\u00a0376kb)",
+      "budget summaries (pdf,\u00a04mb)",
+      "department of management and finance (pdf,\u00a0410kb)",
+      "department of community planning, housing and development (pdf,\u00a0559kb)",
+      "office of the commissioner of revenue (pdf,\u00a0369kb)",
+      "housing and community development fund (pdf,\u00a0612kb)",
+      "housing choice voucher fund (pdf,\u00a0575kb)",
+      "stormwater management fund (pdf,\u00a0501kb)"
+    ],
+    "new_document_terms": [
+      "june-update-presentation-to-cb-6.18.25-final.pdf",
+      "budget work session #1 and #2 presentation (revised 032525 908 am).pdf",
+      "budget-work-session-1-presentation-march-19_final.pdf",
+      "fy-2024-budget-work-session-1-02232023.pdf",
+      "fy-2024-budget-work-session-2-03072023.pdf",
+      "fy-2024-budget-work-session-3-03142023.pdf",
+      "fy-2024-budget-work-session-4-03212023.pdf",
+      "fy-2024-budget-work-session-5-04182023.pdf",
+      "fy-2024-budget-work-session-5-04182023_printer-friendly.pdf",
+      "fy-2024-budget-work-session-6-05042023.pdf",
+      "fy-2024-budget-work-session-6-05042023_printer-friendly.pdf",
+      "fy26-sb-budget-questions-and-responses_03212025.pdf",
+      "fy26-sb-budget-questions-and-responses_03282025.pdf",
+      "fy26-sb-budget-questions-and-responses_04042025.pdf",
+      "fy26-sb-budget-questions-and-responses_04112025.pdf",
+      "fy26-sb-budget-questions-and-responses_04252025.pdf",
+      "fy26-sb-budget-questions-and-responses_05092025.pdf",
+      "fy26-sb-budget-questions-and-responses_05132025.pdf",
+      "fy-2025-school-board-budget-questions-and-responses_distributed-march-15-2024.pdf",
+      "fy-2025-school-board-budget-questions-and-responses_distributed-march-18-2024.pdf",
+      "fy-2025-school-board-budget-questions-and-responses_distributed-april-5-2024.pdf",
+      "fy-2025-school-board-budget-questions-and-responses_distributed-april-9-2024.pdf",
+      "fy-2025-school-board-budget-questions-and-responses_distributed-april-12-2024.pdf",
+      "fy24-sb-budget-questions-list_distributed-march-3-2023.pdf",
+      "fy24-sb-budget-questions-list_distributed-march-17-2023.pdf",
+      "fy24-sb-budget-questions-list_distributed-march-24-2023.pdf",
+      "fy24-sb-budget-questions-list_distributed-march-28-2023.pdf",
+      "fy24-sb-budget-questions-list_distributed-march-31-2023.pdf",
+      "fy24-sb-budget-questions-list_distributed-april-14-2023.pdf",
+      "fy24-sb-budget-questions-list_distributed-april-20-2023.pdf",
+      ">guide to arlington county's fy 2026 adopted budget",
+      ">gu&iacute;a para el presupuesto aprovado para el&nbsp;a&ntilde;o fiscal 2026 del condado de arlington",
+      "target=\"_self\" class=\"document ext-pdf\">fy 2026 adopted budget document(pdf,&nbsp;26mb)",
+      "target=\"_blank\" aria-describedby=\"new-window-0\">annual cycle",
+      "target=\"_self\" title=\"fy 2025 adopted all-in-one-budget.pdf\" class=\"styled-button-calltoaction document ext-pdf\">read the fy 2025 adopted all-in-one budget(pdf,&nbsp;14mb)",
+      "target=\"_self\" title=\"guide to the fy 2025 adopted budget\" class=\"document ext-pdf\">english(pdf,&nbsp;7mb)",
+      "target=\"_self\" title=\"spanish-adopted-fy-2025-budget-one-pager-final-04.30.24.pdf\" class=\"document ext-pdf\">espa&ntilde;ol(pdf,&nbsp;1mb)",
+      "target=\"_self\" title=\"v7-fy25-budget-guidance-final-as-amended.pdf\" class=\"document ext-pdf\">fy 2025 board adopted budget guidance(pdf,&nbsp;225kb)",
+      "target=\"_self\" title=\"1 - fy25a - arlington county profile.pdf\" class=\"document ext-pdf\">arlington county profile(pdf,&nbsp;782kb)",
+      "target=\"_self\" title=\"2 - fy25a - guide to reading the budget.pdf\" class=\"document ext-pdf\">guide to reading the budget(pdf,&nbsp;376kb)",
+      "target=\"_self\" title=\"3 - fy25a - county board chair message.pdf\" class=\"document ext-pdf\">county board chair message(pdf,&nbsp;431kb)",
+      "target=\"_self\" title=\"fy25a - budget summaries.pdf\" class=\"document ext-pdf\">budget summaries(pdf,&nbsp;4mb)",
+      "target=\"_self\" title=\"fy25a - compensation summary.pdf\" class=\"document ext-pdf\">compensation summary(pdf,&nbsp;1mb)",
+      "target=\"_self\" title=\"fy25a - revenue summary.pdf\" class=\"document ext-pdf\">revenue summary(pdf,&nbsp;6mb)",
+      "target=\"_self\" title=\"1 - fy25a - cbo.pdf\" class=\"document ext-pdf\">office of the county board(pdf,&nbsp;468kb)",
+      "target=\"_self\" title=\"2 - fy25a - cmo.pdf\" class=\"document ext-pdf\">office of the county manager(pdf,&nbsp;493kb)",
+      "target=\"_self\" title=\"3 - fy25a - dmf.pdf\" class=\"document ext-pdf\">department of management and finance(pdf,&nbsp;410kb)",
+      "target=\"_self\" title=\"4 - fy25a - dts.pdf\" class=\"document ext-pdf\">department of technology services(pdf,&nbsp;520kb)",
+      "target=\"_self\" title=\"5 - fy25a - hrd.pdf\" class=\"document ext-pdf\">human resources department(pdf,&nbsp;554kb)",
+      "target=\"_self\" title=\"6 - fy25a - cao.pdf\" class=\"document ext-pdf\">office of the county attorney(pdf,&nbsp;560kb)",
+      "target=\"_self\" title=\"21 - fy25a - des.pdf\" class=\"document ext-pdf\">department of environmental services(pdf,&nbsp;771kb)",
+      "target=\"_self\" title=\"22 - fy25a - dhs.pdf\" class=\"document ext-pdf\">department of human services(pdf,&nbsp;1001kb)",
+      "target=\"_self\" title=\"23 - fy25a - lib.pdf\" class=\"document ext-pdf\">department of libraries(pdf,&nbsp;505kb)",
+      "target=\"_self\" title=\"24 - fy25a - dpr.pdf\" class=\"document ext-pdf\">department of parks and recreation(pdf,&nbsp;635kb)",
+      "target=\"_self\" title=\"25 - fy25a - aed.pdf\" class=\"document ext-pdf\">arlington economic development(pdf,&nbsp;559kb)",
+      "target=\"_self\" title=\"26 - fy25a - cphd.pdf\" class=\"document ext-pdf\">department of community planning, housing and development(pdf,&nbsp;559kb)",
+      "target=\"_self\" title=\"7-fy25a-cct.pdf\" class=\"document ext-pdf\">circuit court(pdf,&nbsp;457kb)",
+      "target=\"_self\" title=\"8 - fy25a - clerk of cct.pdf\" class=\"document ext-pdf\">clerk of the circuit court(pdf,&nbsp;515kb)",
+      "target=\"_self\" title=\"9 - fy25a - gdc.pdf\" class=\"document ext-pdf\">general district court(pdf,&nbsp;433kb)",
+      "target=\"_self\" title=\"10 - fy25a - jdr.pdf\" class=\"document ext-pdf\">juvenile and domestic relations court(pdf,&nbsp;493kb)",
+      "target=\"_self\" title=\"11 - fy25a - mag.pdf\" class=\"document ext-pdf\">office of the magistrate(pdf,&nbsp;312kb)",
+      "target=\"_self\" title=\"12 - fy25a - public defender.pdf\" class=\"document ext-pdf\">office of the public defender(pdf,&nbsp;332kb)",
+      "target=\"_self\" title=\"13 - fy25a - cwa.pdf\" class=\"document ext-pdf\">office of the commonwealth&rsquo;s attorney(pdf,&nbsp;519kb)",
+      "target=\"_self\" title=\"14 - fy25a - srf.pdf\" class=\"document ext-pdf\">arlington county sheriff&rsquo;s office(pdf,&nbsp;559kb)",
+      "target=\"_self\" title=\"15 - fy25a - cor.pdf\" class=\"document ext-pdf\">office of the commissioner of revenue(pdf,&nbsp;369kb)",
+      "target=\"_self\" title=\"16 - fy25a - trs.pdf\" class=\"document ext-pdf\">office of the treasurer(pdf,&nbsp;456kb)",
+      "target=\"_self\" title=\"17 - fy25a - reg.pdf\" class=\"document ext-pdf\">office of the electoral board and voter registration(pdf,&nbsp;484kb)",
+      "target=\"_self\" title=\"18 - fy25a - dpscem.pdf\" class=\"document ext-pdf\">department of public safety communications and emergency management(pdf,&nbsp;534kb)",
+      "target=\"_self\" title=\"19 - fy25a - police.pdf\" class=\"document ext-pdf\">police department(pdf,&nbsp;599kb)",
+      "target=\"_self\" title=\"20 - fy25a - fire.pdf\" class=\"document ext-pdf\">fire department(pdf,&nbsp;520kb)",
+      "target=\"_self\" title=\"27 - fy25a - non-departmental.pdf\" class=\"document ext-pdf\">non-departmental(pdf,&nbsp;404kb)",
+      "target=\"_self\" title=\"28 - fy25a - debt service.pdf\" class=\"document ext-pdf\">debt service(pdf,&nbsp;392kb)",
+      "target=\"_self\" title=\"29 - fy25a - regionals-contributions.pdf\" class=\"document ext-pdf\">regionals/contributions(pdf,&nbsp;422kb)",
+      "target=\"_self\" title=\"30 - fy25a - wmata-metro.pdf\" class=\"document ext-pdf\">washington metropolitan area transit authority (metro)(pdf,&nbsp;318kb)",
+      "target=\"_self\" title=\"of1- fy25a - ballston quarter tif.pdf\" class=\"document ext-pdf\">ballston quarter tax increment financing fund(pdf,&nbsp;447kb)",
+      "target=\"_self\" title=\"of2- fy25a - tot.pdf\" class=\"document ext-pdf\">travel and tourism promotion fund(pdf,&nbsp;462kb)",
+      "target=\"_self\" title=\"of3- fy25a - ballston bid.pdf\" class=\"document ext-pdf\">ballston business improvement district(pdf,&nbsp;416kb)",
+      "target=\"_self\" title=\"of4- fy25a - rosslyn bid.pdf\" class=\"document ext-pdf\">rosslyn business improvement district(pdf,&nbsp;418kb)",
+      "target=\"_self\" title=\"of5- fy25a - national landing bid.pdf\" class=\"document ext-pdf\">national landing business improvement district(pdf,&nbsp;439kb)",
+      "target=\"_self\" title=\"of6- fy25a - housing and cd fund.pdf\" class=\"document ext-pdf\">housing and community development fund(pdf,&nbsp;612kb)",
+      "target=\"_self\" title=\"of7- fy25a - hcv fund.pdf\" class=\"document ext-pdf\">housing choice voucher fund(pdf,&nbsp;575kb)",
+      "target=\"_self\" title=\"of8- fy25a - stormwater management fund.pdf\" class=\"document ext-pdf\">stormwater management fund(pdf,&nbsp;501kb)",
+      "target=\"_self\" title=\"of9- fy25a - transportation capital fund.pdf\" class=\"document ext-pdf\">transportation capital fund(pdf,&nbsp;599kb)",
+      "target=\"_self\" title=\"of10- fy25a - cc-py-pc tif.pdf\" class=\"document ext-pdf\">crystal city, potomac yard, and pentagon city tax increment financing fund(pdf,&nbsp;563kb)",
+      "target=\"_self\" title=\"of11- fy25a - columbia pike tif.pdf\" class=\"document ext-pdf\">columbia pike tax increment financing fund(pdf,&nbsp;398kb)",
+      "target=\"_self\" title=\"of12- fy25a - utilities fund.pdf\" class=\"document ext-pdf\">utilities fund(pdf,&nbsp;595kb)",
+      "target=\"_self\" title=\"of13- fy25a - ballston garage 1-7 fund.pdf\" class=\"document ext-pdf\">ballston public parking garage fund(pdf,&nbsp;436kb)",
+      "target=\"_self\" title=\"of14- fy25a - ballston garage level 8 fund.pdf\" class=\"document ext-pdf\">ballston public parking garage 8th level fund(pdf,&nbsp;398kb)",
+      "target=\"_self\" title=\"of15- fy25a - cphd development fund.pdf\" class=\"document ext-pdf\">cphd development fund(pdf,&nbsp;577kb)",
+      "target=\"_self\" title=\"of16- fy25a - auto equipment fund.pdf\" class=\"document ext-pdf\">automotive equipment fund(pdf,&nbsp;522kb)",
+      "target=\"_self\" title=\"of17- fy25a - printing fund.pdf\" class=\"document ext-pdf\">printing fund(pdf,&nbsp;475kb)",
+      "target=\"_self\" title=\"fy25a - payg and st financing.pdf\" class=\"document ext-pdf\">pay-as-you-go capital and short-term financing(pdf,&nbsp;2mb)",
+      "target=\"_self\" title=\"fy25a - pay plan for county employees.pdf\" class=\"document ext-pdf\">pay plan for county employees(pdf,&nbsp;2mb)",
+      "target=\"_self\" title=\"fy25a - glossary and appendix.pdf\" class=\"document ext-pdf\">glossary and appendices(pdf,&nbsp;7mb)",
+      ">supplemental budget guidance",
+      "target=\"_self\" class=\"styled-button-calltoaction document ext-pdf\">infographic: arlington county&rsquo;s adopted fy 2026 budget(pdf,&nbsp;441kb)",
+      "target=\"_self\" title=\"fy 2026 mid year report to county board march 27, 2026.pdf\" class=\"document ext-pdf\">mid-year review of fiscal year 2026 (03/27/26)(pdf,&nbsp;477kb)",
+      ">county board chair's mark-up",
+      "target=\"_self\" title=\"cmo presentation - fy 2026 proposed budget overview_final v3 as of 02242025.pdf\" class=\"document ext-pdf\">county manager's proposed fy 2026 budget - overview(pdf,&nbsp;758kb)",
+      "target=\"_self\" class=\"document ext-pdf\">fy 2026 proposed budget overview(pdf,&nbsp;537kb)",
+      "target=\"_self\" class=\"document ext-pdf\">infograf&iacute;a(pdf,&nbsp;592kb)",
+      "target=\"_self\" title=\"fy 2026 proposed budget - new updated 02262025.pdf\" class=\"document ext-pdf\">(pdf,&nbsp;27mb)",
+      "target=\"_self\" class=\"styled-button-calltoaction document ext-pdf\">view the complete fy 2026 budget engagement analysis(pdf,&nbsp;1mb)",
+      ">directed",
+      "target=\"_self\" class=\"document ext-pdf\">fy 2026 budget planning projections(pdf,&nbsp;2mb)"
+    ],
+    "new_url_patterns": [
+      "/files/sharedassets",
+      "/vsba/arlington",
+      "/countyboard/documents"
+    ]
+  }
+}

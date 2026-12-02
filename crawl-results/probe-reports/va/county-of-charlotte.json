@@ -1,0 +1,82 @@
+{
+  "entity": {
+    "name": "COUNTY OF CHARLOTTE",
+    "state": "VA",
+    "census_id": "176674"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Commissioner of Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Attractions",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Permits",
+      "type": "zoning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 2,
+    "by_category": {
+      "other": 2,
+      "zoning_permitting": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://www.charlottecountyva.gov/Document_Center/Government/Board of Supervisors/Charlotte 2025-2026 Strategic Plan FINAL.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_new\">Strategic Plan"
+    },
+    {
+      "url": "https://www.charlottecountyva.gov/Document_Center/Departments/Animal control/dog_license.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Dog License Application"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "historic attractions",
+      "zoning permits"
+    ],
+    "new_document_terms": [
+      "target=\"_new\">strategic plan"
+    ],
+    "new_url_patterns": [
+      "/document_center/government"
+    ]
+  }
+}

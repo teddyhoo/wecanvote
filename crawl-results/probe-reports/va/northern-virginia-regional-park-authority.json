@@ -1,0 +1,477 @@
+{
+  "entity": {
+    "name": "NORTHERN VIRGINIA REGIONAL PARK AUTHORITY",
+    "state": "VA",
+    "census_id": "183687"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Aldie Mill Historic Park",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Battle of Upperville | Goose Creek Historic Park",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Battle of Middleburg | Mt. Defiance Historic Park",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Carlyle House Historic Park",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Mt. Zion Historic Park",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Tinner Hill Historic Park",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Waterpark",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Atlantis Waterpark",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Great Waves Waterpark",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Ocean Dunes Waterpark",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Pirate's Cove Waterpark",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Volcano Island Waterpark",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Annual Waterpark Pass",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Waterpark Employment",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Submenu - Waterparks",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "February 24 2022 Strategic Planning Board Minutes",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "November 19 2020\u00a0NOVA Parks Audit Committee Meeting",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "volcanoislandwaterpark@nvrpa.org",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "oceanduneswaterpark@nvrpa.org",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Development",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2027 - FY 2031 Capital Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2026 - FY 2030 Capital Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2025 - FY 2029 Capital Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2024 - FY 2028 Capital Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2023 - FY 2027 Capital Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2022 - FY 2026 Capital Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2021 - FY 2025 Capital Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 2020 - FY 2024 Capital Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted FY2027 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted FY2026 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted FY2025 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted FY2024 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted FY2023 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted FY2022 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted FY2021 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted FY2020 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted FY2019 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted FY2018 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "http://foiacouncil.dls.virginia.gov/",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Capital Budgets",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Budgets",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 27,
+    "by_category": {
+      "budget_finance": 26,
+      "other": 5,
+      "annual_report": 3
+    },
+    "by_body": {
+      "Budget/Finance Section": 27
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2026-01/Annual%20Comprehensive%20Financial%20Report%20FY2025.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"Annual Comprehensive Financial Report FY2025.pdf\">Annual Comprehensive Financial Report FY2025"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2026-09/FY%202027%20-%20FY%202031%20Capital%20Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"FY 2027 - FY 2031 Capital Budget.pdf\">FY 2027 - FY 2031 Capital Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2026-04/FY%202026%20-%20FY%202030%20Capital%20Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"FY 2026 - FY 2030 Capital Budget.pdf\">FY 2026 - FY 2030 Capital Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2026-04/FY%202025%20-%20FY%202029%20Capital%20Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"FY 2025 - FY 2029 Capital Budget.pdf\">FY 2025 - FY 2029 Capital Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2026-04/FY%202024%20-%20FY%202028%20Capital%20Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"FY 2024 - FY 2028 Capital Budget.pdf\">FY 2024 - FY 2028 Capital Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2023-10/FY%202023-FY2027%20Capital%20Budget%20-%20Adopted.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"FY 2023-FY2027 Capital Budget - Adopted.pdf\">FY 2023 - FY 2027 Capital Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2023-10/FY%202022-FY%202026%20Capital%20Budget%20-%20Adopted.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"FY 2022-FY 2026 Capital Budget - Adopted.pdf\">FY 2022 - FY 2026 Capital Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/pdf/FY22-FY25%20Adopted%20and%20FY21%20Revised.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"FY22-FY25 Adopted and FY21 Revised.pdf\">FY 2021 - FY 2025 Capital Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/pdf/FY21-FY24%20Adopted%20and%20FY20%20Revised%20for%20Board%20Meeting%20-%20Sept.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"FY21-FY24 Adopted and FY20 Revised for Board Meeting - Sept.pdf\">FY 2020 - FY 2024 Capital Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2026-07/FY27%20Adopted%20Budget%20-%20FINAL_0.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"FY27 Adopted Budget - FINAL_0.pdf\">Adopted FY2027 Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2025-06/FY26%20Adopted%20Budget%20-%20Online.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"FY26 Adopted Budget - Online.pdf\">Adopted FY2026 Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2024-07/Adopted%20FY2025%20Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"Adopted FY2025 Budget.pdf\">Adopted FY2025 Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2023-08/FY24%20Adopted%20Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"FY24 Adopted Budget.pdf\">Adopted FY2024 Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2022-08/FY23%20Adopted%20Budget%20-%20Website_0.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"FY23 Adopted Budget - Website.pdf\">Adopted FY2023 Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2021-08/FY22%20Adopted%20Budget%20for%20GFOA%20-%20final.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"FY22 Adopted Budget for GFOA - final.pdf\">Adopted FY2022 Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/pdf/FY21%20Adopted%20Budget%20for%20website%20-%20FINAL.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"FY21 Adopted Budget for website - FINAL.pdf\">Adopted FY2021 Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/pdf/Adopted%20FY2020%20Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"Adopted FY2020 Budget.pdf\">Adopted FY2020 Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/pdf/FY%202019%20Budget%20for%20Website.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"FY 2019 Budget for Website.pdf\">Adopted FY2019 Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/pdf/FY2018%20Budget%20for%20website.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "type=\"application/pdf\" title=\"FY2018 Budget for website.pdf\">Adopted FY2018 Budget"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2026-01/2024%20Annual%20Financial%20Report_0.pdf",
+      "priority": 10,
+      "category": "other",
+      "title": "type=\"application/pdf\" title=\"2024 Annual Financial Report.pdf\">2024 Annual Financial Report"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2024-12/2023%20Annual%20Financial%20Report.pdf",
+      "priority": 10,
+      "category": "other",
+      "title": "type=\"application/pdf\" title=\"2023 Annual Financial Report.pdf\">2023 Annual Financial Report"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2024-01/2022%20Annual%20Financial%20Report_0.pdf",
+      "priority": 10,
+      "category": "other",
+      "title": "type=\"application/pdf\" title=\"2022 Annual Financial Report.pdf\">2022 Annual Financial Report"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/2023-01/2021%20Annual%20Financial%20Report.pdf",
+      "priority": 10,
+      "category": "other",
+      "title": "type=\"application/pdf\" title=\"2021 Annual Financial Report.pdf\">2021 Annual Financial Report"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/pdf/2020%20CAFR%20-%20NOVA%20Parks.pdf",
+      "priority": 10,
+      "category": "annual_report",
+      "title": "type=\"application/pdf\" title=\"2020 CAFR - NOVA Parks.pdf\">2020 Annual Financial Report"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/pdf/NOVA%20Parks%20CAFR%20-%202019_1.pdf",
+      "priority": 10,
+      "category": "annual_report",
+      "title": "type=\"application/pdf\" title=\"NOVA Parks CAFR - 2019.pdf\">2019 Annual Financial Report"
+    },
+    {
+      "url": "http://www.nvrpa.org/sites/default/files/pdf/Final%20CAFR%20FY18_0.pdf",
+      "priority": 10,
+      "category": "annual_report",
+      "title": "type=\"application/pdf\" title=\"Final CAFR FY18.pdf\">2018 Annual Financial Report"
+    },
+    {
+      "url": "https://foiacouncil.dls.virginia.gov/2026Law.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">2026 FOIA"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "browse all events",
+      "about nova parks",
+      "board/staff",
+      "announcements & financials",
+      "parks - fountainhead - through dec. 6: partial boardwalk closure due to construction."
+    ],
+    "new_body_names": [
+      "aldie mill historic park",
+      "battle of upperville | goose creek historic park",
+      "battle of middleburg | mt. defiance historic park",
+      "carlyle house historic park",
+      "mt. zion historic park",
+      "tinner hill historic park",
+      "atlantis waterpark",
+      "great waves waterpark",
+      "ocean dunes waterpark",
+      "pirate's cove waterpark",
+      "volcano island waterpark",
+      "annual waterpark pass",
+      "waterpark employment",
+      "submenu - waterparks",
+      "february 24 2022 strategic planning board minutes",
+      "november 19 2020\u00a0nova parks audit committee meeting",
+      "volcanoislandwaterpark@nvrpa.org",
+      "oceanduneswaterpark@nvrpa.org",
+      "planning & development",
+      "fy 2027 - fy 2031 capital budget",
+      "fy 2026 - fy 2030 capital budget",
+      "fy 2025 - fy 2029 capital budget",
+      "fy 2024 - fy 2028 capital budget",
+      "fy 2023 - fy 2027 capital budget",
+      "fy 2022 - fy 2026 capital budget",
+      "fy 2021 - fy 2025 capital budget",
+      "fy 2020 - fy 2024 capital budget",
+      "adopted fy2027 budget",
+      "adopted fy2026 budget",
+      "adopted fy2025 budget",
+      "adopted fy2024 budget",
+      "adopted fy2023 budget",
+      "adopted fy2022 budget",
+      "adopted fy2021 budget",
+      "adopted fy2020 budget",
+      "adopted fy2019 budget",
+      "adopted fy2018 budget",
+      "http://foiacouncil.dls.virginia.gov/",
+      "adopted capital budgets",
+      "adopted budgets"
+    ],
+    "new_document_terms": [
+      "type=\"application/pdf\" title=\"annual comprehensive financial report fy2025.pdf\">annual comprehensive financial report fy2025",
+      "type=\"application/pdf\" title=\"fy 2027 - fy 2031 capital budget.pdf\">fy 2027 - fy 2031 capital budget",
+      "type=\"application/pdf\" title=\"fy 2026 - fy 2030 capital budget.pdf\">fy 2026 - fy 2030 capital budget",
+      "type=\"application/pdf\" title=\"fy 2025 - fy 2029 capital budget.pdf\">fy 2025 - fy 2029 capital budget",
+      "type=\"application/pdf\" title=\"fy 2024 - fy 2028 capital budget.pdf\">fy 2024 - fy 2028 capital budget",
+      "type=\"application/pdf\" title=\"fy 2023-fy2027 capital budget - adopted.pdf\">fy 2023 - fy 2027 capital budget",
+      "type=\"application/pdf\" title=\"fy 2022-fy 2026 capital budget - adopted.pdf\">fy 2022 - fy 2026 capital budget",
+      "type=\"application/pdf\" title=\"fy22-fy25 adopted and fy21 revised.pdf\">fy 2021 - fy 2025 capital budget",
+      "type=\"application/pdf\" title=\"fy21-fy24 adopted and fy20 revised for board meeting - sept.pdf\">fy 2020 - fy 2024 capital budget",
+      "type=\"application/pdf\" title=\"fy27 adopted budget - final_0.pdf\">adopted fy2027 budget",
+      "type=\"application/pdf\" title=\"fy26 adopted budget - online.pdf\">adopted fy2026 budget",
+      "type=\"application/pdf\" title=\"adopted fy2025 budget.pdf\">adopted fy2025 budget",
+      "type=\"application/pdf\" title=\"fy24 adopted budget.pdf\">adopted fy2024 budget",
+      "type=\"application/pdf\" title=\"fy23 adopted budget - website.pdf\">adopted fy2023 budget",
+      "type=\"application/pdf\" title=\"fy22 adopted budget for gfoa - final.pdf\">adopted fy2022 budget",
+      "type=\"application/pdf\" title=\"fy21 adopted budget for website - final.pdf\">adopted fy2021 budget",
+      "type=\"application/pdf\" title=\"adopted fy2020 budget.pdf\">adopted fy2020 budget",
+      "type=\"application/pdf\" title=\"fy 2019 budget for website.pdf\">adopted fy2019 budget",
+      "type=\"application/pdf\" title=\"fy2018 budget for website.pdf\">adopted fy2018 budget",
+      "type=\"application/pdf\" title=\"2024 annual financial report.pdf\">2024 annual financial report",
+      "type=\"application/pdf\" title=\"2023 annual financial report.pdf\">2023 annual financial report",
+      "type=\"application/pdf\" title=\"2022 annual financial report.pdf\">2022 annual financial report",
+      "type=\"application/pdf\" title=\"2021 annual financial report.pdf\">2021 annual financial report",
+      "type=\"application/pdf\" title=\"2020 cafr - nova parks.pdf\">2020 annual financial report",
+      "type=\"application/pdf\" title=\"nova parks cafr - 2019.pdf\">2019 annual financial report",
+      "type=\"application/pdf\" title=\"final cafr fy18.pdf\">2018 annual financial report"
+    ],
+    "new_url_patterns": []
+  }
+}

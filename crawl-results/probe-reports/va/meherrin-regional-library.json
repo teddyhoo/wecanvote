@@ -1,0 +1,42 @@
+{
+  "entity": {
+    "name": "MEHERRIN REGIONAL LIBRARY",
+    "state": "VA",
+    "census_id": "158701"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Library Board of Trustees",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Meherrin Regional Library 2025 Audit Disclosure",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "calendars",
+      "richardson memorial library calendar",
+      "about the library",
+      "library board of trustees"
+    ],
+    "new_body_names": [
+      "library board of trustees",
+      "meherrin regional library 2025 audit disclosure"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

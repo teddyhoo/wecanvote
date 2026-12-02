@@ -1,0 +1,392 @@
+{
+  "entity": {
+    "name": "COUNTY OF BUCKINGHAM",
+    "state": "VA",
+    "census_id": "136004"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Proposed Budget 2026-2027",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Budget 2025-2026",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Previous Year Adopted Budgets",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning/Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission By-Laws",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Buckingham",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Permits and Forms",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Packet/Minutes",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Buckingham County Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Member List",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Permit Application",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "2022 - 2023 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Budgets",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 37,
+    "by_category": {
+      "zoning_permitting": 9,
+      "ordinance": 3,
+      "budget_finance": 22,
+      "other": 6,
+      "department": 12
+    },
+    "by_body": {
+      "Budget/Finance Section": 29
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.buckinghamcountyva.org/administration/Document_Center/Departments/Finance/Proposed Budget 2026-2027.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Proposed Budget 2026-2027"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/administration/Document_Center/Departments/Finance/Tax rate tables pdf.pdf",
+      "priority": 10,
+      "category": "other",
+      "title": "target=\"_new\">Sample Rate Comparison 2026-2027"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/administration/Document_Center/Departments/Finance/ADOPTED BUDGET  2025-2026.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Adopted Budget 2025-2026"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Finance/Proposed Budget 2026-2027.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Proposed Budget 2026-2027"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Finance/Tax rate tables pdf.pdf",
+      "priority": 10,
+      "category": "other",
+      "title": "target=\"_new\">Sample Rate Comparison 2026-2027"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Finance/ADOPTED BUDGET  2025-2026.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Adopted Budget 2025-2026"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Finance/Adopted Budgets/2022-2023 adopted budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" >2022 - 2023 Adopted Budget"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Finance/Adopted Budgets/ADOPTED BUDGET  2026-2027.pdf?t=202607211410290",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 26-27 Budget"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Finance/Adopted Budgets/ADOPTED  BUDGET  2025-2026.pdf?t=202607211409240",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 25-26 Budget"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Finance/Adopted Budgets/ADOPTED BUDGET  2024-2025.pdf?t=202607211408140",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 24-25 Budget"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Finance/Adopted Budgets/ADOPTED BUDGET  FINAL 2023-2024.pdf?t=202607211407080",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 23-24 Budget"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Finance/Adopted Budgets/2022-2023 adopted budget.pdf?t=202607211406100",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 22-23 Budget"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Finance/Adopted Budgets/Adopted 21-22 Budger.pdf?t=202104270848160",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 21-22 Budget"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Finance/Adopted Budgets/ADOPTED BUDGET  2020-2021.pdf?t=202103250924490",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 20-21 Budget"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Finance/Adopted Budgets/Budget 2019-2020.pdf?t=202102191350390",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 19-20 Budget"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Finance/Adopted Budgets/adopted budget 2018-2019.pdf?t=202102191350390",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 18-19 Budget"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Finance/Adopted Budgets/Budget 2017-2018.pdf?t=202102191350390",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 17-18 Budget"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Finance/Adopted Budgets/Adopted BUDGET  2016-2017.pdf?t=202102191350390",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 16-17 Budget"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Finance/Adopted Budgets/Adopted BUDGET  2015-2016.pdf?t=202102191350390",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 15-16 Budget"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/Document_Center/Departments/Finance/Proposed Budget 2026-2027.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Proposed Budget 2026-2027"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/Document_Center/Departments/Finance/Tax rate tables pdf.pdf",
+      "priority": 10,
+      "category": "other",
+      "title": "target=\"_new\">Sample Rate Comparison 2026-2027"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/Document_Center/Departments/Finance/ADOPTED BUDGET  2025-2026.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Adopted Budget 2025-2026"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/administration/Document_Center/Board of Zoning Appeals list & terms 2024.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Board of Zoning Appeals"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/administration/Document_Center/Departments/Zoning Planning/Buckingham County Comprehensive Plan 6222026.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Comprehensive Plan"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/administration/Document_Center/Departments/Zoning Planning/Buckingham County Ordinanances 1.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">County Ordinances"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Board of Zoning Appeals list & terms 2024.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Board of Zoning Appeals"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Zoning Planning/Buckingham County Comprehensive Plan 6222026.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Comprehensive Plan"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Zoning Planning/Buckingham County Ordinanances 1.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">County Ordinances"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/Document_Center/Board of Zoning Appeals list & terms 2024.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Board of Zoning Appeals"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/Document_Center/Departments/Zoning Planning/Buckingham County Comprehensive Plan 6222026.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Comprehensive Plan"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/Document_Center/Departments/Zoning Planning/Buckingham County Ordinanances 1.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">County Ordinances"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/administration/Document_Center/Departments/Building Inspections/Building Permit Ordinance -- 7-1-2009.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": "target=\"_new\">County Building Ordinances"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Departments/Building Inspections/Building Permit Ordinance -- 7-1-2009.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": "target=\"_new\">County Building Ordinances"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/Document_Center/Departments/Building Inspections/Building Permit Ordinance -- 7-1-2009.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": "target=\"_new\">County Building Ordinances"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/administration/Document_Center/Community/Buckingham Demographics2014.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Virginia Demographic"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/departments/finance/Document_Center/Community/Buckingham Demographics2014.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Virginia Demographic"
+    },
+    {
+      "url": "http://www.buckinghamcountyva.org/Document_Center/Community/Buckingham Demographics2014.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Virginia Demographic"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "county building ordinances",
+      "proposed budget 2026-2027",
+      "adopted budget 2025-2026",
+      "previous year adopted budgets",
+      "county ordinances",
+      "planning commission by-laws",
+      "recycling/solid waste",
+      "board agenda/minutes/youtube",
+      "see all events"
+    ],
+    "new_body_names": [
+      "proposed budget 2026-2027",
+      "adopted budget 2025-2026",
+      "previous year adopted budgets",
+      "zoning/planning",
+      "planning commission by-laws",
+      "historic buckingham",
+      "planning permits and forms",
+      "planning commission packet/minutes",
+      "buckingham county planning commission",
+      "planning commission member list",
+      "zoning permit application",
+      "2022 - 2023 adopted budget"
+    ],
+    "new_document_terms": [
+      "target=\"_new\">board of zoning appeals",
+      "target=\"_new\">proposed budget 2026-2027",
+      "target=\"_new\">sample rate comparison 2026-2027",
+      "target=\"_new\">adopted budget 2025-2026",
+      "target=\"_new\">comprehensive plan",
+      "target=\"_new\">county ordinances",
+      "target=\"_blank\" >2022 - 2023 adopted budget",
+      "target=\"_blank\">fy 26-27 budget",
+      "target=\"_blank\">fy 25-26 budget",
+      "target=\"_blank\">fy 24-25 budget",
+      "target=\"_blank\">fy 23-24 budget",
+      "target=\"_blank\">fy 22-23 budget",
+      "target=\"_blank\">fy 21-22 budget",
+      "target=\"_blank\">fy 20-21 budget",
+      "target=\"_blank\">fy 19-20 budget",
+      "target=\"_blank\">fy 18-19 budget",
+      "target=\"_blank\">fy 17-18 budget",
+      "target=\"_blank\">fy 16-17 budget",
+      "target=\"_blank\">fy 15-16 budget"
+    ],
+    "new_url_patterns": [
+      "/administration/document_center",
+      "/departments/finance",
+      "/document_center/departments"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "entity": {
+    "name": "TOWN OF ONLEY",
+    "state": "VA",
+    "census_id": "136021"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Mayor, Town Council and Staff",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "foiacouncil@dls.virginia.gov",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 6,
+    "by_category": {
+      "other": 6
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://townofonley.org/wp-content/uploads/2026/11/20261117140915.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">20261117140915"
+    },
+    {
+      "url": "https://townofonley.org/wp-content/uploads/2026/11/20261117140504.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">20261117140504"
+    },
+    {
+      "url": "https://townofonley.org/wp-content/uploads/2026/10/20261023112707.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">20261023112707"
+    },
+    {
+      "url": "https://townofonley.org/wp-content/uploads/2025/06/20250609133515.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">20250609133515"
+    },
+    {
+      "url": "https://townofonley.org/wp-content/uploads/2025/01/20250115160145.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">20250115160145"
+    },
+    {
+      "url": "https://townofonley.org/wp-content/uploads/2024/11/20241108095752.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">20241108095752"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "mayor, town council and staff"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

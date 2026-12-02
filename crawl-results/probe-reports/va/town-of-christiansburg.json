@@ -1,0 +1,97 @@
+{
+  "entity": {
+    "name": "TOWN OF CHRISTIANSBURG",
+    "state": "VA",
+    "census_id": "176743"
+  },
+  "platforms_detected": [
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Town of Christiansburg Accepting Applications for a New Board of Zoning Appeals Member",
+      "type": "zoning",
+      "meetings_found": 5
+    },
+    {
+      "name": "Regular Town Council Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Council Meeting Videos",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Pay Utility Bill Easily pay online.",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 39
+    },
+    {
+      "name": "Town Council Work Session (standing)",
+      "type": "council",
+      "meetings_found": 38
+    },
+    {
+      "name": "Cancelled: Regular Town Council Meeting on Dec. 22, 2026",
+      "type": "council",
+      "meetings_found": 6
+    },
+    {
+      "name": "Planning and Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Stormwater",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "loose leaf collection",
+      "aquatic advisory board",
+      "bikeway walkway committee",
+      "parks & recreation advisory commission meeting",
+      "regular town council meeting",
+      "council meeting videos",
+      "pay taxes easily pay online.",
+      "agendas & minutes learn more about what's happening in town.",
+      "reports & publications the latest out of town hall."
+    ],
+    "new_body_names": [
+      "town of christiansburg accepting applications for a new board of zoning appeals member",
+      "regular town council meeting",
+      "council meeting videos",
+      "pay utility bill easily pay online.",
+      "town council work session (standing)",
+      "cancelled: regular town council meeting on dec. 22, 2026"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

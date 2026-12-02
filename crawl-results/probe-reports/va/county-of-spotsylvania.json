@@ -1,0 +1,321 @@
+{
+  "entity": {
+    "name": "COUNTY OF SPOTSYLVANIA",
+    "state": "VA",
+    "census_id": "114530"
+  },
+  "platforms_detected": [
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Water & Sewer Start & Stop Service",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "BOIL WATER NOTICE LIFTED",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Meter Performance Notice",
+      "type": "utility",
+      "meetings_found": 4
+    },
+    {
+      "name": "DECOMMISSIONED FMC PLANT PROTECTS WATERWAYS, MOVES SPOTSYLVANIA FORWARD",
+      "type": "utility",
+      "meetings_found": 4
+    },
+    {
+      "name": "COMMISSIONER OF REVENUE DEBORAH WILLIAMS PASSES AWAY AT 74",
+      "type": "council",
+      "meetings_found": 4
+    },
+    {
+      "name": "NEW SPEEDING ENFORCEMENT PROGRAM TO IMPROVE SAFETY IN SCHOOL ZONES",
+      "type": "zoning",
+      "meetings_found": 6
+    },
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Planning Commission Meeting Read On",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Meeting Read On",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Building Code Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 6
+    },
+    {
+      "name": "Extension Leadership Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance Committee",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fredericksburg Area Metro Planning Organization",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Preservation Commission",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Matta River Community Development Authority",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Rivanna-Rappahannock EMS Council Advisory Committee",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Public Comment Sign Up Form",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "BZA Cases",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Roster",
+      "type": "zoning",
+      "meetings_found": 5
+    },
+    {
+      "name": "Board of Zoning Appeals Agendas",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Overlay District Ordinance",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Bylaws",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Zoning Ordinance",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Rezoning Packet",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors' Recommended Standards for Data Center Development",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Rezoning Cases",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Rezoning",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Rezoning Forms",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Long Range Planning",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Fort Walker Joint Land Use Study (PDF)",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Division",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Overlay Districts",
+      "type": "zoning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Zoning Complaints",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Confirmations & Determinations",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Landscaping Bond Agreement Forms",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Office",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Berkley Group DRAFT Zoning Ordinance Update",
+      "type": "zoning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Water",
+      "type": "utility",
+      "meetings_found": 10
+    },
+    {
+      "name": "Real Estate & Housing Market Data",
+      "type": "housing",
+      "meetings_found": 10
+    },
+    {
+      "name": "Budget & Grants",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Museum - Historical Articles",
+      "type": "historic",
+      "meetings_found": 16
+    },
+    {
+      "name": "Mueller Systems Solid State Register\u2122 (SSR)\u2122 Water Meter Performance Notice",
+      "type": "utility",
+      "meetings_found": 16
+    },
+    {
+      "name": "Monitor Your Water Usage",
+      "type": "utility",
+      "meetings_found": 16
+    },
+    {
+      "name": "https://www.spotsylvania.va.us/3066/School-Zone-Speed-Camera-Tickets",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Virginia State Code \u00a7 46.2-882.1 \u2013 Photo Speed Monitoring in School Zones",
+      "type": "zoning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "boards & commissions meetings & agendas",
+      "solid waste centers locations & hours",
+      "data centers frequently asked questions",
+      "transportation committee meeting",
+      "parks & recreation commission meeting",
+      "christmas eve",
+      "christmas day",
+      "about spotsy",
+      "employee links"
+    ],
+    "new_body_names": [
+      "water & sewer start & stop service",
+      "boil water notice lifted",
+      "water meter performance notice",
+      "decommissioned fmc plant protects waterways, moves spotsylvania forward",
+      "commissioner of revenue deborah williams passes away at 74",
+      "new speeding enforcement program to improve safety in school zones",
+      "planning commission meeting read on",
+      "extension leadership council",
+      "fredericksburg area metro planning organization",
+      "matta river community development authority",
+      "rivanna-rappahannock ems council advisory committee",
+      "board of supervisors public comment sign up form",
+      "bza cases",
+      "board of zoning appeals roster",
+      "historic overlay district ordinance",
+      "planning commission bylaws",
+      "rezoning packet",
+      "board of supervisors' recommended standards for data center development",
+      "rezoning cases",
+      "rezoning forms",
+      "fort walker joint land use study (pdf)",
+      "zoning division",
+      "zoning overlay districts",
+      "zoning complaints",
+      "zoning confirmations & determinations",
+      "zoning landscaping bond agreement forms",
+      "planning office",
+      "berkley group draft zoning ordinance update",
+      "real estate & housing market data",
+      "budget & grants",
+      "museum - historical articles",
+      "mueller systems solid state register\u2122 (ssr)\u2122 water meter performance notice",
+      "monitor your water usage",
+      "https://www.spotsylvania.va.us/3066/school-zone-speed-camera-tickets",
+      "virginia state code \u00a7 46.2-882.1 \u2013 photo speed monitoring in school zones"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

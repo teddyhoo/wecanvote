@@ -1,0 +1,64 @@
+{
+  "entity": {
+    "name": "SHENANDOAH VALLEY SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "136077"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Clean Water Farm Award",
+      "type": "utility",
+      "meetings_found": 5
+    },
+    {
+      "name": "Virginia Association of Soil and Water Conservation Districts",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Pure Water Forum",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historical Information about Conservation Districts",
+      "type": "historic",
+      "meetings_found": 5
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 2,
+    "by_category": {
+      "other": 1,
+      "annual_report": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://svswcd.org/wp-content/uploads/2024/12/Annual-Report-2023-2024.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" rel=\"noopener\">2023-2024 Annual Report"
+    },
+    {
+      "url": "https://svswcd.org/wp-content/uploads/2023/09/SVSWCD-Strategic-Plan-2023-2027.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" rel=\"noopener noreferrer\">Strategic Plan"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "clean water farm award",
+      "pure water forum",
+      "historical information about conservation districts"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

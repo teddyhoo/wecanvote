@@ -4,23 +4,292 @@
     "state": "VA",
     "census_id": "202751"
   },
-  "platforms_detected": [],
+  "platforms_detected": [
+    "Municode",
+    "GovQA",
+    "Accela",
+    "socrata",
+    "municode",
+    "arcgis_hub",
+    "govqa",
+    "generic"
+  ],
   "governing_bodies_found": [
+    {
+      "name": "City Council Document Archive",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Councilmember Henley to Host District 2 Community Meeting Dec. 3",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Awareness Calendars Available for the New Year",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Five-Year Forecast Provides Early Look at Upcoming Budget Needs",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Housing Matters: New Affordable Housing for Seniors Opens in Virginia Beach",
+      "type": "housing",
+      "meetings_found": 0
+    },
     {
       "name": "City Council",
       "type": "council",
       "meetings_found": 0
+    },
+    {
+      "name": "How Council Voted",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "HUBZone Determination",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Carolinas-Virginia Minority Supplier Diversity Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Design Review Committee (PDRC) 3+ Planning Commission Members",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "City Council Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Zoning Appeals (BZA) Informal Session",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals (BZA) Formal Hearing",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Preservation Commission",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "First Precinct Citizens Advisory Committee Meeting 3+ City Council Members",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Site Visits",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Green Ribbon Committee Southern Watershed Symposium Subcommittee",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "56th Annual Service Awards Ceremony 3+ City Council Members",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "*Canceled* Parks & Recreation Commission 3+ Planning Commission Members",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Audit Committee",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "District 2 Community Meeting Hosted by Councilmember Barbara Henley 3+ Planning Commission Members",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Housing Advisory Board 3+ Housing Advisory Board Members",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Virginia Beach Development Authority 3+ City Council Members 3+ Planning Commission Members",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Informal Briefing",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Formal Hearing",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Preservation Committee Student Leaders' Committee",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "VBCDC Board Meeting 3+ Virginia Beach Community Development Corporation Members",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Flood Prevention Bond Referendum Oversight Board 3+ City Council Members",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Minority Business Council (MBC)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Cannabis Advisory Task Force 3+ City Council Members 3+ Planning Commission Members",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historical Review Board",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chesapeake Bay Preservation Area Board Informal Hearing",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chesapeake Bay Preservation Area Board Public Hearing",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Preservation Commission Executive Committee",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Member Events",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Housing",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Senior Housing and Resource Guide",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Stormwater Solutions Proposal",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Department Process Facilitation",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Electrician",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Electrician Opportunity",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "VB City Council Members",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "2028 Water Awareness Calendar Contest",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Virginia Beach Confirms City Has No Lead Water Service Lines",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Awareness Calendar Contest Winners Honored",
+      "type": "utility",
+      "meetings_found": 0
     }
   ],
   "document_inventory": {
-    "total_documents": 0,
-    "by_category": {},
-    "by_body": {}
+    "total_documents": 2,
+    "by_category": {
+      "other": 2
+    },
+    "by_body": {
+      "Budget/Finance Section": 2
+    }
   },
-  "download_queue": [],
+  "download_queue": [
+    {
+      "url": "https://virginia-beach-departments-docs.s3.amazonaws.com/city/Careers/Work-Life-by-the-Numbers.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">\n\t\t\t\t\t\t\t\t\t\t\t    Work Life by the Numbers"
+    },
+    {
+      "url": "https://virginia-beach-departments-docs.s3.amazonaws.com/city/Careers/Full-time-Employee-Benefits.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">\n\t\t\t\t\t\t\t\t\t\t\t    Full Time Benefits"
+    }
+  ],
   "vocabulary_contributions": {
     "new_nav_patterns": [],
-    "new_body_names": [],
+    "new_body_names": [
+      "housing advisory board 3+ housing advisory board members",
+      "historic preservation committee student leaders' committee",
+      "historic preservation commission executive committee",
+      "vb city council members",
+      "2028 water awareness calendar contest",
+      "virginia beach confirms city has no lead water service lines",
+      "water awareness calendar contest winners honored"
+    ],
     "new_document_terms": [],
     "new_url_patterns": []
   }

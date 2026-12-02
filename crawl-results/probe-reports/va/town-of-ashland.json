@@ -1,0 +1,118 @@
+{
+  "entity": {
+    "name": "TOWN OF ASHLAND",
+    "state": "VA",
+    "census_id": "209697"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Town Council Learn More",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Development Learn More",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning and Community Development",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Ashland Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budgets",
+      "type": "budget",
+      "meetings_found": 14
+    },
+    {
+      "name": "How do I participate at a Town Council meeting?",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Current Council Members",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Member Ms. Anita Barnhart",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Member Ms. Pamela Sopall",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Member Mr. Drew Molloy",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic District Update",
+      "type": "historic",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "town council learn more",
+      "plans & performance learn more",
+      "police department learn more",
+      "planning & development learn more",
+      "parks & recreation committee",
+      "discover more events",
+      "public hearing, december 1, 2026 at 6:30pm regarding ord2026-16 fire protection",
+      "public hearings on november 17, 2026 at 6:30pm"
+    ],
+    "new_body_names": [
+      "town council learn more",
+      "planning & development learn more",
+      "ashland town council",
+      "how do i participate at a town council meeting?",
+      "current council members",
+      "council member ms. anita barnhart",
+      "council member ms. pamela sopall",
+      "council member mr. drew molloy",
+      "historic district update"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,462 @@
+{
+  "entity": {
+    "name": "CENTRAL VIRGINIA WASTE MANAGEMENT AUTHORITY",
+    "state": "VA",
+    "census_id": "114595"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "City Council",
+      "type": "council",
+      "meetings_found": 44
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 71,
+    "by_category": {
+      "other": 36,
+      "meeting_minutes": 30,
+      "agenda": 5
+    },
+    "by_body": {
+      "City Council": 68
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/02/Signed_011725_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_011725_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/04/Signed_0225_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_0225_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/04/Signed_032125_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_032125_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/06/Signed_041825_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_041825_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/06/Signed_051625_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_051625_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/10/Signed_062025_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_062025_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/10/Signed_091925_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_091925_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/12/Signed_101625_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_101625_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/12/Signed_112125_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_112125_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2026/01/Signed_121225_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_121225_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2024/05/Signed_032024_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_032024_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2024/05/Signed_041924_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_041924_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2024/09/Signed_052024_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_052024_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2024/09/Signed_062024_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_062024_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2023/05/Signed_031723_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_031723_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2023/05/Signed_042123_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_042123_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2023/06/Signed_051923_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_051923_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2023/09/Signed_061623_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_061623_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2022/05/Signed_031822_Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_031822_Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2022/06/Signed-202204-April-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed-202204-April-Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2022/08/Signed_052022-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed_052022-Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2021/08/Signed-May-2021-Board-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed-May-2021-Board-Minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2021/12/Signed-202106-June-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed-202106-June-Minutes.pdf"
+    },
+    {
+      "url": "http://cvwma.com/wp-content/uploads/2019/07/201904-Signed-April-2019-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "201904-Signed-April-2019-Minutes.pdf"
+    },
+    {
+      "url": "http://cvwma.com/wp-content/uploads/2019/07/201905-Signed-May-2019-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "201905-Signed-May-2019-Minutes.pdf"
+    },
+    {
+      "url": "http://cvwma.com/wp-content/uploads/2018/07/Signed-201804-April-2018-Board-Meeting-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed-201804-April-2018-Board-Meeting-Minutes.pdf"
+    },
+    {
+      "url": "http://cvwma.com/wp-content/uploads/2018/07/Signed-May-2018-Minutes-1.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Signed-May-2018-Minutes-1.pdf"
+    },
+    {
+      "url": "http://cvwma.com/wp-content/uploads/2018/08/201806-Signed-June-2018-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "201806-Signed-June-2018-Minutes.pdf"
+    },
+    {
+      "url": "http://cvwma.com/wp-content/uploads/2013/06/Apr-21-approved-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Apr-21-approved-minutes.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2022/03/202203-March-Exec-Comm-Agenda-2022.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "202203-March-Exec-Comm-Agenda-2022.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2022/03/202204-April-Exec-Comm-Agenda-2022.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "202204-April-Exec-Comm-Agenda-2022.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2022/05/202205-May-Exec-Comm-Agenda-2022.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "202205-May-Exec-Comm-Agenda-2022.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2022/06/202206-June-Exec-Comm-Agenda-2022.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "202206-June-Exec-Comm-Agenda-2022.pdf"
+    },
+    {
+      "url": "http://cvwma.com/wp-content/uploads/2019/09/Agenda-10-3-19.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-10-3-19.pdf"
+    },
+    {
+      "url": "http://cvwma.com/wp-content/uploads/2019/10/CEAC-Minutes-10-03-19.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "CEAC-Minutes-10-03-19.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/01/202501-January-2025-Board-Package.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "202501-January-2025-Board-Package.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/02/2025-February-Board-Package-.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025-February-Board-Package-.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/03/2025-March-Board-Package-.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025-March-Board-Package-.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/04/2025-April-Board-Package-.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025-April-Board-Package-.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/05/2025-May-Board-Package-.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025-May-Board-Package-.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/06/2025-June-Board-Package-.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025-June-Board-Package-.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/08/2025-August-Board-Package-.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025-August-Board-Package-.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/09/2025-September-Board-Package-.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025-September-Board-Package-.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/10/2025-October-Board-Package-.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025-October-Board-Package-.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/11/2025-November-Board-Package-.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025-November-Board-Package-.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/12/2025-December-Board-Package-.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025-December-Board-Package-.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2024/03/2024-March-Board-Package.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024-March-Board-Package.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2024/04/2024-April-Board-Package.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024-April-Board-Package.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2024/05/2024-May-Board-Package.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2024-May-Board-Package.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2024/06/202406-June-2024-Board-Package.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "202406-June-2024-Board-Package.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2023/03/202303-March-2023-Board-Package.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "202303-March-2023-Board-Package.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2023/04/202304-April-2023-Board-Package-1.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "202304-April-2023-Board-Package-1.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2023/05/202305-May-2023-Board-Package.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "202305-May-2023-Board-Package.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2023/06/202306-June-2023-Board-Package.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "202306-June-2023-Board-Package.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2022/03/202203-March-2022-Board-Package.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "202203-March-2022-Board-Package.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2022/04/202204-April-2022-Board-Package_rev.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "202204-April-2022-Board-Package_rev.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2022/05/202205-May-2022-Board-Package.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "202205-May-2022-Board-Package.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2022/06/202206-June-2022-Board-Package.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "202206-June-2022-Board-Package.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2022/10/Signed_062022.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Signed_062022.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2021/05/202105-May-2021-Board-Package-1.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "202105-May-2021-Board-Package-1.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2021/06/202106-June-2021-Board-Package.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "202106-June-2021-Board-Package.pdf"
+    },
+    {
+      "url": "http://cvwma.com/wp-content/uploads/2020/05/202005-May-15-Board-Package-2020.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "202005-May-15-Board-Package-2020.pdf"
+    },
+    {
+      "url": "http://cvwma.com/wp-content/uploads/2019/05/201905-May-17-Board-Package-2019.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "201905-May-17-Board-Package-2019.pdf"
+    },
+    {
+      "url": "http://cvwma.com/wp-content/uploads/2019/06/201906-June-21-Board-Package-2019.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "201906-June-21-Board-Package-2019.pdf"
+    },
+    {
+      "url": "http://cvwma.com/wp-content/uploads/2018/05/May-18-Board-Package-2018.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "May-18-Board-Package-2018.pdf"
+    },
+    {
+      "url": "http://cvwma.com/wp-content/uploads/2018/06/June-15-Board-Package-2018.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "June-15-Board-Package-2018.pdf"
+    },
+    {
+      "url": "http://cvwma.com/wp-content/uploads/2013/06/May-19-Board-Package.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "May-19-Board-Package.pdf"
+    },
+    {
+      "url": "http://cvwma.com/wp-content/uploads/2019/10/Summary-10-03-2019-CEAC-PP.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Summary-10-03-2019-CEAC-PP.pdf"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2026/11/CVWMA-All-Accepted-List-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"btn\">Download Visual Guide"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2026/07/Know-Your-Knows-Handout-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"btn\">Download Visual Guide"
+    },
+    {
+      "url": "https://cvwma.com/wp-content/uploads/2025/12/CVWMA_2026-Curbside_Calendar-GEN_WEB.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Recycling Collection Schedule"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

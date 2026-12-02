@@ -1,0 +1,212 @@
+{
+  "entity": {
+    "name": "PITTSYLVANIA SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "136074"
+  },
+  "platforms_detected": [
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Virginia Association of Soil and Water Conservation Districts",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Meaningful Watershed Educational Experience",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Legislative Issues",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Contact Your Legislator",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Foundation Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Association Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2026 Draft Legislative Agenda",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Federal Legislative Report",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Draft Legislative Agenda",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "2025 Draft Legislative Agenda",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Utility Scale Solar Policy Revisions",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Legislative Agenda -Solar Policy Presentation",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Association Budget Report",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Foundation Budget Report]",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2023 Draft Legislative Agenda",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Legislative Committee Federal Report",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Foundation Education Program (YCC, YCLI & Envirothon) Budget Info",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Legislative Committee: Federal Report",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "2023 State Legislative Agenda Draft",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Legislative Committee: Policy Book",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Legislative Committee: Plan of Work",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Headwaters Organizational Study Request",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Foundation Budget Report",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "VCAP Budget Report",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Who\u2019s Your Legislator",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "2026 Legislative Agenda",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Who\u2019s My Legislator",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "proposed state budget released on December 17, 2025",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Amendments (updated 2.25.26)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2013 Virginia Soil & Water Conservation District Funding Study",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Va. Division of Legislative Services",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "assn board meetings",
+      "2026 annual meeting",
+      "legislative issues"
+    ],
+    "new_body_names": [
+      "foundation budget",
+      "association budget",
+      "2026 draft legislative agenda",
+      "federal legislative report",
+      "draft legislative agenda",
+      "2025 draft legislative agenda",
+      "utility scale solar policy revisions",
+      "legislative agenda -solar policy presentation",
+      "association budget report",
+      "foundation budget report]",
+      "2023 draft legislative agenda",
+      "legislative committee federal report",
+      "foundation education program (ycc, ycli & envirothon) budget info",
+      "legislative committee: federal report",
+      "2023 state legislative agenda draft",
+      "legislative committee: policy book",
+      "legislative committee: plan of work",
+      "headwaters organizational study request",
+      "foundation budget report",
+      "vcap budget report",
+      "who\u2019s your legislator",
+      "2026 legislative agenda",
+      "who\u2019s my legislator",
+      "proposed state budget released on december 17, 2025",
+      "budget amendments (updated 2.25.26)",
+      "2013 virginia soil & water conservation district funding study",
+      "va. division of legislative services"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

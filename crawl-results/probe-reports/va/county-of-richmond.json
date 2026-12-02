@@ -1,0 +1,1537 @@
+{
+  "entity": {
+    "name": "COUNTY OF RICHMOND",
+    "state": "VA",
+    "census_id": "176695"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Trustees of the Richmond County Public Library",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Home",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Members",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Minutes",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Public Notices",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Home",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Members",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Minutes",
+      "type": "planning",
+      "meetings_found": 4
+    },
+    {
+      "name": "Planning Commission By-Laws & Ordinances",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Public Notices",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "School Board",
+      "type": "school",
+      "meetings_found": 0
+    },
+    {
+      "name": "School Board Home",
+      "type": "school",
+      "meetings_found": 0
+    },
+    {
+      "name": "School Board Members",
+      "type": "school",
+      "meetings_found": 0
+    },
+    {
+      "name": "School Board Meeting Dates",
+      "type": "school",
+      "meetings_found": 13
+    },
+    {
+      "name": "Finance/Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance/Budget Home",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Annual Budgets",
+      "type": "budget",
+      "meetings_found": 3
+    },
+    {
+      "name": "Annual Audits",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance/Budget Contact",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning and Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning and Zoning Home",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning & Land Use Fees",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Applications/       Land Use Information",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning and Zoning Contact",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of the Revenue's Office",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Resource Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget, Audit & CIP",
+      "type": "budget",
+      "meetings_found": 3
+    },
+    {
+      "name": "Virginia Fair Housing Office",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Northern Neck Planning District Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Northern Neck Soil & Water Conservation District",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Home",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Members",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Minutes",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Board of Supervisors Public Notices",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Agenda Packets",
+      "type": "council",
+      "meetings_found": 50
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 191,
+    "by_category": {
+      "meeting_minutes": 53,
+      "other": 61,
+      "budget_finance": 68,
+      "audit": 10,
+      "addendum": 1
+    },
+    "by_body": {
+      "Planning Commission Minutes": 4,
+      "Annual Budgets": 3,
+      "Board of Supervisors Minutes": 50,
+      "Board of Supervisors Agenda Packets": 50,
+      "Budget/Finance Section": 84
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.co.richmond.va.us/files/FY17_Budget_Public_Hearing.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "FY17_Budget_Public_Hearing.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/files/BOS_Public_Hearing_May_7th_FY16_Budget_Presentation.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "BOS_Public_Hearing_May_7th_FY16_Budget_Presentation.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Minutes041323_BOS_including_Budget_PH.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "Minutes041323_BOS_including_Budget_PH.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY27_Adopted_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY27 Adopted Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY27_Advertised_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY27 Advertised Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY27_recommended_budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY27 Recommended Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY27_recommended_budget_presentation.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY27 Recommended Budget Presentation"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY26_Adopted_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY26 Adopted Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY26_recommended_budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY26 Recommended Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY26_recommended_budget_presentation.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY26 Recommended Budget Presentation"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY25_Final.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY25 Adopted Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY25_Proposed.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY25 Recommended&nbsp;Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY25_Recommended_Budget_Presentation.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY25 Recommended Budget Presentation"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Copy_of_FY24_Adopted_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY24 Adopted Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY24_recommended.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY24 Recommended Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/March_Recommended_Budget_FY24.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY24 Recommended Budget Presentation"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY23_Final.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY23 Adopted Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY23_Recommended_Budget_Memo.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY23 Recommended Budget Memo"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY23_Recommended_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY23 Recommended Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY23_Recommended_Budget_Presentation.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY23 Recommended Budget Presentation"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Adopted_Budget_FY22.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY22 Adopted Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY22_Advertised_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY22 Advertised Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY22_Recommended_Budget_Memo.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY22 Recommended Budget Memo"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY22_recommended_budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY22 Recommended Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY22_Recommended_Budget_Presentation.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY22 Recommended Budget Presentation"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY21_Adopted_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY21 Adopted Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY21_Budget_-_Advertised.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY21 Advertised Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/March_Recommended_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY21 Recommended Budget Presentation"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY20_Adopted_Budget_Final.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY20 Adopted Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Copy_of_FY20_Advertised_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY20 Advertised Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY20_Recommended_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY20&nbsp;Recommended Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Recommended_Budget_FY20.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY20&nbsp;Recommended Budget Presentation"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY20_Recommended_Memo.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY20&nbsp;Recommended Budget Memo"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY20_Budget_Overview_Presentation.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY20 Budget Overview Presentation"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY19-Adopted-Budget-with-updated-account-numbers.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY19 Adopted Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Copy-of-FY19-Recommended-right.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY19 Recommended Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/fy19-recommended-pp.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY19 Recommended Budget Presentation"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY19-Budget-Memo-scanned.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY19 Recommended Budget Memo"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/January-budget-presentation-fy19.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY19 Budget Overview Presentation"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY18-Adopted-Budget-with-updated-account-numbers.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY18 Adopted Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY18-Advertised-Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"\">FY18 Advertised Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/January-budget-presentation.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"\">FY18 Budget Overview Presentation"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY17-FINAL-BUDGET-with-updated-account-numbers.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"\">FY16-17 Adopted Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/files/FY17_Budget_Overview_Presentation.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY17 Budget Overview Presentation"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/files/FY16_Adopted_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY15-16"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/files/FY16_Proposed_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY15-16 Proposed Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/files/BOS_Recommended_Budget_FY16_PP.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">County Administrator&#39;s Recommended FY15-16 Budget Presentation"
+    },
+    {
+      "url": "http://70.39.233.110/~richmond/files/Final_FY_2013-14_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "style=\"color: rgb(19, 46, 91); font-weight: bold;\" target=\"_blank\">FY13-14"
+    },
+    {
+      "url": "http://70.39.233.110/~richmond/files/Final_FY_2012-13_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "style=\"color: rgb(19, 46, 91); font-weight: bold;\" target=\"_blank\">FY12-13"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Proposed_FY23-27_CIP.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">Proposed FY23-FY27 Captial Improvement Plan"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/CIP_20-24.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">Proposed FY20-FY24 Capital Improvement Plan"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/write-ups-fy19.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY19-FY23 CIP Write-ups"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/1923-cip-right.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">Proposed FY19-FY23 Capital Improvement Plan"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/1822-CIP-proposed.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">Proposed FY18-FY22 Capital Improvement Plan"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/files/FY17-FY21_Proposed_CIP_.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Proposed FY17-FY21 Capital Improvement Plan"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/files/Approved_FY16-20_CIP_PDF.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY16-FY20 Capital Improvement Plan"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/files/Approved_FY15-19_CIP_PDF.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY15-FY19 Capital Improvement Plan"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/files/FY15-19_CIP_Addendum_PDF.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY15-FY19 Addendum"
+    },
+    {
+      "url": "http://70.39.233.110/~richmond/files/CIP_Project_Summaries_2.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "style=\"color: rgb(19, 46, 91); font-weight: bold;\" target=\"_blank\">FY14-FY18 Summary"
+    },
+    {
+      "url": "http://70.39.233.110/~richmond/files/CIP_sheet_1.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "style=\"color: rgb(19, 46, 91); font-weight: bold;\" target=\"_blank\">FY14-FY18 Budget Sheet Part 1"
+    },
+    {
+      "url": "http://70.39.233.110/~richmond/files/CIP_sheet_2.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "style=\"color: rgb(19, 46, 91); font-weight: bold;\" target=\"_blank\">FY14-FY18 Budget Sheet Part 2"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY24-FY28_CIP.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">Proposed FY24-FY28 Capital Improvement Plan"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY18-FY22-proposed-CIP.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"\">Proposed FY18-FY22 Capital Improvement Plan"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY21_Budget_Overview_Presentation.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"\">FY21 Budget Overview Presentation"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY18-Recommended-Budget-Presentation.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"\">FY18 Recommended Budget Presentation"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/FY18-Recommended-Budget-Memo.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"\">FY18 Recommended Budget Memo"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/files/FY17_Advertised_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY 17 Advertised Budget"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/files/FY17_County_Administrators_Recommended_Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">FY17 Recommended Budget Presentation"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/2024_Final_Audit_-_Richmond_County.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "title=\"\">FY24"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/2020_Final_Audit_-_Richmond.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "title=\"\">FY20"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/2019_Final_Audit.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "title=\"\">FY19"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/FY16-Richmond-County-Audit-Final.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "target=\"\">FY16"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/files/FY15_Richmond_Audit_Final.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": ">FY15"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/files/Richmond_Final_Audit_2014.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "target=\"_blank\">FY14"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/files/Richmond_Final_Audit_2013.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "target=\"_blank\">FY13"
+    },
+    {
+      "url": "http://70.39.233.110/~richmond/files/Richmond_Final_Audit_2012.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "style=\"color: rgb(19, 46, 91); font-weight: bold;\" target=\"_blank\">FY12"
+    },
+    {
+      "url": "http://70.39.233.110/~richmond/files/Richmond_Final_Audit_2011.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "style=\"color: rgb(19, 46, 91); font-weight: bold;\" target=\"_blank\">FY11"
+    },
+    {
+      "url": "http://70.39.233.110/~richmond/files/Richmond_Final_Audit_2010.pdf",
+      "priority": 6,
+      "category": "audit",
+      "title": "style=\"color: rgb(19, 46, 91); font-weight: bold;\" target=\"_blank\">FY10"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Minutes_02-09-26_PC.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes_02-09-26_PC.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Minutes_04-06-2026_PC.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes_04-06-2026_PC.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Minutes_6-8-2026_PC.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes_6-8-2026_PC.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/files/PCMinutes042715WorkSession.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PCMinutes042715WorkSession.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_1-8-26.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_1-8-26.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_2-12-26.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_2-12-26.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_3-12-26.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_3-12-26.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_4-9-26_and_4-23-26.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_4-9-26_and_4-23-26.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_5-14-26.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_5-14-26.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_6-11-26.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_6-11-26.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_7-9-26.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_7-9-26.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_08-13-26.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_08-13-26.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_9-10-26.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_9-10-26.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_10-8-26.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_10-8-26.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_1-9-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_1-9-25.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_2-13-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_2-13-25.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_03-13-25_3-24-24_4-2-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_03-13-25_3-24-24_4-2-25.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_05-10-25_05-24-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_05-10-25_05-24-25.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_05-08-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_05-08-25.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_06-12-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_06-12-25.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_07-10-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_07-10-25.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_08-14-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_08-14-25.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_9-11-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_9-11-25.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_10-9-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_10-9-25.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_11-13-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_11-13-25.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_Minutes_12-11-25.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_Minutes_12-11-25.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_1-11-24.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_1-11-24.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_2-8-24.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_2-8-24.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_3-14-24.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_3-14-24.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_4-11-24.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_4-11-24.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_5-9-24.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_5-9-24.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_6-13-24.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_6-13-24.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_7-11-24.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_7-11-24.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_8-8-24.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_8-8-24.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_9-12-24.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_9-12-24.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_10-10-24.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_10-10-24.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_11-4-24.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_11-4-24.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_12-12-24.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_12-12-24.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Minutes011223_BOS.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes011223_BOS.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Minutes020923_BOS.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes020923_BOS.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Minutes030923_031323_032023_BOS.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes030923_031323_032023_BOS.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Minutes051123_BOS.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes051123_BOS.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Minutes052523_BOS_PH.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes052523_BOS_PH.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Minutes060823_BOS.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes060823_BOS.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Minutes071323_BOS.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes071323_BOS.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_08-10-2023.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_08-10-2023.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_09-14-23.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_09-14-23.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_10-12-23.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_10-12-23.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_11-9-23.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_11-9-23.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_minutes_12-14-23.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "BOS_minutes_12-14-23.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Minutes0122_BOS.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes0122_BOS.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Minutes0222_BOS.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes0222_BOS.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Public-Hearing-Presentation.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Public-Hearing-Presentation.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/BOS_public_hearing_8-17-23.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "BOS_public_hearing_8-17-23.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/November_12_2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "November_12_2026.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/October_8_2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "October_8_2026.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/September_10_2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "September_10_2026.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/August_13_2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "August_13_2026.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/July_9_2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "July_9_2026.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/June_11_2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "June_11_2026.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/May_14_2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "May_14_2026.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/April_9_2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "April_9_2026.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/March_12_2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "March_12_2026.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/February_12_2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "February_12_2026.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/January_8_2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "January_8_2026.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/December_11_2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "December_11_2025.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/November_13_2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "November_13_2025.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/October_9_2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "October_9_2025.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/September_11_2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "September_11_2025.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/August_14_2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "August_14_2025.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/July_10_2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "July_10_2025.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/June_12_2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "June_12_2025.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/May_8_2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "May_8_2025.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/April_10_2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "April_10_2025.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/March_13_2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "March_13_2025.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/February_13_2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "February_13_2025.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/January_9_2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "January_9_2025.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/December_12_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "December_12_2024.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/November_14_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "November_14_2024.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/October_10_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "October_10_2024.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/September_12_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "September_12_2024.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/August_8_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "August_8_2024.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/July_11_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "July_11_2024.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/June_13_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "June_13_2024.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/May_9_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "May_9_2024.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/April_11_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "April_11_2024.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/March_14_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "March_14_2024.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/February_8_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "February_8_2024.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/January_11_2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "January_11_2024.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/December_14_2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "December_14_2023.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/November_9_2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "November_9_2023.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/October_12_2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "October_12_2023.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/September_14_2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "September_14_2023.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/August_10_2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "August_10_2023.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/July_13_2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "July_13_2023.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/June_8_2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "June_8_2023.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/May_11_2023_-_2.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "May_11_2023_-_2.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/April_13_2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "April_13_2023.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/March_9_2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "March_9_2023.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/February_9_2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "February_9_2023.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/January_12_2023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "January_12_2023.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/December_8_2022.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "December_8_2022.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/November_10_2022.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "November_10_2022.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/October_13_2022.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "October_13_2022.pdf"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/pdf/Adopted-4-25-2011.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" rel=\"noopener noreferrer\">Voting District Map"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Business_License_Forms_2016_Renewal.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" rel=\"noopener noreferrer\">Town of Warsaw Business License"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/pdf/5-9-14.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">FY14-15"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/2025_-_Final_-_Richmond_1.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "title=\"\">FY25"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/2023_Final_-_Richmond.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "title=\"\">FY23"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/2022_Final_-_Richmond_County.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "title=\"\">FY22"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/Annual_Financial_Report_-_ending_June_30_2021.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "title=\"\">FY21"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/2018-Final---Richmond-County.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "title=\"\">FY18"
+    },
+    {
+      "url": "http://www.co.richmond.va.us/images/pdf/2017-Final---Richmond-County.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "title=\"\">FY17"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "board of trustees of the richmond county public library",
+      "library board members",
+      "board of zoning appeals members",
+      "board of zoning appeals minutes",
+      "board of zoning appeals public notices",
+      "variance request",
+      "electoral board members",
+      "ida members",
+      "ida minutes",
+      "planning commission members",
+      "planning commission by-laws & ordinances",
+      "planning commission public notices",
+      "school board members",
+      "school board meeting dates",
+      "social services board members",
+      "social services board meetings",
+      "wetlands board members",
+      "wetlands board minutes",
+      "wetlands board public notices",
+      "forms/for your information",
+      "finance/budget",
+      "annual budgets",
+      "annual audits",
+      "finance/budget contact",
+      "zoning & land use fees",
+      "erosion and sediment control",
+      "circuit court clerk's office",
+      "commissioner of the revenue's office",
+      "general district/juvenile and domestic relations district court clerk\u2019s office",
+      "resource council",
+      "town of warsaw business license",
+      "budget, audit & cip",
+      "view all events >>"
+    ],
+    "new_body_names": [
+      "board of trustees of the richmond county public library",
+      "board of zoning appeals home",
+      "board of zoning appeals members",
+      "board of zoning appeals minutes",
+      "board of zoning appeals public notices",
+      "planning commission home",
+      "planning commission members",
+      "planning commission by-laws & ordinances",
+      "planning commission public notices",
+      "school board home",
+      "school board members",
+      "school board meeting dates",
+      "finance/budget",
+      "finance/budget home",
+      "annual budgets",
+      "annual audits",
+      "finance/budget contact",
+      "planning and zoning home",
+      "zoning & land use fees",
+      "applications/       land use information",
+      "planning and zoning contact",
+      "resource council",
+      "budget, audit & cip",
+      "virginia fair housing office",
+      "northern neck soil & water conservation district",
+      "board of supervisors home",
+      "board of supervisors members",
+      "board of supervisors minutes",
+      "board of supervisors public notices",
+      "board of supervisors agenda packets"
+    ],
+    "new_document_terms": [
+      "fy17_budget_public_hearing.pdf",
+      "bos_public_hearing_may_7th_fy16_budget_presentation.pdf",
+      "minutes041323_bos_including_budget_ph.pdf",
+      "title=\"\">fy27 adopted budget",
+      "title=\"\">fy27 advertised budget",
+      "title=\"\">fy27 recommended budget",
+      "title=\"\">fy27 recommended budget presentation",
+      "title=\"\">fy26 adopted budget",
+      "title=\"\">fy26 recommended budget",
+      "title=\"\">fy26 recommended budget presentation",
+      "title=\"\">fy25 adopted budget",
+      "title=\"\">fy25 recommended&nbsp;budget",
+      "title=\"\">fy25 recommended budget presentation",
+      "title=\"\">fy24 adopted budget",
+      "title=\"\">fy24 recommended budget",
+      "title=\"\">fy24 recommended budget presentation",
+      "title=\"\">fy23 adopted budget",
+      "title=\"\">fy23 recommended budget memo",
+      "title=\"\">fy23 recommended budget",
+      "title=\"\">fy23 recommended budget presentation",
+      "title=\"\">fy22 adopted budget",
+      "title=\"\">fy22 advertised budget",
+      "title=\"\">fy22 recommended budget memo",
+      "title=\"\">fy22 recommended budget",
+      "title=\"\">fy22 recommended budget presentation",
+      "title=\"\">fy21 adopted budget",
+      "title=\"\">fy21 advertised budget",
+      "title=\"\">fy21 recommended budget presentation",
+      "title=\"\">fy20 adopted budget",
+      "title=\"\">fy20 advertised budget",
+      "title=\"\">fy20&nbsp;recommended budget",
+      "title=\"\">fy20&nbsp;recommended budget presentation",
+      "title=\"\">fy20&nbsp;recommended budget memo",
+      "title=\"\">fy20 budget overview presentation",
+      "title=\"\">fy19 adopted budget",
+      "title=\"\">fy19 recommended budget",
+      "title=\"\">fy19 recommended budget presentation",
+      "title=\"\">fy19 recommended budget memo",
+      "title=\"\">fy19 budget overview presentation",
+      "title=\"\">fy18 adopted budget",
+      "target=\"\">fy18 advertised budget",
+      "target=\"\">fy18 budget overview presentation",
+      "target=\"\">fy16-17 adopted budget",
+      "target=\"_blank\">fy17 budget overview presentation",
+      "target=\"_blank\">fy15-16",
+      "target=\"_blank\">fy15-16 proposed budget",
+      "target=\"_blank\">county administrator&#39;s recommended fy15-16 budget presentation",
+      "style=\"color: rgb(19, 46, 91); font-weight: bold;\" target=\"_blank\">fy13-14",
+      "style=\"color: rgb(19, 46, 91); font-weight: bold;\" target=\"_blank\">fy12-13",
+      "title=\"\">proposed fy23-fy27 captial improvement plan",
+      "title=\"\">proposed fy20-fy24 capital improvement plan",
+      "title=\"\">fy19-fy23 cip write-ups",
+      "title=\"\">proposed fy19-fy23 capital improvement plan",
+      "title=\"\">proposed fy18-fy22 capital improvement plan",
+      "target=\"_blank\">proposed fy17-fy21 capital improvement plan",
+      "target=\"_blank\">fy16-fy20 capital improvement plan",
+      "target=\"_blank\">fy15-fy19 capital improvement plan",
+      "target=\"_blank\">fy15-fy19 addendum",
+      "style=\"color: rgb(19, 46, 91); font-weight: bold;\" target=\"_blank\">fy14-fy18 summary",
+      "style=\"color: rgb(19, 46, 91); font-weight: bold;\" target=\"_blank\">fy14-fy18 budget sheet part 1",
+      "style=\"color: rgb(19, 46, 91); font-weight: bold;\" target=\"_blank\">fy14-fy18 budget sheet part 2",
+      "title=\"\">proposed fy24-fy28 capital improvement plan",
+      "target=\"\">proposed fy18-fy22 capital improvement plan",
+      "title=\"\">fy21 budget overview presentation",
+      "target=\"\">fy18 recommended budget presentation",
+      "target=\"\">fy18 recommended budget memo",
+      ">fy 17 advertised budget",
+      ">fy17 recommended budget presentation"
+    ],
+    "new_url_patterns": [
+      "/images/pdf",
+      "/files/pcminutes042715worksession.pdf",
+      "/files/fy17_budget_public_hearing.pdf",
+      "/images/january-budget-presentation.pdf",
+      "/files/fy17_budget_overview_presentation.pdf",
+      "/files/fy16_adopted_budget.pdf",
+      "/files/fy16_proposed_budget.pdf",
+      "/files/bos_recommended_budget_fy16_pp.pdf",
+      "/~richmond/files",
+      "/images/fy16-richmond-county-audit-final.pdf",
+      "/files/fy15_richmond_audit_final.pdf",
+      "/files/richmond_final_audit_2014.pdf",
+      "/files/richmond_final_audit_2013.pdf",
+      "/files/fy17-fy21_proposed_cip_.pdf",
+      "/files/approved_fy16-20_cip_pdf.pdf",
+      "/files/approved_fy15-19_cip_pdf.pdf",
+      "/files/fy15-19_cip_addendum_pdf.pdf",
+      "/files/fy17_advertised_budget.pdf",
+      "/files/fy17_county_administrators_recommended_budget.pdf"
+    ]
+  }
+}

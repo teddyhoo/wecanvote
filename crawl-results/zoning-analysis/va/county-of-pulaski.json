@@ -1,0 +1,103 @@
+{
+  "entity_slug": "county-of-pulaski",
+  "state": "VA",
+  "matter_count": 1,
+  "matters": [
+    {
+      "matter_id": "SYNTH-529222C0",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF PULASKI",
+        "state": "VA",
+        "census_id": "176694"
+      },
+      "request_type": "other",
+      "applicant": {
+        "name": "Name* Physical Address*"
+      },
+      "property": {},
+      "description": "Virginia Local Transient Occupancy Tax Return INSTRUCTIONS Complete Sections A, B, and C. To avoid penalty and/or interest, this return must be filed and paid on or before the 20th day of the followin",
+      "events": [
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "Virginia Local Transient Occupancy Tax Return INSTRUCTIONS Complete Sections A, B, and C. To avoid penalty and/or interest, this return must be filed and paid on or before the 20th day of the followin",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "http://www.pulaskicounty.org/documents/cor/forms/Virginia_Local_Transient_Occupancy_Tax_Return.pdf",
+              "title": "Transient Occupancy Tax Return",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.pulaskicounty.org/documents/cor/forms/Virginia_Local_Transient_Occupancy_Tax_Return.pdf"
+        },
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "Land Use - FAQ \uf0d8 When is the application deadline? November 1 \uf0d8 What usage qualifies? Forestry with a Forest Management Plan and land used for a bona fide farm, devoted to either the sale of plants an",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "http://www.pulaskicounty.org/documents/cor/forms/Land-Use-Value-FAQ.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.pulaskicounty.org/documents/cor/forms/Land-Use-Value-FAQ.pdf"
+        },
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "LU-1-PC APPLICATION FOR TAXATION Real Estate Appraisal ON THE BASIS OF A LAND USE ASSESSMENT \uf06eA single application shall be filed for each line on the land book. \uf06eMore than one qualifying use may be i",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "http://www.pulaskicounty.org/documents/cor/forms/Land_Use-Value_Application.pdf",
+              "title": "SAP Crystal Reports - ",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.pulaskicounty.org/documents/cor/forms/Land_Use-Value_Application.pdf"
+        },
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "LU-LPC-PC Leased Property Certification Real Estate Appraisal For Land Use Assessment \u25aa Please complete the required information using the instructions provided on the reverse. \u25aa This document should ",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "http://www.pulaskicounty.org/documents/cor/forms/Leased-Property-Certification.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.pulaskicounty.org/documents/cor/forms/Leased-Property-Certification.pdf"
+        },
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "PULASKI COUNTY LAND USE FEES NEW APPLICATIONS ONE OWNER FIRST APPLICATION - $15 SECOND APPLICATION - $15 PLUS .10 PER ACRE REAPPLYING ALL APPLICATIONS $15 EACH NO CHARGE DURING REASSESSMENT TAX RATE $",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "http://www.pulaskicounty.org/documents/cor/forms/land-use-fees.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.pulaskicounty.org/documents/cor/forms/land-use-fees.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.15
+    }
+  ]
+}

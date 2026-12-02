@@ -1,0 +1,75 @@
+{
+  "entity_slug": "town-of-accomac",
+  "state": "VA",
+  "matter_count": 2,
+  "matters": [
+    {
+      "matter_id": "SYNTH-CBBBF32E",
+      "alternate_ids": [],
+      "entity": {
+        "name": "TOWN OF ACCOMAC",
+        "state": "VA",
+        "census_id": "176705"
+      },
+      "request_type": "special_use_permit",
+      "applicant": {},
+      "property": {},
+      "description": "Town of Accomac www.accomac.org townofaccomac@verizon.net PO Box 21 23367 Front Street Accomac, Virginia 23301 (757) 789-5171 (office & fax) ADMINISTRATIVE FEES Adopted January 23, 2013 Special Use Pe",
+      "events": [
+        {
+          "date": "January 23, 2013",
+          "body": "WATER SUPPLY",
+          "action_type": "other",
+          "description": "Town of Accomac www.accomac.org townofaccomac@verizon.net PO Box 21 23367 Front Street Accomac, Virginia 23301 (757) 789-5171 (office & fax) ADMINISTRATIVE FEES Adopted January 23, 2013 Special Use Pe",
+          "outcome": "approved",
+          "documents": [
+            {
+              "url": "http://www.accomac.org/s/Town-of-Accomac-VA-resolutions-Fees.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.accomac.org/s/Town-of-Accomac-VA-resolutions-Fees.pdf"
+        }
+      ],
+      "current_status": "approved",
+      "first_seen_date": "January 23, 2013",
+      "last_action_date": "January 23, 2013",
+      "extraction_confidence": 0.2
+    },
+    {
+      "matter_id": "SYNTH-C744E5A3",
+      "alternate_ids": [],
+      "entity": {
+        "name": "TOWN OF ACCOMAC",
+        "state": "VA",
+        "census_id": "176705"
+      },
+      "request_type": "special_use_permit",
+      "applicant": {},
+      "property": {},
+      "description": "Town of Accomac www.accomac.org townofaccomac@verizon.net PO Box 21 23367 Front Street Accomac, Virginia 23301 (757) 789-5171 (office & fax) ADMINISTRATIVE FEES Adopted January 23, 2013 Special Use Pe",
+      "events": [
+        {
+          "date": "October 16, 1990",
+          "body": "ZONING ORDINANCES",
+          "action_type": "other",
+          "description": "Town of Accomac www.accomac.org townofaccomac@verizon.net PO Box 21 23367 Front Street Accomac, Virginia 23301 (757) 789-5171 (office & fax) ADMINISTRATIVE FEES Adopted January 23, 2013 Special Use Pe",
+          "outcome": "approved",
+          "documents": [
+            {
+              "url": "http://www.accomac.org/s/20130123-OrdinancesZoningTownofAccomac.pdf",
+              "title": "ZoningOrdinances",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.accomac.org/s/20130123-OrdinancesZoningTownofAccomac.pdf"
+        }
+      ],
+      "current_status": "approved",
+      "first_seen_date": "October 16, 1990",
+      "last_action_date": "October 16, 1990",
+      "extraction_confidence": 0.2
+    }
+  ]
+}

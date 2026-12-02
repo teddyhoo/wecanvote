@@ -1,0 +1,54 @@
+{
+  "entity": {
+    "name": "CRATER DISTRICT AREA AGENCY ON AGING",
+    "state": "VA",
+    "census_id": "198497"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Estate & Retirement Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Yahoo Finance Elon Musk moves closer to consolidating his AI business empire",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Yahoo Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "AOL Stay on budget this season \u2014 shop the best deals on gifts and essentials, all under $100",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "estate & retirement planning",
+      "yahoo finance elon musk moves closer to consolidating his ai business empire",
+      "yahoo finance",
+      "aol stay on budget this season \u2014 shop the best deals on gifts and essentials, all under $100"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

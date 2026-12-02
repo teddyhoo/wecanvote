@@ -1,0 +1,63 @@
+{
+  "entity": {
+    "name": "PAMUNKEY REGIONAL JAIL AUTHORITY",
+    "state": "VA",
+    "census_id": "140663"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Historical Commission Committee",
+      "type": "historic",
+      "meetings_found": 2
+    },
+    {
+      "name": "Finance Committee Meeting",
+      "type": "budget",
+      "meetings_found": 2
+    },
+    {
+      "name": "Stillwater Village",
+      "type": "utility",
+      "meetings_found": 2
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 2
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "resource parent information session",
+      "historical commission committee",
+      "finance committee meeting",
+      "community meeting - aap2026-00094 j&j hickory hill, l.l.c.",
+      "public safety committee",
+      "view all meetings",
+      "qpr suicide prevention training",
+      "revive! naloxone training and opioid education",
+      "view all events"
+    ],
+    "new_body_names": [
+      "historical commission committee",
+      "finance committee meeting",
+      "stillwater village"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

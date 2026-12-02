@@ -1,0 +1,180 @@
+{
+  "entity": {
+    "name": "WESTERN TIDEWATER REGIONAL JAIL AUTHORITY",
+    "state": "VA",
+    "census_id": "114592"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Western Tidewater Regional Jail 2402 Godwin Blvd., Suffolk VA, 23434",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 21,
+    "by_category": {
+      "other": 8,
+      "budget_finance": 13,
+      "annual_report": 4
+    },
+    "by_body": {
+      "Budget/Finance Section": 21
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2025/03/Website-FY2025-Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Western Tidewater Regional Jail Authority FY2025 Budget"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2025/03/Website-FY2024-Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Western Tidewater Regional Jail Authority FY2024 Budget"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2025/03/Website-FY2023-Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Western Tidewater Regional Jail Authority FY2023 Budget"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2025/03/Website-FY2022-Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Western Tidewater Regional Jail Authority FY2022 Budget"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2026/03/Western-Tidewater-Regional-Jail-Authority-ACFR-2025.pdf",
+      "priority": 10,
+      "category": "annual_report",
+      "title": ">Western Tidewater Regional Jail Authority ACFR 2025"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2025/03/Western-Tidewater-Regional-Jail-Authority-ACFR-2024.pdf",
+      "priority": 10,
+      "category": "annual_report",
+      "title": ">Western Tidewater Regional Jail Authority ACFR 2024"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2025/03/Western-Tidewater-Regional-Jail-Authority-ACFR-2023.pdf",
+      "priority": 10,
+      "category": "annual_report",
+      "title": ">Western Tidewater Regional Jail Authority ACFR 2023"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2024/05/Western-Tidewater-Regional-Jail-Authority-GFOA-2022.pdf",
+      "priority": 10,
+      "category": "annual_report",
+      "title": "target=\"_blank\" rel=\"noopener\">Western Tidewater RegionaI Jail Authority ACFR 2022"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2026/03/GFOA-Award-FY-2024-1.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">GFOA Award FY 2024"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2025/03/GFOA-Award-FY2023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">GFOA Award FY2023"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2025/03/GFOA-Award-FY2022.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">GFOA Award FY2022"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2025/03/GFOA-Award-FY2021.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">GFOA Award FY2021"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2025/03/GFOA-Award-FY2020.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">GFOA Award FY2020"
+    },
+    {
+      "url": "http://www.wtrj.org/wp-content/uploads/2024/05/Inmate-Mail-New-Address.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Inmate mail"
+    },
+    {
+      "url": "http://www.wtrj.org/wp-content/uploads/2024/05/FOIARightsResponsibilities.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Freedom of Information"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2024/05/FOIARightsResponsibilities.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Freedom of Information"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2024/05/Inmate-Mail-New-Address.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Inmate mail"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2026/03/WTRJ-FYE-25-Section-30-140-Compliance-Financial-.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">WTRJ FYE 25 Section 30-140 Compliance Financial Condition"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2025/03/WTRJ-FYE-24-Section-30-140-Compliance-Financial-Condition-2.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">WTRJ FYE 24 Section 30-140 Compliance Financial Condition"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2025/03/WTRJ-FYE-23-Section-30-140-Compliance-Financial-Condition.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">WTRJ FYE 23 Section 30-140 Compliance Financial Condition"
+    },
+    {
+      "url": "https://wtrj.org/wp-content/uploads/2025/03/WTRJ-FYE-22-Section-30-140-Compliance-Financial-Condition.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">WTRJ FYE 22 Section 30-140 Compliance Financial Condition"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "wtrja board"
+    ],
+    "new_body_names": [
+      "western tidewater regional jail 2402 godwin blvd., suffolk va, 23434"
+    ],
+    "new_document_terms": [
+      ">western tidewater regional jail authority fy2025 budget",
+      ">western tidewater regional jail authority fy2024 budget",
+      ">western tidewater regional jail authority fy2023 budget",
+      ">western tidewater regional jail authority fy2022 budget",
+      ">western tidewater regional jail authority acfr 2025",
+      ">western tidewater regional jail authority acfr 2024",
+      ">western tidewater regional jail authority acfr 2023",
+      "target=\"_blank\" rel=\"noopener\">western tidewater regionai jail authority acfr 2022",
+      ">gfoa award fy 2024",
+      ">gfoa award fy2023",
+      ">gfoa award fy2022",
+      ">gfoa award fy2021",
+      ">gfoa award fy2020"
+    ],
+    "new_url_patterns": []
+  }
+}

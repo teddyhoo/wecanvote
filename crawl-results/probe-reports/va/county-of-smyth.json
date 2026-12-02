@@ -1,0 +1,110 @@
+{
+  "entity": {
+    "name": "COUNTY OF SMYTH",
+    "state": "VA",
+    "census_id": "176699"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors Agendas & Minutes",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Building Code of Appeals Agendas & Minutes",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Building & Zoning Agendas & Minutes",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Agendas & Minutes",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board Of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Local Board of Building Code Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Building Inspection & Zoning",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Building & Zoning",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner Of Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Miss Utility",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Pay Water & Sewer Bill",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer FAQs",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "board of supervisors agendas & minutes",
+      "board of building code of appeals agendas & minutes",
+      "board of building & zoning agendas & minutes",
+      "planning commission agendas & minutes",
+      "building inspection & zoning",
+      "miss utility",
+      "pay water & sewer bill",
+      "water & sewer faqs"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

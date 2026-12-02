@@ -1,0 +1,437 @@
+{
+  "entity": {
+    "name": "HAMPTON ROADS SANITATION DISTRICT",
+    "state": "VA",
+    "census_id": "136089"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Quality",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "2023 HRSD Climate Change Planning Study",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Wastewater Surveillance",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Voluntary Septic to Sewer Connection Program",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "HRSDCommissioners@hrsd.com",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioners",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2027",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year Ended June 30, 202",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "finance@hrsd.com",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance Division",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Annual Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Boat Harbor (pdf)",
+      "type": "historic",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 50,
+    "by_category": {
+      "other": 6,
+      "budget_finance": 44,
+      "annual_report": 2
+    },
+    "by_body": {
+      "Budget/Finance Section": 49
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/finance/Budget/FY27OperatingBudgetFinal.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Fiscal Year 2027"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/finance/ACFR/FY2025_ACFR.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Fiscal Year Ended June 30, 202"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/HRSDBondsPDFs/ACFR/FY2026_ACFR.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">6"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/HRSDBondsPDFs/RateSchedule/FY27RateSchedule.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Fiscal Year 2027"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/CommissionPolicies/RevenuePolicy2023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Revenue Policy 2023"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/01_Introduction.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Introduction (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/02_Cash%20Flow%20Projections.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Cost Projections (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/03_System%20Maps.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Systems Maps (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/04_Administration.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Administration (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/05_Army%20Base.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Army Base (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/06_Atlantic.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Atlantic (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/07_Boat%20Harbor.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Boat Harbor (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/08_Chesapeake-Elizabeth.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Chesapeake-Elizabeth (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/09_James%20River.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">James River (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/10_Middle%20Peninsula.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Middle Peninsula (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/11_Nansemond.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Nansemond (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/12_Surry.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Surry (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/13_VIP.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">VIP (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/14_Williamsburg.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Williamsburg (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/15_York%20River.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">York River (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/16_General.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">General (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/17_Future%20Improvements.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Future Improvements (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/18_CompletedProjects.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Completed Projects (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2020/19_DeletedProjects.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Deleted Projects (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/01_Introduction.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Introduction (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/02_Cash%20Flow%20Projections.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Cash Flow Projections (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/03_System%20Maps.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Systems Maps (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/04_Administration.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Administration (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/05_Army%20Base.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Army Base (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/06_Atlantic.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Atlantic (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/07_Boat%20Harbor.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Boat Harbor (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/08_Chesapeake-Elizabeth.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Chesapeake-Elizabeth (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/09_Eastern%20Shore.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Eastern Shore (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/10_James%20River.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">James River (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/11_Middle%20Peninsula.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Middle Peninsula (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/12_Nansemond.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Nansemond (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/13_Surry.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Surry (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/14_Virginia%20Initiative.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">VIP (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/15_Williamsburg.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Williamsburg (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/16_York%20River.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">York River (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/17_General.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">General (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/18_Future%20Improvements.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Future Improvements (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/19_Completed%20Projects.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Completed Projects (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/cip/FY2027/20_Deleted%20Projects.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Deleted Projects (pdf)"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/ORG_Charts/HRSDOrgChartFY27.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Chart"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/Engineering/CCPS_Report_2023.06.09.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">2023 HRSD Climate Change Planning Study"
+    },
+    {
+      "url": "https://www.hrsd.com/sites/default/files/assets/Documents/pdfs/EconomicImpactStudy/2026EconomicImpactOverview.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">2026 Economic Impact Overview"
+    },
+    {
+      "url": "https://www.hrsd.com/sites/default/files/assets/Documents/pdfs/ORG_Charts/HRSDOrgChartFY27.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Chart"
+    },
+    {
+      "url": "https://www.hrsd.com/sites/default/files/assets/Documents/pdfs/Engineering/CCPS_Report_2023.06.09.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">2023 HRSD Climate Change Planning Study"
+    },
+    {
+      "url": "http://www.hrsd.com/sites/default/files/assets/Documents/pdfs/EconomicImpactStudy/HRSD_EconomicImpactStudy.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "onclick=\"gtag('event', 'click', { 'event_category' : 'Swift Tour', 'event_label' : 'launch from hero image'});\"  class=\"button\" tabindex=\"0\">Read the full ODU Economic Impact Analysis here."
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "capital improvement program (cip)"
+    ],
+    "new_body_names": [
+      "2023 hrsd climate change planning study",
+      "wastewater surveillance",
+      "voluntary septic to sewer connection program",
+      "hrsdcommissioners@hrsd.com",
+      "fiscal year ended june 30, 202",
+      "finance@hrsd.com",
+      "finance division",
+      "boat harbor (pdf)"
+    ],
+    "new_document_terms": [
+      ">fiscal year 2027",
+      ">fiscal year ended june 30, 202",
+      ">revenue policy 2023",
+      ">introduction (pdf)",
+      ">cost projections (pdf)",
+      ">systems maps (pdf)",
+      ">administration (pdf)",
+      ">army base (pdf)",
+      ">atlantic (pdf)",
+      ">boat harbor (pdf)",
+      ">chesapeake-elizabeth (pdf)",
+      ">james river (pdf)",
+      ">middle peninsula (pdf)",
+      ">nansemond (pdf)",
+      ">surry (pdf)",
+      ">vip (pdf)",
+      ">williamsburg (pdf)",
+      ">york river (pdf)",
+      ">general (pdf)",
+      ">future improvements (pdf)",
+      ">completed projects (pdf)",
+      ">deleted projects (pdf)",
+      ">cash flow projections (pdf)",
+      ">eastern shore (pdf)"
+    ],
+    "new_url_patterns": []
+  }
+}

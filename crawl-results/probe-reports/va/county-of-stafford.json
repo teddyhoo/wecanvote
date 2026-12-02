@@ -1,0 +1,595 @@
+{
+  "entity": {
+    "name": "COUNTY OF STAFFORD",
+    "state": "VA",
+    "census_id": "176700"
+  },
+  "platforms_detected": [
+    "Municode",
+    "OpenGov",
+    "municode",
+    "opengov",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Water",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget and Management",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning and Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fredericksburg Area Metropolitan Planning Org.",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Applications/Forms",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning",
+      "type": "zoning",
+      "meetings_found": 50
+    },
+    {
+      "name": "Utility Projects",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Applications/Permits",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Bill",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer Service",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Proposed Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Main Break",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Applications",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Architectural Review Board",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Building Code Appeals Board",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historical Commission",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Joint Land Use Study",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Contact Your Commissioner",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Griffis-Widewater District",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Marriage Commissioners",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Land Use Program",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget and CIP",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY27 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY26 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY25 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY24 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY23 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY22 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY21 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY20 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY19 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY18 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY28 Budget Calendar",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Contact Budget and Management",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2027 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Who's My Legislator?",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Federal Legislative Information",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Virginia Legislative Information",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "2027 Stafford County General Assembly Legislative Program",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Stafford County Announces Hiring of New Planning and Zoning Director",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Stafford County Board of Supervisors to Go on Legislative Recess",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Make a Difference by Conserving Water During Drought Warning",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Stafford County Celebrates Drinking Water Week",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Promoting Healthy Lawns and Cleaner Waterways: Responsible Lawn Care Tips for Residents",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 43,
+    "by_category": {
+      "budget_finance": 13,
+      "other": 30
+    },
+    "by_body": {
+      "Budget/Finance Section": 38
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.staffordcountyva.gov/government/elected_and_appointed_officials/commissioner_of_the_revenue/Community Engagement/Campus Map.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Campus Map"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/elected_and_appointed_officials/commissioner_of_the_revenue/Residents/Facts & Figures/County Profile.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">County Profile"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/elected_and_appointed_officials/commissioner_of_the_revenue/Business/Econ Dev Strategic Plan.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Econ Dev Strategic Plan"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/elected_and_appointed_officials/commissioner_of_the_revenue/Business/County Profile.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">County Profile"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/departments_a-e/budget_and_management/Community Engagement/Campus Map.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Campus Map"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/departments_a-e/budget_and_management/Residents/Facts & Figures/County Profile.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">County Profile"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/departments_a-e/budget_and_management/Business/Econ Dev Strategic Plan.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Econ Dev Strategic Plan"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/departments_a-e/budget_and_management/Business/County Profile.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">County Profile"
+    },
+    {
+      "url": "https://cdn.staffordcountyva.gov/FY2028%20Budget%20Calendar.pdf?t=202610271118330",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" >FY28 Budget Calendar"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/elected_and_appointed_officials/commissioner_of_the_revenue/personal_property_tax/Community Engagement/Campus Map.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Campus Map"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/elected_and_appointed_officials/commissioner_of_the_revenue/personal_property_tax/Residents/Facts & Figures/County Profile.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">County Profile"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/elected_and_appointed_officials/commissioner_of_the_revenue/personal_property_tax/Business/Econ Dev Strategic Plan.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Econ Dev Strategic Plan"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/elected_and_appointed_officials/commissioner_of_the_revenue/personal_property_tax/Business/County Profile.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">County Profile"
+    },
+    {
+      "url": "https://cdn.staffordcountyva.gov/Community%20Engagement/orgchart2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">County Organizational Chart"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/departments_f-o/finance/Community Engagement/Campus Map.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Campus Map"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/departments_f-o/finance/Residents/Facts & Figures/County Profile.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">County Profile"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/departments_f-o/finance/Business/Econ Dev Strategic Plan.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Econ Dev Strategic Plan"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/departments_f-o/finance/Business/County Profile.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">County Profile"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/departments_f-o/finance/Stafford County Procurement Policy Revised April 1 2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" >Stafford County Procurement Policy"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/departments_f-o/finance/Procurement/Purchase Order and Procurement Card (P-CARD) Terms and Conditions 7.1.25.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" >Purchase Order & P-Card Terms & Conditions"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/departments_f-o/finance/Procurement/Additional Terms and Conditions For Federally Funded Transactions - 2020.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" >Terms & Conditions for Federally Funded Transactions"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/departments_f-o/finance/Stafford County PPEA Policy FINAL - Adopted Jan 22, 2019.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" >Public-Private Education Facilities and Infrastructure Act of 2002, as amended (PPEA)"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/finance/central_procurement_division/Community Engagement/Campus Map.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Campus Map"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/finance/central_procurement_division/Residents/Facts & Figures/County Profile.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">County Profile"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/finance/central_procurement_division/Business/Econ Dev Strategic Plan.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Econ Dev Strategic Plan"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/finance/central_procurement_division/Business/County Profile.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">County Profile"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/form_center/Community Engagement/Campus Map.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Campus Map"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/form_center/Residents/Facts & Figures/County Profile.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">County Profile"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/form_center/Business/Econ Dev Strategic Plan.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Econ Dev Strategic Plan"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/form_center/Business/County Profile.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">County Profile"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/finance/Community Engagement/Campus Map.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Campus Map"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/finance/Residents/Facts & Figures/County Profile.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">County Profile"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/finance/Business/Econ Dev Strategic Plan.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Econ Dev Strategic Plan"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/finance/Business/County Profile.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">County Profile"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/finance/Stafford County Procurement Policy Revised April 1 2024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" >Stafford County Procurement Policy"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/finance/Procurement/Purchase Order and Procurement Card (P-CARD) Terms and Conditions 7.1.25.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" >Purchase Order & P-Card Terms & Conditions"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/finance/Procurement/Additional Terms and Conditions For Federally Funded Transactions - 2020.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" >Terms & Conditions for Federally Funded Transactions"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/government/finance/Stafford County PPEA Policy FINAL - Adopted Jan 22, 2019.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" >Public-Private Education Facilities and Infrastructure Act of 2002, as amended (PPEA)"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/Community Engagement/Campus Map.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Campus Map"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/Residents/Facts & Figures/County Profile.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">County Profile"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/Business/Econ Dev Strategic Plan.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Econ Dev Strategic Plan"
+    },
+    {
+      "url": "http://www.staffordcountyva.gov/Business/County Profile.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">County Profile"
+    },
+    {
+      "url": "https://cms9.revize.com/revize/stafford/Public%20Works/Environmental/Stormwater%20Management/Stafford%20County%20Illicit%20Discharge%20Brochure.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\" class=\"laf-tab-lists-link\">Illegal Dumping"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "budget and management",
+      "intergovernmental affairs",
+      "planning applications/forms",
+      "verizon fcc public comment",
+      "doing business in stafford",
+      "forms and permits",
+      "building forms & check lists",
+      "about blu",
+      "concealed handgun permit",
+      "change of address",
+      "moved/sold vehicle",
+      "tax relief",
+      "see all upcoming events",
+      "all quick links",
+      "stafford county 2040"
+    ],
+    "new_body_names": [
+      "budget and management",
+      "fredericksburg area metropolitan planning org.",
+      "planning applications/forms",
+      "utility projects",
+      "planning applications/permits",
+      "water bill",
+      "water main break",
+      "zoning applications",
+      "historical commission",
+      "joint land use study",
+      "contact your commissioner",
+      "griffis-widewater district",
+      "marriage commissioners",
+      "budget and cip",
+      "fy18 adopted budget",
+      "fy28 budget calendar",
+      "contact budget and management",
+      "fy2027 adopted budget",
+      "who's my legislator?",
+      "federal legislative information",
+      "virginia legislative information",
+      "2027 stafford county general assembly legislative program",
+      "stafford county announces hiring of new planning and zoning director",
+      "stafford county board of supervisors to go on legislative recess",
+      "make a difference by conserving water during drought warning",
+      "stafford county celebrates drinking water week",
+      "promoting healthy lawns and cleaner waterways: responsible lawn care tips for residents"
+    ],
+    "new_document_terms": [
+      "target=\"_new\">campus map",
+      "target=\"_new\">county profile",
+      "target=\"_new\">econ dev strategic plan",
+      "target=\"_blank\" >fy28 budget calendar"
+    ],
+    "new_url_patterns": [
+      "/government/elected_and_appointed_officials",
+      "/government/departments_a-e",
+      "/fy2028%20budget%20calendar.pdf"
+    ]
+  }
+}

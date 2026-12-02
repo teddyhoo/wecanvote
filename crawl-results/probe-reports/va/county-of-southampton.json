@@ -1,0 +1,209 @@
+{
+  "entity": {
+    "name": "COUNTY OF SOUTHAMPTON",
+    "state": "VA",
+    "census_id": "136017"
+  },
+  "platforms_detected": [
+    "Swagit",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Community Development",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Litter Control Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Southampton County Historical Society",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Agendas & Minutes",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Agendas & Minutes",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Final Adopted Budget FY2026-2027",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2025 Audit of Southampton County",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Vision and Priorities",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Meet the Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors 2026 Meeting Schedule",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Meet the Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Minutes",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Agendas",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "2026 BZA PUBLIC HEARING SCHEDULE",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Land Use Information & Forms",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of the Revenue Q & A",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Annual Comprehensive Financial Reports (Audits & Budgets)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Courtland Walking Tour",
+      "type": "historic",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 5,
+    "by_category": {
+      "budget_finance": 2,
+      "other": 3,
+      "audit": 1,
+      "zoning_permitting": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "http://www.southamptoncounty.org/Budgets Final/FINAL BUDGET BOOK FY2026-2027.pdf?t=202607101503010",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"news-title\">Final Adopted Budget FY2026-2027\n                                \n                                \n                            \n\t\t\t\t\t\t      \n\t\t\t\t\t\n\t\t\t\t\t\t \n\t\t\t\t\t\t\t \n\t\t\t\t\t\t\t  \n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t \n\n\t\t\t\t\t\t\t \n\t\t\t\t\t\t\t\n\n                            \n                                June 01, 2026\n                                 \n                                    Election Notice for Uniformed-Service and Overseas Citizens"
+    },
+    {
+      "url": "https://cms7files1.revize.com/southamptoncountyva/FY2025%20Audit/2025%20County%20of%20Southampton%20FS.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"qlink-card\">\n                            \n                                \n                            \n                            FY2025 Audit of Southampton County"
+    },
+    {
+      "url": "http://www.southamptoncounty.org/Southampton%20County%20Vision%20and%20Priorities%20-%20Adopted%20March%2026%202024.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"qlink-card\">\n                            \n                                \n                            \n                            Board of Supervisors Vision and Priorities"
+    },
+    {
+      "url": "http://www.southamptoncounty.org/Comprehensive%20Plan_Complete.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"qlink-card\">\n                            \n                                \n                            \n                            Comprehensive Plan 2015-2025"
+    },
+    {
+      "url": "https://cms7files1.revize.com/southamptoncountyva/Solid%20Waste%20Brochure%20rev.%2004162026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"qlink-card\">\n                            \n                                \n                            \n                            Solid Waste Brochure (Lists of Sites and Accepted Items)"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "public works - solid waste refuse",
+      "litter control council",
+      "local events & attractions",
+      "board of supervisors agendas & minutes",
+      "planning commission agendas & minutes",
+      "live streamed meetings by swagit llc",
+      "final adopted budget fy2026-2027",
+      "2024 reassessment information",
+      "delinquent lists for personal property & real estate",
+      "board of supervisors vision and priorities",
+      "protect your property - virginia deeds"
+    ],
+    "new_body_names": [
+      "litter control council",
+      "southampton county historical society",
+      "final adopted budget fy2026-2027",
+      "fy2025 audit of southampton county",
+      "board of supervisors vision and priorities",
+      "meet the board of supervisors",
+      "meet the board of zoning appeals",
+      "board of zoning appeals agendas",
+      "2026 bza public hearing schedule",
+      "land use information & forms",
+      "commissioner of the revenue q & a",
+      "annual comprehensive financial reports (audits & budgets)",
+      "historic courtland walking tour"
+    ],
+    "new_document_terms": [
+      "target=\"_blank\" class=\"news-title\">final adopted budget fy2026-2027\n                                \n                                \n                            \n\t\t\t\t\t\t      \n\t\t\t\t\t\n\t\t\t\t\t\t \n\t\t\t\t\t\t\t \n\t\t\t\t\t\t\t  \n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t \n\n\t\t\t\t\t\t\t \n\t\t\t\t\t\t\t\n\n                            \n                                june 01, 2026\n                                 \n                                    election notice for uniformed-service and overseas citizens",
+      "target=\"_blank\" class=\"qlink-card\">\n                            \n                                \n                            \n                            fy2025 audit of southampton county",
+      "target=\"_blank\" class=\"qlink-card\">\n                            \n                                \n                            \n                            board of supervisors vision and priorities"
+    ],
+    "new_url_patterns": [
+      "/budgets final/final budget book fy2026-2027.pdf",
+      "/southamptoncountyva/fy2025%20audit"
+    ]
+  }
+}

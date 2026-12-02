@@ -1,0 +1,369 @@
+{
+  "entity": {
+    "name": "COUNTY OF LOUDOUN",
+    "state": "VA",
+    "census_id": "194530"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "HOUSING PROGRAMS",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Business Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Zoning Ordinance Committee",
+      "type": "zoning",
+      "meetings_found": 2
+    },
+    {
+      "name": "Housing Advisory Board Advocacy Committee Meeting (Virtual) - Canceled",
+      "type": "housing",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors State Legislative Delegation Dinner",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Fiscal Impact Committee",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Heritage Commission - Land Use Subcommittee",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Loudoun Seeks Applicants for Board of Zoning Appeals, Other Boards",
+      "type": "zoning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Loudoun Board Pauses Legislative Data Center & Substation Applications",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Community Development Block Grant Process Underway in Loudoun",
+      "type": "housing",
+      "meetings_found": 3
+    },
+    {
+      "name": "Loudoun County to Require Additional Documentation for High Energy Use Facility Land Use Application",
+      "type": "planning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Preliminary Agreement with Amazon Prevents Data Centers, Fast Tracks Housing at Loudoun GWU Campus",
+      "type": "housing",
+      "meetings_found": 3
+    },
+    {
+      "name": "Public Invited to Provide Comment on Housing and Community Development Plans for Unspent Grant Funds",
+      "type": "housing",
+      "meetings_found": 3
+    },
+    {
+      "name": "Opportunities to Serve: Loudoun Seeks Applicants for Board of Zoning Appeals, Other Boards",
+      "type": "zoning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Board of Supervisors to Defer Discussion of Proposed Pause on Some Data Center Applications",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Loudoun to Host Free Educational Sessions about Fair Housing Law",
+      "type": "housing",
+      "meetings_found": 13
+    },
+    {
+      "name": "Loudoun Seeks Comments on Plans for Reducing Pollutants Entering Local Waterways & Chesapeake Bay",
+      "type": "utility",
+      "meetings_found": 5
+    },
+    {
+      "name": "Community Meeting Oct. 26 on Howardsville/St. Louis National Register of Historic Places Nominations",
+      "type": "historic",
+      "meetings_found": 3
+    },
+    {
+      "name": "Stormwater Projects to Begin in the Area of Conklin Park",
+      "type": "utility",
+      "meetings_found": 3
+    },
+    {
+      "name": "Attainable Housing Units Available to Rent in Sterling Community Partly Financed by Loudoun County",
+      "type": "housing",
+      "meetings_found": 3
+    },
+    {
+      "name": "Board Approves Loan for Attainable Multi-Family Rental Housing Near Silver Line",
+      "type": "housing",
+      "meetings_found": 3
+    },
+    {
+      "name": "Board Approves Process that Could Pause Legislative Data Center & Substation Applications",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Board of Supervisors Approves Loans to Build Attainable Multi-Family Rental Housing",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Loudoun County Publishes Fiscal Year 2027 Budget in Brief",
+      "type": "budget",
+      "meetings_found": 3
+    },
+    {
+      "name": "Loudoun County to Host Public Input Opportunities to Inform Indoor Sports Facility Planning Study",
+      "type": "planning",
+      "meetings_found": 5
+    },
+    {
+      "name": "Loudoun Offers Free Educational Sessions about Fair Housing Law",
+      "type": "housing",
+      "meetings_found": 6
+    },
+    {
+      "name": "Board of Supervisors Adopts Natural Resources Strategy",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "County Launching New Platform for Board of Supervisors and Planning Commission Meeting Materials",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Supervisors Renew Request to School Board to Authorize Transmission Line Route on LCPS Property",
+      "type": "school",
+      "meetings_found": 3
+    },
+    {
+      "name": "Electrical Infrastructure Working Group Convenes HOAs, Utilities, Data Center Industry",
+      "type": "utility",
+      "meetings_found": 3
+    },
+    {
+      "name": "Board of Supervisors Approves Loudoun Tourism Grants for Fiscal Year 2027",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Loudoun County Launches Stormwater Inventory - Map Modernization Project",
+      "type": "utility",
+      "meetings_found": 3
+    },
+    {
+      "name": "Board of Supervisors Approves Nonprofit Human Services Grant Funding for FY 2027",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Council of Governments",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Board of Supervisors meetings",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission public hearings",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Business Meetings,  Public Hearings & Standing Committee Meetings",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Archive of Board of Supervisors Meeting Documents",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Board of Supervisors & Planning Commission Meeting Documents & Videos",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "TRIP PLANNING",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "County to Adjust Fee Structure for Public Electric Vehicle Chargers",
+      "type": "utility",
+      "meetings_found": 3
+    },
+    {
+      "name": "Use this tool to submit comments on a legislative application",
+      "type": "council",
+      "meetings_found": 8
+    },
+    {
+      "name": "Comment on a Legislative Application",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "real estate assessments",
+      "board meeting documents & videos",
+      "loudoun county transit offers a variety of bus and rail options for commuters. learn more...",
+      "learn more and sign up for an account.",
+      "western loudoun rural uses & standards ad hoc committee",
+      "board of supervisors business meeting",
+      "zoning ordinance committee",
+      "housing advisory board advocacy committee meeting (virtual) - canceled",
+      "environmental commission - natural resources committee",
+      "board of supervisors state legislative delegation dinner",
+      "environmental commission",
+      "east church road / lincoln avenue / belfort street intersection improvement program design public hearing",
+      "facilities standards manual public review committee",
+      "design public hearing for old ox road intersections - douglas court & dulles summit court",
+      "economic development advisory commission",
+      "fiscal impact committee",
+      "heritage commission - land use subcommittee",
+      "heritage commission - stewardship subcommittee",
+      "design public hearing for arcola mills drive from belmont ridge to stone springs",
+      "loter\u00eda, food, & fun",
+      "nutrition for older adults",
+      "low cost vaccination & microchip clinic",
+      "scar-q: discover your competencies workshop (virtual)",
+      "extension office to close early for staff training",
+      "all about animals - guinea pigs",
+      "successful phone interviewing workshop (virtual)",
+      "event: va dept of aging & rehabilitative services representative visit (on-site)",
+      "resume writing lab 101 workshop (on-site)",
+      "stories you can taste",
+      "new! stand out, apply smart: navigating ai and applicant tracking systems (virtual)",
+      "making a strong first impression: give it your best workshop (virtual)",
+      "loudoun seeks applicants for board of zoning appeals, other boards",
+      "groundbreaking for route 50 and everfield drive roundabout set for december 14",
+      "loudoun offers behavioral health training sessions in december",
+      "loudoun board pauses legislative data center & substation applications",
+      "design public hearing for arcola mills drive widening project december 7",
+      "loudoun extension office to close half day december 4 for staff training",
+      "design public hearing for old ox road/douglas court & old ox road/dulles summit court december 3",
+      "design public hearing for east church road/north lincoln avenue/north belfort street dec. 2",
+      "final loudoun household hazardous waste collection event of 2026 is nov. 14 in sterling",
+      "six things to know about the november 3 general election in loudoun",
+      "preliminary agreement with amazon prevents data centers, fast tracks housing at loudoun gwu campus",
+      "opportunities to serve: loudoun seeks applicants for board of zoning appeals, other boards",
+      "loudoun to hold virtual public meeting on old ox widening project november 4",
+      "public information meeting on reconfiguring cascades library/senior center complex property",
+      "board of supervisors to defer discussion of proposed pause on some data center applications",
+      "loudoun to host free educational sessions about fair housing law",
+      "design public hearing for cascades parkway sidewalk and trail project october 26",
+      "western loudoun recreation complex public meeting set for october 19",
+      "community meeting oct. 26 on howardsville/st. louis national register of historic places nominations",
+      "attainable housing units available to rent in sterling community partly financed by loudoun county",
+      "design public hearing for braddock road and trailhead drive roundabout october 15",
+      "loudoun hosts monthly virtual foster care information sessions october \u2013 december",
+      "loudoun county personal property tax deadline is october 5",
+      "loudoun to hold virtual public meeting on goose creek stone bridge rehabilitation oct. 5",
+      "board approves loan for attainable multi-family rental housing near silver line",
+      "loudoun board opposes valley north transmission line, denies substation near dulles airport",
+      "board approves process that could pause legislative data center & substation applications",
+      "next session of online initiative to develop fatherhood skills begins october 6",
+      "loudoun county hosting public information meeting on sanitary districts sept. 24",
+      "board of supervisors approves loans to build attainable multi-family rental housing",
+      "loudoun county publishes fiscal year 2027 budget in brief",
+      "loudoun to hold third public meeting on route 15 lucketts bypass september 29",
+      "county seeks public comment on consolidated annual performance and evaluation report",
+      "county hosting information session aug. 26 for nonprofits on changes to human services grant program",
+      "loudoun offers free educational sessions about fair housing law",
+      "western loudoun rural uses and standards ad hoc committee to hold first meeting august 11",
+      "board of supervisors adopts natural resources strategy",
+      "county launching new platform for board of supervisors and planning commission meeting materials",
+      "scc grants extension of procedural deadlines in morrisville to wishing star transmission line case",
+      "supervisors renew request to school board to authorize transmission line route on lcps property",
+      "board of supervisors approves loudoun tourism grants for fiscal year 2027",
+      "next session of online initiative to develop fatherhood skills begins july 14",
+      "community meeting set for june 24 to kick off countywide transportation plan review",
+      "board of supervisors approves nonprofit human services grant funding for fy 2027",
+      "public records requests (foia)",
+      "related links"
+    ],
+    "new_body_names": [
+      "housing programs",
+      "board of supervisors business meeting",
+      "zoning ordinance committee",
+      "housing advisory board advocacy committee meeting (virtual) - canceled",
+      "board of supervisors state legislative delegation dinner",
+      "fiscal impact committee",
+      "heritage commission - land use subcommittee",
+      "loudoun seeks applicants for board of zoning appeals, other boards",
+      "loudoun board pauses legislative data center & substation applications",
+      "community development block grant process underway in loudoun",
+      "loudoun county to require additional documentation for high energy use facility land use application",
+      "preliminary agreement with amazon prevents data centers, fast tracks housing at loudoun gwu campus",
+      "public invited to provide comment on housing and community development plans for unspent grant funds",
+      "opportunities to serve: loudoun seeks applicants for board of zoning appeals, other boards",
+      "board of supervisors to defer discussion of proposed pause on some data center applications",
+      "loudoun to host free educational sessions about fair housing law",
+      "loudoun seeks comments on plans for reducing pollutants entering local waterways & chesapeake bay",
+      "community meeting oct. 26 on howardsville/st. louis national register of historic places nominations",
+      "stormwater projects to begin in the area of conklin park",
+      "attainable housing units available to rent in sterling community partly financed by loudoun county",
+      "board approves loan for attainable multi-family rental housing near silver line",
+      "board approves process that could pause legislative data center & substation applications",
+      "board of supervisors approves loans to build attainable multi-family rental housing",
+      "loudoun county publishes fiscal year 2027 budget in brief",
+      "loudoun county to host public input opportunities to inform indoor sports facility planning study",
+      "loudoun offers free educational sessions about fair housing law",
+      "board of supervisors adopts natural resources strategy",
+      "county launching new platform for board of supervisors and planning commission meeting materials",
+      "supervisors renew request to school board to authorize transmission line route on lcps property",
+      "electrical infrastructure working group convenes hoas, utilities, data center industry",
+      "board of supervisors approves loudoun tourism grants for fiscal year 2027",
+      "loudoun county launches stormwater inventory - map modernization project",
+      "board of supervisors approves nonprofit human services grant funding for fy 2027",
+      "planning commission public hearings",
+      "board of supervisors business meetings,  public hearings & standing committee meetings",
+      "archive of board of supervisors meeting documents",
+      "board of supervisors & planning commission meeting documents & videos",
+      "trip planning",
+      "county to adjust fee structure for public electric vehicle chargers",
+      "use this tool to submit comments on a legislative application",
+      "comment on a legislative application"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

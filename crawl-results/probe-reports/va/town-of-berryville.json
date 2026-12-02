@@ -1,0 +1,116 @@
+{
+  "entity": {
+    "name": "TOWN OF BERRYVILLE",
+    "state": "VA",
+    "census_id": "136027"
+  },
+  "platforms_detected": [
+    "CivicClerk",
+    "civicclerk",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Architectural Review Board",
+      "type": "historic",
+      "meetings_found": 1
+    },
+    {
+      "name": "Architectural Review Board Read On",
+      "type": "historic",
+      "meetings_found": 1
+    },
+    {
+      "name": "CANCELLED Town Council Work Session",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "CANCELLED Town Council Work Session Read On",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Town Council Read On",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Architectural Review Board (1)",
+      "type": "historic",
+      "meetings_found": 20
+    },
+    {
+      "name": "Town Council (1)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission (1)",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission- Cancelled",
+      "type": "planning",
+      "meetings_found": 21
+    },
+    {
+      "name": "Town Council combined Community Development and Streets & Utilities Committees",
+      "type": "council",
+      "meetings_found": 20
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 20
+    },
+    {
+      "name": "Town Council (2)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Personnel Committee",
+      "type": "council",
+      "meetings_found": 20
+    },
+    {
+      "name": "Town Council Budget & Finance Committee",
+      "type": "council",
+      "meetings_found": 21
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "cancelled town council work session"
+    ],
+    "new_body_names": [
+      "architectural review board read on",
+      "cancelled town council work session",
+      "cancelled town council work session read on",
+      "town council read on",
+      "architectural review board (1)",
+      "town council (1)",
+      "planning commission (1)",
+      "planning commission- cancelled",
+      "town council combined community development and streets & utilities committees",
+      "town council (2)",
+      "town council personnel committee",
+      "town council budget & finance committee"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

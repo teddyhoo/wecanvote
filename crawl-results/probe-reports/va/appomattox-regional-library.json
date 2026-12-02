@@ -1,0 +1,42 @@
+{
+  "entity": {
+    "name": "APPOMATTOX REGIONAL LIBRARY",
+    "state": "VA",
+    "census_id": "114594"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Trustees",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Download Board of Trustees List",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Trustees Meeting Locations 2026",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "download board of trustees list",
+      "board of trustees meeting locations 2026"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

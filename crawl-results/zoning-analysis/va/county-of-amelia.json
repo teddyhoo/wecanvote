@@ -1,0 +1,249 @@
+{
+  "entity_slug": "county-of-amelia",
+  "state": "VA",
+  "matter_count": 6,
+  "matters": [
+    {
+      "matter_id": "Year",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF AMELIA",
+        "state": "VA",
+        "census_id": "176668"
+      },
+      "request_type": "other",
+      "applicant": {
+        "name": "(s) Name Appearing on Land Book Map No. No. of Acres"
+      },
+      "property": {},
+      "description": "LU-1 Application For Taxation On The Basis Of A Land Use Assessment Real Estate Appraisal \u2022 A single application shall be filed for each line (parcel) on the land book. \u2022 More than one classification ",
+      "events": [
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "LU-1 Application For Taxation On The Basis Of A Land Use Assessment Real Estate Appraisal \u2022 A single application shall be filed for each line (parcel) on the land book. \u2022 More than one classification ",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Licenses And Forms/Land Use Application (PDF).pdf?t=202305261218080",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Licenses And Forms/Land Use Application (PDF).pdf?t=202305261218080"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.45
+    },
+    {
+      "matter_id": "SYNTH-7D7A0A2A",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF AMELIA",
+        "state": "VA",
+        "census_id": "176668"
+      },
+      "request_type": "subdivision",
+      "applicant": {
+        "name": "s to file with the county for a"
+      },
+      "property": {},
+      "description": "ORDINANCE TO AMEND AND REORDAIN THE BUSINESS, PROFESSIONAL AND OCCUPATIONAL TAX ORDINANCE FOR AMELIA COUNTY, VIRGINIA WHEREAS, the Amelia County Board of Supervisors last updated and amended the Busin",
+      "events": [
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "ORDINANCE TO AMEND AND REORDAIN THE BUSINESS, PROFESSIONAL AND OCCUPATIONAL TAX ORDINANCE FOR AMELIA COUNTY, VIRGINIA WHEREAS, the Amelia County Board of Supervisors last updated and amended the Busin",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/BPOL Ordinance.pdf?t=202501021227450",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/BPOL Ordinance.pdf?t=202501021227450"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.35
+    },
+    {
+      "matter_id": "SYNTH-BCF9E4DA",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF AMELIA",
+        "state": "VA",
+        "census_id": "176668"
+      },
+      "request_type": "other",
+      "applicant": {
+        "name": "s\") who are 65 years of age or older, or who are"
+      },
+      "property": {},
+      "description": "Chapter 201 ELDERLY OR DISABLED PERSONS EXEMPTION [HISTORY: Adopted by the Board of Supervisors of Amelia County 1-17-2007. Amendments noted where applicable.] \u00a7201-1. Statutory provisions. Pursuant t",
+      "events": [
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "Chapter 201 ELDERLY OR DISABLED PERSONS EXEMPTION [HISTORY: Adopted by the Board of Supervisors of Amelia County 1-17-2007. Amendments noted where applicable.] \u00a7201-1. Statutory provisions. Pursuant t",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Tax Relief Ordinance.pdf?t=202305261218070",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Tax Relief Ordinance.pdf?t=202305261218070"
+        },
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "APPLICATION FOR SPECIAL EVENT PERMIT Date Received: ______ Fee Amount: ______ The application shall be submitted not less than sixty (60) days nor more than twelve (12) months prior to the date of the",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.ameliacova.com/Document Center/Department/Community Development and Zoning/Forms/Special Event Application Chart.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.ameliacova.com/Document Center/Department/Community Development and Zoning/Forms/Special Event Application Chart.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.15
+    },
+    {
+      "matter_id": "SYNTH-B2043367",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF AMELIA",
+        "state": "VA",
+        "census_id": "176668"
+      },
+      "request_type": "rezoning",
+      "applicant": {},
+      "property": {},
+      "description": "Amelia County FY2024 Budget - Appendix A County of Amelia Virginia Budget Summary Adopted:6/21/2023 Fiscal Year July 1, 2023 to June 30, 2024 Revenue Summary Tax Rates Per $100 Valuation Local Revenue",
+      "events": [
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "public_hearing",
+          "description": "Amelia County FY2024 Budget - Appendix A County of Amelia Virginia Budget Summary Adopted:6/21/2023 Fiscal Year July 1, 2023 to June 30, 2024 Revenue Summary Tax Rates Per $100 Valuation Local Revenue",
+          "outcome": "approved",
+          "documents": [
+            {
+              "url": "https://www.ameliacova.com/FY 24 Budget Resolution and appendices.pdf?t=202603061328540",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.ameliacova.com/FY 24 Budget Resolution and appendices.pdf?t=202603061328540"
+        },
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "public_hearing",
+          "description": "AMELIA COUNTY, VIRGINIA Appendix A ADOPTED BUDGET FISCAL YEAR JULY 1, 2022 TO JUNE 30, 2023 Revenue Summary Tax Rate Per $100 Valuation FY 2022 FY 2023 Real Estate 0 .51 0 .51 Local Revenue: FY 2022 F",
+          "outcome": "approved",
+          "documents": [
+            {
+              "url": "https://www.ameliacova.com/Document Center/Department/Finance/Audit/SignedResolution_202205031505379510.pdf?t=202603061324150",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.ameliacova.com/Document Center/Department/Finance/Audit/SignedResolution_202205031505379510.pdf?t=202603061324150"
+        }
+      ],
+      "current_status": "approved",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.2
+    },
+    {
+      "matter_id": "SYNTH-0A9B849B",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF AMELIA",
+        "state": "VA",
+        "census_id": "176668"
+      },
+      "request_type": "other",
+      "applicant": {},
+      "property": {
+        "address": "16360 Dunn Street, Amelia, Virginia"
+      },
+      "description": "NOTICE: Amelia County, VA Proposed FY27 Budget Year Beginning July 1st, 2026 Pursuant to Section 15.2-2506 of the Code of Virginia, 1950, as amended, the Board of Supervisors of Amelia County shall co",
+      "events": [
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "public_hearing",
+          "description": "NOTICE: Amelia County, VA Proposed FY27 Budget Year Beginning July 1st, 2026 Pursuant to Section 15.2-2506 of the Code of Virginia, 1950, as amended, the Board of Supervisors of Amelia County shall co",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.ameliacova.com/Board of Supervisors/BOS Meetings/FY2027 Amelia Advertised Budget - 6.17.2026 - final.pdf?t=202606011555530",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.ameliacova.com/Board of Supervisors/BOS Meetings/FY2027 Amelia Advertised Budget - 6.17.2026 - final.pdf?t=202606011555530"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.15
+    },
+    {
+      "matter_id": "SYNTH-0E4873D7",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF AMELIA",
+        "state": "VA",
+        "census_id": "176668"
+      },
+      "request_type": "special_use_permit",
+      "applicant": {},
+      "property": {},
+      "description": "A I O P Q R S T U Updated FY26 FY27 FY27 Column Column Column Column Board Department FY27 COAD Board (R - I) (R/I) (U - I) (U/I) Adopted Request Advert. 6/1/2026 1 2 Real Estate $0.46 $0.46 $0.46 $0.",
+      "events": [
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "A I O P Q R S T U Updated FY26 FY27 FY27 Column Column Column Column Board Department FY27 COAD Board (R - I) (R/I) (U - I) (U/I) Adopted Request Advert. 6/1/2026 1 2 Real Estate $0.46 $0.46 $0.46 $0.",
+          "outcome": "approved",
+          "documents": [
+            {
+              "url": "https://www.ameliacova.com/Board of Supervisors/FY27 - Budget-Final.v31 -  6.1.2026 - Copy.pdf?t=202606011632300",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.ameliacova.com/Board of Supervisors/FY27 - Budget-Final.v31 -  6.1.2026 - Copy.pdf?t=202606011632300"
+        }
+      ],
+      "current_status": "approved",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.2
+    }
+  ]
+}

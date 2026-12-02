@@ -1,0 +1,49 @@
+{
+  "entity": {
+    "name": "RIVANNA SOLID WASTE AUTHORITY",
+    "state": "VA",
+    "census_id": "114579"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Rivanna Water & Sewer",
+      "type": "utility",
+      "meetings_found": 1
+    },
+    {
+      "name": "Wholesale Water Rates",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Weekly Water Report",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water, Waste Disposal, and Recycling Services for a Thriving Community",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Rivanna Water & Sewer Authority",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

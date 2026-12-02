@@ -1,0 +1,43 @@
+{
+  "entity": {
+    "name": "ROBERT E LEE SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "158694"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Agriculture & Watershed",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Robert. E Lee Soil and Water",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Robert E. Lee Soil and Water District",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "agriculture & watershed",
+      "robert. e lee soil and water",
+      "robert e. lee soil and water district"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

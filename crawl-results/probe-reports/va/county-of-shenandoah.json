@@ -1,0 +1,141 @@
+{
+  "entity": {
+    "name": "COUNTY OF SHENANDOAH",
+    "state": "VA",
+    "census_id": "176698"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Planning Commission Meeting Read on...",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Meeting Read on...",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Joint EDA & Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Joint EDA & Board of Supervisors Meeting Read on...",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Budget Information",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Commissioner of Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Community Development",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Erosion & Stormwater",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning & Subdivision",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Contact the Water and Sewer Department",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Elizabeth Barb",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Email Elizabeth Barb",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Tourism Council Meeting",
+      "type": "council",
+      "meetings_found": 26
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "notify me\u00ae",
+      "board of equalization (boe) meeting",
+      "cea meeting",
+      "joint eda & board of supervisors meeting",
+      "valley bridge club",
+      "eda meeting"
+    ],
+    "new_body_names": [
+      "board of supervisors meeting read on...",
+      "joint eda & board of supervisors meeting",
+      "joint eda & board of supervisors meeting read on...",
+      "erosion & stormwater",
+      "zoning & subdivision",
+      "water & sewer",
+      "contact the water and sewer department",
+      "elizabeth barb",
+      "email elizabeth barb"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

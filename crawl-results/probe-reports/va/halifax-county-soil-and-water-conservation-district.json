@@ -1,0 +1,50 @@
+{
+  "entity": {
+    "name": "HALIFAX COUNTY SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "207307"
+  },
+  "platforms_detected": [
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Virginia Association of Soil and Water Conservation Districts",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Meaningful Watershed Educational Experience",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Legislative Issues",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Contact Your Legislator",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "virginia association of soil and water conservation districts",
+      "meaningful watershed educational experience",
+      "legislative issues",
+      "contact your legislator"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

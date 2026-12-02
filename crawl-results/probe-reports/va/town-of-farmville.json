@@ -1,0 +1,104 @@
+{
+  "entity": {
+    "name": "TOWN OF FARMVILLE",
+    "state": "VA",
+    "census_id": "176751"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "EyeOnWater",
+      "type": "utility",
+      "meetings_found": 2
+    },
+    {
+      "name": "Town Council Work Session",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Town Council Work Session Read On...",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Town Council Regular Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Town Council Regular Meeting Read On...",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Planning Commission Meeting Read On...",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 2
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 4
+    },
+    {
+      "name": "Clerk of Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance / Treasurer",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Community Development",
+      "type": "housing",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "town council work session"
+    ],
+    "new_body_names": [
+      "eyeonwater",
+      "town council work session",
+      "town council work session read on...",
+      "town council regular meeting read on...",
+      "finance / treasurer"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

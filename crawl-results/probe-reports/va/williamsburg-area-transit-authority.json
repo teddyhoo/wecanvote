@@ -1,0 +1,158 @@
+{
+  "entity": {
+    "name": "WILLIAMSBURG AREA TRANSIT AUTHORITY",
+    "state": "VA",
+    "census_id": "239835"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Trip Planning Sub-text goes here",
+      "type": "planning",
+      "meetings_found": 10
+    },
+    {
+      "name": "Planning & Development",
+      "type": "planning",
+      "meetings_found": 10
+    },
+    {
+      "name": "WATA Fiscal Year 2025 Audit Report",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "WATA Fiscal Year 2025 Compliance Report",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Williamsburg Area Transit Authority (WATA) Fiscal Year 2027 Board of Directors",
+      "type": "budget",
+      "meetings_found": 10
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 16,
+    "by_category": {
+      "agenda": 16,
+      "meeting_minutes": 7
+    },
+    "by_body": {
+      "Trip Planning Sub-text goes here": 16
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://gowata.org/AgendaCenter/ViewFile/Agenda/_10212026-173",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_10212026-173"
+    },
+    {
+      "url": "http://gowata.org/AgendaCenter/ViewFile/Agenda/_09162026-172",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_09162026-172"
+    },
+    {
+      "url": "http://gowata.org/AgendaCenter/ViewFile/Minutes/_09162026-172",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_09162026-172"
+    },
+    {
+      "url": "http://gowata.org/AgendaCenter/ViewFile/Agenda/_08252026-171",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_08252026-171"
+    },
+    {
+      "url": "http://gowata.org/AgendaCenter/ViewFile/Agenda/_07152026-170",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_07152026-170"
+    },
+    {
+      "url": "http://gowata.org/AgendaCenter/ViewFile/Minutes/_07152026-170",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_07152026-170"
+    },
+    {
+      "url": "http://gowata.org/AgendaCenter/ViewFile/Agenda/_06172026-169",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06172026-169"
+    },
+    {
+      "url": "http://gowata.org/AgendaCenter/ViewFile/Minutes/_06172026-169",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06172026-169"
+    },
+    {
+      "url": "http://gowata.org/AgendaCenter/ViewFile/Agenda/_05282026-168",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05282026-168"
+    },
+    {
+      "url": "http://gowata.org/AgendaCenter/ViewFile/Minutes/_05282026-168",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05282026-168"
+    },
+    {
+      "url": "http://gowata.org/AgendaCenter/ViewFile/Agenda/_04152026-167",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04152026-167"
+    },
+    {
+      "url": "http://gowata.org/AgendaCenter/ViewFile/Minutes/_04152026-167",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04152026-167"
+    },
+    {
+      "url": "http://gowata.org/AgendaCenter/ViewFile/Agenda/_02182026-166",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02182026-166"
+    },
+    {
+      "url": "http://gowata.org/AgendaCenter/ViewFile/Minutes/_02182026-166",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02182026-166"
+    },
+    {
+      "url": "http://gowata.org/AgendaCenter/ViewFile/Agenda/_01212026-165",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01212026-165"
+    },
+    {
+      "url": "http://gowata.org/AgendaCenter/ViewFile/Minutes/_01212026-165",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01212026-165"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "wata advisory committee sub-text goes here"
+    ],
+    "new_body_names": [
+      "trip planning sub-text goes here",
+      "wata fiscal year 2025 audit report",
+      "wata fiscal year 2025 compliance report",
+      "williamsburg area transit authority (wata) fiscal year 2027 board of directors"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

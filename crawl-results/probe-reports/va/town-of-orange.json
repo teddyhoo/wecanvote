@@ -1,0 +1,87 @@
+{
+  "entity": {
+    "name": "TOWN OF ORANGE",
+    "state": "VA",
+    "census_id": "176747"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Town Council Contact us Questions/Feedback.",
+      "type": "council",
+      "meetings_found": 44
+    },
+    {
+      "name": "What to do in case of a water or sewer emergency",
+      "type": "utility",
+      "meetings_found": 4
+    },
+    {
+      "name": "2025 Water Quality Report",
+      "type": "utility",
+      "meetings_found": 4
+    },
+    {
+      "name": "Town Council Regular Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Town Utility Fees",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Community Development",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Utility & Tax Payments",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 42
+    },
+    {
+      "name": "Town Council Packages",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "town council contact us questions/feedback.",
+      "ida meeting",
+      "oda holiday village",
+      "rotary christmas parade",
+      "town council regular meeting",
+      "town holiday - christmas eve",
+      "important links"
+    ],
+    "new_body_names": [
+      "town council contact us questions/feedback.",
+      "what to do in case of a water or sewer emergency",
+      "2025 water quality report",
+      "town utility fees",
+      "utility & tax payments",
+      "town council packages"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "entity": {
+    "name": "TOWN OF KILMARNOCK",
+    "state": "VA",
+    "census_id": "194638"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Coffee with Council December 16th 8a-9a at Starbucks",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Businesses Permits, Planning, Links",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Government Council, Taxes, Admin",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Information",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Enterprise Zone",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Information",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Regulations and Zoning Districts",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Worksessions",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Coffee with Kilmarnock Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Pay My Utility Bill",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Open/Close Utility Account",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Check Utility Rates",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Meet The Council",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 10,
+    "by_category": {
+      "other": 8,
+      "budget_finance": 4
+    },
+    "by_body": {
+      "Budget/Finance Section": 10
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://kilmarnockva.wpenginepowered.com/wp-content/uploads/2026/05/KIL-.006-Ord-2026-003-Re-Adopt-Real-Estate-Tax-Rate.pdf",
+      "priority": 10,
+      "category": "other",
+      "title": ">KIL \u2013 .006 Ord 2026-003 Re-Adopt Real Estate Tax Rate"
+    },
+    {
+      "url": "https://kilmarnockva.wpenginepowered.com/wp-content/uploads/2026/05/KIL-.006-Ord-2026-004-Re-adopt-Personal-Property-and-Other-Tax-Rates.pdf",
+      "priority": 10,
+      "category": "other",
+      "title": ">KIL \u2013 .006 Ord 2026-004 Re-adopt Personal Property and Other Tax Rates"
+    },
+    {
+      "url": "https://kilmarnockva.wpenginepowered.com/wp-content/uploads/2026/05/KIL-.006-Ord-2026-007-Adopt-the-FY-2027-Budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">KIL \u2013 .006 Ord 2026-007 Adopt the FY 2027 Budget"
+    },
+    {
+      "url": "https://kilmarnockva.wpenginepowered.com/wp-content/uploads/2026/05/n-Town-of-Kilmarnock-FY27-Budget-SF-1.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" rel=\"noopener\">Budget Synopsis"
+    },
+    {
+      "url": "https://kilmarnockva.wpenginepowered.com/wp-content/uploads/2026/05/KIL-.006-Ord-2026-005-Re-adopt-Fee-Rates.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">KIL \u2013 .006 Ord 2026-005 Re-adopt Fee Rates"
+    },
+    {
+      "url": "https://kilmarnockva.wpenginepowered.com/wp-content/uploads/2026/05/KIL-.006-Ord-2026-006-Adopt-Re-adopt-Utility-Rates.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">KIL \u2013 .006 Ord 2026-006 Adopt, Re-adopt Utility Rates"
+    },
+    {
+      "url": "https://kilmarnockva.wpenginepowered.com/wp-content/uploads/2026/05/07-01-2026-IN-TOWN-UTILITY-RATES-ord-2026-006-5.00-raise-to-base.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">07 01 2026 IN TOWN UTILITY RATES ord 2026-006 5.00 raise to base"
+    },
+    {
+      "url": "https://kilmarnockva.wpenginepowered.com/wp-content/uploads/2026/05/07-01-2026-OUT-OF-TOWN-UTILITY-RATES-ord-2026-006-7.50-raise-to-base.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">07 01 2026 OUT OF TOWN UTILITY RATES ord 2026-006 7.50 raise to base"
+    },
+    {
+      "url": "https://kilmarnockva.wpenginepowered.com/wp-content/uploads/2026/05/KIL-.006-Res-2026-004-Appropriate-Funds-5.18.26.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">KIL \u2013 .006 Res 2026-004 Appropriate Funds 5.18.26"
+    },
+    {
+      "url": "http://kilmarnockva.wpenginepowered.com/wp-content/uploads/2019/08/ModelPolicy2019.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">FOIA Rights and Responsibilities"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "movies on the half shell holiday headlights \u2013 elf december 10th 5pm",
+      "coffee with council december 16th 8a-9a at starbucks",
+      "spontaneous events",
+      "businesses permits, planning, links",
+      "permits, licensing and forms",
+      "government council, taxes, admin",
+      "town council information",
+      "planning commission information",
+      "about history, living, working",
+      "archived {planningcommision}"
+    ],
+    "new_body_names": [
+      "coffee with council december 16th 8a-9a at starbucks",
+      "businesses permits, planning, links",
+      "government council, taxes, admin",
+      "town council information",
+      "enterprise zone",
+      "planning commission information",
+      "regulations and zoning districts",
+      "planning commission worksessions",
+      "coffee with kilmarnock town council",
+      "pay my utility bill",
+      "open/close utility account",
+      "check utility rates",
+      "meet the council"
+    ],
+    "new_document_terms": [
+      ">kil \u2013 .006 ord 2026-003 re-adopt real estate tax rate",
+      ">kil \u2013 .006 ord 2026-004 re-adopt personal property and other tax rates",
+      ">kil \u2013 .006 ord 2026-007 adopt the fy 2027 budget",
+      "target=\"_blank\" rel=\"noopener\">budget synopsis"
+    ],
+    "new_url_patterns": []
+  }
+}

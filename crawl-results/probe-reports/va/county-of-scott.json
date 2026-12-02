@@ -1,0 +1,43 @@
+{
+  "entity": {
+    "name": "COUNTY OF SCOTT",
+    "state": "VA",
+    "census_id": "194533"
+  },
+  "platforms_detected": [
+    "CivicClerk",
+    "civicclerk",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Scott County Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 19
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "notice of public hearing on amending the 2024 scott county, virginia, comprehensive plan to include appendices that were inadvertently omitted in that update to the comprehensive plan.",
+      "notice of public hearing",
+      "psa meeting",
+      "congressional representative meeting"
+    ],
+    "new_body_names": [
+      "scott county planning commission meeting"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

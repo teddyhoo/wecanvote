@@ -1,0 +1,39 @@
+{
+  "entity": {
+    "name": "MECKLENBURG-BRUNSWICK REGIONAL AIRPORT AUTHORITY",
+    "state": "VA",
+    "census_id": "158702"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Flight Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Flight Planning & Charts",
+      "type": "planning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "commission"
+    ],
+    "new_body_names": [
+      "flight planning",
+      "flight planning & charts"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

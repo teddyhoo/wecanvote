@@ -1,0 +1,149 @@
+{
+  "entity": {
+    "name": "TOWN OF WACHAPREAGUE",
+    "state": "VA",
+    "census_id": "209691"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Historic District",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Mayor & Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Meetings",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Financial Reports & Budgets",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Annual Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Financial Reports/Audits",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Harbor Master",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "DEC 10 07:00 PM - Meeting: Town Council **CANCELED**",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Meeting: Town Council **CANCELED**",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Zoning Map",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "05-14-WS-Minutes (Budget)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "05-14-WS-Agenda (Budget)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "04-30-WS-Agenda (Budget)",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 2,
+    "by_category": {
+      "budget_finance": 2
+    },
+    "by_body": {
+      "Budget/Finance Section": 2
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.wachapreague.org/documents/730/Town_of_Wachapreague_Budget_2027.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"2027 Town Budget\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            2027 Town Budget"
+    },
+    {
+      "url": "http://www.wachapreague.org/documents/730/Town_Proposed_Budget_FY_2025-2026_Ad.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"2025 Town Budget (Proposed)\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            2025 Town Budget (Proposed)"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "town documents",
+      "mayor & council",
+      "planning & zoning commission",
+      "commission meetings",
+      "business and tourism board",
+      "financial reports & budgets",
+      "financial reports/audits",
+      "open records",
+      "community bulletin board 12/31/2026 last updated: 11/29/2026 continue reading \u00bb",
+      "wachapreague shoreline resiliency presentation 10/8/2026 public meeting held 10/08/2026 vendor gave project update remotely via zoom more info: town projects continue reading \u00bb",
+      "dec 06 1:00pm - wachapreague christmas village **canceled**",
+      "dec 10 07:00 pm - meeting: town council **canceled**",
+      "dec 17 wachapreague christmas stroll"
+    ],
+    "new_body_names": [
+      "historic district",
+      "mayor & council",
+      "council meetings",
+      "planning & zoning commission",
+      "financial reports & budgets",
+      "financial reports/audits",
+      "harbor master",
+      "dec 10 07:00 pm - meeting: town council **canceled**",
+      "meeting: town council **canceled**",
+      "town zoning map",
+      "05-14-ws-minutes (budget)",
+      "05-14-ws-agenda (budget)",
+      "04-30-ws-agenda (budget)"
+    ],
+    "new_document_terms": [
+      "title=\"2027 town budget\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            2027 town budget",
+      "title=\"2025 town budget (proposed)\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            2025 town budget (proposed)"
+    ],
+    "new_url_patterns": [
+      "/documents/730"
+    ]
+  }
+}

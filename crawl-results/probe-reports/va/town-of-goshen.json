@@ -1,0 +1,46 @@
+{
+  "entity": {
+    "name": "TOWN OF GOSHEN",
+    "state": "VA",
+    "census_id": "176757"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Annual Consumer Confidence Water Report for 2024",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 2,
+    "by_category": {
+      "other": 2
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://goshenvirginia.com/wp-content/uploads/2026/06/Signed-CCR2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Signed CCR2025"
+    },
+    {
+      "url": "https://goshenvirginia.com/wp-content/uploads/2025/06/CCR-for-202401830520250618100206.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">CCR for 202401830520250618100206"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "annual consumer confidence water report for 2024"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

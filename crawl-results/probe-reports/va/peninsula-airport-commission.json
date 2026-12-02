@@ -1,0 +1,38 @@
+{
+  "entity": {
+    "name": "PENINSULA AIRPORT COMMISSION",
+    "state": "VA",
+    "census_id": "158751"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "City Council",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 1,
+    "by_category": {
+      "annual_report": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://newportnewsairport.com/wp-content/uploads/2025/11/2024-Annual-Report.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">2024 Annual Report"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

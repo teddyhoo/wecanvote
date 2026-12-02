@@ -1,0 +1,286 @@
+{
+  "entity": {
+    "name": "TOWN OF GRETNA",
+    "state": "VA",
+    "census_id": "136041"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Meetings",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Minutes",
+      "type": "council",
+      "meetings_found": 24
+    },
+    {
+      "name": "Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Applications & Forms",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Garbage Collection",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Sewer Jet Services",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Utility Services",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Application",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Report Water Issues",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water System Flushing &\u2026",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water System Flushing & Water Quality Update 8-31-26",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 26,
+    "by_category": {
+      "meeting_minutes": 23,
+      "other": 2,
+      "budget_finance": 1
+    },
+    "by_body": {
+      "Council Minutes": 24,
+      "Budget/Finance Section": 2
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.townofgretna.org/files/Adopted%20Budgets/Adopted%20Buget%20FY%2026-27.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Adopted Budget FY 26-27"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Called%20Meeting%20October%2022%202026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Called Meeting October 22 2026.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Regular%20Council%20Meeting%20October%2013%202026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Regular Council Meeting October 13 2026.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Regular%20Council%20Meeting%20September%208%202026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Regular Council Meeting September 8 2026.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Called%20Council%20Meeting%20September%2023%202026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Called Council Meeting September 23 2026.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Regular%20Council%20Meeting%20August%2011%202026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Regular Council Meeting August 11 2026.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Regular%20Council%20Meeting%20July%2014%202026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Regular Council Meeting July 14 2026.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Called%20Meeting%20June%2025%202026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Called Meeting June 25 2026.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Called%20Meeting%20June%2018%202026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Called Meeting June 18 2026.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Regular%20Council%20Meeting%20June%209%202026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Regular Council Meeting June 9 2026.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Regular%20Council%20Meeting%20May%2011%202026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Regular Council Meeting May 11 2026.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Regular%20Council%20Meeting%20April%2013%202026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Regular Council Meeting April 13 2026.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Regular%20Council%20Meeting%20March%2010%202026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Regular Council Meeting March 10 2026.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Regular%20Council%20Meeting%20Minutes%20February%2010%202026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Regular Council Meeting Minutes February 10 2026.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Regular%20Council%20Meeting%20Minutes%20January%2013%202026.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Regular Council Meeting Minutes January 13 2026.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Regular%20Council%20Meeting%20December%209%202025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Regular Council Meeting December 9 2025.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Regular%20Council%20Minutes%20November%2010%202025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Regular Council Minutes November 10 2025.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Regular%20Council%20Minutes%20October%2021%202025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Regular Council Minutes October 21 2025.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Regular%20Council%20Meeting%20September%209%202025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Regular Council Meeting September 9 2025.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/August 12 2025 Regular Council Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "August 12 2025 Regular Council Minutes.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/Regular Council Meeting Minutes June 10 2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Regular Council Meeting Minutes June 10 2025.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/Called Council Meeting Minutes June 19 2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Called Council Meeting Minutes June 19 2025.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/Called Council Meeting Minutes June 26 2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Called Council Meeting Minutes June 26 2025.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/MeetingMinutes/Regular%20Council%20Meeting%20May%2013%202025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Regular Council Meeting May 13 2025.pdf"
+    },
+    {
+      "url": "http://www.townofgretna.org/files/Regular Council Meeting July 8 2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Regular Council Meeting July 8 2025.pdf"
+    },
+    {
+      "url": "https://townofgretna.org/files/MX-2651_20260923_124521.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\"  class=\"megacss3 last  hasTip menu433\" >FOIA Policy"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "holiday schedule",
+      "zoning applications & forms",
+      "view upcoming events",
+      "fy 26-27 adopted budget"
+    ],
+    "new_body_names": [
+      "zoning applications & forms",
+      "garbage collection",
+      "sewer jet services",
+      "utility services",
+      "zoning application",
+      "report water issues",
+      "water system flushing &\u2026",
+      "water system flushing & water quality update 8-31-26"
+    ],
+    "new_document_terms": [
+      ">adopted budget fy 26-27"
+    ],
+    "new_url_patterns": [
+      "/files/meetingminutes",
+      "/files/august 12 2025 regular council minutes.pdf",
+      "/files/regular council meeting minutes june 10 2025.pdf",
+      "/files/called council meeting minutes june 19 2025.pdf",
+      "/files/called council meeting minutes june 26 2025.pdf",
+      "/files/adopted%20budgets"
+    ]
+  }
+}

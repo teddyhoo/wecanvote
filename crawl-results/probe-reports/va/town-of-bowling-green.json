@@ -1,0 +1,118 @@
+{
+  "entity": {
+    "name": "TOWN OF BOWLING GREEN",
+    "state": "VA",
+    "census_id": "176715"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Historic Downtown Bowling Green",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Town Audits & Budgets",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Community Development & Zoning",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance/Treasurer",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Dec 3 Town Council Meeting 6pm",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "View the Town Council Calendar",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Bowling Green Town Council Participation Guide",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Town Councilmembers:",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY25 Financial Audit 1.21 MB",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY24 Financial Audit 1.22 MB",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "town audits & budgets",
+      "forms directory",
+      "key documents directory",
+      "dec 3 town council meeting 6pm",
+      "dec 12 2026 bowling green holiday parade 5:30pm"
+    ],
+    "new_body_names": [
+      "historic downtown bowling green",
+      "town audits & budgets",
+      "community development & zoning",
+      "finance/treasurer",
+      "dec 3 town council meeting 6pm",
+      "view the town council calendar",
+      "bowling green town council participation guide",
+      "town councilmembers:",
+      "fy25 financial audit 1.21 mb",
+      "fy24 financial audit 1.22 mb"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

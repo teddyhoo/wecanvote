@@ -1,0 +1,33 @@
+{
+  "entity": {
+    "name": "NEW RIVER VALLEY AGENCY ON AGING",
+    "state": "VA",
+    "census_id": "198496"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Advisory Council",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "governing boards/staff"
+    ],
+    "new_body_names": [
+      "advisory council"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

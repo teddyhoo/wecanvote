@@ -1,0 +1,128 @@
+{
+  "entity": {
+    "name": "TOWN OF BROOKNEAL",
+    "state": "VA",
+    "census_id": "202741"
+  },
+  "platforms_detected": [
+    "American Legal",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Drinking Water Quality Reports",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town of Brookneal Zoning Map",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Members",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Ordinance Revision to Chapter 51 Garbage Policy 070825",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Meals Tax ordinance revised 6.5 to 8 060926 council meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Mixed Use Zoning Ordinance amendment April 2025",
+      "type": "zoning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 8,
+    "by_category": {
+      "other": 3,
+      "zoning_permitting": 2,
+      "ordinance": 3,
+      "addendum": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://townofbrookneal.com/wp-content/uploads/2025/10/Zoning-Map-Town-of-Brookneal.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "class=\"elementor-sub-item\">Town of Brookneal Zoning Map"
+    },
+    {
+      "url": "https://townofbrookneal.com/wp-content/uploads/2026/08/Mixed-Use-Zoning-Ordinance-amendment-April-2025.pdf",
+      "priority": 8,
+      "category": "addendum",
+      "title": "class=\"elementor-sub-item\">Mixed Use Zoning Ordinance amendment April 2025"
+    },
+    {
+      "url": "https://townofbrookneal.com/wp-content/uploads/2025/06/Ordinance-Chapter-90-repealed-and-replaced-101023.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": "class=\"elementor-sub-item\">Ordinance Chapter 90 Repealed and Replaced 101023"
+    },
+    {
+      "url": "https://townofbrookneal.com/wp-content/uploads/2025/08/Garbage-Policy-Ordinance-Revision-063025.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": "class=\"elementor-sub-item\">Ordinance Revision to Chapter 51 Garbage Policy 070825"
+    },
+    {
+      "url": "https://townofbrookneal.com/wp-content/uploads/2026/08/Meals-Tax-ordinance-revised-6.5-to-8-060926-council-meeting.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": "class=\"elementor-sub-item\">Meals Tax ordinance revised 6.5 to 8 060926 council meeting"
+    },
+    {
+      "url": "https://townofbrookneal.com/wp-content/uploads/2025/05/FOIA_policy_for_website_072116.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"elementor-sub-item\">Freedom of Information Act (FOIA)"
+    },
+    {
+      "url": "https://townofbrookneal.com/wp-content/uploads/2026/08/BPD-ALPR-POLICY-7-26.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "class=\"elementor-sub-item\">Brookneal Police Department ALPR Policy"
+    },
+    {
+      "url": "https://townofbrookneal.com/wp-content/uploads/2025/05/Welcome-to-the-Town-of-Brookneal-flyer-for-new-residents-013122.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tLearn More"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "town of brookneal zoning map",
+      "council",
+      "ordinance revision to chapter 51 garbage policy 070825",
+      "meals tax ordinance revised 6.5 to 8 060926 council meeting",
+      "mixed use zoning ordinance amendment april 2025"
+    ],
+    "new_document_terms": [
+      "class=\"elementor-sub-item\">town of brookneal zoning map",
+      "class=\"elementor-sub-item\">mixed use zoning ordinance amendment april 2025"
+    ],
+    "new_url_patterns": []
+  }
+}

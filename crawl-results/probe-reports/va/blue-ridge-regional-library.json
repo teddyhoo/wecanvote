@@ -1,0 +1,46 @@
+{
+  "entity": {
+    "name": "BLUE RIDGE REGIONAL LIBRARY",
+    "state": "VA",
+    "census_id": "158749"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Trustees",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 2,
+    "by_category": {
+      "other": 2
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "http://WWW.BRRL.LIB.VA.US/uploaded-files/other/long-range-plan.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Click here to view the BRRL Long-Range Plan for 2023-2028"
+    },
+    {
+      "url": "http://WWW.BRRL.LIB.VA.US/uploaded-files/other/Blue Ridge Regional Library Privacy Policy.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" rel=\"noopener noreferrer\">Privacy Policy"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "click here to learn more about the bassett branch expansion project!"
+    ],
+    "new_body_names": [],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

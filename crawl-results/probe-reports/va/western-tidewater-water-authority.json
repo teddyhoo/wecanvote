@@ -1,0 +1,536 @@
+{
+  "entity": {
+    "name": "WESTERN TIDEWATER WATER AUTHORITY",
+    "state": "VA",
+    "census_id": "213347"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "City Budget",
+      "type": "budget",
+      "meetings_found": 20
+    },
+    {
+      "name": "Hazard Mitigation Plan - Western Tidewater Open House",
+      "type": "utility",
+      "meetings_found": 20
+    },
+    {
+      "name": "Suffolk City Council Work Session",
+      "type": "council",
+      "meetings_found": 20
+    },
+    {
+      "name": "Suffolk City Council Work Session Learn More",
+      "type": "council",
+      "meetings_found": 20
+    },
+    {
+      "name": "Suffolk City Council Meeting",
+      "type": "council",
+      "meetings_found": 20
+    },
+    {
+      "name": "Suffolk City Council Meeting Learn More",
+      "type": "council",
+      "meetings_found": 20
+    },
+    {
+      "name": "Board of Zoning Appeals Meeting",
+      "type": "zoning",
+      "meetings_found": 20
+    },
+    {
+      "name": "Board of Zoning Appeals Meeting Learn More",
+      "type": "zoning",
+      "meetings_found": 20
+    },
+    {
+      "name": "Annual Operating Budget",
+      "type": "budget",
+      "meetings_found": 20
+    },
+    {
+      "name": "Adopted Operating & Capital Budget FY 2023-2024",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating & Capital Budget FY 2022-2023",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating & Capital Budget FY 2021-2022",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating & Capital Budget FY 2020-2021",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating & Capital Budget FY 2019-2020",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating & Capital Budget FY 2018-2019",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating & Capital Budget FY 2017-2018",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating & Capital Budget FY 2016-2017",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating & Capital Budget FY 2015-2016",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating & Capital Budget FY 2014-2015",
+      "type": "budget",
+      "meetings_found": 19
+    },
+    {
+      "name": "Adopted Operating & Capital Budget FY 2013-2014",
+      "type": "budget",
+      "meetings_found": 19
+    },
+    {
+      "name": "Additional Budget Information",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget & Strategic Planning",
+      "type": "budget",
+      "meetings_found": 19
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 19
+    },
+    {
+      "name": "Annual Operating & Capital Budget",
+      "type": "budget",
+      "meetings_found": 20
+    },
+    {
+      "name": "Adopted FY 2026-2027 Operating & Capital Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted FY 2025-2026 Operating & Capital Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted FY 2024-2025 Operating & Capital Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted FY 2023-2024 Operating & Capital Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating & Capital Budget for FY 2022-2023",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating & Capital Budget for FY 2021-2022",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating and Capital Budget for FY 2020-2021",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating and Capital Budget for FY 2019-2020",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating and Capital Budget for FY 2018-2019",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating and Capital Budget for FY 2017-2018",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating and Capital Budget for FY 2016-2017",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating and Capital Budget for FY 2015-2016",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted Operating and Capital Budget for FY 2014-2015",
+      "type": "budget",
+      "meetings_found": 19
+    },
+    {
+      "name": "City of Suffolk Adopted Fiscal Year 2026-2027 Operating and Capital Budget",
+      "type": "budget",
+      "meetings_found": 20
+    },
+    {
+      "name": "City of Suffolk Adopted Fiscal Year 2025-2026 Operating and Capital Budget",
+      "type": "budget",
+      "meetings_found": 20
+    },
+    {
+      "name": "City of Suffolk Adopted Fiscal Year 2024-2025 Operating and Capital Budget",
+      "type": "budget",
+      "meetings_found": 20
+    },
+    {
+      "name": "City of Suffolk Adopted Fiscal Year 2023-2024 Operating and Capital Budget",
+      "type": "budget",
+      "meetings_found": 20
+    },
+    {
+      "name": "City of Suffolk Adopted Fiscal Year 2022-2023 Operating & Capital Budget",
+      "type": "budget",
+      "meetings_found": 20
+    },
+    {
+      "name": "City of Suffolk Adopted Fiscal Year 2021-2022 Operating & Capital Budget",
+      "type": "budget",
+      "meetings_found": 20
+    },
+    {
+      "name": "City Council Regular Meeting Agenda (PDF)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "City Council Meeting Packet (PDF)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "City Council Regular Work Session Agenda (PDF)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Meeting Agenda (PDF)",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals Meeting Packet (PDF)",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance Committee Meeting Agenda (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Landmarks Commission Meeting Agenda (PDF)",
+      "type": "historic",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 32,
+    "by_category": {
+      "agenda": 32,
+      "meeting_minutes": 13
+    },
+    "by_body": {
+      "City Budget": 32
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_06032026-3750",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06032026-3750"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Minutes/_06032026-3750",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06032026-3750"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_05202026-3740",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05202026-3740"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Minutes/_05202026-3740",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05202026-3740"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_05062026-3733",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05062026-3733"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Minutes/_05062026-3733",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05062026-3733"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_05122026-3737",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05122026-3737"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_06052026-3752",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06052026-3752"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Minutes/_06052026-3752",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06052026-3752"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_05182026-3774",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05182026-3774"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Minutes/_05182026-3774",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05182026-3774"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_05132026-3739",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05132026-3739"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_11042026-3843",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_11042026-3843"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_08252026-3802",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_08252026-3802"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Minutes/_08252026-3802",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_08252026-3802"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_08052026-3788",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_08052026-3788"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_07072026-3772",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_07072026-3772"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Minutes/_07072026-3772",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_07072026-3772"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_06092026-3745",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06092026-3745"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Minutes/_06092026-3745",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06092026-3745"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_04072026-3720",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04072026-3720"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Minutes/_04072026-3720",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04072026-3720"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_04022026-3715",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_04022026-3715"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Minutes/_04022026-3715",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_04022026-3715"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_03032026-3697",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_03032026-3697"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Minutes/_03032026-3697",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_03032026-3697"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_02062026-3681",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02062026-3681"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_02032026-3676",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_02032026-3676"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Minutes/_02032026-3676",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_02032026-3676"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_01132026-3660",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_01132026-3660"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Minutes/_01132026-3660",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_01132026-3660"
+    },
+    {
+      "url": "http://www.suffolkva.us/AgendaCenter/ViewFile/Agenda/_05212026-3743",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05212026-3743"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "city budget",
+      "program guide learn more",
+      "chesapeake / suffolk boundary line learn more",
+      "dr. martin luther king jr. memorial at peanut park learn more",
+      "comment on the parks & recreation master plan learn more",
+      "suffolk downtown advisory committee meeting",
+      "christmas holiday - suffolk city offices closed",
+      "suffolk electoral board",
+      "suffolk city council work session",
+      "suffolk city council meeting",
+      "board of zoning appeals meeting",
+      "suffolk parks & recreation advisory commission",
+      "suffolk economic development authority meeting",
+      "capital improvements plan"
+    ],
+    "new_body_names": [
+      "hazard mitigation plan - western tidewater open house",
+      "suffolk city council work session",
+      "suffolk city council work session learn more",
+      "suffolk city council meeting",
+      "suffolk city council meeting learn more",
+      "board of zoning appeals meeting",
+      "board of zoning appeals meeting learn more",
+      "annual operating budget",
+      "adopted operating & capital budget fy 2023-2024",
+      "adopted operating & capital budget fy 2022-2023",
+      "adopted operating & capital budget fy 2021-2022",
+      "adopted operating & capital budget fy 2020-2021",
+      "adopted operating & capital budget fy 2019-2020",
+      "adopted operating & capital budget fy 2018-2019",
+      "adopted operating & capital budget fy 2017-2018",
+      "adopted operating & capital budget fy 2016-2017",
+      "adopted operating & capital budget fy 2015-2016",
+      "adopted operating & capital budget fy 2014-2015",
+      "adopted operating & capital budget fy 2013-2014",
+      "additional budget information",
+      "budget & strategic planning",
+      "annual operating & capital budget",
+      "adopted fy 2026-2027 operating & capital budget",
+      "adopted fy 2025-2026 operating & capital budget",
+      "adopted fy 2024-2025 operating & capital budget",
+      "adopted fy 2023-2024 operating & capital budget",
+      "adopted operating & capital budget for fy 2022-2023",
+      "adopted operating & capital budget for fy 2021-2022",
+      "adopted operating and capital budget for fy 2020-2021",
+      "adopted operating and capital budget for fy 2019-2020",
+      "adopted operating and capital budget for fy 2018-2019",
+      "adopted operating and capital budget for fy 2017-2018",
+      "adopted operating and capital budget for fy 2016-2017",
+      "adopted operating and capital budget for fy 2015-2016",
+      "adopted operating and capital budget for fy 2014-2015",
+      "city of suffolk adopted fiscal year 2026-2027 operating and capital budget",
+      "city of suffolk adopted fiscal year 2025-2026 operating and capital budget",
+      "city of suffolk adopted fiscal year 2024-2025 operating and capital budget",
+      "city of suffolk adopted fiscal year 2023-2024 operating and capital budget",
+      "city of suffolk adopted fiscal year 2022-2023 operating & capital budget",
+      "city of suffolk adopted fiscal year 2021-2022 operating & capital budget",
+      "city council regular meeting agenda (pdf)",
+      "city council meeting packet (pdf)",
+      "city council regular work session agenda (pdf)",
+      "board of zoning appeals meeting agenda (pdf)",
+      "board of zoning appeals meeting packet (pdf)",
+      "finance committee meeting agenda (pdf)",
+      "historic landmarks commission meeting agenda (pdf)"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

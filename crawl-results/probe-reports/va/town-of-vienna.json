@@ -1,0 +1,314 @@
+{
+  "entity": {
+    "name": "TOWN OF VIENNA",
+    "state": "VA",
+    "census_id": "136028"
+  },
+  "platforms_detected": [
+    "Granicus",
+    "granicus",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Water and Sewer Services",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Current Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Long-Range Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Code, Map & Updates",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Stormwater Management",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Architectural Review",
+      "type": "historic",
+      "meetings_found": 5
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 5
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 2
+    },
+    {
+      "name": "Town Council Meetings",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Code Update",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Northside Property Yard Water Quality Improvement Project",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 26,
+    "by_category": {
+      "budget_finance": 17,
+      "annual_report": 1,
+      "other": 9
+    },
+    "by_body": {
+      "Budget/Finance Section": 26
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/2/finance/budget-files/town-of-vienna-fy26-27-adopted-budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" class=\"document ext-pdf\">FY 2026-27 Adopted Budget(PDF,&nbsp;20MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/budget-files/2025-26-adopted-budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"document ext-pdf\">FY 2025-26 Adopted Budget(PDF,&nbsp;31MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/budget-files/fy25-town-of-vienna-budget-bookwebsite.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"FY25-Town-of-Vienna-Budget-BookWebsite.pdf\" class=\"document ext-pdf\">FY 2024-25 Adopted Budget(PDF,&nbsp;30MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/budget-files/fy2324-adoptedwebsite.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"FY2324-AdoptedWebsite.pdf\" class=\"document ext-pdf\">FY 2023-24 Adopted Budget(PDF,&nbsp;63MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/budget-files/fy23-town-of-vienna-budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"FY23-Town-of-Vienna-Budget.pdf\" class=\"document ext-pdf\">FY 2022-23 Adopted Budget(PDF,&nbsp;20MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/budget-files/2022adoptedbudget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"2022ADOPTEDBUDGET.pdf\" class=\"document ext-pdf\">FY 2021-22 Adopted Budget(PDF,&nbsp;17MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/budget-files/adopted-cip-package-2028-2042.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" title=\"Capital Improvement Plan\" class=\"document ext-pdf\">Current Capital Improvement Plan(PDF,&nbsp;14MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/budget-files/final-arpa-allocation.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"Final-ARPA-Allocation.pdf\" class=\"document ext-pdf\">Final ARPA Allocation(PDF,&nbsp;886KB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/budget-files/fy25-acfr-vienna.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"document ext-pdf\">Annual Comprehensive Financial Report 2025(PDF,&nbsp;4MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/budget-files/fy24-annual-comprehensive-financial-report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"FY24-Annual-Comprehensive-Financial-Report.pdf\" class=\"document ext-pdf\">Annual Comprehensive Financial Report 2024(PDF,&nbsp;2MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/budget-files/annual-comprehensive-financial-report-for-fiscal-year-ending-june-302023-town-of-vienna.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"Annual-Comprehensive-Financial-Report-for-Fiscal-Year-Ending-June-302023-Town-of-Vienna.pdf\" class=\"document ext-pdf\">Annual Comprehensive Financial Report 2023(PDF,&nbsp;6MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/budget-files/annual-comprehensive-financial-report-2022.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"Annual-Comprehensive-Financial-Report-2022.pdf\" class=\"document ext-pdf\">Annual Comprehensive Financial Report 2022(PDF,&nbsp;2MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/budget-files/2021-annual-comprehensive-financial-report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"2021-Annual-Comprehensive-Financial-Report.pdf\" class=\"document ext-pdf\">Annual Comprehensive Financial Report 2021\r\n(PDF,&nbsp;5MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/budget-files/fy24-25-pafr.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" style=\"font-size: 1em;\" class=\"document ext-pdf\">Popular Annual Financial Report (PAFR) 2025(PDF,&nbsp;31MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/budget-files/pafr-fy24-town-of-vienna.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"PAFR-FY24-Town-of-Vienna.pdf\" style=\"font-size: 1em;\" class=\"document ext-pdf\">Popular Annual Financial Report (PAFR) 2024(PDF,&nbsp;24MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/budget-files/pafr-fy23.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"PAFR-FY23.pdf\" style=\"font-size: 1em;\" class=\"document ext-pdf\">Popular Annual Financial Report (PAFR) 2023(PDF,&nbsp;21MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/budget-files/pafr-2021.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" title=\"PAFR-2021.pdf\" style=\"font-size: 1em;\" class=\"document ext-pdf\">Popular&nbsp;Annual Financial Report (PAFR) 2021(PDF,&nbsp;12MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/business-licenses/business-license-guide-pdf-jan-2020.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_self\" title=\"Business-License-Guide-PDF-Jan-2020.pdf\" class=\"document ext-pdf\">Starting a Business in the Town of Vienna(PDF,&nbsp;201KB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/4/finance/business-licenses/2026_new-business-license-application-fillable.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_self\" class=\"document ext-pdf\">Business-License-Application-NEW.pdf(PDF,&nbsp;444KB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/3/finance/business-license-application-renewals/2026_business-license-renewal-fillable.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_self\" class=\"document ext-pdf\">Business-License-Renewal.pdf(PDF,&nbsp;450KB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/3/finance/massage-therapy-application/massage-therapy-application.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_self\" class=\"document ext-pdf\">Massage-Therapy-Application.pdf(PDF,&nbsp;937KB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/2/finance/massage-therapy-application/c181-peddler-application-fillable.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_self\" class=\"document ext-pdf\">c181-Peddler-Application-fillable.pdf(PDF,&nbsp;369KB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/2/finance/dog-license-application/dog-license-application-fillable.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_self\" title=\"Dog-License-Application-fillable.pdf\" class=\"document ext-pdf\">Dog License Application(PDF,&nbsp;2MB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/meals-tax/c138-meals-tax-payment-fillable-1.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_self\" title=\"Meals Tax Report of Payment-fillable-3%\" class=\"document ext-pdf\">Meals Tax Report of Payment - 3%(PDF,&nbsp;937KB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/1/finance/meals-tax/meals-tax-report-of-payment-4.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" title=\"4% Meals Tax Payment fillable.pdf\" class=\"document ext-pdf\">Meals Tax Report of Payment - 4%(PDF,&nbsp;1008KB)"
+    },
+    {
+      "url": "https://www.viennava.gov/files/assets/town/v/2/finance/purchasing-regulations/purchasing-regulations.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_self\" title=\"Purchasing-Regulations.pdf\" class=\"document ext-pdf\">Purchasing Regulations(PDF,&nbsp;578KB)"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "request records and reports",
+      "records (foia) requests",
+      "town budget",
+      "programs and events guide",
+      "concerts and events",
+      "agendas meetings and minutes",
+      "board of architectural review",
+      "conservation and sustainability commission",
+      "town business liaison committee",
+      "windover heights board of review",
+      "town council meetings",
+      "archive",
+      "town elections and voting",
+      "board and commission applications",
+      "fairfax county board of supervisors",
+      "town publications",
+      "public meeting videos",
+      "05 dec 2026 donuts with santa december 05, 2026 santa will visit the vienna community center to hear all your holiday wishes. mrs. claus has set up a donut bar for all the wonderful children. there wi",
+      "11 dec 2026 mayor and council holiday reception december 11, 2026 join us as the mayor and town council host a festive holiday reception to celebrate the season with our community. enjoy light refresh",
+      "11 dec 2026 big screen at the community center december 11, 2026 enjoy a movie at the vienna community center auditorium! complimentary water and popcorn will be available while supplies last.",
+      "view meetings"
+    ],
+    "new_body_names": [
+      "water and sewer services",
+      "current planning",
+      "long-range planning",
+      "zoning code, map & updates",
+      "town budget",
+      "board of architectural review",
+      "town council meetings",
+      "zoning code update",
+      "northside property yard water quality improvement project"
+    ],
+    "new_document_terms": [
+      "target=\"_self\" class=\"document ext-pdf\">fy 2026-27 adopted budget(pdf,&nbsp;20mb)",
+      "target=\"_blank\" class=\"document ext-pdf\">fy 2025-26 adopted budget(pdf,&nbsp;31mb)",
+      "target=\"_blank\" title=\"fy25-town-of-vienna-budget-bookwebsite.pdf\" class=\"document ext-pdf\">fy 2024-25 adopted budget(pdf,&nbsp;30mb)",
+      "target=\"_blank\" title=\"fy2324-adoptedwebsite.pdf\" class=\"document ext-pdf\">fy 2023-24 adopted budget(pdf,&nbsp;63mb)",
+      "target=\"_blank\" title=\"fy23-town-of-vienna-budget.pdf\" class=\"document ext-pdf\">fy 2022-23 adopted budget(pdf,&nbsp;20mb)",
+      "target=\"_blank\" title=\"2022adoptedbudget.pdf\" class=\"document ext-pdf\">fy 2021-22 adopted budget(pdf,&nbsp;17mb)",
+      "target=\"_self\" title=\"capital improvement plan\" class=\"document ext-pdf\">current capital improvement plan(pdf,&nbsp;14mb)",
+      "target=\"_blank\" title=\"final-arpa-allocation.pdf\" class=\"document ext-pdf\">final arpa allocation(pdf,&nbsp;886kb)",
+      "target=\"_blank\" class=\"document ext-pdf\">annual comprehensive financial report 2025(pdf,&nbsp;4mb)",
+      "target=\"_blank\" title=\"fy24-annual-comprehensive-financial-report.pdf\" class=\"document ext-pdf\">annual comprehensive financial report 2024(pdf,&nbsp;2mb)",
+      "target=\"_blank\" title=\"annual-comprehensive-financial-report-for-fiscal-year-ending-june-302023-town-of-vienna.pdf\" class=\"document ext-pdf\">annual comprehensive financial report 2023(pdf,&nbsp;6mb)",
+      "target=\"_blank\" title=\"annual-comprehensive-financial-report-2022.pdf\" class=\"document ext-pdf\">annual comprehensive financial report 2022(pdf,&nbsp;2mb)",
+      "target=\"_blank\" title=\"2021-annual-comprehensive-financial-report.pdf\" class=\"document ext-pdf\">annual comprehensive financial report 2021\r\n(pdf,&nbsp;5mb)",
+      "target=\"_blank\" style=\"font-size: 1em;\" class=\"document ext-pdf\">popular annual financial report (pafr) 2025(pdf,&nbsp;31mb)",
+      "target=\"_blank\" title=\"pafr-fy24-town-of-vienna.pdf\" style=\"font-size: 1em;\" class=\"document ext-pdf\">popular annual financial report (pafr) 2024(pdf,&nbsp;24mb)",
+      "target=\"_blank\" title=\"pafr-fy23.pdf\" style=\"font-size: 1em;\" class=\"document ext-pdf\">popular annual financial report (pafr) 2023(pdf,&nbsp;21mb)",
+      "target=\"_blank\" title=\"pafr-2021.pdf\" style=\"font-size: 1em;\" class=\"document ext-pdf\">popular&nbsp;annual financial report (pafr) 2021(pdf,&nbsp;12mb)"
+    ],
+    "new_url_patterns": []
+  }
+}

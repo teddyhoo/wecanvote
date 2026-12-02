@@ -1,0 +1,121 @@
+{
+  "entity": {
+    "name": "TOWN OF APPOMATTOX",
+    "state": "VA",
+    "census_id": "194171"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Mayor & Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance & Tax",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Director of Community Development & Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Wastewater (Sewer)",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Garbage/Recycling",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Wastewater",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Permits & Checklist",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council  Meeting Dec 14 6:30pm - 8:30pm Read More",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Water Problems - Other Emergencies",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Mayor & Town Council (7)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council  Meeting",
+      "type": "council",
+      "meetings_found": 1
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "mayor & town council",
+      "town clerk",
+      "finance & tax",
+      "about appomattox",
+      "documents & reports",
+      "town council meeting dec 14 6:30pm - 8:30pm read more",
+      "economic development authority vacancy town of appomattox citizen service opportunity the town of appomattox is accepting applications from interested\u2026",
+      "town code"
+    ],
+    "new_body_names": [
+      "mayor & town council",
+      "finance & tax",
+      "director of community development & planning",
+      "wastewater (sewer)",
+      "garbage/recycling",
+      "zoning permits & checklist",
+      "town council  meeting dec 14 6:30pm - 8:30pm read more",
+      "water problems - other emergencies",
+      "mayor & town council (7)",
+      "town council  meeting"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

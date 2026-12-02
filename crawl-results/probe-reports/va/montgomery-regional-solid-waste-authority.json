@@ -1,0 +1,41 @@
+{
+  "entity": {
+    "name": "MONTGOMERY REGIONAL SOLID WASTE AUTHORITY",
+    "state": "VA",
+    "census_id": "136072"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "City Council",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 1,
+    "by_category": {
+      "other": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "http://www.mrswa.com/images/Single_stream_0526.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Click here for more information"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "board intro",
+      "board minutes"
+    ],
+    "new_body_names": [],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

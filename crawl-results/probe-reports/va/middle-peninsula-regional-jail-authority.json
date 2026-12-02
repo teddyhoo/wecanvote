@@ -1,0 +1,312 @@
+{
+  "entity": {
+    "name": "MIDDLE PENINSULA REGIONAL JAIL AUTHORITY",
+    "state": "VA",
+    "census_id": "114585"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "City Council",
+      "type": "council",
+      "meetings_found": 50
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 46,
+    "by_category": {
+      "agenda": 30,
+      "meeting_minutes": 2,
+      "other": 14
+    },
+    "by_body": {
+      "City Council": 46
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2026/11/2026-12-02_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2026-12-02_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2026/06/2026-07-01_BoardAgenda_Updated.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2026-07-01_BoardAgenda_Updated.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2026/04/2026-05-06_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2026-05-06_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2026/07/2026-05-06-Board-Meeting-Minutes-Signed.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2026-05-06-Board-Meeting-Minutes-Signed.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2025/12/2026-01-07_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2026-01-07_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2026/06/2025-11-12-Agenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2025-11-12-Agenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2025/06/2025-07-02_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2025-07-02_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2025/04/2025-05-07_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2025-05-07_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2025/01/2025-01-14_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2025-01-14_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2023/12/2024-01-03_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2024-01-03_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2025/01/2024-01-03_Board_minutes_Signed.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "2024-01-03_Board_minutes_Signed.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2023/11/2023-11-08_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2023-11-08_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2023/09/2023-10-04_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2023-10-04_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2023/08/2023-08-17_boardagenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2023-08-17_boardagenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2023/06/2023-07-05_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2023-07-05_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2023/01/2023-02-01_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2023-02-01_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2022/12/2023-01-04_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2023-01-04_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2022/10/2022-11-02_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2022-11-02_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2022/06/2022-07-06_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2022-07-06_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2022/05/2022-06-01_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2022-06-01_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2022/04/2022-05-04_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2022-05-04_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2022/01/2022-02-02_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2022-02-02_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2021/12/2022-01-05_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2022-01-05_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2021/01/2021-01-06-Agenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2021-01-06-Agenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2020/10/2020-11-04_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2020-11-04_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2020/10/2020-10-07_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2020-10-07_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2020/08/2020-09-02_BoardAgenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2020-09-02_BoardAgenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2020/06/2020-07-01-Board-Agenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2020-07-01-Board-Agenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2020/01/2020-07-08Agenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2020-07-08Agenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2019/09/2017-09-04-Board-Agenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2017-09-04-Board-Agenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2019/07/2019-07-10-Agenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2019-07-10-Agenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2019/04/2019-05-01Agenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "2019-05-01Agenda.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2026/06/2026-01-07-Signed.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2026-01-07-Signed.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2026/06/2025-11-12-Signed.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025-11-12-Signed.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2026/06/2025-07-02-Signed.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025-07-02-Signed.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2026/06/2025-05-07-Signed.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025-05-07-Signed.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2026/06/2025-01-14-Signed.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2025-01-14-Signed.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2024/01/2023-11-08-Signed.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-11-08-Signed.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2024/01/2023-10-04-Signed.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-10-04-Signed.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2024/01/2023-08-17-Signed.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-08-17-Signed.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2024/01/2023-07-05-Signed.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-07-05-Signed.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2023/04/2023-05-03_BoardMeeting.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-05-03_BoardMeeting.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2024/01/2023-05-03-Signed.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-05-03-Signed.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2024/01/2023-02-01-Signed.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-02-01-Signed.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2024/01/2023-01-04-Signed.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023-01-04-Signed.pdf"
+    },
+    {
+      "url": "https://www.mprsc.org/wp-content/uploads/2020/09/2020-09-21-Emergency-Meeting.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2020-09-21-Emergency-Meeting.pdf"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

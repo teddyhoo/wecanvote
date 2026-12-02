@@ -1,0 +1,190 @@
+{
+  "entity": {
+    "name": "TOWN OF VICTORIA",
+    "state": "VA",
+    "census_id": "176740"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Building Maintenance Code Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Financial Reports & Budgets",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Annual Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Financial Reports/Audits",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Mayor & Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Applications & Building Permits",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Gas & Electric Utilities",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Garbage Services",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer Utilities",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Rates",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Quality Report",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Sewer Rates",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 9,
+    "by_category": {
+      "budget_finance": 9,
+      "audit": 4
+    },
+    "by_body": {
+      "Budget/Finance Section": 9
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.victoriava.net/documents/290/FY2026_Budget_Synopsis_for_Paper_2.0.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"Proposed FY2026 Budget\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            Proposed FY2026 Budget"
+    },
+    {
+      "url": "http://www.victoriava.net/documents/290/FY2025_Budget_Synopsis_for_Paper.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"Proposed FY2025 Budget\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            Proposed FY2025 Budget"
+    },
+    {
+      "url": "http://www.victoriava.net/documents/290/FY2020_Budget_Synopsis_for_Website.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"FY2020 Budget\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            FY2020 Budget"
+    },
+    {
+      "url": "http://www.victoriava.net/documents/290/FY2021_Budget_Synopsis_for_Website.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"Proposed FY2021 Budget\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            Proposed FY2021 Budget"
+    },
+    {
+      "url": "http://www.victoriava.net/documents/290/FY2022_Budget_Synopsis_for_Website.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"Proposed FY2022 Town of Victoria Budget\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            Proposed FY2022 Town of Victoria Budget"
+    },
+    {
+      "url": "http://www.victoriava.net/documents/290/2022_Final_-_Town_of_Victoria.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"Town of Victoria FY2022 Audit Report\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            Town of Victoria FY2022 Audit Report"
+    },
+    {
+      "url": "http://www.victoriava.net/documents/290/FY21_Victoira_Final_Audit_Report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"Town of Victoria FY2021 Audit Report\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            Town of Victoria FY2021 Audit Report"
+    },
+    {
+      "url": "http://www.victoriava.net/documents/290/2020_Final_-_Victoria.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"Town of Victoria FY2020 Audit Report\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            Town of Victoria FY2020 Audit Report"
+    },
+    {
+      "url": "http://www.victoriava.net/documents/290/FY19_Victoria_Audit_Final__1_.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "title=\"Town of Victoria FY2019 Audit Report\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            Town of Victoria FY2019 Audit Report"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "industrial development authority of the town of victoria",
+      "board of building maintenance code appeals",
+      "town of victoria ordinances",
+      "meeting agendas & minutes",
+      "business licenses & taxes",
+      "thanksgiving holiday office closure 11/18/2026 the victoria town office/dmv select will close early at 1:00 pm on wednesday, november 25th , in observance of the thanksgiving holiday. the victoria tow",
+      "lunenburg county christmas parade 2026 10/29/2026 the town of victoria is pleased to announce the 2026 lunenburg county christmas parade, taking place on friday, december 4, 2026, at 7:00 pm on main s",
+      "dec 04 7:00 pm - christmas parade",
+      "dec 08 7:00 pm - town council meeting"
+    ],
+    "new_body_names": [
+      "board of building maintenance code appeals",
+      "zoning applications & building permits",
+      "gas & electric utilities",
+      "garbage services",
+      "water & sewer utilities",
+      "water rates",
+      "water quality report",
+      "sewer rates"
+    ],
+    "new_document_terms": [
+      "title=\"proposed fy2026 budget\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            proposed fy2026 budget",
+      "title=\"proposed fy2025 budget\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            proposed fy2025 budget",
+      "title=\"fy2020 budget\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            fy2020 budget",
+      "title=\"proposed fy2021 budget\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            proposed fy2021 budget",
+      "title=\"proposed fy2022 town of victoria budget\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            proposed fy2022 town of victoria budget",
+      "title=\"town of victoria fy2022 audit report\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            town of victoria fy2022 audit report",
+      "title=\"town of victoria fy2021 audit report\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            town of victoria fy2021 audit report",
+      "title=\"town of victoria fy2020 audit report\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            town of victoria fy2020 audit report",
+      "title=\"town of victoria fy2019 audit report\" class=\"mr-1\" target=\"_blank\" rel=\"noopener noreferrer\" aria-describedby=\"new_window_description\">\r\n            \r\n            town of victoria fy2019 audit report"
+    ],
+    "new_url_patterns": [
+      "/documents/290"
+    ]
+  }
+}

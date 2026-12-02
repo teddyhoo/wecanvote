@@ -1,0 +1,50 @@
+{
+  "entity": {
+    "name": "STAFFORD REGIONAL AIRPORT AUTHORITY",
+    "state": "VA",
+    "census_id": "158737"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "City Council",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 3,
+    "by_category": {
+      "other": 3
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://staffordairport.com/wp-content/uploads/2022/05/RMN-Facility-Use-Agreement-4-2022.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Facility Use Agreement"
+    },
+    {
+      "url": "https://new.staffordairport.com/wp-content/uploads/2022/03/121180948.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Customer Service Survey"
+    },
+    {
+      "url": "https://staffordairport.com/wp-content/uploads/2023/03/RMN-Facility-Use-Agreement-4-2022-1.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Facility Use Policy"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "entity": {
+    "name": "TOWN OF BLACKSTONE",
+    "state": "VA",
+    "census_id": "209702"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Council & Commitee Meeting Recordings",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Workforce Housing",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Electric Rates",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer Rates",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Garbage Pickup Rates",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Drinking Water Report",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Meetings-LIVE",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "2026 Council Meeting Schedule",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Meetings",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council   11 16 26 Part 5",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council   11 16 26 Part 4",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council   11 16 26 Part 3",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council   11 16 26 Part 2",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 10,
+    "by_category": {
+      "other": 4,
+      "budget_finance": 6
+    },
+    "by_body": {
+      "Budget/Finance Section": 8
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.townofblackstoneva.com/_files/ugd/073fbd_c5653b17b4f14cca8b13c2245a79c111.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"StylableButton2545352419__root StylableButton2545352419__forcedColorsBackground style-mevlox8m__root wixui-button StylableButton2545352419__link\" aria-label=\"Click to View FY23 Budget \">Click to View FY23 Budget"
+    },
+    {
+      "url": "https://www.townofblackstoneva.com/_files/ugd/073fbd_a9cc6fa4964d4d3a9b901e92957c075d.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"StylableButton2545352419__root StylableButton2545352419__forcedColorsBackground style-mevlq9b4__root wixui-button StylableButton2545352419__link\" aria-label=\"Click to View FY24 Budget \">Click to View FY24 Budget"
+    },
+    {
+      "url": "https://www.townofblackstoneva.com/_files/ugd/073fbd_4c95116b537744178fa79c333c024c0b.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"StylableButton2545352419__root StylableButton2545352419__forcedColorsBackground style-mevlrcor__root wixui-button StylableButton2545352419__link\" aria-label=\"Click to View FY25 Budget \">Click to View FY25 Budget"
+    },
+    {
+      "url": "https://www.townofblackstoneva.com/_files/ugd/073fbd_1887eae4be1d476c808e17ca1bc6d93c.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"StylableButton2545352419__root StylableButton2545352419__forcedColorsBackground style-mevlt3pv__root wixui-button StylableButton2545352419__link\" aria-label=\"Click to View FY26 Budget \">Click to View FY26 Budget"
+    },
+    {
+      "url": "https://www.townofblackstoneva.com/_files/ugd/073fbd_bb3355a32f4e4e81a66b949381a65b31.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"StylableButton2545352419__root StylableButton2545352419__forcedColorsBackground style-mpx3357p1__root wixui-button StylableButton2545352419__link\" aria-label=\"Click to View FY27 Budget \">Click to View FY27 Budget"
+    },
+    {
+      "url": "https://www.townofblackstoneva.com/_files/ugd/073fbd_87d3e6eacf854837a6c083c279edb5b6.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" class=\"StylableButton2545352419__root StylableButton2545352419__forcedColorsBackground style-mevlsgae__root wixui-button StylableButton2545352419__link\" aria-label=\"Click to View Budget Correction\">Click to View Budget Correction"
+    },
+    {
+      "url": "https://www.townofblackstoneva.com/_files/ugd/073fbd_0c5baae9fc7a4ed8afb6c3607ebcf39c.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"itemDepth02233374943__root StylableHorizontalMenu3372578893__menuItem itemShared2352141355__menuItem\" tabindex=\"0\">FOIA"
+    },
+    {
+      "url": "https://www.townofblackstoneva.com/_files/ugd/073fbd_08ff87437aa64d39b16655c38b41840e.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"StylableButton2545352419__root StylableButton2545352419__forcedColorsBackground style-lc9fv9pk__root wixui-button StylableButton2545352419__link\" aria-label=\"Select To View Current Ward Map\">Select To View Current Ward Map"
+    },
+    {
+      "url": "https://www.townofblackstoneva.com/_files/ugd/073fbd_c8a35ca45b1e4e97988bc91eaa27f53d.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Town Updates"
+    },
+    {
+      "url": "https://www.townofblackstoneva.com/_files/ugd/073fbd_96a2f5a122db4335a31bd11c9fa42095.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"g7zcXj wixui-button ZhVEJq\" aria-disabled=\"false\" aria-label=\"VUU Global Educational Opportunities\">VUU Global Educational Opportunities"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "council & commitee meeting recordings",
+      "goals"
+    ],
+    "new_body_names": [
+      "council & commitee meeting recordings",
+      "workforce housing",
+      "water & sewer rates",
+      "garbage pickup rates",
+      "drinking water report",
+      "council meetings-live",
+      "2026 council meeting schedule",
+      "council   11 16 26 part 5",
+      "council   11 16 26 part 4",
+      "council   11 16 26 part 3",
+      "council   11 16 26 part 2"
+    ],
+    "new_document_terms": [
+      "target=\"_blank\" class=\"stylablebutton2545352419__root stylablebutton2545352419__forcedcolorsbackground style-mevlox8m__root wixui-button stylablebutton2545352419__link\" aria-label=\"click to view fy23 budget \">click to view fy23 budget",
+      "target=\"_blank\" class=\"stylablebutton2545352419__root stylablebutton2545352419__forcedcolorsbackground style-mevlq9b4__root wixui-button stylablebutton2545352419__link\" aria-label=\"click to view fy24 budget \">click to view fy24 budget",
+      "target=\"_blank\" class=\"stylablebutton2545352419__root stylablebutton2545352419__forcedcolorsbackground style-mevlrcor__root wixui-button stylablebutton2545352419__link\" aria-label=\"click to view fy25 budget \">click to view fy25 budget",
+      "target=\"_blank\" class=\"stylablebutton2545352419__root stylablebutton2545352419__forcedcolorsbackground style-mevlt3pv__root wixui-button stylablebutton2545352419__link\" aria-label=\"click to view fy26 budget \">click to view fy26 budget",
+      "target=\"_blank\" class=\"stylablebutton2545352419__root stylablebutton2545352419__forcedcolorsbackground style-mpx3357p1__root wixui-button stylablebutton2545352419__link\" aria-label=\"click to view fy27 budget \">click to view fy27 budget",
+      "target=\"_blank\" class=\"stylablebutton2545352419__root stylablebutton2545352419__forcedcolorsbackground style-mevlsgae__root wixui-button stylablebutton2545352419__link\" aria-label=\"click to view budget correction\">click to view budget correction"
+    ],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "entity": {
+    "name": "TOWN OF EXMORE",
+    "state": "VA",
+    "census_id": "205575"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning and Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Recreation",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "June 16, 2026 Budget Work Session",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "June 23, 2026 Budget and Tax Equalization Public Hearing",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "May 6, 2024 Budget Public Hearing",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "August 19, 2024 Joint Planning Commission - Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "February 13, 2023 Budget Work Session",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "May 1, 2023 Budget Public Hearing",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "February 15, 2022 Budget Work Session",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "2023 Annual Drinking Water Quality Report",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "2023 Annual Drinking Water Quality Report (PDF)",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "december events",
+      "more october events!"
+    ],
+    "new_body_names": [
+      "water recreation",
+      "june 16, 2026 budget work session",
+      "june 23, 2026 budget and tax equalization public hearing",
+      "may 6, 2024 budget public hearing",
+      "august 19, 2024 joint planning commission - town council",
+      "february 13, 2023 budget work session",
+      "may 1, 2023 budget public hearing",
+      "february 15, 2022 budget work session",
+      "2023 annual drinking water quality report",
+      "2023 annual drinking water quality report (pdf)"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

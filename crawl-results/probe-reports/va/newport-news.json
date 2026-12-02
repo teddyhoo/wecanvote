@@ -4,10 +4,102 @@
     "state": "VA",
     "census_id": "176784"
   },
-  "platforms_detected": [],
+  "platforms_detected": [
+    "generic"
+  ],
   "governing_bodies_found": [
     {
       "name": "City Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Newport News Launches ResidentFirst Housing Relief Grant Program",
+      "type": "housing",
+      "meetings_found": 5
+    },
+    {
+      "name": "Newport News City Council Approves Changes to Vehicle License Fee Billing Schedule",
+      "type": "council",
+      "meetings_found": 5
+    },
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "City Council Regular Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Stormwater Education Series- Flood Insurance Promotion",
+      "type": "utility",
+      "meetings_found": 1
+    },
+    {
+      "name": "City Council Members",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Waterworks",
+      "type": "utility",
+      "meetings_found": 1
+    },
+    {
+      "name": "Newport News Redevelopment and Housing Authority",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "How can I start water service at my home?",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Garbage / Bulk / Recycling Collection Schedule (PDF)",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Garbage Program",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Garbage/Bulk/Recycling Collection Schedule & Calendar",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "visiting our regular city council meeting archives",
+      "type": "council",
+      "meetings_found": 7
+    },
+    {
+      "name": "City Council Standing Committees",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance & Government Performance Committee",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Resolution 13807-24",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Videos",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Meet Your City Council",
       "type": "council",
       "meetings_found": 0
     }

@@ -1,0 +1,41 @@
+{
+  "entity": {
+    "name": "SMYTH-BLAND REGIONAL LIBRARY",
+    "state": "VA",
+    "census_id": "158734"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Trustees",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Board of Trustees November Meeting",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "events + programs",
+      "marion main library",
+      "chilhowie branch",
+      "saltville branch"
+    ],
+    "new_body_names": [
+      "board of trustees november meeting"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

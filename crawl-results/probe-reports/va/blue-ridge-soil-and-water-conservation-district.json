@@ -1,0 +1,66 @@
+{
+  "entity": {
+    "name": "BLUE RIDGE SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "136068"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Legislative Agenda Updates & Support",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 4,
+    "by_category": {
+      "other": 1,
+      "annual_report": 3
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "http://www.brswcd.org/s/Annual-Report-2025-2026-Approved.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\"\n      >"
+    },
+    {
+      "url": "https://www.brswcd.org/s/Annual-Report-2025-2026-Approved.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": ">https://www.brswcd.org/s/Annual-Report-2025-2026-Approved.pdf"
+    },
+    {
+      "url": "http://www.brswcd.org/s/Annual-Report-2024-2025-Approved.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\">2024-2025 Annual Report"
+    },
+    {
+      "url": "http://www.brswcd.org/s/2026-Ag-Cons-Tech-Job-Description.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Ag Conservation Technician"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "board and staff",
+      "agenda/minutes",
+      "legislative agenda updates & support"
+    ],
+    "new_body_names": [
+      "legislative agenda updates & support"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": [
+      "/s/annual-report-2025-2026-approved.pdf",
+      "/s/annual-report-2024-2025-approved.pdf"
+    ]
+  }
+}

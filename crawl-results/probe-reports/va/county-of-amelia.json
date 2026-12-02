@@ -1,0 +1,1662 @@
+{
+  "entity": {
+    "name": "COUNTY OF AMELIA",
+    "state": "VA",
+    "census_id": "176668"
+  },
+  "platforms_detected": [
+    "eCode360",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeal",
+      "type": "zoning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 44
+    },
+    {
+      "name": "Setback Requirements by Zoning District",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Community Development, Planning, and Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Audits And Budgets",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Year 2027 General Information",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Miss Utility (VA811)",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Pay Utility Bill Online",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Conservation Tips",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commonwealth Regional Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning Forms",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Sailor's Creek Battlefield Historic State Park",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Amelia County Historical Society",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Pay for Building Permits, Zoning, Subdivision, Erosion/Sediment Control Fees, and FOIA Charges",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Pay tax, utility or business license costs",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Meetings",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Nov 17, 2026 ACPS Budget Survey",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Community Development and Zoning",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "ACPS Budget Survey",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Local Board of Building Code Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "BZA Packet - July 22, 2026",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "BZA Packet - June 17, 2022",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Erosion & Stormwater Management",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "YouTube Planning Commission Meeting Playlist",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Click here for the Capital Improvement Plan Committee.",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Click Here for the Comprehensive Plan Committee.",
+      "type": "planning",
+      "meetings_found": 11
+    },
+    {
+      "name": "Notice of Special Meeting of Planning Commission - June 24, 2026",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Notice of Cancelled June 22, 2026 Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Notice of Cancelled May 26, 2026 Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Notice of Cancelled April 27, 2026 Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Notice of Cancelled January 26, 2026 Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Notice of Cancelled December 22, 2025 Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Notice of Cancelled November 24, 2025 Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Notice of Cancelled September 22, 2025 Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Notice of Cancelled August 25, 2025 Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Notice of Cancelled May 26, 2025 Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Committee Public Notice 3.10.2026",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Committee Public Notice 11.21.2025",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Committee Public Notice 5.23.2025.docx",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Committee Public Notice 5.9.2025.docx",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Committee Public Notice 3.14.2025",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Committee Public Notice 2.14.2025.docx",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Materials 116 documents",
+      "type": "planning",
+      "meetings_found": 44
+    },
+    {
+      "name": "Planning Commission Zoning Committee 6 documents",
+      "type": "planning",
+      "meetings_found": 44
+    },
+    {
+      "name": "Planning Commission Minutes 31 documents",
+      "type": "planning",
+      "meetings_found": 44
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 188,
+    "by_category": {
+      "budget_finance": 170,
+      "zoning_permitting": 4,
+      "other": 14,
+      "department": 42,
+      "ordinance": 25,
+      "press_release": 1,
+      "audit": 12,
+      "annual_report": 4
+    },
+    "by_body": {
+      "Budget/Finance Section": 188
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Amelia County Tax Maps (PDF).pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Amelia County Tax Maps"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Amelia Tax Maps July 2023.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\" >Amelia County Tax Maps"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Licenses And Forms/Blank Asset List (PDF).pdf?t=202305261218080",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Blank Asset List"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Licenses And Forms/2022 Personal Property disabled Veterans.pdf?t=202305261218080",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Personal Property Disabled Veterans"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Licenses And Forms/Asset list PDF.pdf?t=202506041557420",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Blank Asset List"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Licenses And Forms/Land Use Application (PDF).pdf?t=202305261218080",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Land Use Application"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Antique Vehicle Decals (PDF).pdf?t=202305261218060",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Antique Vehicle Decals"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Bank Franchise (PDF).pdf?t=202305261218060",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Bank Franchise"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Board of Equalization (PDF).pdf?t=202305261218060",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Board of Equalization"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Boundary Line (PDF).pdf?t=202305261218060",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Boundary Line"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/BPOL Ordinance.pdf?t=202501021227450",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Business License"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Farm Items (PDF).pdf?t=202305261218070",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Farm Items"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Fire and Rescue Tax Rate (PDF).pdf?t=202305261218070",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Fire and Rescue Tax Rate"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Handicap Vehicle Tax Rate (PDF).pdf?t=202305261218070",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Handicap Vehicle Tax Rate"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Merchants Capital (PDF).pdf?t=202305261218070",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Merchants Capital"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Motor Vehicle License Tax.pdf?t=202501021230160",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Motor Vehicle License Tax"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Personal Property Form Filing (PDF).pdf?t=202305261218070",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Personal Property Form Filing"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Personal Property Tax Relief Act (PDF).pdf?t=202305261218070",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Personal Property Tax Relief Act"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Sales Tax (PDF).pdf?t=202305261218070",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Sales Tax"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Special Assessments for Agricultural Real Estate.pdf?t=202501021228280",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Special Assessments for Agricultural Real Estate"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Subdivisions (PDF).pdf?t=202305261218070",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Subdivisions"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Tax Relief Ordinance.pdf?t=202305261218070",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Tax Relief For the Elderly Ordinance"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Telephone and Electricity Companies (PDF).pdf?t=202305261218070",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Telephone and Electricity Companies"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Transfer of County Decal (PDF).pdf?t=202305261218070",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Transfer of County Decal"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Commissioner of Revenue/Ordinances/Household Goods (PDF).pdf?t=202305261218090",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Household Goods"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/FY 2027 CIP Memo - final.pdf?t=202602180904240",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 2027 CIP Memo"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/-2027 CIP 5 Year Plan - final.pdf?t=202602180905210",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 2027 CIP 5 Year Plan"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY27 SBO SB1 Renovations (CIP).pdf?t=202602180938540",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Building 1 Classroom Renovations"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY27 Back Paving (CIP).pdf?t=202602180939560",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 ACMS Back Paving"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY27 ACHS HVAC RTU 1-3 and Cafeteria (CIP).pdf?t=202602180941440",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 ACHS HVAC RTU 1-3 and Cafeteria"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY27 Bus Shop Field Lights (CIP).pdf?t=202602180942340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Bus Shop Field Lights"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY27 New HS-MS School Planning (CIP).pdf?t=202602180943220",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 New HS-MS Planning"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY28 ACHS New Athletic Complex Planning (CIP).pdf?t=202602180946470",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 ACHS New Athletic Complex Planning"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY28 ACMS HVAC Replacement 8th Grade (CIP).pdf?t=202602180950010",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 ACMS HVAC Replacement 8th Grade"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY28 ACES Gym Floor Replacement (CIP).pdf?t=202602180951130",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 ACES Gym Floor Replacement"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY28 ACMS Bathroom Renovation Planning (CIP).pdf?t=202602180952190",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 ACMS Bathroom Renovation Planning"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY28 Headstart Windows Replacement (CIP).pdf?t=202602180953030",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 Headstart Windows Replacement"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY28 ACHS Plumbing Upgrade (CIP).pdf?t=202602180953550",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 ACHS Plumbing Upgrade"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY29 ACMS New Kitchen Equipment Replacement (CIP).pdf?t=202602180954510",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY29 ACMS New Kitchen Hood, Equipment Replacement"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY29 ACMS Bathroom Renovations (CIP).pdf?t=202602180955530",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY29 ACMS Bathroom Renovations"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY29 ACHS New Athletic Complex Phase 1 (CIP).pdf?t=202602180956510",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY29 ACHS New Athletic Complex Phase 1"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY29 ACMS Plumbing Upgrade (CIP).pdf?t=202602180957390",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY29 ACMS Plumbing Upgrade"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY30 ACHS New Athletic Complex Phase 2 Planning (CIP).pdf?t=202602180958370",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 ACHS New Athletic Complex Phase 2 Planning"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY30 ACHS Bathroom Renovations (CIP).pdf?t=202602180959180",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 ACHS Bathroom Renovations"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY30 ACHS Kitchen Equipment Replacement (CIP).pdf?t=202602181000070",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 ACHS Kitchen Hood, Equip. Replace., Light Renov."
+    },
+    {
+      "url": "https://www.ameliacova.com/FY30 ACMS Bus Canopy Replacement (CIP).pdf?t=202602181002430",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 ACMS Bus Canopy Replacement"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY30 ACES Hot Water Heater Replacement (CIP).pdf?t=202602181003350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 ACES Hot Water Heater Replacement"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY30 ACPS Headstart Ceiling Replacement (CIP).pdf?t=202602181004220",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 Headstart Ceiling Replacement"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY30 ACPS Headstart Restroom Renovations (CIP).pdf?t=202602181005170",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 Headstart Restroom Renovations"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY30 ACPS Headstart Roof Ventilation Restroom HVAC (CIP).pdf?t=202602181006110",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 Headstart Roof/Ventilation/Restroom HVAC"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY31 ACES Cooling Tower and Boiler Replacement (CIP).pdf?t=202602181007030",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 ACES Cooling Tower and Boiler Replacement"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY31 ACES Kitchen Equipment Replacement (CIP).pdf?t=202602181007520",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 ACES Kitchen Equipment Replacement"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY31 ACHS Ceiling and Lighting Upgrade (CIP).pdf?t=202602181010460",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 ACHS Ceiling and Lighting Upgrade"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY31 ACHS CTE Facility (CIP).pdf?t=202602181012290",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 ACHS CTE Facility"
+    },
+    {
+      "url": "https://www.ameliacova.com/FY31 ACHS New Athletic Complex Phase 2 (CIP).pdf?t=202602181013090",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 ACHS New Athletic Complex Phase 2"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY31 ACMS New Cafe Build (CIP).pdf?t=202602181013470",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 New Cafe Build"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY31 ACMS New Cafe Planning (CIP).pdf?t=202602181014240",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 ACMS New Cafe Planning"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Fleet Management/FY27 Animal Control Truck with Climate Controlled Box (Fleet Management).pdf?t=202602181405210",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Animal Control Box Truck"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Fleet Management/FY27 New Ambulance (Fleet Management).pdf?t=202602181020430",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Ambulance"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Fleet Management/FY27 Vehicle Replacements (Fleet Management).pdf?t=202602181021330",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Maintenance Work Trucks, DPW"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Fleet Management/FY27 ACSO Vehicle Request (Fleet Management).pdf?t=202602181022180",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Operations Vehicles"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY27 Administration Building Floor Replacement & Painting (Capital Reserve).pdf?t=202602181025010",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Administration Bldg. Floor Replcmt.& Renov."
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY27 Commissioner of Revenue - Security Upgrades (Capital Reserve).pdf?t=202602181025580",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Commissioner of Revenue Counter Renov."
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY27 County Sign Replacements (Capital Reserve).pdf?t=202602181027030",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 County Building Sign Replacements"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY27 Generator Replacement, Company 2 Fire Station (Capital Reserve).pdf?t=202602181027560",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Generator FD, Company 2 Mannboro"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY27 Library Roof Replacement (Capital Reserve).pdf?t=202602181028550",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Library Roof"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY27 Paineville Fire Station Upgrade (Capital Reserve).pdf?t=202602181029500",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Storage FD, Company 5 Paineville"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY28 Jackson Building Basement Improvements (CIP).pdf?t=202602181033090",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 Historical Society Basement (Jackson Bldg.)"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY28 Livestock Building Improvements-Repair (CIP).pdf?t=202602181034260",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 Livestock Building Foundation Improvements"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY28 Generator Replacement, Company 3 Fire Station (Capital Reserve).pdf?t=202602181035390",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 Generator FD, Company 3 Jetersville"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY29 Generator Replacement, Company 4 Fire Station (Capital Reserve).pdf?t=202602181036300",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY29 Generator FD, Company 4 Mattoax"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY31 Generator Replacement, Company 1 Fire Station (Capital Reserve).pdf?t=202602181038010",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 Generator FD, Company 1 Village"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Emergency Services/FY27 Mannboro Fire Station Upgrade (CIP).pdf?t=202602181040410",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Fire Station Upgrade, Company 2 Mannboro"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Emergency Services/FY28 Paineville Fire Station Upgrade No. 2 (CIP).pdf?t=202602181043410",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 Fire Station Upgrade, Company 5 Paineville"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Emergency Services/FY29 Emergency Squad Building Upgrade (CIP).pdf?t=202602181044390",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY29 Emergency Rescue Squad Building Upgrade"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Emergency Services/FY30 Jetersville Fire Station Upgrade (CIP).pdf?t=202602181045250",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 Fire Station Upgrade, Company 3 Jetersville"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Parks and Recreation/FY27 & FY28 Press Box Replacement (CIP).pdf?t=202604151105420",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Press Box Replacement - A&E Design"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Parks and Recreation/FY27 & FY28 Pickleball-Basketball Court (CIP).pdf?t=202604151108080",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Recreation Facilities Behind Library - A&E Design"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Parks and Recreation/FY27 Tractor - Toro Field Pro 6040 (CIP).pdf?t=202604151038110",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Tractor for P&R Sports Fields Maintenance"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Parks and Recreation/FY27 Elementary Field Improvements (CIP).pdf?t=202604151046400",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Elementary Field Drainage Improvements"
+    },
+    {
+      "url": "https://www.ameliacova.com/FY27 County Park Fence Improvements (CIP).pdf?t=202602181055450",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 County Park Fence Replacement"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Parks and Recreation/FY29 Field Maintenance Equipment (CIP).pdf?t=202604151110060",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY29 Field Maintenance Equipment"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Sanitary District/FY28 AME-X4B & AME-X4A, Well Connections (CIP).pdf?t=202602181111040",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Well Connections - Design , AME-X4A & AME-X4B"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Sanitary District/FY29 & FY30 Water Well Development North of 360 (CIP).pdf?t=202602181112000",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Water Well Exploration Along 360 - PH 1 & 2"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Sanitary District/FY28 & FY29 Sewer Manhole Repairs (CIP).pdf?t=202602181114340",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 Sewer Manhole Repairs, Phase 2"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Sanitary District/FY28 & FY29 New Water Tank (CIP).pdf?t=202602181115180",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY29 New Water Tank for System - Design"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Sanitary District/FY31 Greensand Iron Removal System (CIP).pdf?t=202602181115550",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 Greensand Iron Removal System"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Public Works/FY27 & FY28 Sidewalk Project, Phase 2 (CIP).pdf?t=202604151111250",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Sidewalk Project, Phase 2"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Public Works/FY27 Administration Building Basement Renovation (CIP).pdf?t=202604151112360",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Administration Building Basement Renovation"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Public Works/FY28 Beopple Building Renovation (CIP).pdf?t=202604151113300",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 Beopple Building Renovation"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Public Works/FY28 Courthouse Roof Replacement (CIP).pdf?t=202604151114220",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 Courthouse Roof Replacement"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Public Works/FY29 Administration Building Roof Replacement (CIP).pdf?t=202604151115250",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY29 Administration Building Roof Replacement"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Public Works/FY29 EOC-Hindle Building Parking Lot Upgrade (CIP).pdf?t=202604151116300",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY29 EOC Parking Lot Upgrade"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Public Works/FY30 War Memorial Building Roof Replacement (CIP).pdf?t=202604151117300",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 War Memorial Building Roof Replacement"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Public Works/FY31 Clerk's Office Roof Replacement (Capital Reserve).pdf?t=202604151118450",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 Clerk's Office Roof Replacement"
+    },
+    {
+      "url": "https://www.ameliacova.com/Planning Commission/CIP Committee/Amelia County Public Notice 2.19.2026.pdf?t=202601291558550",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">CIP Committee Public Notice February 19, 2026"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Community Development and Zoning/Capital Improvement Plans/Updated Binder - Narrative Forms 01-09-2025.pdf?t=202504281814260",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Narrative Forms 01-09-2025.pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/FY27 FINAL Budget Resolution -SIGNED.pdf?t=202606261445170",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Budget Resolution"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Finance/FY2026 Budget Resolution.pdf?t=202603061340570",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY26 Budget Resolution"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Finance/FY25 Budget Resolution Signed.pdf?t=202603061336000",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY25 Budget Resolution"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Finance/FY25 Appendix A.pdf?t=202603061336380",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY25 Budget Resolution Appendix A"
+    },
+    {
+      "url": "https://www.ameliacova.com/FY 24 Budget Resolution and appendices.pdf?t=202603061328540",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY24 Budget Resolution"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Finance/Audit/SignedResolution_202205031505379510.pdf?t=202603061324150",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY23 Budget Resolution"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Finance/Audit/FY23BudgetBook.pdf?t=202603061325010",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY23 Budget Book"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Finance/Audit/Fiscal Year 2022 Budget Resolution (PDF).pdf?t=202603061321080",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY22 Budget Resolution"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Finance/Audit/Fiscal Year 2021 Budget Book (PDF).pdf?t=202603061312220",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY21 Budget Book"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Finance/Audits/Notice of FY2025 Annual Audit and Annual Comprehensive Finance Report Completion Date.pdf?t=202603061425280",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">Notice of FY25 Annual Audit and Annual Comprehensive Financial Report"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Finance/Amelia County ACFR 2023 (1).pdf?t=202603061418520",
+      "priority": 10,
+      "category": "annual_report",
+      "title": "target=\"_blank\">FY23 Annual Comprehensive Financial Report"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Finance/Amelia-2021_202305011028140384.pdf?t=202603061414210",
+      "priority": 10,
+      "category": "annual_report",
+      "title": "target=\"_blank\">FY21 Comprehensive Annual Financial Report"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Finance/Audit/Fiscal Year 2020 Audit Management Letter (PDF).pdf?t=202603061409300",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY20 Audit Management Letter"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Finance/Audit/Fiscal Year 2020 Comprehensive Annual Financial Report (PDF).pdf?t=202603061411120",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY20 Comprehensive Annual Financial Report"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Finance/Audit/Fiscal Year 2019 Audit Management Letter (PDF).pdf?t=202603061405300",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY19 Audit Management Letter"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Finance/Audit/Fiscal Year 2019 Comprehensive Annual Financial Report (PDF).pdf?t=202603061408320",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY19 Comprehensive Annual Financial Report"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/FY27 - Budget-Final.v31 -  6.1.2026 - Copy.pdf?t=202606261447380",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Approved Budget"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Finance/FY27 Budget/FY27 Budget Calendar - V2 - 2026.3.6.pdf?t=202603051622200",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Budget Calendar"
+    },
+    {
+      "url": "https://www.ameliacova.com/Board of Supervisors/BOS Meetings/FY2027 Amelia Advertised Budget - 6.17.2026 - final.pdf?t=202606011555530",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY2027 Amelia Advertised Budget"
+    },
+    {
+      "url": "https://www.ameliacova.com/Board of Supervisors/FY27 - Budget-Final.v31 -  6.1.2026 - Copy.pdf?t=202606011632300",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Budget- Final"
+    },
+    {
+      "url": "https://www.ameliacova.com/FY 2027 CIP Memo - final.pdf?t=202604150954140",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">CIP Memo"
+    },
+    {
+      "url": "https://www.ameliacova.com/2027 CIP Presentation.pdf?t=202604150954570",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">CIP Presentation"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP Spreadsheet.pdf?t=202604151008200",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">CIP Summary Spreadsheet"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY28 ACMS HVAC Replacement 8th Grade (CIP).pdf?t=202604151537040",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 ACMS HVAC Replacement 8th Grade (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY27 ACHS HVAC RTU 1-3 and Cafeteria (CIP).pdf?t=202604151451580",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 ACHS HVAC RTU 1-3 and Cafeteria (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY27 Back Paving (CIP).pdf?t=202604151452360",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Back Paving (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY27 Bus Shop Field Lights (CIP).pdf?t=202604151453070",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Bus Shop Field Lights (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY27 New HS-MS School Planning (CIP).pdf?t=202604151453550",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 New HS-MS School Planning (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY27 SBO SB1 Renovations (CIP).pdf?t=202604151533160",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 SBO SB1 Renovations (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY28 ACES Gym Floor Replacement (CIP).pdf?t=202604151534350",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 ACES Gym Floor Replacement (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY28 ACHS New Athletic Complex Planning (CIP).pdf?t=202604151535110",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 ACHS New Athletic Complex Planning (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY28 ACHS Plumbing Upgrade (CIP).pdf?t=202604151535400",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 ACHS Plumbing Upgrade (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY28 ACMS Bathroom Renovation Planning (CIP).pdf?t=202604151536180",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 ACMS Bathroom Renovation Planning (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY28 Headstart Windows Replacement (CIP).pdf?t=202604151537380",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 Headstart Windows Replacement (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY29 ACHS New Athletic Complex Phase 1 (CIP).pdf?t=202604151539030",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY29 ACHS New Athletic Complex Phase 1 (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY29 ACMS Bathroom Renovations (CIP).pdf?t=202604151539550",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY29 ACMS Bathroom Renovations (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY29 ACMS New Kitchen Equipment Replacement (CIP).pdf?t=202604151540290",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY29 ACMS New Kitchen Equipment Replacement (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY30 ACES Hot Water Heater Replacement (CIP).pdf?t=202604151541090",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 ACES Hot Water Heater Replacement (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY30 ACHS Bathroom Renovations (CIP).pdf?t=202604151541550",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 ACHS Bathroom Renovations (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY30 ACHS Kitchen Equipment Replacement (CIP).pdf?t=202604151542420",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 ACHS Kitchen Equipment Replacement (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY30 ACHS New Athletic Complex Phase 2 Planning (CIP).pdf?t=202604151543330",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 ACHS New Athletic Complex Phase 2 Planning (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY30 ACPS Headstart Restroom Renovations (CIP).pdf?t=202604151545440",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 ACPS Headstart Restroom Renovations (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY30 ACPS Headstart Ceiling Replacement (CIP).pdf?t=202604151546530",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 ACPS Headstart Ceiling Replacement (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY30 ACPS Headstart Roof Ventilation Restroom HVAC (CIP).pdf?t=202604151548060",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 ACPS Headstart Roof Ventilation Restroom HVAC (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY31 ACES Cooling Tower and Boiler Replacement (CIP).pdf?t=202604151548450",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 ACES Cooling Tower and Boiler Replacement (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY31 ACHS Ceiling and Lighting Upgrade (CIP).pdf?t=202604151549310",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 ACHS Ceiling and Lighting Upgrade (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY31 ACES Kitchen Equipment Replacement (CIP).pdf?t=202604151550390",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 ACES Kitchen Equipment Replacement (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY31 ACHS CTE Facility (CIP).pdf?t=202604151551280",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 ACHS CTE Facility (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY31 ACMS New Cafe Build (CIP).pdf?t=202604151552080",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 ACMS New Cafe Build (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/School Board/FY31 ACMS New Cafe Planning (CIP).pdf?t=202604151552420",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 ACMS New Cafe Planning (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY27 Library Roof Replacement (Capital Reserve).pdf?t=202604151448170",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Library Roof Replacement (Capital Reserve).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Emergency Services/FY27 Mannboro Fire Station Upgrade (CIP).pdf?t=202604151413110",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Fire Station Upgrade, Company 2 Mannboro"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Emergency Services/FY28 Paineville Fire Station Upgrade No. 2 (CIP).pdf?t=202604151414160",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 Fire Station Upgrade, Company 5 Paineville"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Emergency Services/FY29 Emergency Squad Building Upgrade (CIP).pdf?t=202604151415150",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY29 Emergency Rescue Squad Building Upgrade"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Emergency Services/FY30 Jetersville Fire Station Upgrade (CIP).pdf?t=202604151416160",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY30 Fire Station Upgrade, Company 3 Jetersville"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Sanitary District/FY28 AME-X4B & AME-X4A, Well Connections (CIP).pdf?t=202604151419480",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 Well Connections-Design, AME-X4A & AME-X4B"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Sanitary District/FY29 & FY30 Water Well Development North of 360 (CIP).pdf?t=202604151428480",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY29 Water Well Development North of 360 (CIP)"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Sanitary District/FY31 Greensand Iron Removal System (CIP).pdf?t=202604151424400",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 Greensand Iron Removal System (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Sanitary District/FY28 & FY29 New Water Tank (CIP).pdf?t=202604151426400",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 New Water Tank (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Sanitary District/FY28 & FY29 Sewer Manhole Repairs (CIP).pdf?t=202604151430060",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 Sewer Manhole Repairs (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Fleet Management/FY27 Animal Control Truck with Climate Controlled Box (Fleet Management).pdf?t=202604151433430",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Animal Control Truck with Climate Controlled Box (Fleet Management).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Fleet Management/FY27 New Ambulance (Fleet Management).pdf?t=202604151434190",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 New Ambulance (Fleet Management).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Fleet Management/FY27 ACSO Vehicle Request (Fleet Management).pdf?t=202604151435090",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 ACSO Vehicle Request (Fleet Management).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Fleet Management/FY27 Vehicle Replacements (Fleet Management).pdf?t=202604151435540",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Vehicle Replacements (Fleet Management).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY27 Administration Building Floor Replacement & Painting (Capital Reserve).pdf?t=202604151442310",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Administration Building Floor Replacement & Painting (Capital Reserve).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY27 Commissioner of Revenue - Security Upgrades (Capital Reserve).pdf?t=202604151443050",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Commissioner of Revenue - Security Upgrades (Capital Reserve).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY27 County Sign Replacements (Capital Reserve).pdf?t=202604151443390",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 County Sign Replacements (Capital Reserve).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY27 Generator Replacement, Company 2 Fire Station (Capital Reserve).pdf?t=202604151444190",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY27 Generator Replacement, Company 2 Fire Station (Capital Reserve).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY28 Generator Replacement, Company 3 Fire Station (Capital Reserve).pdf?t=202604151446220",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 Generator Replacement, Company 3 Fire Station (Capital Reserve).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY28 Jackson Building Basement Improvements (CIP).pdf?t=202604151447390",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 Jackson Building Basement Improvements (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY28 Livestock Building Improvements-Repair (CIP).pdf?t=202604151448500",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY28 Livestock Building Improvements-Repair (CIP).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY29 Generator Replacement, Company 4 Fire Station (Capital Reserve).pdf?t=202604151449400",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY29 Generator Replacement, Company 4 Fire Station (Capital Reserve).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/CIP/FY 2027/Capital Reserve Maintenance/FY31 Generator Replacement, Company 1 Fire Station (Capital Reserve).pdf?t=202604151450100",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY31 Generator Replacement, Company 1 Fire Station (Capital Reserve).pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Community Development and Zoning/Forms/Special Event Application Chart.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Special Event Permits"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Finance/Audit/Amelia Governance Letter 2024 (Secured).pdf?t=202603061421220",
+      "priority": 6,
+      "category": "department",
+      "title": "target=\"_blank\">FY24 Audit Management Letter"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Finance/Audit/Amelia 2024 (Secured).pdf?t=202603061421580",
+      "priority": 6,
+      "category": "department",
+      "title": "target=\"_blank\">FY24 Annual Comprehensive Financial Report"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Amelia Governance Communication-2023 (1).pdf?t=202603061418140",
+      "priority": 6,
+      "category": "audit",
+      "title": "target=\"_blank\">FY23 Audit Management Letter"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Social Services/Sleep Safe 365 (PDF).pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Sleep Safe 365"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Treasurer/FOIA Policy_202205041211027464.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">FOIA Rights & Responsibilities"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Business/Economic Development/Economic Development Authority Strategic Plan (PDF).pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">EDA Strategic Economic Plan"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Business/Economic Development/Economic Development Authority Strategic Plan PowerPoint Presentation (PDF).pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">EDA Strategic Economic Plan PowerPoint"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Business/Economic Development/Goodes Bridge Center Physical Assessment Report (PDF).pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Goodes Bridge Center Physical Assessment"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Business/Economic Development/Industrial Park Sign Use Policy (PDF).pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">IDA Park Sign Use Policy"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Residents/Amelia County Churches (PDF).pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Churches"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/FOIA Policy 11.7.2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">FOIA Rights And Responsibilities"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Department/Sheriff/Forms/20240205 dmv crash report info.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Request a Police Crash Report From DMV"
+    },
+    {
+      "url": "https://www.ameliacova.com/2026 Depreciation schedule.pdf?t=202512291100490",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">2026 Depreciation schedule.pdf"
+    },
+    {
+      "url": "https://www.ameliacova.com/2026 PP form Blank.pdf?t=202603171150460",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Blank Personal Property From"
+    },
+    {
+      "url": "https://www.ameliacova.com/FY30 Generator Replacement, Company 5 Fire Station (Capital Reserve).pdf?t=202602181037110",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">FY30 Generator FD, Company 5 Paineville"
+    },
+    {
+      "url": "https://www.ameliacova.com/Document Center/Finance/Amelia-2022_202305011026488294.pdf?t=202603061414580",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">FY22 Annual Comprehensive Financial Report"
+    },
+    {
+      "url": "https://www.ameliacova.com/2025 Fleet Replacement Policy DRAFT.pdf?t=202604151007270",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Fleet Replacement Policy"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "board of zoning appeal",
+      "economic development authority",
+      "electoral board",
+      "emergency services committee",
+      "equalization board",
+      "landfill advisory committee",
+      "social services board",
+      "boards/commissions/committees/staff directory",
+      "permits and forms",
+      "assessment / real estate information",
+      "deadlines",
+      "car tax relief",
+      "important dates",
+      "faqs",
+      "licenses and forms",
+      "state and federal tax information",
+      "tax exemptions",
+      "amelia county tax maps",
+      "amelia county regional commerce park",
+      "audits and budgets",
+      "fiscal year 2027 general information",
+      "helpful links",
+      "real estate auction",
+      "planning & zoning forms",
+      "local clubs, committees, and groups resources",
+      "forms & applications",
+      "nov 17, 2026 acps budget survey"
+    ],
+    "new_body_names": [
+      "board of zoning appeal",
+      "setback requirements by zoning district",
+      "community development, planning, and zoning",
+      "audits and budgets",
+      "fiscal year 2027 general information",
+      "miss utility (va811)",
+      "pay utility bill online",
+      "water conservation tips",
+      "commonwealth regional council",
+      "planning & zoning forms",
+      "sailor's creek battlefield historic state park",
+      "amelia county historical society",
+      "pay for building permits, zoning, subdivision, erosion/sediment control fees, and foia charges",
+      "pay tax, utility or business license costs",
+      "board of supervisors meetings",
+      "nov 17, 2026 acps budget survey",
+      "community development and zoning",
+      "acps budget survey",
+      "bza packet - july 22, 2026",
+      "bza packet - june 17, 2022",
+      "erosion & stormwater management",
+      "youtube planning commission meeting playlist",
+      "click here for the capital improvement plan committee.",
+      "click here for the comprehensive plan committee.",
+      "notice of special meeting of planning commission - june 24, 2026",
+      "notice of cancelled june 22, 2026 planning commission meeting",
+      "notice of cancelled may 26, 2026 planning commission meeting",
+      "notice of cancelled april 27, 2026 planning commission meeting",
+      "notice of cancelled january 26, 2026 planning commission meeting",
+      "notice of cancelled december 22, 2025 planning commission meeting",
+      "notice of cancelled november 24, 2025 planning commission meeting",
+      "notice of cancelled september 22, 2025 planning commission meeting",
+      "notice of cancelled august 25, 2025 planning commission meeting",
+      "notice of cancelled may 26, 2025 planning commission meeting",
+      "zoning committee public notice 3.10.2026",
+      "zoning committee public notice 11.21.2025",
+      "zoning committee public notice 5.23.2025.docx",
+      "zoning committee public notice 5.9.2025.docx",
+      "zoning committee public notice 3.14.2025",
+      "zoning committee public notice 2.14.2025.docx",
+      "planning commission materials 116 documents",
+      "planning commission zoning committee 6 documents",
+      "planning commission minutes 31 documents"
+    ],
+    "new_document_terms": [
+      "target=\"_new\">amelia county tax maps",
+      "target=\"_new\">special event permits",
+      "target=\"_blank\" >amelia county tax maps",
+      "target=\"_blank\">blank asset list",
+      "target=\"_blank\">personal property disabled veterans",
+      "target=\"_blank\">land use application",
+      "target=\"_blank\">antique vehicle decals",
+      "target=\"_blank\">bank franchise",
+      "target=\"_blank\">board of equalization",
+      "target=\"_blank\">boundary line",
+      "target=\"_blank\">business license",
+      "target=\"_blank\">farm items",
+      "target=\"_blank\">fire and rescue tax rate",
+      "target=\"_blank\">handicap vehicle tax rate",
+      "target=\"_blank\">merchants capital",
+      "target=\"_blank\">motor vehicle license tax",
+      "target=\"_blank\">personal property form filing",
+      "target=\"_blank\">personal property tax relief act",
+      "target=\"_blank\">sales tax",
+      "target=\"_blank\">special assessments for agricultural real estate",
+      "target=\"_blank\">subdivisions",
+      "target=\"_blank\">tax relief for the elderly ordinance",
+      "target=\"_blank\">telephone and electricity companies",
+      "target=\"_blank\">transfer of county decal",
+      "target=\"_blank\">household goods",
+      "target=\"_blank\">fy 2027 cip memo",
+      "target=\"_blank\">fy 2027 cip 5 year plan",
+      "target=\"_blank\">fy27 building 1 classroom renovations",
+      "target=\"_blank\">fy27 acms back paving",
+      "target=\"_blank\">fy27 achs hvac rtu 1-3 and cafeteria",
+      "target=\"_blank\">fy27 bus shop field lights",
+      "target=\"_blank\">fy27 new hs-ms planning",
+      "target=\"_blank\">fy28 achs new athletic complex planning",
+      "target=\"_blank\">fy28 acms hvac replacement 8th grade",
+      "target=\"_blank\">fy28 aces gym floor replacement",
+      "target=\"_blank\">fy28 acms bathroom renovation planning",
+      "target=\"_blank\">fy28 headstart windows replacement",
+      "target=\"_blank\">fy28 achs plumbing upgrade",
+      "target=\"_blank\">fy29 acms new kitchen hood, equipment replacement",
+      "target=\"_blank\">fy29 acms bathroom renovations",
+      "target=\"_blank\">fy29 achs new athletic complex phase 1",
+      "target=\"_blank\">fy29 acms plumbing upgrade",
+      "target=\"_blank\">fy30 achs new athletic complex phase 2 planning",
+      "target=\"_blank\">fy30 achs bathroom renovations",
+      "target=\"_blank\">fy30 achs kitchen hood, equip. replace., light renov.",
+      "target=\"_blank\">fy30 acms bus canopy replacement",
+      "target=\"_blank\">fy30 aces hot water heater replacement",
+      "target=\"_blank\">fy30 headstart ceiling replacement",
+      "target=\"_blank\">fy30 headstart restroom renovations",
+      "target=\"_blank\">fy30 headstart roof/ventilation/restroom hvac",
+      "target=\"_blank\">fy31 aces cooling tower and boiler replacement",
+      "target=\"_blank\">fy31 aces kitchen equipment replacement",
+      "target=\"_blank\">fy31 achs ceiling and lighting upgrade",
+      "target=\"_blank\">fy31 achs cte facility",
+      "target=\"_blank\">fy31 achs new athletic complex phase 2",
+      "target=\"_blank\">fy31 new cafe build",
+      "target=\"_blank\">fy31 acms new cafe planning",
+      "target=\"_blank\">fy27 animal control box truck",
+      "target=\"_blank\">fy27 ambulance",
+      "target=\"_blank\">fy27 maintenance work trucks, dpw",
+      "target=\"_blank\">fy27 operations vehicles",
+      "target=\"_blank\">fy27 administration bldg. floor replcmt.& renov.",
+      "target=\"_blank\">fy27 commissioner of revenue counter renov.",
+      "target=\"_blank\">fy27 county building sign replacements",
+      "target=\"_blank\">fy27 generator fd, company 2 mannboro",
+      "target=\"_blank\">fy27 library roof",
+      "target=\"_blank\">fy27 storage fd, company 5 paineville",
+      "target=\"_blank\">fy28 historical society basement (jackson bldg.)",
+      "target=\"_blank\">fy28 livestock building foundation improvements",
+      "target=\"_blank\">fy28 generator fd, company 3 jetersville",
+      "target=\"_blank\">fy29 generator fd, company 4 mattoax",
+      "target=\"_blank\">fy31 generator fd, company 1 village",
+      "target=\"_blank\">fy27 fire station upgrade, company 2 mannboro",
+      "target=\"_blank\">fy28 fire station upgrade, company 5 paineville",
+      "target=\"_blank\">fy29 emergency rescue squad building upgrade",
+      "target=\"_blank\">fy30 fire station upgrade, company 3 jetersville",
+      "target=\"_blank\">fy27 press box replacement - a&e design",
+      "target=\"_blank\">fy27 recreation facilities behind library - a&e design",
+      "target=\"_blank\">fy27 tractor for p&r sports fields maintenance",
+      "target=\"_blank\">fy27 elementary field drainage improvements",
+      "target=\"_blank\">fy27 county park fence replacement",
+      "target=\"_blank\">fy29 field maintenance equipment",
+      "target=\"_blank\">fy27 well connections - design , ame-x4a & ame-x4b",
+      "target=\"_blank\">fy27 water well exploration along 360 - ph 1 & 2",
+      "target=\"_blank\">fy28 sewer manhole repairs, phase 2",
+      "target=\"_blank\">fy29 new water tank for system - design",
+      "target=\"_blank\">fy31 greensand iron removal system",
+      "target=\"_blank\">fy27 sidewalk project, phase 2",
+      "target=\"_blank\">fy27 administration building basement renovation",
+      "target=\"_blank\">fy28 beopple building renovation",
+      "target=\"_blank\">fy28 courthouse roof replacement",
+      "target=\"_blank\">fy29 administration building roof replacement",
+      "target=\"_blank\">fy29 eoc parking lot upgrade",
+      "target=\"_blank\">fy30 war memorial building roof replacement",
+      "target=\"_blank\">fy31 clerk's office roof replacement",
+      "target=\"_blank\">cip committee public notice february 19, 2026",
+      "target=\"_blank\">narrative forms 01-09-2025.pdf",
+      "target=\"_blank\">fy27 budget resolution",
+      "target=\"_blank\">fy26 budget resolution",
+      "target=\"_blank\">fy25 budget resolution",
+      "target=\"_blank\">fy25 budget resolution appendix a",
+      "target=\"_blank\">fy24 budget resolution",
+      "target=\"_blank\">fy23 budget resolution",
+      "target=\"_blank\">fy23 budget book",
+      "target=\"_blank\">fy22 budget resolution",
+      "target=\"_blank\">fy21 budget book",
+      "target=\"_blank\">notice of fy25 annual audit and annual comprehensive financial report",
+      "target=\"_blank\">fy23 annual comprehensive financial report",
+      "target=\"_blank\">fy21 comprehensive annual financial report",
+      "target=\"_blank\">fy20 audit management letter",
+      "target=\"_blank\">fy20 comprehensive annual financial report",
+      "target=\"_blank\">fy19 audit management letter",
+      "target=\"_blank\">fy19 comprehensive annual financial report",
+      "target=\"_blank\">fy27 approved budget",
+      "target=\"_blank\">fy27 budget calendar",
+      "target=\"_blank\">fy2027 amelia advertised budget",
+      "target=\"_blank\">fy27 budget- final",
+      "target=\"_blank\">cip memo",
+      "target=\"_blank\">cip presentation",
+      "target=\"_blank\">cip summary spreadsheet",
+      "target=\"_blank\">fy28 acms hvac replacement 8th grade (cip).pdf",
+      "target=\"_blank\">fy27 achs hvac rtu 1-3 and cafeteria (cip).pdf",
+      "target=\"_blank\">fy27 back paving (cip).pdf",
+      "target=\"_blank\">fy27 bus shop field lights (cip).pdf",
+      "target=\"_blank\">fy27 new hs-ms school planning (cip).pdf",
+      "target=\"_blank\">fy27 sbo sb1 renovations (cip).pdf",
+      "target=\"_blank\">fy28 aces gym floor replacement (cip).pdf",
+      "target=\"_blank\">fy28 achs new athletic complex planning (cip).pdf",
+      "target=\"_blank\">fy28 achs plumbing upgrade (cip).pdf",
+      "target=\"_blank\">fy28 acms bathroom renovation planning (cip).pdf",
+      "target=\"_blank\">fy28 headstart windows replacement (cip).pdf",
+      "target=\"_blank\">fy29 achs new athletic complex phase 1 (cip).pdf",
+      "target=\"_blank\">fy29 acms bathroom renovations (cip).pdf",
+      "target=\"_blank\">fy29 acms new kitchen equipment replacement (cip).pdf",
+      "target=\"_blank\">fy30 aces hot water heater replacement (cip).pdf",
+      "target=\"_blank\">fy30 achs bathroom renovations (cip).pdf",
+      "target=\"_blank\">fy30 achs kitchen equipment replacement (cip).pdf",
+      "target=\"_blank\">fy30 achs new athletic complex phase 2 planning (cip).pdf",
+      "target=\"_blank\">fy30 acps headstart restroom renovations (cip).pdf",
+      "target=\"_blank\">fy30 acps headstart ceiling replacement (cip).pdf",
+      "target=\"_blank\">fy30 acps headstart roof ventilation restroom hvac (cip).pdf",
+      "target=\"_blank\">fy31 aces cooling tower and boiler replacement (cip).pdf",
+      "target=\"_blank\">fy31 achs ceiling and lighting upgrade (cip).pdf",
+      "target=\"_blank\">fy31 aces kitchen equipment replacement (cip).pdf",
+      "target=\"_blank\">fy31 achs cte facility (cip).pdf",
+      "target=\"_blank\">fy31 acms new cafe build (cip).pdf",
+      "target=\"_blank\">fy31 acms new cafe planning (cip).pdf",
+      "target=\"_blank\">fy27 library roof replacement (capital reserve).pdf",
+      "target=\"_blank\">fy28 well connections-design, ame-x4a & ame-x4b",
+      "target=\"_blank\">fy29 water well development north of 360 (cip)",
+      "target=\"_blank\">fy31 greensand iron removal system (cip).pdf",
+      "target=\"_blank\">fy28 new water tank (cip).pdf",
+      "target=\"_blank\">fy28 sewer manhole repairs (cip).pdf",
+      "target=\"_blank\">fy27 animal control truck with climate controlled box (fleet management).pdf",
+      "target=\"_blank\">fy27 new ambulance (fleet management).pdf",
+      "target=\"_blank\">fy27 acso vehicle request (fleet management).pdf",
+      "target=\"_blank\">fy27 vehicle replacements (fleet management).pdf",
+      "target=\"_blank\">fy27 administration building floor replacement & painting (capital reserve).pdf",
+      "target=\"_blank\">fy27 commissioner of revenue - security upgrades (capital reserve).pdf",
+      "target=\"_blank\">fy27 county sign replacements (capital reserve).pdf",
+      "target=\"_blank\">fy27 generator replacement, company 2 fire station (capital reserve).pdf",
+      "target=\"_blank\">fy28 generator replacement, company 3 fire station (capital reserve).pdf",
+      "target=\"_blank\">fy28 jackson building basement improvements (cip).pdf",
+      "target=\"_blank\">fy28 livestock building improvements-repair (cip).pdf",
+      "target=\"_blank\">fy29 generator replacement, company 4 fire station (capital reserve).pdf",
+      "target=\"_blank\">fy31 generator replacement, company 1 fire station (capital reserve).pdf"
+    ],
+    "new_url_patterns": [
+      "/document center/department",
+      "/cip/fy 2027",
+      "/fy30 acms bus canopy replacement (cip).pdf",
+      "/fy31 achs new athletic complex phase 2 (cip).pdf",
+      "/fy27 county park fence improvements (cip).pdf",
+      "/planning commission/cip committee",
+      "/document center/finance",
+      "/fy 24 budget resolution and appendices.pdf",
+      "/board of supervisors/bos meetings",
+      "/fy 2027 cip memo - final.pdf",
+      "/2027 cip presentation.pdf",
+      "/cip spreadsheet.pdf"
+    ]
+  }
+}

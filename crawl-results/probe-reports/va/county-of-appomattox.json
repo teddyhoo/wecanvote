@@ -1,0 +1,364 @@
+{
+  "entity": {
+    "name": "COUNTY OF APPOMATTOX",
+    "state": "VA",
+    "census_id": "211885"
+  },
+  "platforms_detected": [
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Planning Commission 12-09-2026",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Planning Commission 12-09-2026 Read on...",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Regular Meeting 12-14-2026",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Supervisors Regular Meeting 12-14-2026 Read on...",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Community Development",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Application for Zoning Permit",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "DEQ Stormwater Agreement in Lieu (PDF)",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Application for Electric, Plumbing and/or Mechanical Permit",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Sign Zoning Permit Application",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Stormwater Management Program",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Fee Schedule",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Electric, Plumbing and/or Mechanical",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Miscellaneous Zoning and Land Disturbance Applications",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 2
+    },
+    {
+      "name": "Joint Appomattox Planning Commission",
+      "type": "planning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Library Board of Trustees",
+      "type": "council",
+      "meetings_found": 2
+    },
+    {
+      "name": "Local Board of Building Code Appeals / Fire Protection Board of Appeals",
+      "type": "zoning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Local Emergency Planning Committee",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "School Board",
+      "type": "school",
+      "meetings_found": 0
+    },
+    {
+      "name": "Central Virginia Planning District Commission (CVPDC)",
+      "type": "planning",
+      "meetings_found": 3
+    },
+    {
+      "name": "R.E. Lee Soil & Water Conservation District",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance Office",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "FY2027 Proposed Budget Synopsis",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2027 Revenue Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2027 Expenditure Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2026 Expenditure Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2026 Budget Synopsis (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2026 Revenue Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2025 Expenditure Budget (Final) (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2025 Budget Synopsis (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY2025 Revenue Budget (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Annual Audit Reports",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Archived Budgets",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "County Operating Budget",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Adopted Fiscal Year 2027 Budget",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Fiscal Year 2026 Budget",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Adopted Fiscal Year 2025 Budget",
+      "type": "budget",
+      "meetings_found": 1
+    },
+    {
+      "name": "Annual Financial Report - Fiscal Year Ended June 30, 2025",
+      "type": "budget",
+      "meetings_found": 1
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 12,
+    "by_category": {
+      "budget_finance": 3,
+      "audit": 1,
+      "other": 6,
+      "annual_report": 1,
+      "agenda": 2
+    },
+    "by_body": {
+      "Central Virginia Planning District Commission (CVPDC)": 12
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.cvpdc.org/images/Resources/PDFs/17_06_AUD_Financial-Report_LocalGovernmetnCouncil_FY2017.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "17_06_AUD_Financial-Report_LocalGovernmetnCouncil_FY2017.pdf"
+    },
+    {
+      "url": "https://www.cvpdc.org/images/Resources/PDFs/18_06_REP_financial-audit-report_lgc_FY2018.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "18_06_REP_financial-audit-report_lgc_FY2018.pdf"
+    },
+    {
+      "url": "https://www.cvpdc.org/images/Resources/PDFs/16_06_AUD_Financial-Report-LocalGovernmentCouncil_FY2016.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "16_06_AUD_Financial-Report-LocalGovernmentCouncil_FY2016.pdf"
+    },
+    {
+      "url": "https://www.cvpdc.org/images/Archives/Regional-Initiatives/water-resources/Phase-III-Watershed-Implementation-Plan_9-27-Agenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Phase-III-Watershed-Implementation-Plan_9-27-Agenda.pdf"
+    },
+    {
+      "url": "https://www.cvpdc.org/images/Archives/Regional-Initiatives/water-resources/Phase-III-Watershed-Implementation-Plan_August-23-Agenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Phase-III-Watershed-Implementation-Plan_August-23-Agenda.pdf"
+    },
+    {
+      "url": "https://www.cvpdc.org/images/About/Annual-Reports/Central%20Virginia%20Planning%20District%20Commission-2024.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "Central Virginia Planning District Commission-2024.pdf"
+    },
+    {
+      "url": "https://www.cvpdc.org/images/Final_Report.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "Final_Report.pdf"
+    },
+    {
+      "url": "https://www.cvpdc.org/images/15_12_PLA_titleVI_rev122915.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "15_12_PLA_titleVI_rev122915.pdf"
+    },
+    {
+      "url": "https://www.cvpdc.org/images/Resources/PDFs/Public_Notices/15_04_PRO-cvtip-fy-15-18_Revised_1_19_17.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "15_04_PRO-cvtip-fy-15-18_Revised_1_19_17.pdf"
+    },
+    {
+      "url": "https://www.cvpdc.org/images/15_12_DOC_narrative-of-changes-titleVI-plan_rev122915.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "15_12_DOC_narrative-of-changes-titleVI-plan_rev122915.pdf"
+    },
+    {
+      "url": "https://www.cvpdc.org/images/Archives/Regional-Initiatives/water-resources/LGC_Phase_III_WIP_Stakeholder_Meeting_1-Summary-8_23_18.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "LGC_Phase_III_WIP_Stakeholder_Meeting_1-Summary-8_23_18.pdf"
+    },
+    {
+      "url": "https://www.cvpdc.org/images/Archives/Regional-Initiatives/water-resources/FINAL-LGC-WIP-Meeting-Presentation.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "FINAL-LGC-WIP-Meeting-Presentation.pdf"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "forms & permits",
+      "agenda & minutes",
+      "electoral board monthly meeting",
+      "planning commission 12-09-2026",
+      "board of supervisors regular meeting 12-14-2026",
+      "economic development authority meeting",
+      "christmas holiday (offices closed)",
+      "quick links",
+      "community events",
+      "main calendar"
+    ],
+    "new_body_names": [
+      "planning commission 12-09-2026",
+      "planning commission 12-09-2026 read on...",
+      "board of supervisors regular meeting 12-14-2026",
+      "board of supervisors regular meeting 12-14-2026 read on...",
+      "application for zoning permit",
+      "deq stormwater agreement in lieu (pdf)",
+      "application for electric, plumbing and/or mechanical permit",
+      "sign zoning permit application",
+      "stormwater management program",
+      "planning fee schedule",
+      "electric, plumbing and/or mechanical",
+      "miscellaneous zoning and land disturbance applications",
+      "joint appomattox planning commission",
+      "local board of building code appeals / fire protection board of appeals",
+      "central virginia planning district commission (cvpdc)",
+      "r.e. lee soil & water conservation district",
+      "finance office",
+      "fy2027 proposed budget synopsis",
+      "fy2027 revenue budget",
+      "fy2027 expenditure budget",
+      "fy2026 expenditure budget (pdf)",
+      "fy2026 budget synopsis (pdf)",
+      "fy2026 revenue budget (pdf)",
+      "fy2025 expenditure budget (final) (pdf)",
+      "fy2025 budget synopsis (pdf)",
+      "fy2025 revenue budget (pdf)",
+      "annual audit reports",
+      "archived budgets",
+      "county operating budget",
+      "adopted fiscal year 2027 budget",
+      "fiscal year 2026 budget",
+      "adopted fiscal year 2025 budget",
+      "annual financial report - fiscal year ended june 30, 2025"
+    ],
+    "new_document_terms": [
+      "17_06_aud_financial-report_localgovernmetncouncil_fy2017.pdf",
+      "18_06_rep_financial-audit-report_lgc_fy2018.pdf",
+      "16_06_aud_financial-report-localgovernmentcouncil_fy2016.pdf"
+    ],
+    "new_url_patterns": [
+      "/images/resources",
+      "/images/about",
+      "/images/archives"
+    ]
+  }
+}

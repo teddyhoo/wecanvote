@@ -1,0 +1,77 @@
+{
+  "entity": {
+    "name": "MONTGOMERY-FLOYD REGIONAL LIBRARY",
+    "state": "VA",
+    "census_id": "136073"
+  },
+  "platforms_detected": [
+    "OpenGov",
+    "opengov",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Water & Sewer Service",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors Will Meet at 7:15 p.m., Monday, November 23, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fiscal Responsibilities",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2024 Audit Information",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2022 Audit Information",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "2023 Audit Information",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "about montgomery county",
+      "real estate/property records search",
+      "board of supervisors will meet at 7:15 p.m., monday, november 23, 2026",
+      "deed & land records",
+      "juror information",
+      "marriage licenses",
+      "clerk of circuit court"
+    ],
+    "new_body_names": [
+      "planning & zoning",
+      "water & sewer service",
+      "board of supervisors will meet at 7:15 p.m., monday, november 23, 2026",
+      "fiscal responsibilities",
+      "2024 audit information",
+      "2022 audit information",
+      "2023 audit information"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

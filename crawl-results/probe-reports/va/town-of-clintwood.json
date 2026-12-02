@@ -1,0 +1,476 @@
+{
+  "entity": {
+    "name": "TOWN OF CLINTWOOD",
+    "state": "VA",
+    "census_id": "205571"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Council Agendas",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Utility Disconnect Policy",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Quality Report (CCR)",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Meeting",
+      "type": "council",
+      "meetings_found": 16
+    },
+    {
+      "name": "March Town Council Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "February Town Council Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "January Town Council Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "December Town Council Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "November Town Council Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Historical Society",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "waterdept@townofclintwoodva.gov",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council:",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Clintwood Town Council Meeting Agendas",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Town Council Meeting Minutes",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 51,
+    "by_category": {
+      "agenda": 49,
+      "other": 2
+    },
+    "by_body": {
+      "Council Agendas": 50
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-November-10-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-November-10-2026.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-October-13-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-October-13-2026.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-September-8-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-September-8-2026.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-August-11-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-August-11-2026.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-August-26-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-August-26-2026.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-July-14-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-July-14-2026.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-June-9-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-June-9-2026.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-May-12-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-May-12-2026.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-Town-of-Clintwood-April-14-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-Town-of-Clintwood-April-14-2026.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-March-10-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-March-10-2026.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-February-10-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-February-10-2026.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-January-13-2026.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-January-13-2026.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-December-9-2025.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-December-9-2025.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-November-2025.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-November-2025.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-October-14-2025.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-October-14-2025.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-September-9-2025.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-September-9-2025.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-August-12-2025.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-August-12-2025.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-July-82025.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-July-82025.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-June-10-2025.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-June-10-2025.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-May-2025-Town-of-Clintwood.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-May-2025-Town-of-Clintwood.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-April-8-25.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-April-8-25.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-March-2025-xk2c.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-March-2025-xk2c.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-2-11-2025.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-2-11-2025.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-January-14-2025.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-January-14-2025.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-December-2024.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-December-2024.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-November-12-2024.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-November-12-2024.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-10-8-2024.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-10-8-2024.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-September-10-2024.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-September-10-2024.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-August-13-2024.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-August-13-2024.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-7-09-2024.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-7-09-2024.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-June-11-2024.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-June-11-2024.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Town-of-Clintwood-Agenda-May-14-2024.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Town-of-Clintwood-Agenda-May-14-2024.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-April-9-2024.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-April-9-2024.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-March-12-2024.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-March-12-2024.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-Feb-13-2024-and-Town-Council-Meeting-dates.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-Feb-13-2024-and-Town-Council-Meeting-dates.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-January-9-2024.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-January-9-2024.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-December-12-2023-Rescheduled-to-12-19-23.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-December-12-2023-Rescheduled-to-12-19-23.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-November-14-2023.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-November-14-2023.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-Town-Council-Meeting-October-10-2023.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-Town-Council-Meeting-October-10-2023.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-September-12-2023.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-September-12-2023.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-August-8-2023-Public-hearing-and-Reg-Town-Council-Meeting.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-August-8-2023-Public-hearing-and-Reg-Town-Council-Meeting.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-July-11-2023-1.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-July-11-2023-1.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-June-13-2023.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-June-13-2023.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-May-9-2023.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-May-9-2023.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-4-11-2023.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-4-11-2023.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-3-14-2023.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-3-14-2023.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Town-Council-Agenda-2-14-23.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Town-Council-Agenda-2-14-23.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/Agenda-December-13-2022.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "Agenda-December-13-2022.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/November-8-2022-Agenda.pdf",
+      "priority": 5,
+      "category": "agenda",
+      "title": "November-8-2022-Agenda.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/2023_01_07_13_27_17.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "2023_01_07_13_27_17.pdf"
+    },
+    {
+      "url": "http://www.townofclintwood.com/s/FOIA-Info.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">\n              FOIA"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "council agendas",
+      "notice of joint public hearing"
+    ],
+    "new_body_names": [
+      "council agendas",
+      "utility disconnect policy",
+      "water quality report (ccr)",
+      "march town council meeting",
+      "february town council meeting",
+      "january town council meeting",
+      "december town council meeting",
+      "november town council meeting",
+      "historical society",
+      "waterdept@townofclintwoodva.gov",
+      "town council:",
+      "clintwood town council meeting agendas"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": [
+      "/s/agenda-november-10-2026.pdf",
+      "/s/agenda-october-13-2026.pdf",
+      "/s/agenda-september-8-2026.pdf",
+      "/s/agenda-august-11-2026.pdf",
+      "/s/agenda-august-26-2026.pdf",
+      "/s/agenda-july-14-2026.pdf",
+      "/s/agenda-june-9-2026.pdf",
+      "/s/agenda-may-12-2026.pdf",
+      "/s/agenda-town-of-clintwood-april-14-2026.pdf",
+      "/s/agenda-march-10-2026.pdf",
+      "/s/agenda-february-10-2026.pdf",
+      "/s/agenda-january-13-2026.pdf",
+      "/s/agenda-december-9-2025.pdf",
+      "/s/agenda-november-2025.pdf",
+      "/s/agenda-october-14-2025.pdf",
+      "/s/agenda-september-9-2025.pdf",
+      "/s/agenda-august-12-2025.pdf",
+      "/s/agenda-july-82025.pdf",
+      "/s/agenda-june-10-2025.pdf",
+      "/s/agenda-may-2025-town-of-clintwood.pdf",
+      "/s/agenda-april-8-25.pdf",
+      "/s/agenda-march-2025-xk2c.pdf",
+      "/s/agenda-2-11-2025.pdf",
+      "/s/agenda-january-14-2025.pdf",
+      "/s/agenda-december-2024.pdf",
+      "/s/agenda-november-12-2024.pdf",
+      "/s/agenda-10-8-2024.pdf",
+      "/s/agenda-september-10-2024.pdf",
+      "/s/agenda-august-13-2024.pdf",
+      "/s/agenda-7-09-2024.pdf",
+      "/s/agenda-june-11-2024.pdf",
+      "/s/town-of-clintwood-agenda-may-14-2024.pdf",
+      "/s/agenda-april-9-2024.pdf",
+      "/s/agenda-march-12-2024.pdf",
+      "/s/agenda-feb-13-2024-and-town-council-meeting-dates.pdf",
+      "/s/agenda-january-9-2024.pdf",
+      "/s/agenda-december-12-2023-rescheduled-to-12-19-23.pdf",
+      "/s/agenda-november-14-2023.pdf",
+      "/s/agenda-town-council-meeting-october-10-2023.pdf",
+      "/s/agenda-september-12-2023.pdf",
+      "/s/agenda-july-11-2023-1.pdf",
+      "/s/agenda-june-13-2023.pdf",
+      "/s/agenda-may-9-2023.pdf",
+      "/s/agenda-4-11-2023.pdf",
+      "/s/agenda-3-14-2023.pdf",
+      "/s/town-council-agenda-2-14-23.pdf",
+      "/s/agenda-december-13-2022.pdf",
+      "/s/november-8-2022-agenda.pdf"
+    ]
+  }
+}

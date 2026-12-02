@@ -1,0 +1,43 @@
+{
+  "entity_slug": "county-of-carroll",
+  "state": "VA",
+  "matter_count": 1,
+  "matters": [
+    {
+      "matter_id": "SYNTH-E4AF6030",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF CARROLL",
+        "state": "VA",
+        "census_id": "176673"
+      },
+      "request_type": "other",
+      "applicant": {
+        "name": "Name* Physical Address*"
+      },
+      "property": {},
+      "description": "Virginia Local Transient Occupancy Tax Return INSTRUCTIONS Complete Sections A, B, and C. To avoid penalty and/or interest, this return must be filed and paid on or before the 20th day of the followin",
+      "events": [
+        {
+          "date": "",
+          "body": "",
+          "action_type": "other",
+          "description": "Virginia Local Transient Occupancy Tax Return INSTRUCTIONS Complete Sections A, B, and C. To avoid penalty and/or interest, this return must be filed and paid on or before the 20th day of the followin",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.tax.virginia.gov/sites/default/files/inline-files/virginia-local-transient-occupancy-tax-return.pdf",
+              "title": "Virginia Local Transient Occupancy Tax Return v 10/20/2026",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.tax.virginia.gov/sites/default/files/inline-files/virginia-local-transient-occupancy-tax-return.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.15
+    }
+  ]
+}

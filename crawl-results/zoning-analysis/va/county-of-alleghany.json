@@ -1,0 +1,83 @@
+{
+  "entity_slug": "county-of-alleghany",
+  "state": "VA",
+  "matter_count": 2,
+  "matters": [
+    {
+      "matter_id": "SYNTH-3679F815",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF ALLEGHANY",
+        "state": "VA",
+        "census_id": "136002"
+      },
+      "request_type": "other",
+      "applicant": {
+        "name": "_____________________________________________"
+      },
+      "property": {
+        "address": "_________________________________________"
+      },
+      "description": "ALLEGHANY COUNTY TRANSIENT OCCUPANCY TAX RETURN For period beginning______________________, 202_ and ending____________________________, 202_ Name of Business Owner: __________________________________",
+      "events": [
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "ALLEGHANY COUNTY TRANSIENT OCCUPANCY TAX RETURN For period beginning______________________, 202_ and ending____________________________, 202_ Name of Business Owner: __________________________________",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.co.alleghany.va.us/wp-content/uploads/2025/06/Transient-Occupancy-Tax-Form-Hotels.pdf",
+              "title": "Microsoft Word - Transcient Occupancy Form -Hotels",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.co.alleghany.va.us/wp-content/uploads/2025/06/Transient-Occupancy-Tax-Form-Hotels.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.3
+    },
+    {
+      "matter_id": "SYNTH-040F57BC",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF ALLEGHANY",
+        "state": "VA",
+        "census_id": "136002"
+      },
+      "request_type": "other",
+      "applicant": {
+        "name": "__________________________________________________"
+      },
+      "property": {
+        "address": "________________________________________________________"
+      },
+      "description": "ALLEGHANY COUNTY TRANSIENT OCCUPANCY TAX RETURN For period beginning______________________, 202_ and ending____________________________, 202_ Name of Business Owner: __________________________________",
+      "events": [
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "ALLEGHANY COUNTY TRANSIENT OCCUPANCY TAX RETURN For period beginning______________________, 202_ and ending____________________________, 202_ Name of Business Owner: __________________________________",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.co.alleghany.va.us/wp-content/uploads/2025/06/Transient-Occupancy-Tax-Form-Homes.pdf",
+              "title": "Microsoft Word - Transcient Occupancy Form-Homes",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.co.alleghany.va.us/wp-content/uploads/2025/06/Transient-Occupancy-Tax-Form-Homes.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.3
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "entity": {
+    "name": "MOUNTAIN CASTLES SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "205580"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Chaut-Co@soilwater.org",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chautauqua County Soil & Water Conservation District",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chautauqua County Soil and Water Conservation District",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 2,
+    "by_category": {
+      "other": 2
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://soilwater.org/wp-content/uploads/2026_TS_Book_small.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "title=\"\">2026 Tree &amp; Shrub Sale Catalog"
+    },
+    {
+      "url": "https://soilwater.org/wp-content/uploads/2026_TS_OrderForm.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "title=\"\">2026 Tree &amp; Shrub Sale Order Form"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "minutes"
+    ],
+    "new_body_names": [
+      "chaut-co@soilwater.org",
+      "chautauqua county soil & water conservation district",
+      "chautauqua county soil and water conservation district"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

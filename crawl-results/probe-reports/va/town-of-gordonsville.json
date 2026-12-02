@@ -1,0 +1,319 @@
+{
+  "entity": {
+    "name": "TOWN OF GORDONSVILLE",
+    "state": "VA",
+    "census_id": "136039"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Is My House in the Historic District",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Utility Forms",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Application",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Utility Billing Adjustment Request",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Gordonsville Historic District",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Mayor and Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Annual Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Documents",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Architectural Review",
+      "type": "historic",
+      "meetings_found": 2
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Planning & Zoning Applications",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance Documents",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 30,
+    "by_category": {
+      "other": 20,
+      "budget_finance": 4,
+      "zoning_permitting": 6
+    },
+    "by_body": {
+      "Budget/Finance Section": 15
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.townofgordonsville.org/government/town_manager/document_center/Budget/FY24/FY24 Taxes and Fees - amended water rates.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Taxes and Fees"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/government/town_manager/document_center/Budget/FY23/FY23 Taxes and Fees (amended water-sewer-pptax).pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Taxes and Fees"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/document_center/Budget/FY24/FY24 Taxes and Fees - amended water rates.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Taxes and Fees"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/document_center/Budget/FY23/FY23 Taxes and Fees (amended water-sewer-pptax).pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_new\">Taxes and Fees"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/government/town_manager/document_center/Planning & Zoning/Land Development Ordinance with Zoning Map (as amended 3-21-2022).pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Land Development Ordinance"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/government/town_manager/document_center/Planning & Zoning/Land Development Ordinance.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Land Development Ordinance"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/government/town_manager/document_center/Planning & Zoning/Town of Gordonsville Comprehensive Plan 2035.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">2035 Comprehensive Plan"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/document_center/Planning & Zoning/Land Development Ordinance with Zoning Map (as amended 3-21-2022).pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Land Development Ordinance"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/document_center/Planning & Zoning/Land Development Ordinance.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">Land Development Ordinance"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/document_center/Planning & Zoning/Town of Gordonsville Comprehensive Plan 2035.pdf",
+      "priority": 8,
+      "category": "zoning_permitting",
+      "title": "target=\"_new\">2035 Comprehensive Plan"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/government/town_manager/document_center/Town Treasurer/Taxes and Fees.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Taxes and Fees"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/government/town_manager/document_center/Town Treasurer/Yard Sale Permit Application- 2012.PDF",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Yard Sale Permits"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/government/town_manager/document_center/utility forms/Water Application.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Water Application"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/government/town_manager/document_center/utility forms/Final Bill Request Form.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Final Bill Request Form"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/government/town_manager/document_center/utility forms/Utility Billing Adjustment Request.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Utility Billing Adjustment Request"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/government/town_manager/document_center/Community/Yard Sale Permit Application- 2012.PDF",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Yard Sale Permit"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/government/town_manager/document_center/Town Clerk/ToG FOIA Request Policy.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">FOIA Information Request"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/government/town_manager/document_center/Parks & Recreation/Shelter Rental Application.PDF",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Shelter Rental Application"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/government/town_manager/document_center/utility forms/Application for Water-Sewer-revised.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Water-Sewer-Trash Application"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/government/town_manager/Gordonsville Public Facilities Manual - 2009 Amended.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Public Facilities Manual"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/document_center/Town Treasurer/Taxes and Fees.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Taxes and Fees"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/document_center/Town Treasurer/Yard Sale Permit Application- 2012.PDF",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Yard Sale Permits"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/document_center/utility forms/Water Application.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Water Application"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/document_center/utility forms/Final Bill Request Form.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Final Bill Request Form"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/document_center/utility forms/Utility Billing Adjustment Request.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Utility Billing Adjustment Request"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/document_center/Community/Yard Sale Permit Application- 2012.PDF",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Yard Sale Permit"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/document_center/Town Clerk/ToG FOIA Request Policy.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">FOIA Information Request"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/document_center/Parks & Recreation/Shelter Rental Application.PDF",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Shelter Rental Application"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/document_center/utility forms/Application for Water-Sewer-revised.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Water-Sewer-Trash Application"
+    },
+    {
+      "url": "http://www.townofgordonsville.org/Gordonsville Public Facilities Manual - 2009 Amended.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Public Facilities Manual"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "documents / on-line resources",
+      "archive center",
+      "utility forms",
+      "memorial christmas tree lighting",
+      "business taxes and other requirements",
+      "business applications and forms",
+      "mayor and town council",
+      "foia information request",
+      "b.a.r. agendas & minutes",
+      "town council agendas & minutes",
+      "learn about",
+      "february 24, 2026 volunteer for our town boards and commissions",
+      "january 28, 2026 town council votes to terminate 1985 sewer agreement"
+    ],
+    "new_body_names": [
+      "is my house in the historic district",
+      "utility forms",
+      "water application",
+      "utility billing adjustment request",
+      "gordonsville historic district",
+      "mayor and town council",
+      "planning & zoning applications",
+      "finance documents"
+    ],
+    "new_document_terms": [
+      "target=\"_new\">taxes and fees",
+      "target=\"_new\">land development ordinance",
+      "target=\"_new\">2035 comprehensive plan"
+    ],
+    "new_url_patterns": [
+      "/government/town_manager",
+      "/document_center/budget",
+      "/document_center/planning & zoning"
+    ]
+  }
+}

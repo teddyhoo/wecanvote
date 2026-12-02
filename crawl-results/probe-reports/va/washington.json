@@ -11,17 +11,17 @@
     {
       "name": "TOWN COUNCIL",
       "type": "council",
-      "meetings_found": 5
+      "meetings_found": 50
     },
     {
       "name": "PLANNING COMMISSION",
       "type": "planning",
-      "meetings_found": 5
+      "meetings_found": 27
     },
     {
       "name": "ARCHITECTURAL REVIEW BOARD",
       "type": "historic",
-      "meetings_found": 5
+      "meetings_found": 46
     },
     {
       "name": "ZONING ADMINISTRATOR",
@@ -40,15 +40,15 @@
     }
   ],
   "document_inventory": {
-    "total_documents": 16,
+    "total_documents": 97,
     "by_category": {
-      "meeting_minutes": 15,
-      "other": 1
+      "meeting_minutes": 93,
+      "other": 4
     },
     "by_body": {
-      "TOWN COUNCIL": 5,
-      "PLANNING COMMISSION": 5,
-      "ARCHITECTURAL REVIEW BOARD": 5
+      "TOWN COUNCIL": 50,
+      "PLANNING COMMISSION": 20,
+      "ARCHITECTURAL REVIEW BOARD": 26
     }
   },
   "download_queue": [
@@ -83,6 +83,276 @@
       "title": "Approved-Minutes-February-16-2026.pdf"
     },
     {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/07/Minutes-Jan.-20126.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Minutes-Jan.-20126.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/01/December-Minutes-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "December-Minutes-2025.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/09/Washington-Town-Council-Minutes-November-11-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Washington-Town-Council-Minutes-November-11-2025.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/09/Washington-Town-Council-Minutes-October-15-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Washington-Town-Council-Minutes-October-15-2025.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/09/Washington-Town-Council-Minutes-September-8-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Washington-Town-Council-Minutes-September-8-2025.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/09/TC-approvedMinutes-July-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "TC-approvedMinutes-July-2025.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/09/TC-Approved-Minutes-June-23-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "TC-Approved-Minutes-June-23-2025.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/09/TC-Final-Minutes-June-16-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "TC-Final-Minutes-June-16-2025.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/09/TC-Final-Minutes-2025-06-9.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "TC-Final-Minutes-2025-06-9.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/06/Approved-Minutes-2025-4-14.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Approved-Minutes-2025-4-14.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/06/Approved-Minutes-2025-3-10-final.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Approved-Minutes-2025-3-10-final.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/06/Approved-Minutes-2025-2-10.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Approved-Minutes-2025-2-10.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/02/Approved-Minutes-2025-1-13.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Approved-Minutes-2025-1-13.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/02/Approved-Minutes-2024-12-09.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Approved-Minutes-2024-12-09.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/02/Approved-Minutes-2024-11-11.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Approved-Minutes-2024-11-11.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/02/Approved-Minutes-2024-10-15.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Approved-Minutes-2024-10-15.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/02/Approved-Minutes-2024-09-09.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Approved-Minutes-2024-09-09.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/10/20240729TOW-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20240729TOW-Minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/10/20240708TOW-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20240708TOW-Minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/07/20240610TOW-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20240610TOW-Minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/07/20240513-TOW-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20240513-TOW-Minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/05/20240408-TOW-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20240408-TOW-Minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/07/20240323-TOW-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20240323-TOW-Minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/07/20240311-TOW-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20240311-TOW-Minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/07/20240212-TOW-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20240212-TOW-Minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/02/20240108-TOW-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20240108-TOW-Minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/02/20231211-TOW-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20231211-TOW-Minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/02/20231113-TOW-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20231113-TOW-Minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/02/20231009-TOW-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20231009-TOW-Minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/02/20230911-TOW-Minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20230911-TOW-Minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/10/20230710-TOW-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20230710-TOW-minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/10/20230612-TOW-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20230612-TOW-minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/06/Final-Minutes-2023-05-08.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "Final-Minutes-2023-05-08.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/06/ApprovedMinutes-2023-04-10.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ApprovedMinutes-2023-04-10.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/05/20230318-TOW-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20230318-TOW-minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/05/20230313-TOW-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20230313-TOW-minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/04/20230213-TOW-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20230213-TOW-minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/04/20230109-TOW-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20230109-TOW-minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/04/20230107-TOW-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20230107-TOW-minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/04/20221212-TOW-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20221212-TOW-minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/04/20221114-TOW-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20221114-TOW-minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/04/20221010-TOW-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20221010-TOW-minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/04/20220926-TOW-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20220926-TOW-minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/04/20220912-TOW-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20220912-TOW-minutes.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/04/20220808-TOW-minutes.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "20220808-TOW-minutes.pdf"
+    },
+    {
       "url": "https://washingtonva.gov/wp-content/uploads/2026/09/PC-Meeting-Minutes-July-27-2026.pdf",
       "priority": 5,
       "category": "meeting_minutes",
@@ -111,6 +381,84 @@
       "priority": 5,
       "category": "meeting_minutes",
       "title": "Washington_PC_Minutes_Sept_22_2025_DRAFT.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/10/PC-Meeting-Minutes-09-8-25_Draft.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PC-Meeting-Minutes-09-8-25_Draft.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/09/PC-Meeting-Minutes-06-16-25_Draft.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PC-Meeting-Minutes-06-16-25_Draft.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/06/PC-Meeting-Minutes-05-12-25_Draft.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PC-Meeting-Minutes-05-12-25_Draft.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/06/PC-Meeting-Minutes-04-28-25_Draft-.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PC-Meeting-Minutes-04-28-25_Draft-.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/06/PC-Meeting-Minutes-03-24-25_Draft.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PC-Meeting-Minutes-03-24-25_Draft.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/02/PC-Meeting-Minutes-01-16-25_Draft-.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PC-Meeting-Minutes-01-16-25_Draft-.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/02/PC-Meeting-Minutes-09-30-24.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PC-Meeting-Minutes-09-30-24.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/07/PC-Meeting-Minutes-06-10-24-DRAFT.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PC-Meeting-Minutes-06-10-24-DRAFT.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/07/PC-meeting-minutes-03-11-24-DRAFT-.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PC-meeting-minutes-03-11-24-DRAFT-.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/02/PC-meeting-minutes-06-19-2023_DRAFT_PDF.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PC-meeting-minutes-06-19-2023_DRAFT_PDF.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/06/PC-minutes-2023-05-22-2023_PDF.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PC-minutes-2023-05-22-2023_PDF.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/06/PC-minutes-2023-02-13_Draft.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PC-minutes-2023-02-13_Draft.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2023/05/PC-minutes-2023-01-23_complete.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "PC-minutes-2023-01-23_complete.pdf"
     },
     {
       "url": "https://washingtonva.gov/wp-content/uploads/2026/08/ARB_Minutes_July_2026.pdf",
@@ -143,6 +491,144 @@
       "title": "Meeting-Minutes-2025.12.15.pdf"
     },
     {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/01/ARB_Meeting_Minutes_NOV_2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB_Meeting_Minutes_NOV_2025.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/01/ARB-Minutes-_-October-20-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-Minutes-_-October-20-2025.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/01/ARB-Minutes-_-August-18-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-Minutes-_-August-18-2025.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2026/01/ARB-Minutes-_-June-23-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-Minutes-_-June-23-2025.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/09/ARB-Minutes-_-May-19-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-Minutes-_-May-19-2025.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/06/ARB-Minutes-_-April-23-2025.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-Minutes-_-April-23-2025.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/06/ARB-February-18-2025-Minutes-DRAFT.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-February-18-2025-Minutes-DRAFT.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/02/ARB-January-21-2025-Minutes-Approved.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-January-21-2025-Minutes-Approved.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/02/ARB-November-18-2024-Minutes-approved.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-November-18-2024-Minutes-approved.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2025/02/ARB-October-21-2024-Minutes-approved.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-October-21-2024-Minutes-approved.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/10/ARB-August-26-2024-Minutes-DRAFT.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-August-26-2024-Minutes-DRAFT.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/10/ARB-Minutes-July-15-2024-Final.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-Minutes-July-15-2024-Final.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/10/ARB-Minutes-April-15-2024-Final.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-Minutes-April-15-2024-Final.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/02/ARB-Minutes-January-22-2024-DRAFT.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-Minutes-January-22-2024-DRAFT.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/02/ARB-Minutes-December-18-2023.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-Minutes-December-18-2023.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/02/ARB-Minutes-November-20-2023.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-Minutes-November-20-2023.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/02/ARB-Minutes-October-16-2023-DRAFT.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-Minutes-October-16-2023-DRAFT.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/02/ARB-Minutes-Septermber-18-2023-DRAFT.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-Minutes-Septermber-18-2023-DRAFT.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/02/ARB-Minutes-August-21-2023-DRAFT.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-Minutes-August-21-2023-DRAFT.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/02/ARB-Minutes-July-17-2023-DRAFT.pdf",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "ARB-Minutes-July-17-2023-DRAFT.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/05/PC-20240226.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "PC-20240226.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/05/PC-20240122.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "PC-20240122.pdf"
+    },
+    {
+      "url": "https://washingtonva.gov/wp-content/uploads/2024/05/ARB-20240220.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "ARB-20240220.pdf"
+    },
+    {
       "url": "https://washingtonva.gov/wp-content/uploads/2025/11/Washington-Virginia-a-History.pdf",
       "priority": 1,
       "category": "other",
@@ -151,13 +637,8 @@
   ],
   "vocabulary_contributions": {
     "new_nav_patterns": [],
-    "new_body_names": [
-      "zoning administrator",
-      "water and sewer service"
-    ],
+    "new_body_names": [],
     "new_document_terms": [],
-    "new_url_patterns": [
-      "/wp-content/uploads"
-    ]
+    "new_url_patterns": []
   }
 }

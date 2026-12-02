@@ -1,0 +1,68 @@
+{
+  "entity": {
+    "name": "TOWN OF HAYMARKET",
+    "state": "VA",
+    "census_id": "114550"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Town Council Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Town Council Work Session",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Rezoning Application for 14600 Washington Street",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning and Zoning Multi-Purpose Form",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Permit Application",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "zoning_approval_request.pdf",
+      "type": "zoning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "rezoning application for 14600 washington street",
+      "planning and zoning multi-purpose form",
+      "zoning_approval_request.pdf"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

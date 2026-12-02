@@ -1,0 +1,110 @@
+{
+  "entity": {
+    "name": "TOWN OF ROUND HILL",
+    "state": "VA",
+    "census_id": "176738"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Water & Sewer",
+      "type": "utility",
+      "meetings_found": 2
+    },
+    {
+      "name": "Planning Commission Meeting",
+      "type": "planning",
+      "meetings_found": 1
+    },
+    {
+      "name": "Town Council Meeting",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Consumer Water Report",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Customer Water Consumption Portal",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Sewer Department",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "BZA Appeals Form and Instructions",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Complaint Form",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Fees",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Permit Application",
+      "type": "zoning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "public hearing - december 2, 2026 7:30 pm",
+      "public hearing - july 15, 2026 7:30 pm",
+      "christmas tree lighting"
+    ],
+    "new_body_names": [
+      "consumer water report",
+      "customer water consumption portal",
+      "water & sewer department",
+      "bza appeals form and instructions",
+      "zoning complaint form",
+      "zoning fees"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

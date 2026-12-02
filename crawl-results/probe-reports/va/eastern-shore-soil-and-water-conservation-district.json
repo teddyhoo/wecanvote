@@ -1,0 +1,579 @@
+{
+  "entity": {
+    "name": "EASTERN SHORE SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "158721"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Eastern Shore Soil and Water Conservation District",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Wise Home Challenge",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Arbor Day",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Resource Management Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Environmental Ed Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Virginia Association of Soil and Water Conservation Districts",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Virginia Soil and Water",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Watershed Festival:",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Meaningful Watershed Educational Experience (MWEE)",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Watershed Festival",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Eastern Shore Environmental Education Council",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 80,
+    "by_category": {
+      "other": 61,
+      "annual_report": 19
+    },
+    "by_body": {
+      "Budget/Finance Section": 76
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_c7695e6bda074f6f9984c663e495f6c6.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">&nbsp;Annual Report 2026"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_16c3046bfe9a499697de63a42fac36a9.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2025"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_68f3b699c37f441fb0ead808a33b6243.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2024"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_746235c8fc33488fa3089b135a60add8.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2023"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_293b175b8566488f8d9e8499594ebce0.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2022"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_38b36371ff0a4e29933d278693194e4a.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2021"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_a548a6c318c14effa353955d4e6550d9.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2020"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_3e2d22e7270741cd99193d4e2e925eca.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2019"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_7ca806fca18942c3a3cd24132fa2a035.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2018"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_f5b6e7e802fa4fe694bbee6a5852fbbe.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2017"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_a1d1538c8ba948248d8cdac7cda58216.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2016"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_a110e48bde464bd1acd9ff558eda9c24.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2015"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_64364a4079594a10a3075b723e3773b8.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2014"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_e4f960b3fa26424eb4f709702f1a322e.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2013"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_09617d6aa16948169f1683b5cc7cdcde.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2012"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_1365db7eb51842c68811deb74de890e4.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2011"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_b912177f1318426cbdfc60b0085aa683.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2009"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_28b84e17cc104deb92ac6adf6bb4bdc5.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2007"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_76ce56daabe441fc99a2fcd55f1c7e57.pdf",
+      "priority": 4,
+      "category": "annual_report",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Annual Report 2006"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_6025e93f0d0c427faf0e658349288e55.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2026"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_8d4fbb596a534e6f9df12c8673e67ae7.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2026"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_e1c737a638124debad067b4a227716a3.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2025&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_7e1abb38bb244c429a2b8c405af43438.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2025"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_57659b43ddbc4c40959c6aa293c1a88a.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2023&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_600c05990d0749489ea03f23256c4d43.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2024&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_dc1296dbee814407bdd2fd06982ddb95.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2024&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_c8a2c82494ac4f1f91ab4752fd1f17f3.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2022"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_da64b98128e24e47b3743a60dbb8d1a6.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2023&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_06a86630e07d41568ce58f7178908c0d.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2023"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_01b3dd4d81624a56b714aa39d19d35b4.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2021&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_50ca80da46354adfba0434e327b15e35.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2022&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_78148f36ab154c50aa45e139940062cc.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2022&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_e69abdf206bd44ae9df655a289ae4402.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2020"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_0672bfb0798f4a658d5737f68ed6e5c5.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2021&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_0d7cb7c401e3441182fddcf73c304759.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2021&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_68a1f36dfa6942b5ad0166dec854d86e.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2019"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_1892d27522684d65b045a5806c7cda88.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2020&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_3ef195ffc8f1415aa38279656378de71.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2020&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_e0fca95ca33f44ad81e9a3e2e2def360.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2018"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_0e921f1684a548c0b9de222d2690bed6.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2019&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_f4cd2aa05fcc4fad8e7b1b74c83f7cc3.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2019"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_d5a88f5da6f147d78778e0a6bd015b38.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">&nbsp;Fall 2017&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_3780a50bf18a4765b04ff53b5bb1e244.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2018"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_0287465794a0456195b593b3bc76bfa5.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2018"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_37ca7f7855bf4378b9f1af68069e7483.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2016&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_36d23cbdd75c4bd6baa5104f88fd68c4.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2017"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_1234fe5ee2c64767bc5c8906d9e88d9e.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2017"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_477ec9c0f50e4e13adc48b19fee74aed.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2015&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_66b67080e06a445abf43c638bd46ec43.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2016"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_2fdbee99f3f54c34853e2c9ecac8b9c3.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2016&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_d4ce19d4ffa34973ab2b55d8f24d62ea.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2014&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_6c0aa62c1c5d4434bc752d4f546e21eb.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2015&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_9b868b076eaa4cdb89add87ea8c50010.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2015&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_012f02ed70284014828b4ff63c903015.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2013&nbsp; &nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_088539f1e037449db22fd7c4fa57619a.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">&nbsp;Winter 2014 &nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_1d21f1b0590e44709a1216a22969f3d7.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2014&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_4f622162b2aa446c9b76f22358fc1b83.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2012&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_28e0688c1f484ab7b3dcbcadb6242918.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">&nbsp;Winter 2013"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_ac59cade098c476cb9a2a142bc145e81.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2013"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_430ca3a459074ae887ab2af150aec04a.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2011&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_5385d7a3db00482e97bf10f917fc26ce.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">&nbsp;Winter 2012&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_ba8f46adbe24417caac8fcea689e89e2.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2012"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_b59be6985ab540e491f2d3c4caa3e766.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">&nbsp;Fall 2010&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_cc0cb707c2754519896d56298c364e55.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">&nbsp;Winter 2011&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_eedacdf7a16a49e8a93c38796a51418f.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2011&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_4e8755920f584006b76d6e95b52982ce.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">&nbsp;Fall 2009&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_db5428e7954a49b59dfb9be300bce707.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">&nbsp;Winter 2010&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_610ac0390ab140958219c453986622fb.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2010&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_8f4cd7addc7a40c694e9fa8ab105d0e2.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2008"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_cd59b05599aa419f82c11ee1e2ec15c4.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2009&nbsp;"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_d6ef5e2d224245048ac6062c3cb104bd.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2009"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_1cbe26ce75e34700bef189c82c88ed12.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Fall 2005"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_46e68235656b44839211be830c67426c.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2006 /Spring 2006"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_a672749fbdce4beea275c93da1b74e54.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2005"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_42393e786d104f76b1611845fc0e06f8.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Spring 2005"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_6ecedb9d48e44c4ea94f52d259adf300.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"wixui-rich-text__text\">Winter 2004 /Spring 2004&nbsp;"
+    },
+    {
+      "url": "https://www.dcr.virginia.gov/soil-and-water/document/yardcare.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" rel=\"noreferrer noopener\" class=\"\" tabindex=\"-1\">Virginian&#x27;s Yr- Round Guide to Yard Care"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_563799d2901f411b88420138e768ffe7.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"StylableButton2545352419__root StylableButton2545352419__forcedColorsBackground style-mk5wj6154__root wixui-button StylableButton2545352419__link\" aria-label=\"2026 Cost Share Application\">2026 Cost Share Application"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_fc8f9c9e107a4b02915791a9b1cc3562.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"StylableButton2545352419__root StylableButton2545352419__forcedColorsBackground style-mk7e945b1__root wixui-button StylableButton2545352419__link\" aria-label=\"VCAP Brochure\">VCAP Brochure"
+    },
+    {
+      "url": "https://www.esswcd.org/_files/ugd/65c848_799cd13b331d470288e54d54e067f388.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\" class=\"StylableButton2545352419__root StylableButton2545352419__forcedColorsBackground style-mk7eqhtb4__root wixui-button StylableButton2545352419__link\" aria-label=\"VCAP Application\">VCAP Application"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "staff",
+      "environmental ed council"
+    ],
+    "new_body_names": [
+      "eastern shore soil and water conservation district",
+      "water wise home challenge",
+      "arbor day",
+      "resource management planning",
+      "environmental ed council",
+      "virginia soil and water",
+      "watershed festival:",
+      "meaningful watershed educational experience (mwee)",
+      "watershed festival",
+      "eastern shore environmental education council"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

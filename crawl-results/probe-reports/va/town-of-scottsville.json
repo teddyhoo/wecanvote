@@ -1,0 +1,116 @@
+{
+  "entity": {
+    "name": "TOWN OF SCOTTSVILLE",
+    "state": "VA",
+    "census_id": "136023"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Architectural Review Board",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget & Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Map",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning Ordinance",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Local Utility Services",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Albemarle County Service Authority (water)",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Central Virginia Electric Co-Op (Fluvanna)",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Rivanna Water & Sewer Authority",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "File a Zoning Application",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic District",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Architectural Review Board Architectural Review Board",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Architectural Review Board Members:",
+      "type": "historic",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "boards & committees",
+      "parks and recreation committee",
+      "town code & ordinances",
+      "meetings",
+      "town staff",
+      "dogs about town",
+      "events & festivals",
+      "our local farmers market"
+    ],
+    "new_body_names": [
+      "zoning map",
+      "local utility services",
+      "albemarle county service authority (water)",
+      "central virginia electric co-op (fluvanna)",
+      "file a zoning application",
+      "architectural review board architectural review board",
+      "architectural review board members:"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

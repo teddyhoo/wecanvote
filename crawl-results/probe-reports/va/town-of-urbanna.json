@@ -1,0 +1,49 @@
+{
+  "entity": {
+    "name": "TOWN OF URBANNA",
+    "state": "VA",
+    "census_id": "136038"
+  },
+  "platforms_detected": [
+    "American Legal",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Marinas & Water Fun",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Walking Tour",
+      "type": "historic",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 1,
+    "by_category": {
+      "other": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://urbanna.com/img/PDFs/6305-urbanna-merchant-map.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">Printable Merchant Map"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "10479-holiday-champagne-mobile.jpg"
+    ],
+    "new_body_names": [
+      "marinas & water fun",
+      "historic walking tour"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "entity_slug": "county-of-buckingham",
+  "state": "VA",
+  "matter_count": 1,
+  "matters": [
+    {
+      "matter_id": "SYNTH-E225DFCA",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF BUCKINGHAM",
+        "state": "VA",
+        "census_id": "136004"
+      },
+      "request_type": "rezoning",
+      "applicant": {
+        "name": "name Address _",
+        "representative": "a breed placement"
+      },
+      "property": {
+        "parcel_id": "g",
+        "current_zoning": "Districts"
+      },
+      "description": "Chapter 1 \u2013 Page 3 Buckingham County Comprehensive Plan 2025 - 2030 Chapter II Community Profile Chapter 2 \u2013 Page 7 Buckingham County Comprehensive Plan 2025 - 2030 II. Community Profile A. Regional S",
+      "events": [
+        {
+          "date": "",
+          "body": "",
+          "action_type": "public_hearing",
+          "description": "Chapter 1 \u2013 Page 3 Buckingham County Comprehensive Plan 2025 - 2030 Chapter II Community Profile Chapter 2 \u2013 Page 7 Buckingham County Comprehensive Plan 2025 - 2030 II. Community Profile A. Regional S",
+          "outcome": "",
+          "vote": {
+            "ayes": 2,
+            "nays": 23,
+            "abstentions": 0
+          },
+          "documents": [
+            {
+              "url": "http://www.buckinghamcountyva.org/Document_Center/Departments/Zoning Planning/Buckingham County Comprehensive Plan 6222026.pdf",
+              "title": "Green And White Professional Business Plan Document",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.buckinghamcountyva.org/Document_Center/Departments/Zoning Planning/Buckingham County Comprehensive Plan 6222026.pdf"
+        },
+        {
+          "date": "",
+          "body": "",
+          "action_type": "public_hearing",
+          "description": "BAD CHECK ORDINANCE ARTICLE ONE NAME The name of the ordinance shall be known as \u201cThe Bad Check Ordinance\u201d. ARTICLE TWO AUTHORITY This ordinance is adopted pursuant to Section 15.2-106 of the 1950 Cod",
+          "outcome": "",
+          "vote": {
+            "ayes": 5,
+            "nays": 14,
+            "abstentions": 20
+          },
+          "documents": [
+            {
+              "url": "http://www.buckinghamcountyva.org/Document_Center/Departments/Zoning Planning/Buckingham County Ordinanances 1.pdf",
+              "title": "Microsoft Word - Document1",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.buckinghamcountyva.org/Document_Center/Departments/Zoning Planning/Buckingham County Ordinanances 1.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.45
+    }
+  ]
+}

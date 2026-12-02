@@ -1,0 +1,41 @@
+{
+  "entity_slug": "richmond",
+  "state": "VA",
+  "matter_count": 1,
+  "matters": [
+    {
+      "matter_id": "SYNTH-6378ADE9",
+      "alternate_ids": [],
+      "entity": {
+        "name": "Richmond",
+        "state": "VA",
+        "census_id": "194178"
+      },
+      "request_type": "variance",
+      "applicant": {},
+      "property": {},
+      "description": "MONTHLY FINANCIAL SYNOPSES FOR THE PERIOD ENDED DECEMBER 31, 2022 PREPARED BY THE DEPARTMENT OF FINANCE WITH ASSISTANCE FROM PARTNER AGENCIES PRESENTED JANUARY 13, 2023",
+      "events": [
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "MONTHLY FINANCIAL SYNOPSES FOR THE PERIOD ENDED DECEMBER 31, 2022 PREPARED BY THE DEPARTMENT OF FINANCE WITH ASSISTANCE FROM PARTNER AGENCIES PRESENTED JANUARY 13, 2023",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.rva.gov/sites/default/files/2023-01/December%20Monthly%20Financial%20Synopses%20-%20Formatted%20Report%20Template%20%28PY%29%20-%20updated.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.rva.gov/sites/default/files/2023-01/December%20Monthly%20Financial%20Synopses%20-%20Formatted%20Report%20Template%20%28PY%29%20-%20updated.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.2
+    }
+  ]
+}

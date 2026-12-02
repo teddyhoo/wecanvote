@@ -1,0 +1,96 @@
+{
+  "entity": {
+    "name": "TOWN OF LOUISA",
+    "state": "VA",
+    "census_id": "176739"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Budgets",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Agenda\u2019s and Dates",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Finances",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Agenda \u2013 November 21st, 2026",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "September Town Council Meeting Rescheduled",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Budget Information Click Here",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Louisa County Resource Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Information",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 3,
+    "by_category": {
+      "budget_finance": 2,
+      "other": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://louisava.gov/wp-content/uploads/2025/08/Adopted-Fees-Rates-FY-2024-2025-1.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"elementor-sub-item\">Fee Schedule"
+    },
+    {
+      "url": "https://louisava.gov/wp-content/uploads/2025/08/Adopted-Fees-Taxes-FY-2024-2025-1.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "class=\"elementor-sub-item\">Taxes"
+    },
+    {
+      "url": "https://louisava.gov/wp-content/uploads/2025/08/Town_of_Louisa_2023_Comprehensive_Plan_with_map.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\tComprehensive Plan\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\tClick Here"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "planning commission agenda\u2019s and dates",
+      "town finances",
+      "council agenda \u2013 november 21st, 2026",
+      "september town council meeting rescheduled",
+      "budget information click here",
+      "louisa county resource council"
+    ],
+    "new_document_terms": [
+      "class=\"elementor-sub-item\">fee schedule",
+      "class=\"elementor-sub-item\">taxes"
+    ],
+    "new_url_patterns": []
+  }
+}

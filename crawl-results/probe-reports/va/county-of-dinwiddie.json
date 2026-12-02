@@ -1,0 +1,201 @@
+{
+  "entity": {
+    "name": "COUNTY OF DINWIDDIE",
+    "state": "VA",
+    "census_id": "176676"
+  },
+  "platforms_detected": [
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors Workshop",
+      "type": "council",
+      "meetings_found": 9
+    },
+    {
+      "name": "Planning Commission Workshop",
+      "type": "planning",
+      "meetings_found": 9
+    },
+    {
+      "name": "Board of Supervisors Regular Meeting",
+      "type": "council",
+      "meetings_found": 9
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 8
+    },
+    {
+      "name": "Transparency / Budget",
+      "type": "budget",
+      "meetings_found": 8
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 22,
+    "by_category": {
+      "agenda": 22,
+      "meeting_minutes": 4
+    },
+    "by_body": {
+      "Board of Supervisors Workshop": 22
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_06022026-849?html=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06022026-849"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Minutes/_06022026-849",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_06022026-849"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_06022026-849",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06022026-849"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_06022026-849?packet=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_06022026-849"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_05192026-846?html=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05192026-846"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Minutes/_05192026-846",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05192026-846"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_05192026-846",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05192026-846"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_05192026-846?packet=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05192026-846"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_05052026-843?html=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05052026-843"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Minutes/_05052026-843",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05052026-843"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_05052026-843",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05052026-843"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_05052026-843?packet=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05052026-843"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_05272026-848?html=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05272026-848"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_05272026-848",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05272026-848"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_05272026-848?packet=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05272026-848"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_05132026-845?html=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05132026-845"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Minutes/_05132026-845",
+      "priority": 5,
+      "category": "meeting_minutes",
+      "title": "_05132026-845"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_05132026-845",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05132026-845"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Agenda/_05132026-845?packet=true",
+      "priority": 5,
+      "category": "agenda",
+      "title": "_05132026-845"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Item/9951?fileID=18561",
+      "priority": 5,
+      "category": "agenda",
+      "title": "9951"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Item/9951?fileID=18555",
+      "priority": 5,
+      "category": "agenda",
+      "title": "9951"
+    },
+    {
+      "url": "http://www.dinwiddieva.us/AgendaCenter/ViewFile/Item/9953?fileID=18582",
+      "priority": 5,
+      "category": "agenda",
+      "title": "9953"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "board of supervisors workshop",
+      "grand illumination",
+      "transportation safety commission meeting",
+      "planning commission workshop",
+      "social services advisory board meeting",
+      "view all",
+      "board of supervisors regular meeting",
+      "transparency / budget",
+      "agendas / minutes"
+    ],
+    "new_body_names": [
+      "board of supervisors regular meeting",
+      "transparency / budget"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

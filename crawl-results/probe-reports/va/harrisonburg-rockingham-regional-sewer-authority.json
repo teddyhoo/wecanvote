@@ -1,0 +1,81 @@
+{
+  "entity": {
+    "name": "HARRISONBURG-ROCKINGHAM REGIONAL SEWER AUTHORITY",
+    "state": "VA",
+    "census_id": "158730"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Industrial Wastewater",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Financial Audit FY2025",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Annual Report of Operations and Financial Audit",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning",
+      "type": "planning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 3,
+    "by_category": {
+      "other": 1,
+      "budget_finance": 2,
+      "audit": 1,
+      "annual_report": 1
+    },
+    "by_body": {
+      "Budget/Finance Section": 3
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.dropbox.com/scl/fi/imbig1hms84y4s61svvuc/FY-2025-Financial-Report.pdf?rlkey=2xtoakdo63mg5mkj9ny49e7y1&amp;dl=0",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Financial Audit FY2025"
+    },
+    {
+      "url": "https://www.dropbox.com/scl/fi/t1xporsjji4uli3lej7m9/Annual-Report-of-Operations-2025.pdf?rlkey=pzx8unl3fizz0mtw8rwxfaj6c&amp;dl=0",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">Annual Report of Operations FY2025"
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/612cfd563a7c8ef831d5fd00/68deb8220da183586e725492_Board%20Meeting%20Schedule%202025-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">2025-2026 Board Meeting Schedule September 29, 2025 - October 5, 2026"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "board meeting agendas"
+    ],
+    "new_body_names": [
+      "industrial wastewater",
+      "financial audit fy2025",
+      "annual report of operations and financial audit"
+    ],
+    "new_document_terms": [
+      ">financial audit fy2025",
+      ">annual report of operations fy2025"
+    ],
+    "new_url_patterns": [
+      "/scl/fi"
+    ]
+  }
+}

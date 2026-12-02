@@ -1,0 +1,232 @@
+{
+  "entity": {
+    "name": "COUNTY OF CARROLL",
+    "state": "VA",
+    "census_id": "176673"
+  },
+  "platforms_detected": [
+    "eCode360",
+    "socrata",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget Documents",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Land Use & Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of The Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Enterprise Zones",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Candidate Filing Forms and Campaign Finance Reports",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Minutes",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Quality Reports",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Online Utility Payments",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Boil Water Instructions",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Archives & Historical Documents",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of Revenue",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 15,
+    "by_category": {
+      "other": 15,
+      "zoning_permitting": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://www.tax.virginia.gov/sites/default/files/inline-files/virginia-local-transient-occupancy-tax-return.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": "target=\"_new\">Virginia Local Transient Occupancy Tax Form"
+    },
+    {
+      "url": "http://www.carrollcountyva.org/Documents/Government/Building Official/01212025 BO Blanket Code Modification.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Blanket Code Modification"
+    },
+    {
+      "url": "http://www.carrollcountyva.org/Documents/Government/Emergency Managment/Lovills Inundation Report.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Lovills Creek Inundation Study"
+    },
+    {
+      "url": "http://www.carrollcountyva.org/Documents/Government/Treasurer/Carroll County VA-2024 MEAL TAX-MALETTE PICKETT FILLABLE.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Meal Tax Form"
+    },
+    {
+      "url": "http://www.carrollcountyva.org/Documents/Services/Animal Control/Rabies-brochure-update-2013.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Rabies & Bites Information"
+    },
+    {
+      "url": "http://www.carrollcountyva.org/Documents/Services/Animal Control/Carroll County Rabies Vaccination Clinic.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Rabies Vaccination Clinic"
+    },
+    {
+      "url": "http://www.carrollcountyva.org/Documents/Services/Litter Control/Roadside Litter Project Letter 2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Litter Control Program"
+    },
+    {
+      "url": "http://www.carrollcountyva.org/Documents/Services/Sheriffs Office/07072025 SHO Audio Video Recording Equipment Policy.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">In Car and Body Worn Camera Policy"
+    },
+    {
+      "url": "http://www.carrollcountyva.org/Documents/Services/Sheriffs Office/LPR Info/01082026_CCSO_ALPR_POLICY.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">ALPR Department Policy"
+    },
+    {
+      "url": "http://www.carrollcountyva.org/Documents/Services/Sheriffs Office/LPR Info/01082026FlockCameras.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">ALPR Locations"
+    },
+    {
+      "url": "http://www.carrollcountyva.org/Documents/Services/Social Services/Bylaws of CCDSS Board.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Board Bylaws"
+    },
+    {
+      "url": "http://www.carrollcountyva.org/Documents/Services/Solid Waste Authority/Holiday Schedule 2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Holiday Schedule"
+    },
+    {
+      "url": "http://www.carrollcountyva.org/Documents/Services/Solid Waste Authority/HHW Flyer April 2027.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Household Hazardous Waste Event"
+    },
+    {
+      "url": "http://www.carrollcountyva.org/Documents/How Do I/Learn About The Broadband Project/CarrollCounty_Broadband_Study_2022.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">Broadband Study"
+    },
+    {
+      "url": "http://www.carrollcountyva.org/Documents/How Do I/Learn About The Broadband Project/VITA 2023 Address List.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_new\">VITA 2023 Address List"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "meeting documentation",
+      "budget documents",
+      "taxes",
+      "real estate exemptions",
+      "special assessment land program",
+      "short-term rental property",
+      "reassessment",
+      "faq's",
+      "county tax rates",
+      "committee appointments",
+      "economic development authority (eda)",
+      "eda meeting documentation",
+      "candidate filing forms and campaign finance reports",
+      "electoral board agendas & minutes",
+      "planning commission minutes",
+      "personal property tax",
+      "real estate tax",
+      "cpmt minutes",
+      "psa board",
+      "psa board meeting minutes and agendas",
+      "carroll county psa forms",
+      "board bylaws",
+      "social services meeting info",
+      "solid waste authority",
+      "swa board members",
+      "fees, forms, financials & rates",
+      "recreation meetings",
+      "archives & historical documents",
+      "wills & estate information",
+      "learn about the broadband project",
+      "see full calendar"
+    ],
+    "new_body_names": [
+      "enterprise zones",
+      "candidate filing forms and campaign finance reports",
+      "planning commission minutes",
+      "water quality reports",
+      "online utility payments",
+      "boil water instructions",
+      "archives & historical documents"
+    ],
+    "new_document_terms": [
+      "target=\"_new\">virginia local transient occupancy tax form"
+    ],
+    "new_url_patterns": []
+  }
+}

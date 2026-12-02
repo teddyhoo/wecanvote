@@ -1,0 +1,361 @@
+{
+  "entity": {
+    "name": "PULASKI COUNTY PUBLIC SERVICE AUTHORITY",
+    "state": "VA",
+    "census_id": "158728"
+  },
+  "platforms_detected": [
+    "BoardDocs",
+    "boarddocs",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Community Development",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning and Zoning Office",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Fairlawn Sewer Authority",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Clean Community Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Land Use Revalidation Required by November 1st",
+      "type": "planning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Tree Planting Ceremony at Old Historic Pulaski County Courthouse",
+      "type": "historic",
+      "meetings_found": 3
+    },
+    {
+      "name": "Request For Historical Real Estate Assessment Values",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Land Use FAQ",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Application for Taxation - Land Use",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Leased Property Certification for Land Use Assessment",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Land Use Fees",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of the Revenue's Office Goes Live",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "Local Real Estate Assessment & Appeals",
+      "type": "zoning",
+      "meetings_found": 3
+    },
+    {
+      "name": "Commissioner of the Revenue Office Updates",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "How may I receive help from the Commissioner's office remotely?",
+      "type": "council",
+      "meetings_found": 3
+    },
+    {
+      "name": "County Revenue Budget FY26-27",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "County Expenditure Budget FY26-27",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Audits",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance Director",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Assistant Finance Director",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance Accountant - STEA & EDA",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance Accountant - County & PSA",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 27,
+    "by_category": {
+      "other": 23,
+      "zoning_permitting": 2,
+      "ordinance": 1,
+      "budget_finance": 3
+    },
+    "by_body": {
+      "Budget/Finance Section": 26
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.pulaskicounty.org/documents/finance/County Revenue Budget FY 2027.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">\n              County Revenue Budget FY26-27"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/finance/County Expenditure Budget FY 2027.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">\n              County Expenditure Budget FY26-27"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/finance/County Capital Improvement Plan FY 2027.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": ">\n              County Capital Improvement Plan FY27-31"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/transient-occupancy-app.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": ">\n                  Application for Transient Occupancy Tax (TOT) Submissions"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/Virginia_Local_Transient_Occupancy_Tax_Return.pdf",
+      "priority": 8,
+      "category": "other",
+      "title": ">\n                  Transient Occupancy Tax (TOT) Monthly Worksheet"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/killed-in-the-line-of-duty-ordinance.pdf",
+      "priority": 4,
+      "category": "ordinance",
+      "title": ">\n                  Ordinance Exempting Property of Surviving Spouses of Persons Killed in the Line of Duty"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/Application_for_Real_Estate_Appeal.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n                  Pulaski County Real Estate Appeal (Residential)"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/I&amp;E_Office-Retail-Industrial-Flex.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n                  Pulaski County Real Estate Appeal (General Commercial/Industrial)"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/I&amp;E_Apartment-Hotel.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n                  Pulaski County Real Estate Appeal (Apartments/Hotels)"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/historical-assessment-request-form.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n                  Request For Historical Real Estate Assessment Values"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/Land-Use-Value-FAQ.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n                  Land Use FAQ"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/Land_Use-Value_Application.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n                  Application for Taxation - Land Use"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/Leased-Property-Certification.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n                  Leased Property Certification for Land Use Assessment"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/land-use-fees.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n                  Land Use Fees"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/business-info-at-a-glance-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n                  Business Information at a Glance"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/business-license-application-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n                  Business License Application"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/Certificate-of-Workers-Compensation-Insurance-Form-61A-11152023.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n                  Contractor's Certificate of Worker's Compensation Insurance Application"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/application-for-veterans-tax-exemption-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n                  Application Tax Exemption for Veterans 100% Service - Connected Disability"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/application-surviving-spouse-veterans-tax-exemption-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n                  Application For Tax Exemption For Surviving Spouse of a Disabled Veteran"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/killed-in-the-line-of-duty-application.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n                  Application Tax Exemption for Surviving Spouse of Persons Killed in the Line of Duty"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/virginia-real-estate-tax-exemption-summary.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n                  Tax Exemption Requests for Qualifying Entities"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/cor/forms/tax-service-partnership-012024.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">\n              Tax Service Partnerships with COR"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/newsletter/january-2026.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">January 2026 Newsletter"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/finance/purchasing-policy-2025.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Purchasing Policy"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/finance/Federal-Grants-Policy-Pulaski-County.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Federal Grants Policy"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/finance/purchase-order-terms-conditions.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Purchase Order Terms & Conditions"
+    },
+    {
+      "url": "http://www.pulaskicounty.org/documents/news/sportsplex-member-pricing.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Pulaski County Sportsplex Parks and Recreation Membership Packages"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "about pulaski county",
+      "commissioner of the revenue"
+    ],
+    "new_body_names": [
+      "community development",
+      "planning and zoning office",
+      "fairlawn sewer authority",
+      "clean community council",
+      "land use revalidation required by november 1st",
+      "tree planting ceremony at old historic pulaski county courthouse",
+      "request for historical real estate assessment values",
+      "land use faq",
+      "application for taxation - land use",
+      "leased property certification for land use assessment",
+      "land use fees",
+      "commissioner of the revenue's office goes live",
+      "local real estate assessment & appeals",
+      "commissioner of the revenue office updates",
+      "how may i receive help from the commissioner's office remotely?",
+      "county revenue budget fy26-27",
+      "county expenditure budget fy26-27",
+      "audits",
+      "finance director",
+      "assistant finance director",
+      "finance accountant - stea & eda",
+      "finance accountant - county & psa"
+    ],
+    "new_document_terms": [
+      ">\n                  application for transient occupancy tax (tot) submissions",
+      ">\n                  transient occupancy tax (tot) monthly worksheet",
+      ">\n              county revenue budget fy26-27",
+      ">\n              county expenditure budget fy26-27",
+      ">\n              county capital improvement plan fy27-31"
+    ],
+    "new_url_patterns": [
+      "/documents/cor",
+      "/documents/finance"
+    ]
+  }
+}

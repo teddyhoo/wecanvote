@@ -1,0 +1,57 @@
+{
+  "entity": {
+    "name": "COUNTY OF CAROLINE",
+    "state": "VA",
+    "census_id": "136005"
+  },
+  "platforms_detected": [
+    "NextRequest",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "County Historical Markers",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Caroline Historical Society",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Historic Bowling Green Jail",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "When and where does the Board of Supervisors (BOS) meet?",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "when and where does the board of supervisors (bos) meet?"
+    ],
+    "new_body_names": [
+      "county historical markers",
+      "caroline historical society",
+      "historic bowling green jail",
+      "when and where does the board of supervisors (bos) meet?"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

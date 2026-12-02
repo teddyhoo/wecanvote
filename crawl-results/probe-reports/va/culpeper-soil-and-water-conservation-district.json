@@ -1,0 +1,61 @@
+{
+  "entity": {
+    "name": "CULPEPER SOIL AND WATER CONSERVATION DISTRICT",
+    "state": "VA",
+    "census_id": "158705"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Ag Cost Share in TMDL Watersheds",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water Quality",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Culpeper Soil and Water Conservation District",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "The Mission of the Culpeper Soil & Water Conservation District:",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "The Vision of the Culpeper Soil & Water Conservation District:",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Pond Planning brochure 2020",
+      "type": "planning",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "ag cost share in tmdl watersheds",
+      "water quality",
+      "culpeper soil and water conservation district",
+      "the mission of the culpeper soil & water conservation district:",
+      "the vision of the culpeper soil & water conservation district:",
+      "pond planning brochure 2020"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

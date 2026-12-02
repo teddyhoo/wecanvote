@@ -1,0 +1,111 @@
+{
+  "entity": {
+    "name": "TOWN OF MINERAL",
+    "state": "VA",
+    "census_id": "205574"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "FY25 Approved Budget - Expenses",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY25 Approved Budget - Revenue",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Meeting Minutes & Agenda",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Meeting Minutes & Agenda",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Property Owner - Water and Sewer Connection_ Deposit Application",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Tenant -Water and Sewer Connection_Deposit Application",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water and Sewer ACH Agreement",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Application for Zoning Permit",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Resolution 2025-16 FY 26 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Resolution 2025-8 appoint JoAnna Von Arb",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Resolution 2025-7 Water Disconnection Policy",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Resolution 2025-2 council meeting schedule",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "fy25 approved budget - expenses",
+      "fy25 approved budget - revenue",
+      "town council meeting minutes & agenda",
+      "planning commission meeting minutes & agenda",
+      "property owner - water and sewer connection_ deposit application",
+      "tenant -water and sewer connection_deposit application",
+      "water and sewer ach agreement",
+      "resolution 2025-16 fy 26 budget",
+      "resolution 2025-8 appoint joanna von arb",
+      "resolution 2025-7 water disconnection policy",
+      "resolution 2025-2 council meeting schedule"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

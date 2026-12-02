@@ -1,0 +1,73 @@
+{
+  "entity_slug": "county-of-northampton",
+  "state": "VA",
+  "matter_count": 1,
+  "matters": [
+    {
+      "matter_id": "SYNTH-21104697",
+      "alternate_ids": [],
+      "entity": {
+        "name": "COUNTY OF NORTHAMPTON",
+        "state": "VA",
+        "census_id": "176688"
+      },
+      "request_type": "other",
+      "applicant": {
+        "name": "as a single-family dwelling? \u2610 Yes \u2610 No"
+      },
+      "property": {},
+      "description": "NORTHAMPTON COUNTY, VIRGINIA Office of the Commissioner of Revenue This form may be submitted by: Website: www.co.northampton.va.us - Mail to PO Box 65, Eastville, VA 23347 Telephone: (757) 678-0446 -",
+      "events": [
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "NORTHAMPTON COUNTY, VIRGINIA Office of the Commissioner of Revenue This form may be submitted by: Website: www.co.northampton.va.us - Mail to PO Box 65, Eastville, VA 23347 Telephone: (757) 678-0446 -",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Comm%20of%20Revenue/Transient%20Occupancy%20Registration%20Form.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Comm%20of%20Revenue/Transient%20Occupancy%20Registration%20Form.pdf"
+        },
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "NORTHAMPTON COUNTY, VIRGINIA Office of the Commissioner of Revenue Website: www.co.northampton.va.us Telephone: (757) 678-0446 Mail To: PO Box 65, Eastville, VA 23347 Fax: (757) 678-0483 Email: COR@co",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Comm%20of%20Revenue/BPOL%20Registration%20Form.pdf",
+              "title": "BPOL Registration Form",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "https://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Government/Departments_Elected%20Offices/Comm%20of%20Revenue/BPOL%20Registration%20Form.pdf"
+        },
+        {
+          "date": "",
+          "body": "Budget/Finance Section",
+          "action_type": "other",
+          "description": "County of Northampton CHARLENE P. GRAY COMMISSIONER OF THE REVENUE cgray@co.northampton.va.us (757) 678-0446 PO BOX 65 EASTVILLE, VIRGINIA 23347 www.co.northampton.va.us DISABLED VETERAN REAL ESTATE T",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Business/Services/Business License/Business Professional and Occupational License/Real%20Estate%20Exemption%20for%20Disabled%20Veterans.pdf",
+              "title": "",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.co.northampton.va.us/UserFiles/Servers/Server_14877142/File/Business/Services/Business License/Business Professional and Occupational License/Real%20Estate%20Exemption%20for%20Disabled%20Veterans.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "",
+      "last_action_date": "",
+      "extraction_confidence": 0.15
+    }
+  ]
+}

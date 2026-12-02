@@ -1,0 +1,57 @@
+{
+  "entity": {
+    "name": "WYTHE-GRAYSON REGIONAL LIBRARY",
+    "state": "VA",
+    "census_id": "114583"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Board of Trustees",
+      "type": "council",
+      "meetings_found": 5
+    },
+    {
+      "name": "Community Input Sought for Strategic Planning Effort",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "WGRL Audits",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "WGRL Board of Trustees Bylaws",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 1,
+    "by_category": {
+      "other": 1
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://wythegrayson.lib.va.us/wp-content/uploads/sites/17/2025/06/Public-Service-policy-APPROVED-1.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Library Patron Policies"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "community input sought for strategic planning effort",
+      "wgrl audits",
+      "wgrl board of trustees bylaws"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

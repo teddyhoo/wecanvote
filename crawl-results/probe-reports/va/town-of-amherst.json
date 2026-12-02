@@ -1,0 +1,159 @@
+{
+  "entity": {
+    "name": "TOWN OF AMHERST",
+    "state": "VA",
+    "census_id": "176711"
+  },
+  "platforms_detected": [
+    "Municode",
+    "municode",
+    "arcgis_hub",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Town Code Including Zoning Ordinance",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Members",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Clerk of Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Minutes",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Agendas",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Town Council Meetings-Audio",
+      "type": "council",
+      "meetings_found": 1
+    },
+    {
+      "name": "Board of Zoning Appeals",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "BZA Minutes",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "BZA Agendas",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "BZA Bylaws",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Alleged Zoning Violation Complaint",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning Commission Meetings \u2013 Audio",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Application for Appointment to Fill Vacancy on Town Council",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 7,
+    "by_category": {
+      "other": 7
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "https://amherstva.gov/wp-content/uploads/general/Procedures-for-Town-Council-November-18-2026-Meeting.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Read Here"
+    },
+    {
+      "url": "https://amherstva.gov/wp-content/uploads/general/POLE-BANNERS-HONORING-MILIARY-HEROES-ORDER-FORM-FILLABLE-2.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">PROGRAM"
+    },
+    {
+      "url": "https://amherstva.gov/wp-content/uploads/general/Town-of-Amherst-Community-Vision-Survey-Results.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">HERE"
+    },
+    {
+      "url": "http://MyWaterAdvisor2-Set-Up-Notice.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Monitor Your Water Consumption and Get Alerts Using My Water Advisor 2.0"
+    },
+    {
+      "url": "https://amherstva.gov/wp-content/uploads/general/Trust-Tax-Article-John-Rifle-TACS-1.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">How Meals, Admissions and Lodging Taxes"
+    },
+    {
+      "url": "https://amherstva.gov/wp-content/uploads/general/FOIA-Rights-and-Responsibilities-2022.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">"
+    },
+    {
+      "url": "https://amherstva.gov/wp-content/uploads/general/Website-Privacy-and-Use-Policy-Adopted-4.8.20.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "town code including zoning ordinance",
+      "clerk of council",
+      "town council minutes",
+      "town council agendas",
+      "town council meetings-audio",
+      "bza minutes",
+      "bza agendas",
+      "bza bylaws",
+      "alleged zoning violation complaint",
+      "planning commission meetings \u2013 audio",
+      "application for appointment to fill vacancy on town council"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

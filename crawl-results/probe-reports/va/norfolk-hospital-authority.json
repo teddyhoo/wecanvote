@@ -1,0 +1,50 @@
+{
+  "entity": {
+    "name": "NORFOLK HOSPITAL AUTHORITY",
+    "state": "VA",
+    "census_id": "140680"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "City Council",
+      "type": "council",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 3,
+    "by_category": {
+      "other": 3
+    },
+    "by_body": {}
+  },
+  "download_queue": [
+    {
+      "url": "http://laketaylor.net/newsletter/issue02-2016.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Latest Newsletter"
+    },
+    {
+      "url": "http://laketaylor.net/newsletter/issue_latest.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": ">Latest Newsletter"
+    },
+    {
+      "url": "https://www.laketaylor.org/pdfs/Top-Hospitals-2022.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "target=\"_blank\">"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "entity": {
+    "name": "WESTERN VIRGINIA REGIONAL JAIL AUTHORITY",
+    "state": "VA",
+    "census_id": "225506"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Prison Rape Elimination Act Audit Report - 2014 (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Prison Rape Elimination Act Audit Report 2017 (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Prison Rape Elimination Act Audit Report 2024 (PDF)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Prison Rape Elimination Act Audit Report",
+      "type": "budget",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "prea learn about the prison rape elimination act (prea)."
+    ],
+    "new_body_names": [
+      "prison rape elimination act audit report - 2014 (pdf)",
+      "prison rape elimination act audit report 2017 (pdf)",
+      "prison rape elimination act audit report 2024 (pdf)",
+      "prison rape elimination act audit report"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

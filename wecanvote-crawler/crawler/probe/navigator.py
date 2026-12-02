@@ -50,13 +50,19 @@ class MeetingNavigator:
         *,
         max_meetings: int = 200,
         max_pages_per_body: int = 20,
+        max_items_per_meeting: int = 0,
+        skip_attachments: bool = False,
         start_date: str = "",
     ):
         self.http = http_client
         self.vocab = vocab
         self.max_meetings = max_meetings
         self.max_pages_per_body = max_pages_per_body
+        self.max_items_per_meeting = max_items_per_meeting  # 0 = unlimited
+        self.skip_attachments = skip_attachments
         self.start_date = start_date
+        # Cache matter attachments to avoid duplicate fetches across meetings
+        self._attachment_cache: dict[str, list[str]] = {}
 
     def navigate(
         self,
@@ -84,6 +90,7 @@ class MeetingNavigator:
             }
         """
         result: dict[str, list[dict[str, Any]]] = {}
+        self._attachment_cache.clear()
 
         for body in bodies:
             name = body["name"]
@@ -189,6 +196,10 @@ class MeetingNavigator:
         except Exception:
             return []
 
+        # Apply item cap if configured
+        if self.max_items_per_meeting > 0:
+            raw_items = raw_items[:self.max_items_per_meeting]
+
         items = []
         for ri in raw_items:
             matter_id = ri.get("EventItemMatterId")
@@ -201,9 +212,14 @@ class MeetingNavigator:
                 "attachment_urls": [],
             }
 
-            # Fetch matter attachments if available
-            if matter_id:
-                attachments = self._fetch_legistar_attachments(api_base, matter_id)
+            # Fetch matter attachments if available (unless skipped)
+            if matter_id and not self.skip_attachments:
+                cache_key = f"{api_base}:{matter_id}"
+                if cache_key in self._attachment_cache:
+                    attachments = self._attachment_cache[cache_key]
+                else:
+                    attachments = self._fetch_legistar_attachments(api_base, matter_id)
+                    self._attachment_cache[cache_key] = attachments
                 item["attachment_count"] = len(attachments)
                 item["attachment_urls"] = attachments
 
@@ -294,12 +310,34 @@ class MeetingNavigator:
             url = urls_to_visit.pop(0)
             if url in visited:
                 continue
+
+            # Skip URLs that are obviously binary downloads or document files
+            url_lower = url.lower()
+            if any(url_lower.endswith(ext) for ext in (
+                ".pdf", ".doc", ".docx", ".xls", ".xlsx", ".ppt", ".pptx",
+                ".zip", ".gz", ".tar", ".mp3", ".mp4", ".wav", ".avi",
+                ".jpg", ".jpeg", ".png", ".gif", ".bmp", ".tiff",
+            )):
+                continue
+            # Skip known document-serving URL patterns (no file extension)
+            if any(pat in url_lower for pat in (
+                "/agendacenter/viewfile/",
+                "/archivecenter/viewfile/",
+                "/documentcenter/view/",
+            )):
+                continue
+
             visited.add(url)
             pages_visited += 1
 
             try:
                 resp = self.http.get(url, timeout=30)
                 if resp.status_code != 200:
+                    continue
+                # Skip non-HTML responses (avoid parsing 28MB+ PDFs)
+                ctype = resp.headers.get("content-type", "") if hasattr(resp.headers, "get") else ""
+                if ctype and "text/html" not in ctype and "text/xml" not in ctype:
+                    log.debug("Skipping non-HTML response (%s): %s", ctype.split(";")[0], url)
                     continue
                 html = resp.text
             except Exception:
@@ -316,6 +354,12 @@ class MeetingNavigator:
                     if link in visited:
                         continue
                     link_lower = link.lower()
+                    # Skip document-serving URLs (not navigable pages)
+                    if any(pat in link_lower for pat in (
+                        "/viewfile/", "/documentcenter/view/",
+                        "/previousversions/",
+                    )):
+                        continue
                     # Follow links that look like meeting archives or pagination
                     if any(kw in link_lower for kw in [
                         "page=", "year=", "archive", "previous",
@@ -387,7 +431,14 @@ class MeetingNavigator:
                     has_agenda = True
                 if "minute" in link_text or "minute" in href_lower:
                     has_minutes = True
-                if href_lower.endswith(".pdf"):
+
+                # Capture document URLs: explicit PDFs + AgendaCenter ViewFile
+                is_doc = (
+                    href_lower.endswith(".pdf")
+                    or "/agendacenter/viewfile/" in href_lower
+                    or "/viewfile/" in href_lower and "agenda" in href_lower
+                )
+                if is_doc:
                     attachment_urls.append(href)
 
             meetings.append({

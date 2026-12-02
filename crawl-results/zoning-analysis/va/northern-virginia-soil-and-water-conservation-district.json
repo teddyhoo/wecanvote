@@ -1,0 +1,81 @@
+{
+  "entity_slug": "northern-virginia-soil-and-water-conservation-district",
+  "state": "VA",
+  "matter_count": 2,
+  "matters": [
+    {
+      "matter_id": "SYNTH-5147CEF5",
+      "alternate_ids": [],
+      "entity": {
+        "name": "NORTHERN VIRGINIA SOIL AND WATER CONSERVATION DISTRICT",
+        "state": "VA",
+        "census_id": "183688"
+      },
+      "request_type": "other",
+      "applicant": {
+        "name": "who did not plant the bamboo"
+      },
+      "property": {
+        "parcel_id": "g"
+      },
+      "description": "BOARD OF DIRECTORS John W. Peterson, Chairman Gerald O. \u201cJerry\u201d Peters, Jr., Vice Chairman Phone: 703-324-1460 Christopher E. \u201cChris\u201d Koerner, Treasurer Fax: 703-324-1421 Monica A. Billger, Secretary ",
+      "events": [
+        {
+          "date": "February 9, 2022",
+          "body": "Policy Positions and Legislative Letters",
+          "action_type": "other",
+          "description": "BOARD OF DIRECTORS John W. Peterson, Chairman Gerald O. \u201cJerry\u201d Peters, Jr., Vice Chairman Phone: 703-324-1460 Christopher E. \u201cChris\u201d Koerner, Treasurer Fax: 703-324-1421 Monica A. Billger, Secretary ",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "http://www.fairfaxcounty.gov/soil-water-conservation/sites/soil-water-conservation/files/Assets/documents/LegislativeCommittee/2022-02-09-Running-Bamboo-Ordinance.pdf",
+              "title": "BOARD OF DIRECTORS",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.fairfaxcounty.gov/soil-water-conservation/sites/soil-water-conservation/files/Assets/documents/LegislativeCommittee/2022-02-09-Running-Bamboo-Ordinance.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "February 9, 2022",
+      "last_action_date": "February 9, 2022",
+      "extraction_confidence": 0.15
+    },
+    {
+      "matter_id": "SYNTH-617BF90F",
+      "alternate_ids": [],
+      "entity": {
+        "name": "NORTHERN VIRGINIA SOIL AND WATER CONSERVATION DISTRICT",
+        "state": "VA",
+        "census_id": "183688"
+      },
+      "request_type": "subdivision",
+      "applicant": {
+        "representative": "Scott J. Cameron, Cha irman"
+      },
+      "property": {},
+      "description": "Board of Directors Contact Scott J. Cameron, Cha irman 703-324-1460, TTY 711 Christopher E. Koerner, Vice Chairman Fax: 703-324-1421 Dana Barakat, Treasurer ConservationDistrict@fairfaxcounty.gov Rhon",
+      "events": [
+        {
+          "date": "November 12, 2024",
+          "body": "Policy Positions and Legislative Letters",
+          "action_type": "other",
+          "description": "Board of Directors Contact Scott J. Cameron, Cha irman 703-324-1460, TTY 711 Christopher E. Koerner, Vice Chairman Fax: 703-324-1421 Dana Barakat, Treasurer ConservationDistrict@fairfaxcounty.gov Rhon",
+          "outcome": "",
+          "documents": [
+            {
+              "url": "http://www.fairfaxcounty.gov/soil-water-conservation/sites/soil-water-conservation/files/Assets/Documents/legislativecommittee/2024-11-12-LBWID-Support-Letter-Surovell.pdf",
+              "title": "LBWID Support Letter to Senator Surovell",
+              "doc_type": "unknown"
+            }
+          ],
+          "source_pdf_url": "http://www.fairfaxcounty.gov/soil-water-conservation/sites/soil-water-conservation/files/Assets/Documents/legislativecommittee/2024-11-12-LBWID-Support-Letter-Surovell.pdf"
+        }
+      ],
+      "current_status": "pending",
+      "first_seen_date": "November 12, 2024",
+      "last_action_date": "November 12, 2024",
+      "extraction_confidence": 0.2
+    }
+  ]
+}

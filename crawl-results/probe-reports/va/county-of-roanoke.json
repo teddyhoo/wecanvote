@@ -1,0 +1,221 @@
+{
+  "entity": {
+    "name": "COUNTY OF ROANOKE",
+    "state": "VA",
+    "census_id": "176696"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Lane Closure: Route 460 eastbound 24-hour lane closure for utility work",
+      "type": "utility",
+      "meetings_found": 50
+    },
+    {
+      "name": "Board of Supervisors Notes",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Budget Development",
+      "type": "budget",
+      "meetings_found": 13
+    },
+    {
+      "name": "Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Submit Zoning Concerns...",
+      "type": "zoning",
+      "meetings_found": 0
+    },
+    {
+      "name": "2026 State of the County Address Category: Board of Supervisors",
+      "type": "council",
+      "meetings_found": 20
+    },
+    {
+      "name": "Roanoke County Employees Luncheon Category: Board of Supervisors",
+      "type": "council",
+      "meetings_found": 20
+    },
+    {
+      "name": "Local Finance Board Meeting Category: County Calendar",
+      "type": "budget",
+      "meetings_found": 20
+    },
+    {
+      "name": "Planning Commission Work Session Category: Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 20
+    },
+    {
+      "name": "Board of Supervisors Meeting Category: Board of Supervisors",
+      "type": "council",
+      "meetings_found": 20
+    },
+    {
+      "name": "Local Finance Board Meeting",
+      "type": "budget",
+      "meetings_found": 20
+    },
+    {
+      "name": "Planning Commission Work Session",
+      "type": "planning",
+      "meetings_found": 20
+    },
+    {
+      "name": "Board of Supervisors Meeting",
+      "type": "council",
+      "meetings_found": 20
+    },
+    {
+      "name": "Commissioner of the Revenue's Office",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Community Developments",
+      "type": "housing",
+      "meetings_found": 50
+    },
+    {
+      "name": "Email the Board of Supervisors",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 50
+    },
+    {
+      "name": "Email the Commissioner of the Revenue",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Stormwater Management",
+      "type": "utility",
+      "meetings_found": 50
+    },
+    {
+      "name": "Stormwater Operations",
+      "type": "utility",
+      "meetings_found": 50
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 50
+    },
+    {
+      "name": "Email the Finance Department",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Management & Budget",
+      "type": "budget",
+      "meetings_found": 50
+    },
+    {
+      "name": "Email Management and Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning",
+      "type": "planning",
+      "meetings_found": 50
+    },
+    {
+      "name": "Long Range Planning",
+      "type": "planning",
+      "meetings_found": 50
+    },
+    {
+      "name": "Zoning",
+      "type": "zoning",
+      "meetings_found": 50
+    },
+    {
+      "name": "Planning Commission",
+      "type": "planning",
+      "meetings_found": 50
+    },
+    {
+      "name": "Douglas P. Barber, Jr.",
+      "type": "historic",
+      "meetings_found": 50
+    },
+    {
+      "name": "Stormwater Shop",
+      "type": "utility",
+      "meetings_found": 50
+    },
+    {
+      "name": "Planning & Zoning",
+      "type": "planning",
+      "meetings_found": 50
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 2,
+    "by_category": {
+      "other": 2
+    },
+    "by_body": {
+      "Lane Closure: Route 460 eastbound 24-hour lane closure for utility work": 2
+    }
+  },
+  "download_queue": [
+    {
+      "url": "http://www.deq.virginia.gov/Portals/0/DEQ/Water/Pipelines/MVPfinaldraft401cert.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "MVPfinaldraft401cert.pdf"
+    },
+    {
+      "url": "http://www.montgomerycountyva.gov/filestorage/16277/18982/18984/PipelineResol6_2015__docx.pdf",
+      "priority": 1,
+      "category": "other",
+      "title": "PipelineResol6_2015__docx.pdf"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "view more announcements",
+      "a-week bulk / brush collection",
+      "b-week bulk / brush collection",
+      "2nd half real estate tax due.",
+      "board of supervisors notes"
+    ],
+    "new_body_names": [
+      "lane closure: route 460 eastbound 24-hour lane closure for utility work",
+      "board of supervisors notes",
+      "budget development",
+      "submit zoning concerns...",
+      "2026 state of the county address category: board of supervisors",
+      "roanoke county employees luncheon category: board of supervisors",
+      "local finance board meeting category: county calendar",
+      "planning commission work session category: planning & zoning",
+      "board of supervisors meeting category: board of supervisors",
+      "local finance board meeting",
+      "community developments",
+      "email the board of supervisors",
+      "stormwater operations",
+      "management & budget",
+      "email management and budget",
+      "long range planning",
+      "douglas p. barber, jr.",
+      "stormwater shop"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

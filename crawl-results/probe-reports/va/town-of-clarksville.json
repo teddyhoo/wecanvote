@@ -1,0 +1,57 @@
+{
+  "entity": {
+    "name": "TOWN OF CLARKSVILLE",
+    "state": "VA",
+    "census_id": "209700"
+  },
+  "platforms_detected": [
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Annual Water Report",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Mayor & \u2028Town Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Finance",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Planning",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Zoning",
+      "type": "zoning",
+      "meetings_found": 2
+    },
+    {
+      "name": "Historic Downtown \u2028Clarksville",
+      "type": "historic",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 0,
+    "by_category": {},
+    "by_body": {}
+  },
+  "download_queue": [],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [],
+    "new_body_names": [
+      "mayor & \u2028town council",
+      "historic downtown \u2028clarksville"
+    ],
+    "new_document_terms": [],
+    "new_url_patterns": []
+  }
+}

@@ -1,0 +1,565 @@
+{
+  "entity": {
+    "name": "FREDERICK-WINCHESTER SERVICE AUTHORITY",
+    "state": "VA",
+    "census_id": "114596"
+  },
+  "platforms_detected": [
+    "Granicus",
+    "granicus",
+    "generic"
+  ],
+  "governing_bodies_found": [
+    {
+      "name": "Meet Your Council",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "City Council & Mayor",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Budget & Financials",
+      "type": "budget",
+      "meetings_found": 43
+    },
+    {
+      "name": "Community Development",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Jefferson Street Water Main Replacement",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Water & Wastewater",
+      "type": "utility",
+      "meetings_found": 0
+    },
+    {
+      "name": "Stormwater",
+      "type": "utility",
+      "meetings_found": 5
+    },
+    {
+      "name": "FY27 Budget in Brief (PDF,\u00a0166MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Interactive Adopted FY27 Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Adopted FY27 Budget (PDF) (PDF,\u00a070MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Interactive FY27 Capital Improvement Plan Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY26 Adopted Budget",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY 25 Adopted Budget (PDF,\u00a032MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY24 Adopted Budget (PDF,\u00a047MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY23 Adopted Budget (PDF,\u00a07MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY22 Adopted Budget (PDF,\u00a09MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY21 Adopted Budget (PDF,\u00a05MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY20 Adopted Budget (PDF,\u00a05MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY19 Adopted Budget (PDF,\u00a039MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY18 Adopted Budget (PDF,\u00a010MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY17 Adopted Budget (PDF,\u00a016MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY16 Adopted Budget (PDF,\u00a011MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY15 Adopted Budget (PDF,\u00a08MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY14 Adopted Budget (PDF,\u00a05MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY13 Adopted Budget (PDF,\u00a04MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY12 Adopted Budget (PDF,\u00a08MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "FY11 Adopted Budget (PDF,\u00a08MB)",
+      "type": "budget",
+      "meetings_found": 0
+    },
+    {
+      "name": "Joint City Council/School Board meeting",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council Work Session",
+      "type": "council",
+      "meetings_found": 27
+    },
+    {
+      "name": "Finance Committee",
+      "type": "budget",
+      "meetings_found": 8
+    },
+    {
+      "name": "Planning and Economic Development Committee",
+      "type": "planning",
+      "meetings_found": 7
+    },
+    {
+      "name": "FY 2026 Proposed Budget Options to Finance Committee",
+      "type": "budget",
+      "meetings_found": 8
+    },
+    {
+      "name": "City Manager presents FY 2026 Proposed Budget",
+      "type": "budget",
+      "meetings_found": 50
+    },
+    {
+      "name": "FY 2026 Budget Options to Finance Committee",
+      "type": "budget",
+      "meetings_found": 8
+    },
+    {
+      "name": "Public Hearing, Second Reading, and Adoption of FY 2026 Proposed Budget Ordinance",
+      "type": "budget",
+      "meetings_found": 50
+    },
+    {
+      "name": "Budget In Brief",
+      "type": "budget",
+      "meetings_found": 43
+    },
+    {
+      "name": "Budget Document",
+      "type": "budget",
+      "meetings_found": 43
+    },
+    {
+      "name": "Prior Budget Calendars",
+      "type": "budget",
+      "meetings_found": 43
+    },
+    {
+      "name": "Ask a Budget Question",
+      "type": "budget",
+      "meetings_found": 43
+    },
+    {
+      "name": "Prior Years Adopted Budgets",
+      "type": "budget",
+      "meetings_found": 43
+    },
+    {
+      "name": "FY27 Budget Calendar",
+      "type": "budget",
+      "meetings_found": 43
+    },
+    {
+      "name": "FY26 Budget Calendar",
+      "type": "budget",
+      "meetings_found": 43
+    },
+    {
+      "name": "FY25 Budget Calendar",
+      "type": "budget",
+      "meetings_found": 43
+    },
+    {
+      "name": "Chapter 2 - Planning Studies (PDF,\u00a01MB)",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chapter 7 - Housing (PDF,\u00a0556KB)",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chapter 10 - Historic Preservation & Urban Development (PDF,\u00a0565KB)",
+      "type": "historic",
+      "meetings_found": 0
+    },
+    {
+      "name": "Chapter 11 - Ten Geographic Planning Areas (PDF,\u00a04MB)",
+      "type": "planning",
+      "meetings_found": 0
+    },
+    {
+      "name": "Council, Commission & Staff List (PDF,\u00a028KB)",
+      "type": "council",
+      "meetings_found": 0
+    },
+    {
+      "name": "Housing Policy Analysis (PDF,\u00a01MB)",
+      "type": "housing",
+      "meetings_found": 0
+    },
+    {
+      "name": "stormwater@winchesterva.gov",
+      "type": "utility",
+      "meetings_found": 0
+    }
+  ],
+  "document_inventory": {
+    "total_documents": 32,
+    "by_category": {
+      "budget_finance": 32,
+      "annual_report": 3,
+      "audit": 1
+    },
+    "by_body": {
+      "Budget/Finance Section": 32
+    }
+  },
+  "download_queue": [
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy-2025-city-of-winchester-acfr-w.o-single-audit.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" class=\"document ext-pdf\">(PDF,&nbsp;4MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy-2024-city-of-winchester-acfr.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" class=\"styled-button-calltoaction document ext-pdf\">(PDF,&nbsp;8MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy_2023_city_of_winchester_acfr_0.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 2023(PDF,&nbsp;4MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy22-financial-report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 2022(PDF,&nbsp;8MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy21-annual-comprehensive-financial-report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 2021(PDF,&nbsp;4MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy20-annual-comprehensive-financial-report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 2020(PDF,&nbsp;3MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy19-annual-comprehensive-financial-report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 2019(PDF,&nbsp;5MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy18-annual-comprehensive-financial-report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 2018(PDF,&nbsp;3MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy17-annual-comprehensive-financial-report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 2017(PDF,&nbsp;5MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy16-annual-comprehensive-financial-report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 2016(PDF,&nbsp;13MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy15-annual-comprehensive-financial-report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 2015(PDF,&nbsp;6MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy14-annual-comprehensive-financial-report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 2014(PDF,&nbsp;6MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy13-annual-comprehensive-financial-report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 2013(PDF,&nbsp;9MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy12-annual-comprehensive-financial-report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 2012(PDF,&nbsp;6MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy11-annual-comprehensive-financial-report.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 2011(PDF,&nbsp;4MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/final-fy-27-budget-in-brief.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" class=\"styled-button-calltoaction document ext-pdf\" style=\"font-family: inherit; font-size: 1em;\">FY27 Budget in Brief(PDF,&nbsp;166MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy-2027-operating-budget.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_self\" class=\"styled-button-calltoaction document ext-pdf\">Adopted FY27 Budget (PDF)(PDF,&nbsp;70MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy-2025-city-of-winchester-budget-book-reduced.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY 25 Adopted Budget(PDF,&nbsp;32MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/2/finance/fy-2024-budget-book-final.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY24 Adopted Budget(PDF,&nbsp;47MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy23_budget_book.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY23 Adopted Budget(PDF,&nbsp;7MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy22-budget-document.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY22 Adopted Budget(PDF,&nbsp;9MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy21-budget-document.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY21 Adopted Budget(PDF,&nbsp;5MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy20-budget-document.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY20 Adopted Budget(PDF,&nbsp;5MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy19-budget-document.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY19 Adopted Budget(PDF,&nbsp;39MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy18-budget-book.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY18 Adopted Budget(PDF,&nbsp;10MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy17-budget-book.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY17 Adopted Budget(PDF,&nbsp;16MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy16-budget-book.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY16 Adopted Budget(PDF,&nbsp;11MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy15-budget-book.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY15 Adopted Budget(PDF,&nbsp;8MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy14_budget_book.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY14 Adopted Budget(PDF,&nbsp;5MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy13-budget-book.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY13 Adopted Budget(PDF,&nbsp;4MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy12-budget-book.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY12 Adopted Budget(PDF,&nbsp;8MB)"
+    },
+    {
+      "url": "https://www.winchesterva.gov/files/assets/public/v/1/finance/fy11-budget-book.pdf",
+      "priority": 10,
+      "category": "budget_finance",
+      "title": "target=\"_blank\">FY11 Adopted Budget(PDF,&nbsp;8MB)"
+    }
+  ],
+  "vocabulary_contributions": {
+    "new_nav_patterns": [
+      "boards & commissions",
+      "city council & mayor",
+      "budget & financials",
+      "plans & publications",
+      "park events"
+    ],
+    "new_body_names": [
+      "meet your council",
+      "city council & mayor",
+      "budget & financials",
+      "jefferson street water main replacement",
+      "water & wastewater",
+      "stormwater",
+      "fy27 budget in brief (pdf,\u00a0166mb)",
+      "interactive adopted fy27 budget",
+      "adopted fy27 budget (pdf) (pdf,\u00a070mb)",
+      "interactive fy27 capital improvement plan budget",
+      "fy26 adopted budget",
+      "fy 25 adopted budget (pdf,\u00a032mb)",
+      "fy24 adopted budget (pdf,\u00a047mb)",
+      "fy23 adopted budget (pdf,\u00a07mb)",
+      "fy22 adopted budget (pdf,\u00a09mb)",
+      "fy21 adopted budget (pdf,\u00a05mb)",
+      "fy20 adopted budget (pdf,\u00a05mb)",
+      "fy19 adopted budget (pdf,\u00a039mb)",
+      "fy18 adopted budget (pdf,\u00a010mb)",
+      "fy17 adopted budget (pdf,\u00a016mb)",
+      "fy16 adopted budget (pdf,\u00a011mb)",
+      "fy15 adopted budget (pdf,\u00a08mb)",
+      "fy14 adopted budget (pdf,\u00a05mb)",
+      "fy13 adopted budget (pdf,\u00a04mb)",
+      "fy12 adopted budget (pdf,\u00a08mb)",
+      "fy11 adopted budget (pdf,\u00a08mb)",
+      "joint city council/school board meeting",
+      "council work session",
+      "planning and economic development committee",
+      "fy 2026 proposed budget options to finance committee",
+      "city manager presents fy 2026 proposed budget",
+      "fy 2026 budget options to finance committee",
+      "public hearing, second reading, and adoption of fy 2026 proposed budget ordinance",
+      "budget in brief",
+      "budget document",
+      "prior budget calendars",
+      "ask a budget question",
+      "prior years adopted budgets",
+      "fy27 budget calendar",
+      "fy26 budget calendar",
+      "fy25 budget calendar",
+      "chapter 2 - planning studies (pdf,\u00a01mb)",
+      "chapter 7 - housing (pdf,\u00a0556kb)",
+      "chapter 10 - historic preservation & urban development (pdf,\u00a0565kb)",
+      "chapter 11 - ten geographic planning areas (pdf,\u00a04mb)",
+      "council, commission & staff list (pdf,\u00a028kb)",
+      "housing policy analysis (pdf,\u00a01mb)",
+      "stormwater@winchesterva.gov"
+    ],
+    "new_document_terms": [
+      "target=\"_self\" class=\"document ext-pdf\">(pdf,&nbsp;4mb)",
+      "target=\"_self\" class=\"styled-button-calltoaction document ext-pdf\">(pdf,&nbsp;8mb)",
+      "target=\"_blank\">fy 2023(pdf,&nbsp;4mb)",
+      "target=\"_blank\">fy 2022(pdf,&nbsp;8mb)",
+      "target=\"_blank\">fy 2021(pdf,&nbsp;4mb)",
+      "target=\"_blank\">fy 2020(pdf,&nbsp;3mb)",
+      "target=\"_blank\">fy 2019(pdf,&nbsp;5mb)",
+      "target=\"_blank\">fy 2018(pdf,&nbsp;3mb)",
+      "target=\"_blank\">fy 2017(pdf,&nbsp;5mb)",
+      "target=\"_blank\">fy 2016(pdf,&nbsp;13mb)",
+      "target=\"_blank\">fy 2015(pdf,&nbsp;6mb)",
+      "target=\"_blank\">fy 2014(pdf,&nbsp;6mb)",
+      "target=\"_blank\">fy 2013(pdf,&nbsp;9mb)",
+      "target=\"_blank\">fy 2012(pdf,&nbsp;6mb)",
+      "target=\"_blank\">fy 2011(pdf,&nbsp;4mb)",
+      "target=\"_self\" class=\"styled-button-calltoaction document ext-pdf\" style=\"font-family: inherit; font-size: 1em;\">fy27 budget in brief(pdf,&nbsp;166mb)",
+      "target=\"_self\" class=\"styled-button-calltoaction document ext-pdf\">adopted fy27 budget (pdf)(pdf,&nbsp;70mb)",
+      "target=\"_blank\">fy 25 adopted budget(pdf,&nbsp;32mb)",
+      "target=\"_blank\">fy24 adopted budget(pdf,&nbsp;47mb)",
+      "target=\"_blank\">fy23 adopted budget(pdf,&nbsp;7mb)",
+      "target=\"_blank\">fy22 adopted budget(pdf,&nbsp;9mb)",
+      "target=\"_blank\">fy21 adopted budget(pdf,&nbsp;5mb)",
+      "target=\"_blank\">fy20 adopted budget(pdf,&nbsp;5mb)",
+      "target=\"_blank\">fy19 adopted budget(pdf,&nbsp;39mb)",
+      "target=\"_blank\">fy18 adopted budget(pdf,&nbsp;10mb)",
+      "target=\"_blank\">fy17 adopted budget(pdf,&nbsp;16mb)",
+      "target=\"_blank\">fy16 adopted budget(pdf,&nbsp;11mb)",
+      "target=\"_blank\">fy15 adopted budget(pdf,&nbsp;8mb)",
+      "target=\"_blank\">fy14 adopted budget(pdf,&nbsp;5mb)",
+      "target=\"_blank\">fy13 adopted budget(pdf,&nbsp;4mb)",
+      "target=\"_blank\">fy12 adopted budget(pdf,&nbsp;8mb)",
+      "target=\"_blank\">fy11 adopted budget(pdf,&nbsp;8mb)"
+    ],
+    "new_url_patterns": [
+      "/files/assets"
+    ]
+  }
+}
