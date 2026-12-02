@@ -313,7 +313,9 @@ class TestMeetingNavigator:
         </table>
         </body></html>
         """
-        mock_http.get.return_value = MagicMock(status_code=200, text=html)
+        mock_resp = MagicMock(status_code=200, text=html)
+        mock_resp.headers = {"content-type": "text/html; charset=utf-8"}
+        mock_http.get.return_value = mock_resp
 
         nav = MeetingNavigator(mock_http, vocab, max_pages_per_body=1)
         bodies = [
