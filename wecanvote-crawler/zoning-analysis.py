@@ -83,7 +83,13 @@ def load_probe_inventory(config: CrawlConfig, entity: EntityTarget) -> list[dict
         try:
             with open(state_file, "r", encoding="utf-8") as f:
                 state_data = json.load(f)
-            entity_state = state_data.get(entity.census_id, {})
+            # State may nest entities under "entities" key or at top level
+            entities_map = state_data.get("entities", state_data)
+            if not isinstance(entities_map, dict):
+                continue
+            entity_state = entities_map.get(entity.census_id, {})
+            if not isinstance(entity_state, dict):
+                continue
             docs = entity_state.get("document_inventory", [])
             if docs:
                 return docs
@@ -217,7 +223,12 @@ def _load_meetings(config: CrawlConfig, entity: EntityTarget) -> dict[str, list[
         try:
             with open(state_file, "r", encoding="utf-8") as f:
                 state_data = json.load(f)
-            entity_state = state_data.get(entity.census_id, {})
+            entities_map = state_data.get("entities", state_data)
+            if not isinstance(entities_map, dict):
+                continue
+            entity_state = entities_map.get(entity.census_id, {})
+            if not isinstance(entity_state, dict):
+                continue
             meetings = entity_state.get("meetings", {})
             if meetings:
                 return meetings

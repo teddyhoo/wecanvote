@@ -93,8 +93,11 @@ def parse_pdf(
 
     try:
         with pdfplumber.open(str(local_path)) as pdf:
-            # Check for encryption
-            if pdf.is_locked:
+            # Check for encryption (attribute name varies by pdfplumber version)
+            is_locked = getattr(pdf, "is_locked", False)
+            if not is_locked and hasattr(pdf, "doc"):
+                is_locked = getattr(pdf.doc, "is_extractable", True) is False
+            if is_locked:
                 return ParsedDocument(
                     source_url=source_url,
                     local_path=str(local_path),
