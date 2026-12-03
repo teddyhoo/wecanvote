@@ -1,5 +1,6 @@
 """File downloader for PDFs and other resources."""
 from __future__ import annotations
+import logging
 import os
 import ssl
 import time
@@ -7,6 +8,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 from typing import Optional
+
+log = logging.getLogger(__name__)
 
 # Permissive SSL context for .gov sites with cert issues
 _SSL_CTX = ssl.create_default_context()
@@ -17,6 +20,9 @@ DEFAULT_UA = "WeCanVote-Crawler/0.1 (civic data project; polite; cached)"
 
 # Max file size to download (50 MB)
 MAX_DOWNLOAD_SIZE = 50 * 1024 * 1024
+
+# PDF magic bytes — first 5 bytes of any valid PDF
+_PDF_MAGIC = b"%PDF-"
 
 
 def download_file(
@@ -49,7 +55,12 @@ def download_file(
         parsed.params, safe_query, parsed.fragment,
     ))
 
-    headers = {"User-Agent": user_agent}
+    # Derive Referer from URL origin — many .gov sites check this header
+    origin = f"{parsed.scheme}://{parsed.netloc}/"
+    headers = {
+        "User-Agent": user_agent,
+        "Referer": origin,
+    }
     local_path = Path(local_path)
     try:
         req = urllib.request.Request(url, headers=headers)
@@ -63,21 +74,39 @@ def download_file(
         with open(local_path, "wb") as f:
             while True:
                 if time.monotonic() > deadline:
+                    log.debug("Download timeout for %s after %d bytes", url, total)
                     break  # Total timeout exceeded
                 chunk = resp.read(65536)
                 if not chunk:
                     break
                 total += len(chunk)
                 if total > max_size:
+                    log.debug("Download too large for %s: %d > %d", url, total, max_size)
                     break  # File too large
                 f.write(chunk)
 
         if total < min_size or total > max_size:
+            log.debug(
+                "Download rejected (size %d, min=%d, max=%d): %s",
+                total, min_size, max_size, url,
+            )
+            local_path.unlink(missing_ok=True)
+            return None
+
+        # PDF magic byte validation — if the file doesn't start with %PDF-,
+        # it's an HTML wrapper or error page, not an actual PDF
+        with open(local_path, "rb") as f:
+            header = f.read(5)
+        if header != _PDF_MAGIC:
+            log.debug(
+                "Not a valid PDF (header=%r): %s", header[:5], url,
+            )
             local_path.unlink(missing_ok=True)
             return None
 
         return total
-    except Exception:
+    except Exception as exc:
+        log.debug("Download failed for %s: %s", url, exc)
         if local_path.exists():
             local_path.unlink(missing_ok=True)
         return None
