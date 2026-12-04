@@ -224,6 +224,9 @@ def _looks_like_pdf(url: str) -> bool:
         return True
     if re.search(r"/viewfile/item/\d+", lower):
         return True
+    # Sitefinity CMS serves PDFs at /docs/default-source/ without .pdf extension
+    if "/docs/default-source/" in lower:
+        return True
     return False
 
 

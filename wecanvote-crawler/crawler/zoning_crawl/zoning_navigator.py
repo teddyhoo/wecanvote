@@ -22,6 +22,8 @@ _DOC_HOSTING_PATTERNS: list[re.Pattern] = [
     re.compile(r"/Archive\.aspx\?", re.IGNORECASE),
     re.compile(r"/ViewFile/Item/\d+", re.IGNORECASE),
     re.compile(r"/ArchiveCenter/ViewFile/Item/\d+", re.IGNORECASE),
+    # Sitefinity CMS serves PDFs without .pdf extension
+    re.compile(r"/docs/default-source/[^\"'<>\s]+", re.IGNORECASE),
 ]
 
 # ── Relevance scoring ────────────────────────────────────────────────────
