@@ -1,0 +1,1044 @@
+{
+  "version": "2.0",
+  "description": "National zoning document ontology for 50-state classification. Maps document types, request terminology, and state-specific variations to canonical terms for normalized parsing and document classification.",
+
+  "document_types": {
+    "regulatory_code": {
+      "ordinance": {
+        "canonical": "ordinance",
+        "display_name": "Zoning Ordinance / Code",
+        "description": "The codified zoning ordinance, municipal code chapters, or unified development code",
+        "url_pattern": "zoning\\s*code|municipal\\s*code|code\\s*of\\s*ordinances|zoning\\s*ordinance|unified\\s*development|land\\s*development\\s*code|development\\s*regulations|/code[/-]of[/-]ordinances|/zoning[/-]code|/municipal[/-]code|udc|ldc",
+        "link_text_pattern": "zoning\\s*code|municipal\\s*code|code\\s*of\\s*ordinances|zoning\\s*ordinance|unified\\s*development\\s*(?:code|ordinance)|land\\s*development\\s*code|development\\s*regulations",
+        "priority": 9
+      },
+      "code_amendment": {
+        "canonical": "code_amendment",
+        "display_name": "Code / Text Amendment",
+        "description": "Proposed or adopted amendment to zoning ordinance text",
+        "url_pattern": "(?:text|code|ordinance|zoning)\\s*amendment|zota|zoning\\s*text\\s*amendment|(?:proposed|adopted)\\s*(?:amendment|change)\\s*(?:to|of)\\s*(?:the\\s*)?(?:zoning|code|ordinance)",
+        "link_text_pattern": "(?:text|code|ordinance|zoning)\\s*amendment|zota|zoning\\s*text\\s*amendment|amend(?:ing|ment\\s*to)\\s*(?:the\\s*)?(?:zoning|code|ordinance)",
+        "priority": 8
+      }
+    },
+
+    "land_use_policy": {
+      "comprehensive_plan": {
+        "canonical": "comprehensive_plan",
+        "display_name": "Comprehensive / General / Master Plan",
+        "description": "Long-range land use plan guiding growth and development policy",
+        "url_pattern": "comprehensive\\s*plan|comp\\s*plan|future\\s*land\\s*use|general\\s*plan|master\\s*plan|/comp[/-]plan|/general[/-]plan|/master[/-]plan|long[/-]?range\\s*plan",
+        "link_text_pattern": "comprehensive\\s*plan|comp\\.?\\s*plan|future\\s*land\\s*use\\s*(?:plan|map|element)|general\\s*plan|master\\s*plan|long[- ]?range\\s*plan",
+        "priority": 8
+      },
+      "specific_plan": {
+        "canonical": "specific_plan",
+        "display_name": "Specific / Area / Sector Plan",
+        "description": "Sub-area plan for a corridor, neighborhood, or specific geography",
+        "url_pattern": "(?:area|corridor|neighborhood|sector|district|small\\s*area|station\\s*area|downtown|redevelopment|revitalization)\\s*plan|specific\\s*plan|/specific[/-]plan|/area[/-]plan",
+        "link_text_pattern": "(?:area|corridor|neighborhood|sector|district|small\\s*area|station\\s*area|downtown|redevelopment|revitalization)\\s*plan|specific\\s*plan",
+        "priority": 7
+      },
+      "design_guidelines": {
+        "canonical": "design_guidelines",
+        "display_name": "Design Guidelines / Standards",
+        "description": "Architectural and urban design standards for development",
+        "url_pattern": "design\\s*(?:guidelines|standards|manual|review)|architectural\\s*(?:guidelines|standards)|urban\\s*design|streetscape\\s*(?:guidelines|standards)|/design[/-](?:guidelines|standards)",
+        "link_text_pattern": "design\\s*(?:guidelines|standards|manual|review)|architectural\\s*(?:guidelines|standards|review)|urban\\s*design|streetscape\\s*(?:guidelines|standards)",
+        "priority": 7
+      },
+      "overlay_district": {
+        "canonical": "overlay_district",
+        "display_name": "Overlay District Regulations",
+        "description": "Overlay zoning district regulations layered on base zones",
+        "url_pattern": "overlay\\s*(?:district|zone|zoning)|historic\\s*(?:district|preservation|overlay)|conservation\\s*(?:district|overlay)|flood(?:plain)?\\s*(?:overlay|district|regulations)|/overlay[/-]",
+        "link_text_pattern": "overlay\\s*(?:district|zone|zoning)|historic\\s*(?:district|preservation|overlay)|conservation\\s*(?:district|overlay)|flood(?:plain)?\\s*(?:overlay|district|regulations)",
+        "priority": 6
+      }
+    },
+
+    "applications_permits": {
+      "rezoning_application": {
+        "canonical": "rezoning_application",
+        "display_name": "Rezoning / Map Amendment Application",
+        "description": "Application to change zoning classification of a parcel",
+        "url_pattern": "(?:rezoning|rezone|zoning\\s*(?:map\\s*)?(?:change|amendment|reclassification))\\s*(?:application|request|petition)|application\\s*(?:for|to)\\s*rezone|/rezoning",
+        "link_text_pattern": "(?:rezoning|rezone|zoning\\s*(?:map\\s*)?(?:change|amendment|reclassification))\\s*(?:application|request|petition)|application\\s*(?:for|to)\\s*rezone",
+        "priority": 8
+      },
+      "variance_application": {
+        "canonical": "variance_application",
+        "display_name": "Variance Application",
+        "description": "Application for deviation from dimensional/area/use requirements",
+        "url_pattern": "variance\\s*(?:application|request|petition)|(?:area|use|dimensional|bulk|setback)\\s*variance|application\\s*for\\s*(?:a\\s*)?variance|/variance",
+        "link_text_pattern": "variance\\s*(?:application|request|petition)|(?:area|use|dimensional|bulk|setback)\\s*variance|application\\s*for\\s*(?:a\\s*)?variance",
+        "priority": 8
+      },
+      "conditional_use": {
+        "canonical": "conditional_use",
+        "display_name": "Conditional / Special Use Permit",
+        "description": "Application for a use requiring special approval in the zoning district",
+        "url_pattern": "(?:conditional|special)\\s*(?:use|exception)\\s*(?:permit|application)?|(?:cup|sup|sep)\\s*(?:application|request)?|/conditional[/-]use|/special[/-](?:use|exception)",
+        "link_text_pattern": "(?:conditional|special)\\s*(?:use|exception)\\s*(?:permit|application)?|cup\\s*(?:application|request)?|sup\\s*(?:application|request)?",
+        "priority": 7
+      },
+      "site_plan": {
+        "canonical": "site_plan",
+        "display_name": "Site Plan",
+        "description": "Site plan submission, review, or approval documents",
+        "url_pattern": "site\\s*(?:plan|development\\s*plan)\\s*(?:review|application|submission|amendment)?|preliminary\\s*site\\s*plan|final\\s*site\\s*plan|/site[/-]plan",
+        "link_text_pattern": "site\\s*(?:plan|development\\s*plan)\\s*(?:review|application|submission|amendment)?|preliminary\\s*site\\s*plan|final\\s*site\\s*plan",
+        "priority": 7
+      },
+      "subdivision": {
+        "canonical": "subdivision",
+        "display_name": "Subdivision Application",
+        "description": "Application for land subdivision, lot split, or boundary adjustment",
+        "url_pattern": "(?:major|minor)?\\s*subdivision\\s*(?:application|plat|review)?|lot\\s*(?:split|line\\s*adjustment)|boundary\\s*(?:line\\s*)?adjustment|resubdivision|/subdivision",
+        "link_text_pattern": "(?:major|minor)?\\s*subdivision\\s*(?:application|plat|review)?|lot\\s*(?:split|line\\s*adjustment)|boundary\\s*(?:line\\s*)?adjustment|resubdivision",
+        "priority": 7
+      },
+      "building_permit": {
+        "canonical": "building_permit",
+        "display_name": "Building / Construction Permit",
+        "description": "Building, grading, demolition, or construction permit documents",
+        "url_pattern": "building\\s*permit|grading\\s*permit|demolition\\s*permit|construction\\s*permit|/permits?/|/building[/-]|/permit[/-](?:application|info|process)|(?:electrical|plumbing|mechanical)\\s*permit",
+        "link_text_pattern": "building\\s*permit|grading\\s*permit|demolition\\s*permit|construction\\s*permit|(?:electrical|plumbing|mechanical)\\s*permit|permit\\s*(?:application|information|process|requirements|fees)",
+        "priority": 6
+      },
+      "sign_permit": {
+        "canonical": "sign_permit",
+        "display_name": "Sign Permit",
+        "description": "Permit or variance for signage installation or modification",
+        "url_pattern": "sign\\s*(?:permit|variance|exception|ordinance|regulations|code)|/sign[/-]permit|signage\\s*(?:permit|regulations)",
+        "link_text_pattern": "sign\\s*(?:permit|variance|exception|ordinance|regulations|code)|signage\\s*(?:permit|regulations)",
+        "priority": 6
+      },
+      "other_permit": {
+        "canonical": "other_permit",
+        "display_name": "Other Permit",
+        "description": "Permits not classified under specific categories (e.g., home occupation, temporary use)",
+        "url_pattern": "(?:home\\s*occupation|temporary\\s*use|outdoor\\s*(?:dining|event)|tree\\s*removal|land\\s*disturbance|stormwater)\\s*permit|/permits?/",
+        "link_text_pattern": "(?:home\\s*occupation|temporary\\s*use|outdoor\\s*(?:dining|event)|tree\\s*removal|land\\s*disturbance|stormwater)\\s*permit",
+        "priority": 4
+      }
+    },
+
+    "decisions_actions": {
+      "staff_report": {
+        "canonical": "staff_report",
+        "display_name": "Staff Report / Analysis",
+        "description": "Professional staff analysis, memo, or recommendation on a land use case",
+        "url_pattern": "staff\\s*(?:analysis|report|memo|recommendation)|planning\\s*(?:report|analysis|memo)|case\\s*report|staff\\s*review|/staff[/-]report",
+        "link_text_pattern": "staff\\s*(?:analysis|report|memo|recommendation)|planning\\s*(?:report|analysis|memo)|case\\s*report|staff\\s*review",
+        "priority": 8
+      },
+      "decision_letter": {
+        "canonical": "decision_letter",
+        "display_name": "Decision / Approval Letter",
+        "description": "Official decision, approval, or denial letter with conditions",
+        "url_pattern": "(?:approval|denial)\\s*letter|conditions\\s*of\\s*approval|decision\\s*letter|(?:zoning|land\\s*use)\\s*(?:approval|denial)|letter\\s*of\\s*(?:approval|denial|determination)",
+        "link_text_pattern": "(?:approval|denial)\\s*letter|conditions\\s*of\\s*approval|decision\\s*letter|letter\\s*of\\s*(?:approval|denial|determination)|final\\s*(?:decision|determination|order)",
+        "priority": 7
+      },
+      "resolution": {
+        "canonical": "resolution",
+        "display_name": "Resolution",
+        "description": "Formal resolution adopted by a governing body",
+        "url_pattern": "resolution\\s*(?:no|number|#)?\\s*\\d|(?:adopted|proposed)\\s*resolution|/resolution[s]?/",
+        "link_text_pattern": "resolution\\s*(?:no\\.?|number|#)?\\s*\\d|(?:adopted|proposed)\\s*resolution|resolution\\s*(?:approving|denying|adopting)",
+        "priority": 7
+      },
+      "findings": {
+        "canonical": "findings",
+        "display_name": "Findings of Fact",
+        "description": "Findings of fact supporting a land use decision",
+        "url_pattern": "findings\\s*(?:of\\s*fact|and\\s*(?:conclusions|decision))|(?:fact|finding)\\s*sheet",
+        "link_text_pattern": "findings\\s*(?:of\\s*fact|and\\s*(?:conclusions|decision))|(?:fact|finding)\\s*sheet",
+        "priority": 7
+      },
+      "public_notice": {
+        "canonical": "public_notice",
+        "display_name": "Public / Legal Notice",
+        "description": "Public hearing notice, legal notice, or notice of action",
+        "url_pattern": "(?:public|legal|hearing)\\s*notice|notice\\s*of\\s*(?:public\\s*hearing|action|decision|intent|application)|/public[/-]notice|/legal[/-]notice|/notices?/",
+        "link_text_pattern": "(?:public|legal|hearing)\\s*notice|notice\\s*of\\s*(?:public\\s*hearing|action|decision|intent|application)|published\\s*notice|newspaper\\s*notice",
+        "priority": 7
+      }
+    },
+
+    "maps_spatial": {
+      "zoning_map": {
+        "canonical": "zoning_map",
+        "display_name": "Zoning Map",
+        "description": "Official zoning district map or atlas",
+        "url_pattern": "zoning\\s*map|district\\s*map|zoning\\s*atlas|official\\s*(?:zoning\\s*)?map|/zoning[/-]map",
+        "link_text_pattern": "zoning\\s*map|district\\s*map|zoning\\s*atlas|official\\s*(?:zoning\\s*)?map",
+        "priority": 8
+      },
+      "land_use_map": {
+        "canonical": "land_use_map",
+        "display_name": "Land Use / Future Land Use Map",
+        "description": "Current or future land use map",
+        "url_pattern": "(?:future\\s*)?land\\s*use\\s*map|(?:existing|current|proposed)\\s*land\\s*use|/land[/-]use[/-]map|/maps?/",
+        "link_text_pattern": "(?:future\\s*)?land\\s*use\\s*map|(?:existing|current|proposed)\\s*land\\s*use\\s*(?:map|plan)",
+        "priority": 7
+      },
+      "plat_survey": {
+        "canonical": "plat_survey",
+        "display_name": "Plat / Survey",
+        "description": "Recorded plat, boundary survey, or subdivision plat",
+        "url_pattern": "(?:final|preliminary|subdivision|recorded|minor)\\s*plat|boundary\\s*(?:line\\s*)?survey|(?:alta|topographic)\\s*survey|survey\\s*plat|/plats?/|/surveys?/",
+        "link_text_pattern": "(?:final|preliminary|subdivision|recorded|minor)\\s*plat|boundary\\s*(?:line\\s*)?survey|(?:alta|topographic)\\s*survey|survey\\s*plat|record\\s*(?:of\\s*)?survey",
+        "priority": 7
+      }
+    },
+
+    "meeting_materials": {
+      "meeting_agenda": {
+        "canonical": "meeting_agenda",
+        "display_name": "Meeting Agenda",
+        "description": "Official agenda for a board, commission, or council meeting",
+        "url_pattern": "(?:meeting\\s*)?agenda|/agenda[s]?/|/agendacenter|agenda\\s*(?:packet|item)",
+        "link_text_pattern": "(?:meeting\\s*)?agenda|agenda\\s*(?:for|item|packet)|(?:regular|special)\\s*(?:meeting\\s*)?agenda",
+        "priority": 6
+      },
+      "meeting_minutes": {
+        "canonical": "meeting_minutes",
+        "display_name": "Meeting Minutes",
+        "description": "Official minutes of a board, commission, or council meeting",
+        "url_pattern": "(?:meeting\\s*)?minutes|(?:approved|draft|official)\\s*minutes|/minutes/",
+        "link_text_pattern": "(?:meeting\\s*)?minutes|(?:approved|draft|official)\\s*minutes|minutes\\s*(?:of|for|from)",
+        "priority": 6
+      },
+      "meeting_packet": {
+        "canonical": "meeting_packet",
+        "display_name": "Meeting / Board Packet",
+        "description": "Compiled packet of materials for a meeting including agenda, staff reports, and attachments",
+        "url_pattern": "(?:meeting|board|agenda|council|commission)\\s*(?:packet|materials|package|binder)|/packets?/|/meeting[/-](?:packet|materials)",
+        "link_text_pattern": "(?:meeting|board|agenda|council|commission)\\s*(?:packet|materials|package|binder)|full\\s*(?:packet|materials)",
+        "priority": 6
+      },
+      "presentation": {
+        "canonical": "presentation",
+        "display_name": "Presentation",
+        "description": "Staff or applicant presentation slides for a hearing or meeting",
+        "url_pattern": "(?:staff|applicant|developer|project|public\\s*hearing)\\s*presentation|presentation\\.pdf|(?:powerpoint|slide(?:s|show|deck))|\\.pptx?(?:\\?|$)|/presentation[s]?/",
+        "link_text_pattern": "(?:staff|applicant|developer|project|public\\s*hearing)\\s*presentation|presentation\\s*(?:slides?|materials?|to)|(?:powerpoint|slide(?:s|show|deck))",
+        "priority": 6
+      },
+      "public_comment": {
+        "canonical": "public_comment",
+        "display_name": "Public Comment / Testimony",
+        "description": "Written public comments, letters, or testimony submitted for a hearing",
+        "url_pattern": "public\\s*comment|(?:written|submitted)\\s*(?:comment|testimony|letter)|correspondence\\s*(?:received|submitted)|/public[/-]comment",
+        "link_text_pattern": "public\\s*comment|(?:written|submitted)\\s*(?:comment|testimony|letter)|correspondence\\s*(?:received|submitted)|citizen\\s*(?:comment|input|letter)",
+        "priority": 5
+      },
+      "transcript": {
+        "canonical": "transcript",
+        "display_name": "Hearing / Meeting Transcript",
+        "description": "Verbatim transcript of a public hearing or meeting",
+        "url_pattern": "(?:hearing|meeting)\\s*transcript|verbatim\\s*(?:transcript|record)|(?:stenographic|court)\\s*(?:transcript|report)|/transcript[s]?/",
+        "link_text_pattern": "(?:hearing|meeting)\\s*transcript|verbatim\\s*(?:transcript|record)|(?:stenographic|court)\\s*(?:transcript|report)",
+        "priority": 5
+      }
+    },
+
+    "reference_administrative": {
+      "fee_schedule": {
+        "canonical": "fee_schedule",
+        "display_name": "Fee Schedule",
+        "description": "Schedule of fees for permits, applications, and development services",
+        "url_pattern": "fee\\s*schedule|(?:permit|application|development)\\s*fee|schedule\\s*of\\s*fees|/fee[s]?[/-]schedule|/fees/",
+        "link_text_pattern": "fee\\s*schedule|(?:permit|application|development)\\s*fee|schedule\\s*of\\s*fees",
+        "priority": 5
+      },
+      "checklist": {
+        "canonical": "checklist",
+        "display_name": "Application / Submittal Checklist",
+        "description": "Submittal requirements checklist for applications or development review",
+        "url_pattern": "(?:submittal|application|development|review|completeness)\\s*checklist|checklist|/checklist[s]?/",
+        "link_text_pattern": "(?:submittal|application|development|review|completeness)\\s*checklist|checklist\\s*(?:for|of)|required\\s*(?:documents|submittals)",
+        "priority": 5
+      },
+      "form_template": {
+        "canonical": "form_template",
+        "display_name": "Form / Application Template",
+        "description": "Fillable or blank application form or template",
+        "url_pattern": "(?:fillable|blank|printable)\\s*(?:form|application)|application\\s*form|(?:zoning|permit|variance)\\s*form|/forms?/|form\\s*template",
+        "link_text_pattern": "(?:fillable|blank|printable)\\s*(?:form|application)|application\\s*form|(?:zoning|permit|variance)\\s*form|form\\s*template|(?:download|print)\\s*(?:the\\s*)?(?:form|application)",
+        "priority": 5
+      },
+      "study_report": {
+        "canonical": "study_report",
+        "display_name": "Study / Report / Analysis",
+        "description": "Traffic, environmental, housing, fiscal, or impact study or report",
+        "url_pattern": "(?:traffic|environmental|housing|fiscal|impact|market|economic|water|sewer|infrastructure|stormwater|drainage)\\s*(?:study|report|analysis|assessment|review)|(?:eia|eis|eia|nepa)\\s*(?:report|document)?|/studies?/|/reports?/",
+        "link_text_pattern": "(?:traffic|environmental|housing|fiscal|impact|market|economic|water|sewer|infrastructure|stormwater|drainage)\\s*(?:study|report|analysis|assessment|review)|impact\\s*(?:study|analysis|assessment|report)",
+        "priority": 5
+      },
+      "community_engagement": {
+        "canonical": "community_engagement",
+        "display_name": "Community Engagement / Outreach",
+        "description": "Community engagement materials, brochures, FAQs, and outreach documents",
+        "url_pattern": "(?:community|public)\\s*(?:engagement|outreach|participation|involvement|input)|brochure|(?:frequently\\s*asked\\s*questions|faq)|information\\s*(?:sheet|guide|booklet)|/engagement/|/outreach/",
+        "link_text_pattern": "(?:community|public)\\s*(?:engagement|outreach|participation|involvement|input)|brochure|(?:frequently\\s*asked\\s*questions|faq)|information\\s*(?:sheet|guide|booklet)|how\\s*to\\s*(?:participate|get\\s*involved)",
+        "priority": 4
+      },
+      "organizational": {
+        "canonical": "organizational",
+        "display_name": "Organizational / Administrative",
+        "description": "Staff directories, org charts, bylaws, rules of procedure",
+        "url_pattern": "(?:org|organization)\\s*chart|staff\\s*directory|bylaws|rules\\s*of\\s*procedure|(?:board|commission)\\s*(?:roster|members)|/bylaws|/rules[/-]of[/-]procedure",
+        "link_text_pattern": "(?:org|organization(?:al)?)\\s*chart|staff\\s*directory|bylaws|rules\\s*of\\s*procedure|(?:board|commission)\\s*(?:roster|members)|member\\s*(?:list|roster)",
+        "priority": 3
+      }
+    }
+  },
+
+  "request_types": {
+    "variance": {
+      "canonical": "variance",
+      "synonyms": ["variance", "variance request", "zoning variance", "area variance", "use variance", "dimensional variance", "bulk variance"],
+      "abbreviations": ["VA", "VAR"],
+      "description": "Request to deviate from dimensional/area requirements"
+    },
+    "use_permit": {
+      "canonical": "use_permit",
+      "synonyms": ["use permit", "use permit request", "special exception", "special exception permit",
+                    "special use permit", "conditional use permit", "conditional use",
+                    "CUP", "SUP", "SEP", "special permit"],
+      "abbreviations": ["UP", "CUP", "SUP", "SE", "SEP"],
+      "description": "Permission for a use not permitted by right in the zoning district"
+    },
+    "appeal": {
+      "canonical": "appeal",
+      "synonyms": ["appeal", "appeal request", "zoning appeal", "administrative appeal",
+                    "appeal of zoning administrator", "appeal of the zoning administrator",
+                    "appeal of administrative decision", "appeal of determination"],
+      "abbreviations": ["APP", "APL"],
+      "description": "Appeal of a zoning administrator decision"
+    },
+    "rezoning": {
+      "canonical": "rezoning",
+      "synonyms": ["rezoning", "rezoning request", "zoning amendment", "zoning map amendment",
+                    "reclassification", "rezoning application", "change of zoning",
+                    "zoning change", "zoning reclassification"],
+      "abbreviations": ["REZ", "RZ"],
+      "description": "Change to zoning classification of a parcel"
+    },
+    "site_plan": {
+      "canonical": "site_plan",
+      "synonyms": ["site plan", "site plan amendment", "site plan review",
+                    "preliminary site plan", "final site plan", "site development plan"],
+      "abbreviations": ["SP", "SPA"],
+      "description": "Review and approval of detailed development plans for a parcel"
+    },
+    "subdivision": {
+      "canonical": "subdivision",
+      "synonyms": ["subdivision", "subdivision plat", "preliminary plat",
+                    "final plat", "lot line adjustment", "boundary line adjustment",
+                    "resubdivision", "minor subdivision", "major subdivision"],
+      "abbreviations": ["SUB", "SD"],
+      "description": "Division of land into lots or adjustment of lot boundaries"
+    },
+    "text_amendment": {
+      "canonical": "text_amendment",
+      "synonyms": ["text amendment", "zoning ordinance text amendment", "ZOTA",
+                    "ordinance amendment", "code amendment", "zoning text amendment",
+                    "zoning ordinance amendment"],
+      "abbreviations": ["ZOTA", "TA", "ZTA"],
+      "description": "Amendment to the text of the zoning ordinance"
+    },
+    "proffer_amendment": {
+      "canonical": "proffer_amendment",
+      "synonyms": ["proffer amendment", "proffer condition amendment", "PCA",
+                    "amendment to proffers", "proffer modification"],
+      "abbreviations": ["PCA", "PA"],
+      "description": "Amendment to proffered conditions attached to a rezoning"
+    },
+    "planned_unit_development": {
+      "canonical": "planned_unit_development",
+      "synonyms": ["planned unit development", "PUD", "planned development",
+                    "PD application", "planned development district"],
+      "abbreviations": ["PUD", "PD"],
+      "description": "Application for a planned unit development district"
+    },
+    "sign_permit": {
+      "canonical": "sign_permit",
+      "synonyms": ["sign permit", "sign variance", "sign exception",
+                    "sign special exception"],
+      "abbreviations": ["SGN"],
+      "description": "Permit or variance related to signage"
+    },
+    "home_occupation": {
+      "canonical": "home_occupation",
+      "synonyms": ["home occupation", "home occupation permit", "home business permit"],
+      "abbreviations": ["HO", "HOP"],
+      "description": "Permit for a business operated from a residence"
+    },
+    "annexation": {
+      "canonical": "annexation",
+      "synonyms": ["annexation", "annexation petition", "annexation request",
+                    "voluntary annexation", "involuntary annexation", "annexation agreement"],
+      "abbreviations": ["ANX"],
+      "description": "Request to annex land into a municipality's jurisdiction"
+    },
+    "historic_review": {
+      "canonical": "historic_review",
+      "synonyms": ["certificate of appropriateness", "COA", "historic review",
+                    "historic preservation review", "landmark review",
+                    "historic district review", "demolition review"],
+      "abbreviations": ["COA", "HR"],
+      "description": "Review of changes in a historic district or to a landmark"
+    },
+    "development_agreement": {
+      "canonical": "development_agreement",
+      "synonyms": ["development agreement", "DA", "developer agreement",
+                    "development plan agreement", "planned development agreement"],
+      "abbreviations": ["DA"],
+      "description": "Agreement between developer and municipality governing development terms"
+    },
+    "zoning_verification": {
+      "canonical": "zoning_verification",
+      "synonyms": ["zoning verification", "zoning letter", "zoning confirmation",
+                    "zoning compliance letter", "zoning certification"],
+      "abbreviations": ["ZVL", "ZCL"],
+      "description": "Letter verifying current zoning classification or compliance"
+    },
+    "temporary_use": {
+      "canonical": "temporary_use",
+      "synonyms": ["temporary use permit", "temporary use", "TUP",
+                    "special event permit", "temporary structure permit"],
+      "abbreviations": ["TUP"],
+      "description": "Permit for a temporary use or event"
+    }
+  },
+
+  "outcomes": {
+    "approved": {
+      "canonical": "approved",
+      "synonyms": ["approved", "granted", "adopted", "passed", "carried",
+                    "approved as submitted", "approved as amended",
+                    "approved with conditions", "motion carried",
+                    "approved as recommended", "approved as presented",
+                    "approved with modifications"]
+    },
+    "denied": {
+      "canonical": "denied",
+      "synonyms": ["denied", "rejected", "disapproved", "failed", "not approved",
+                    "motion failed", "motion did not carry", "not granted"]
+    },
+    "deferred": {
+      "canonical": "deferred",
+      "synonyms": ["deferred", "continued", "postponed", "tabled", "carried over",
+                    "carryover", "laid on the table", "continued to", "deferred to"]
+    },
+    "withdrawn": {
+      "canonical": "withdrawn",
+      "synonyms": ["withdrawn", "withdrew", "withdrawn by applicant",
+                    "withdrawn by the applicant", "request to withdraw",
+                    "applicant withdrew"]
+    },
+    "affirmed": {
+      "canonical": "affirmed",
+      "synonyms": ["affirmed", "upheld", "affirms and upholds",
+                    "decision affirmed", "affirmed the decision",
+                    "affirms the decision"]
+    },
+    "overturned": {
+      "canonical": "overturned",
+      "synonyms": ["overturned", "reversed", "decision overturned",
+                    "reversed the decision", "overturns the decision"]
+    },
+    "recommended_approval": {
+      "canonical": "recommended_approval",
+      "synonyms": ["recommended approval", "recommends approval",
+                    "recommended for approval", "favorable recommendation",
+                    "recommendation of approval"]
+    },
+    "recommended_denial": {
+      "canonical": "recommended_denial",
+      "synonyms": ["recommended denial", "recommends denial",
+                    "recommended for denial", "unfavorable recommendation",
+                    "recommendation of denial"]
+    },
+    "remanded": {
+      "canonical": "remanded",
+      "synonyms": ["remanded", "sent back", "remanded for further review",
+                    "returned to staff", "remanded to planning commission"]
+    },
+    "modified": {
+      "canonical": "modified",
+      "synonyms": ["modified", "amended", "revised", "approved with modifications",
+                    "conditions modified"]
+    },
+    "no_action": {
+      "canonical": "no_action",
+      "synonyms": ["no action taken", "no action", "information only",
+                    "received and filed", "no motion"]
+    },
+    "stipulated": {
+      "canonical": "stipulated",
+      "synonyms": ["stipulated", "agreed upon", "stipulated agreement",
+                    "consent order", "settlement"]
+    }
+  },
+
+  "action_types": {
+    "public_hearing": {
+      "canonical": "public_hearing",
+      "synonyms": ["public hearing", "duly advertised hearing",
+                    "duly advertised hybrid hearing", "duly advertised public hearing",
+                    "hearing", "open hearing", "quasi-judicial hearing"]
+    },
+    "vote": {
+      "canonical": "vote",
+      "synonyms": ["vote", "roll call vote", "voice vote", "recorded vote"]
+    },
+    "first_reading": {
+      "canonical": "first_reading",
+      "synonyms": ["first reading", "1st reading"]
+    },
+    "second_reading": {
+      "canonical": "second_reading",
+      "synonyms": ["second reading", "2nd reading"]
+    },
+    "deferral": {
+      "canonical": "deferral",
+      "synonyms": ["deferral", "motion to defer", "motion to continue",
+                    "motion to table", "motion to postpone",
+                    "motion to carry over"]
+    },
+    "work_session": {
+      "canonical": "work_session",
+      "synonyms": ["work session", "workshop", "study session", "work meeting"]
+    },
+    "recommendation": {
+      "canonical": "recommendation",
+      "synonyms": ["recommendation", "staff recommendation",
+                    "staff report", "planning commission recommendation"]
+    },
+    "scheduled": {
+      "canonical": "scheduled",
+      "synonyms": ["scheduled", "agenda item", "on agenda"]
+    },
+    "continuance": {
+      "canonical": "continuance",
+      "synonyms": ["continuance", "continued", "motion to continue",
+                    "continued to date certain", "continue to next meeting"]
+    },
+    "consent_agenda": {
+      "canonical": "consent_agenda",
+      "synonyms": ["consent agenda", "consent calendar", "consent items",
+                    "approved on consent"]
+    },
+    "site_visit": {
+      "canonical": "site_visit",
+      "synonyms": ["site visit", "site inspection", "field visit",
+                    "site tour", "property viewing"]
+    },
+    "executive_session": {
+      "canonical": "executive_session",
+      "synonyms": ["executive session", "closed session", "closed meeting",
+                    "executive meeting"]
+    }
+  },
+
+  "bodies": {
+    "bza": {
+      "canonical": "Board of Zoning Appeals",
+      "abbreviation": "BZA",
+      "synonyms": ["Board of Zoning Appeals", "BZA",
+                    "Board of Zoning and Subdivision Appeals",
+                    "Zoning Board of Appeals", "Zoning Appeals Board",
+                    "Board of Zoning Appeals (BZA)", "Board of Adjustment",
+                    "Board of Zoning Adjustment", "BOA", "Zoning Board"]
+    },
+    "planning_commission": {
+      "canonical": "Planning Commission",
+      "abbreviation": "PC",
+      "synonyms": ["Planning Commission", "Planning Board",
+                    "Plan Commission", "Planning & Zoning Commission",
+                    "Planning and Zoning Commission", "P&Z",
+                    "Planning and Zoning Board", "Zoning Commission"]
+    },
+    "board_of_supervisors": {
+      "canonical": "Board of Supervisors",
+      "abbreviation": "BOS",
+      "synonyms": ["Board of Supervisors", "County Board",
+                    "Board of County Supervisors", "Board of County Commissioners",
+                    "County Commissioners", "County Commission"]
+    },
+    "city_council": {
+      "canonical": "City Council",
+      "abbreviation": "CC",
+      "synonyms": ["City Council", "Town Council", "Common Council",
+                    "Council", "Town Board", "Village Board",
+                    "Village Board of Trustees", "Board of Aldermen",
+                    "Board of Selectmen", "Select Board", "Borough Council",
+                    "Township Committee", "Township Council"]
+    },
+    "architectural_review_board": {
+      "canonical": "Architectural Review Board",
+      "abbreviation": "ARB",
+      "synonyms": ["Architectural Review Board", "ARB",
+                    "Board of Architectural Review", "BAR",
+                    "Design Review Board", "DRB",
+                    "Design Review Committee", "DRC"]
+    },
+    "historic_preservation": {
+      "canonical": "Historic Preservation Commission",
+      "abbreviation": "HPC",
+      "synonyms": ["Historic Preservation Commission", "HPC",
+                    "Landmarks Commission", "Historic District Commission",
+                    "HDC", "Landmarks Preservation Commission", "LPC",
+                    "Historical Commission"]
+    },
+    "zoning_administrator": {
+      "canonical": "Zoning Administrator",
+      "abbreviation": "ZA",
+      "synonyms": ["Zoning Administrator", "ZA", "Zoning Officer",
+                    "Zoning Official", "Zoning Enforcement Officer",
+                    "Code Enforcement Officer", "Development Services Director"]
+    },
+    "hearing_examiner": {
+      "canonical": "Hearing Examiner",
+      "abbreviation": "HE",
+      "synonyms": ["Hearing Examiner", "Hearing Officer",
+                    "Administrative Law Judge", "ALJ",
+                    "Zoning Hearing Examiner", "Land Use Hearing Examiner"]
+    },
+    "environmental_commission": {
+      "canonical": "Environmental Commission",
+      "abbreviation": "EC",
+      "synonyms": ["Environmental Commission", "Environmental Advisory Board",
+                    "Environmental Review Board", "Conservation Commission",
+                    "Sustainability Commission"]
+    },
+    "redevelopment_authority": {
+      "canonical": "Redevelopment Authority",
+      "abbreviation": "RA",
+      "synonyms": ["Redevelopment Authority", "Redevelopment Agency",
+                    "Community Development Authority", "CDA",
+                    "Urban Renewal Authority", "Housing Authority"]
+    },
+    "development_review_board": {
+      "canonical": "Development Review Board",
+      "abbreviation": "DRB",
+      "synonyms": ["Development Review Board", "DRB",
+                    "Development Review Committee", "Technical Review Committee",
+                    "TRC", "Site Plan Review Committee"]
+    },
+    "appeals_board": {
+      "canonical": "Board of Appeals",
+      "abbreviation": "BOA",
+      "synonyms": ["Board of Appeals", "BOA", "Appeals Board",
+                    "Administrative Appeals Board", "Board of Review"]
+    }
+  },
+
+  "state_terminology": {
+    "VA": {
+      "term_map": {
+        "proffer": "condition",
+        "proffer amendment": "condition_amendment",
+        "board of supervisors": "governing_body",
+        "duly advertised hearing": "public_hearing",
+        "special exception": "conditional_use"
+      },
+      "case_number_formats": {
+        "arlington": {
+          "pattern": "V-\\s?\\d{4,5}-\\d{2}-(?:UP|VA|APP)-\\d{1,2}",
+          "example": "V-11962-24-UP-1",
+          "type_codes": {"UP": "use_permit", "VA": "variance", "APP": "appeal"},
+          "separator": "[Oo]o{3,}Oo{3,}",
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "meeting-pdfs"
+        },
+        "alexandria": {
+          "pattern": "BZA\\s*#?\\s*\\d{4}-\\d{4,5}",
+          "example": "BZA#2024-00001",
+          "type_codes": {},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "danville": {
+          "pattern": "PZ\\d{2}-\\d{4,5}",
+          "example": "PZ24-00164",
+          "type_codes": {},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "herndon": {
+          "pattern": "BZA\\s*#?\\s*\\d{2}-\\d{3}",
+          "example": "BZA #24-002",
+          "type_codes": {},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "winchester": {
+          "pattern": "BZA-\\d{2}-\\d{3}",
+          "example": "BZA-24-328",
+          "type_codes": {},
+          "separator": null,
+          "pdf_prefix": "city-council_minutes_",
+          "pdf_filter": "board-of-zoning-appeals",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "louisa": {
+          "pattern": "(?:CUP|REZ|VAR|SE)\\d{4}-\\d{2,3}",
+          "example": "CUP2024-06",
+          "type_codes": {"CUP": "use_permit", "REZ": "rezoning", "VAR": "variance", "SE": "use_permit"},
+          "separator": null,
+          "pdf_prefix": "planning-commission_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "richmond": {
+          "pattern": "ORD\\.?\\s*\\d{4}-\\d{3}",
+          "example": "ORD. 2024-014",
+          "type_codes": {},
+          "separator": null,
+          "pdf_prefix": "city-council_minutes_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "stafford": {
+          "pattern": "(?:SE|VAR|APP)\\d{2}-\\d+",
+          "example": "SE23-01",
+          "type_codes": {"SE": "use_permit", "VAR": "variance", "APP": "appeal"},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "charlottesville": {
+          "pattern": "BZA\\s+\\d{2}-\\d{2}-\\d{3}",
+          "example": "BZA 24-07-001",
+          "type_codes": {},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "chesterfield": {
+          "pattern": "(?:CUP|REZ|VAR)\\s*\\d{2}-\\d{3,4}",
+          "example": "CUP 24-001",
+          "type_codes": {"CUP": "use_permit", "REZ": "rezoning", "VAR": "variance"},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "chesapeake": {
+          "pattern": "BZA-\\d{4}-\\d{4,5}",
+          "example": "BZA-2026-0005",
+          "type_codes": {},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "campbell": {
+          "pattern": "Z-\\d{2}-\\d{4}",
+          "example": "Z-24-0057",
+          "type_codes": {},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "henry": {
+          "pattern": "S-\\d{2}-\\d{2,3}",
+          "example": "S-26-09",
+          "type_codes": {},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "petersburg": {
+          "pattern": "\\d{2}-(?:Var|CUP|SUP|SE|APP|REZ)-\\d{2,3}",
+          "example": "25-Var-04",
+          "type_codes": {"Var": "variance", "CUP": "use_permit", "SUP": "use_permit", "SE": "use_permit", "APP": "appeal", "REZ": "rezoning"},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "emporia": {
+          "pattern": "\\d{2}-\\d{2,3}(?=\\s*:)",
+          "example": "22-01",
+          "type_codes": {},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "rockingham": {
+          "pattern": "(?:VAR|CUP|SE|REZ)\\d{2}-?\\d{0,3}",
+          "example": "VAR26-001",
+          "type_codes": {"VAR": "variance", "CUP": "use_permit", "SE": "use_permit", "REZ": "rezoning"},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "falls-church": {
+          "pattern": "(?:SE|VAR|CUP|SUP|APP)\\s*[-#]?\\s*\\d{2,4}",
+          "example": "SE 118",
+          "type_codes": {"SE": "use_permit", "VAR": "variance", "CUP": "use_permit", "SUP": "use_permit", "APP": "appeal"},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "suffolk": {
+          "pattern": "BZA\\d{2}-\\d{4}",
+          "example": "BZA40-2026",
+          "type_codes": {},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "fredericksburg": {
+          "pattern": "(?:BZA|VAR|CUP|SE|REZ)\\s*[-#]?\\s*\\d{2,4}-?\\d{0,4}",
+          "example": "BZA-24-001",
+          "type_codes": {"VAR": "variance", "CUP": "use_permit", "SE": "use_permit", "REZ": "rezoning"},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "botetourt": {
+          "pattern": "(?:SE|VAR|CUP|SUP|APP|REZ)\\s*[-#]?\\s*\\d{2,4}",
+          "example": "SE 53",
+          "type_codes": {"SE": "use_permit", "VAR": "variance", "CUP": "use_permit", "SUP": "use_permit", "APP": "appeal", "REZ": "rezoning"},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "dinwiddie": {
+          "pattern": "(?:CUP|VAR|SE|REZ|SUP)\\s*[-#]?\\s*\\d{2,4}-?\\d{0,4}",
+          "example": "CUP-24-001",
+          "type_codes": {"CUP": "use_permit", "VAR": "variance", "SE": "use_permit", "REZ": "rezoning", "SUP": "use_permit"},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "rockbridge": {
+          "pattern": "(?:VAR|CUP|SE|SUP|APP|REZ)\\s*[-#]?\\s*\\d{2,4}-?\\d{0,4}",
+          "example": "VAR-24-001",
+          "type_codes": {"VAR": "variance", "CUP": "use_permit", "SE": "use_permit", "SUP": "use_permit", "APP": "appeal", "REZ": "rezoning"},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "page": {
+          "pattern": "(?:CUP|VAR|SE|SUP|REZ)\\s*[-#]?\\s*\\d{2,4}-?\\d{0,4}",
+          "example": "CUP-24-01",
+          "type_codes": {"CUP": "use_permit", "VAR": "variance", "SE": "use_permit", "SUP": "use_permit", "REZ": "rezoning"},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        },
+        "poquoson": {
+          "pattern": "(?:CUP|VAR|SE|SUP|BZA)\\s*[-#]?\\s*\\d{2,4}-?\\d{0,4}",
+          "example": "BZA-24-001",
+          "type_codes": {"CUP": "use_permit", "VAR": "variance", "SE": "use_permit", "SUP": "use_permit"},
+          "separator": null,
+          "pdf_prefix": "board-of-zoning-appeals_",
+          "pdf_dir": "pdfs/meeting-minutes"
+        }
+      },
+      "common_bodies": ["bza", "planning_commission", "board_of_supervisors", "city_council", "architectural_review_board"]
+    },
+    "TX": {
+      "term_map": {
+        "specific use permit": "conditional_use",
+        "SUP": "conditional_use",
+        "planned development": "planned_unit_development",
+        "board of adjustment": "bza",
+        "commissioners court": "governing_body"
+      },
+      "case_number_formats": {},
+      "common_bodies": ["bza", "planning_commission", "city_council"]
+    },
+    "CA": {
+      "term_map": {
+        "conditional use permit": "conditional_use",
+        "specific plan": "specific_plan",
+        "tentative map": "subdivision",
+        "parcel map": "subdivision",
+        "tract map": "subdivision",
+        "environmental impact report": "study_report",
+        "EIR": "study_report",
+        "CEQA": "study_report"
+      },
+      "case_number_formats": {},
+      "common_bodies": ["planning_commission", "city_council", "hearing_examiner"]
+    },
+    "AZ": {
+      "term_map": {
+        "use permit": "conditional_use",
+        "board of adjustment": "bza",
+        "preliminary plat": "subdivision",
+        "final plat": "subdivision",
+        "PAD": "planned_unit_development"
+      },
+      "case_number_formats": {},
+      "common_bodies": ["bza", "planning_commission", "city_council"]
+    },
+    "NC": {
+      "term_map": {
+        "special use permit": "conditional_use",
+        "quasi-judicial hearing": "public_hearing",
+        "board of adjustment": "bza",
+        "preliminary plat": "subdivision"
+      },
+      "case_number_formats": {},
+      "common_bodies": ["bza", "planning_commission", "city_council", "board_of_supervisors"]
+    },
+    "OH": {
+      "term_map": {
+        "conditional use": "conditional_use",
+        "board of zoning appeals": "bza",
+        "planned unit development": "planned_unit_development",
+        "township trustees": "governing_body"
+      },
+      "case_number_formats": {},
+      "common_bodies": ["bza", "planning_commission", "city_council"]
+    },
+    "FL": {
+      "term_map": {
+        "development order": "decision_letter",
+        "concurrency": "study_report",
+        "DRI": "development_agreement",
+        "comprehensive plan amendment": "text_amendment",
+        "special exception": "conditional_use",
+        "board of county commissioners": "governing_body"
+      },
+      "case_number_formats": {},
+      "common_bodies": ["bza", "planning_commission", "city_council", "board_of_supervisors"]
+    },
+    "CO": {
+      "term_map": {
+        "conditional use": "conditional_use",
+        "1041 permit": "other_permit",
+        "planned unit development": "planned_unit_development",
+        "board of county commissioners": "governing_body"
+      },
+      "case_number_formats": {},
+      "common_bodies": ["bza", "planning_commission", "city_council", "board_of_supervisors"]
+    },
+    "WA": {
+      "term_map": {
+        "conditional use permit": "conditional_use",
+        "SEPA": "study_report",
+        "hearing examiner": "hearing_examiner",
+        "shoreline permit": "other_permit",
+        "growth management": "comprehensive_plan"
+      },
+      "case_number_formats": {},
+      "common_bodies": ["hearing_examiner", "planning_commission", "city_council"]
+    },
+    "NV": {
+      "term_map": {
+        "special use permit": "conditional_use",
+        "variance": "variance",
+        "design review": "historic_review",
+        "board of county commissioners": "governing_body"
+      },
+      "case_number_formats": {},
+      "common_bodies": ["bza", "planning_commission", "city_council", "board_of_supervisors"]
+    },
+    "IL": {
+      "term_map": {
+        "special use": "conditional_use",
+        "variation": "variance",
+        "planned development": "planned_unit_development",
+        "zoning board of appeals": "bza",
+        "plan commission": "planning_commission"
+      },
+      "case_number_formats": {},
+      "common_bodies": ["bza", "planning_commission", "city_council"]
+    }
+  },
+
+  "property_id_types": {
+    "rpc": {
+      "canonical": "parcel_id",
+      "label": "RPC",
+      "pattern": "RPC\\s*#?\\s*\\d{2}-\\d{3}-\\d{3}",
+      "municipalities": ["arlington"]
+    },
+    "gpin": {
+      "canonical": "parcel_id",
+      "label": "GPIN",
+      "pattern": "GPIN\\s*#?\\s*[\\d-]+",
+      "municipalities": ["virginia-beach", "norfolk", "chesapeake"]
+    },
+    "tax_map": {
+      "canonical": "parcel_id",
+      "label": "Tax Map",
+      "pattern": "(?:Tax\\s*)?Map\\s*#?\\s*[\\d-]+(?:-[A-Z]-\\d+)?",
+      "municipalities": ["winchester", "stafford"]
+    },
+    "parcel": {
+      "canonical": "parcel_id",
+      "label": "Parcel",
+      "pattern": "Parcel\\s*(?:ID|#|No\\.?)?\\s*\\d{4,}",
+      "municipalities": ["danville"]
+    },
+    "tax_parcel": {
+      "canonical": "parcel_id",
+      "label": "Tax Parcel",
+      "pattern": "Tax\\s+Parcel\\s+(?:Number|#)s?\\s+[A-Z]?\\d{3,}[-/]\\d{3,}(?:/\\d+)?",
+      "municipalities": ["richmond"]
+    }
+  },
+
+  "vote_patterns": {
+    "numeric_dash": {
+      "pattern": "vote of\\s+(\\d+)\\s*-\\s*(\\d+)(?:\\s*-\\s*(\\d+))?",
+      "example": "vote of 5-0",
+      "municipalities": ["arlington", "various"]
+    },
+    "motion_carried": {
+      "pattern": "motion carried\\s+(?:on a vote of\\s+)?(\\d+)\\s*-\\s*(\\d+)(?:\\s*-\\s*(\\d+))?",
+      "example": "motion carried on a vote of 6-0",
+      "municipalities": ["alexandria", "various"]
+    },
+    "approved_by": {
+      "pattern": "(?:approved|denied)\\s+by\\s+a\\s+(\\d+)\\s*-\\s*(\\d+)\\s+vote",
+      "example": "approved by a 6-0 vote",
+      "municipalities": ["danville", "various"]
+    },
+    "ayes_nays_list": {
+      "pattern": "AYES:\\s*(.+?)\\s*NAYS:\\s*(.+?)(?:ABSENT|ABSTAIN|$)",
+      "example": "AYES: Pahl, Shaner, Wilson / NAYS: Whitacre",
+      "municipalities": ["winchester", "stafford"]
+    },
+    "unanimous": {
+      "pattern": "(?:motion\\s+)?passed\\s+unanimously",
+      "example": "motion passed unanimously",
+      "municipalities": ["louisa", "various"]
+    },
+    "vote_colon": {
+      "pattern": "(?:Vote|VOTE):\\s*(\\d+)\\s*-\\s*(\\d+)(?:\\s*-\\s*(\\d+))?",
+      "example": "Vote: 5-0",
+      "municipalities": ["various"]
+    }
+  },
+
+  "zoning_districts": {
+    "residential": ["R-1", "R-2", "R-2-5", "R-3", "R-4", "R-5", "R-6", "R-8",
+                     "R-10", "R-15", "R-20", "RS", "RM", "RG", "MR",
+                     "RA4-32", "RA6-15", "RA8-18", "RA-H-3A",
+                     "SF", "SF-1", "SF-2", "MF", "MF-1", "MF-2",
+                     "RR", "RE", "RL", "RH", "RSF", "RMF"],
+    "commercial": ["C-1", "C-2", "C-3", "C-O", "C-O-1.0", "C-O-1.5", "C-O-2.5",
+                    "B-1", "B-2", "B-3",
+                    "CC", "CN", "CG", "CR", "CS", "CBD", "GC", "NC", "RC"],
+    "industrial": ["M-1", "M-2", "I-1", "I-2",
+                    "LI", "HI", "BP", "IP", "IL", "IH"],
+    "mixed_use": ["MU", "MU-VS", "PD", "PUD", "TND", "CP-FBC",
+                   "MX", "MXD", "TOD", "TC", "VC", "MU-1", "MU-2"],
+    "special": ["S-3A", "S-D", "CM",
+                 "AG", "A-1", "A-2", "OS", "P", "PI", "GI", "FW"],
+    "overlays": ["HW", "H", "HOD", "CDD",
+                  "FP", "HP", "CBOD", "AO", "SPO", "TOD-O"]
+  }
+}

@@ -13,70 +13,64 @@ from typing import Optional
 from crawler.analysis.classifier import classify_pdf
 from crawler.fetching.downloader import download_file
 
+from .ontology import classify_by_ontology
 from .schemas import ZoningDocument
 
 log = logging.getLogger(__name__)
 
-# ── Enhanced zoning classification patterns ──────────────────────────────
+# ── URL-path heuristic fallback patterns ─────────────────────────────────
+# Maps URL path segments to document types as a last resort before unknown.
 
-_ZONING_CLASSIFICATIONS: dict[str, re.Pattern] = {
-    "ordinance": re.compile(
-        r"zoning\s*code|municipal\s*code|code\s*of\s*ordinances|"
-        r"zoning\s*ordinance|unified\s*development|"
-        r"land\s*development\s*code|development\s*regulations",
-        re.IGNORECASE,
-    ),
-    "staff_report": re.compile(
-        r"staff\s*(?:analysis|report|memo|recommendation)|"
-        r"planning\s*report|case\s*report",
-        re.IGNORECASE,
-    ),
-    "application": re.compile(
-        r"(?:zoning|rezoning|variance|conditional\s*use|special\s*exception|"
-        r"special\s*permit)\s*application|"
-        r"application\s*(?:for|to)\s*(?:rezone|variance)",
-        re.IGNORECASE,
-    ),
-    "decision": re.compile(
-        r"(?:approval|denial|determination|decision|resolution)\s*"
-        r"(?:of|for|regarding)?\s*(?:zoning|rezoning|variance|"
-        r"conditional\s*use|special\s*exception)",
-        re.IGNORECASE,
-    ),
-    "comprehensive_plan": re.compile(
-        r"comprehensive\s*plan|comp\s*plan|future\s*land\s*use|"
-        r"general\s*plan|master\s*plan",
-        re.IGNORECASE,
-    ),
-    "zoning_map": re.compile(
-        r"zoning\s*map|district\s*map|land\s*use\s*map|"
-        r"official\s*map|zoning\s*atlas",
-        re.IGNORECASE,
-    ),
-}
+_URL_PATH_HEURISTICS: list[tuple[re.Pattern, str]] = [
+    (re.compile(r"/permits?/", re.IGNORECASE), "building_permit"),
+    (re.compile(r"/forms?/", re.IGNORECASE), "form_template"),
+    (re.compile(r"/maps?/", re.IGNORECASE), "land_use_map"),
+    (re.compile(r"/plats?/", re.IGNORECASE), "plat_survey"),
+    (re.compile(r"/agendas?/|/agendacenter", re.IGNORECASE), "meeting_agenda"),
+    (re.compile(r"/minutes/", re.IGNORECASE), "meeting_minutes"),
+    (re.compile(r"/packets?/", re.IGNORECASE), "meeting_packet"),
+    (re.compile(r"/ordinances?/", re.IGNORECASE), "ordinance"),
+    (re.compile(r"/resolutions?/", re.IGNORECASE), "resolution"),
+    (re.compile(r"/notices?/", re.IGNORECASE), "public_notice"),
+    (re.compile(r"/plans?/", re.IGNORECASE), "comprehensive_plan"),
+    (re.compile(r"/studies|/reports?/", re.IGNORECASE), "study_report"),
+    (re.compile(r"/presentations?/", re.IGNORECASE), "presentation"),
+    (re.compile(r"/checklists?/", re.IGNORECASE), "checklist"),
+    (re.compile(r"/fees?/", re.IGNORECASE), "fee_schedule"),
+]
 
 
 def classify_zoning_document(url: str, link_text: str) -> str:
-    """Classify a document using enhanced zoning patterns.
+    """Classify a document using the ontology-driven cascade.
 
-    Falls back to the base classifier if no zoning-specific match.
+    Priority order:
+        1. Ontology regex patterns (32 types, priority-ordered)
+        2. Base PDF classifier fallback
+        3. URL-path heuristic (path segment matching)
+        4. Broad zoning-relevance check → other_zoning
+        5. unknown
     """
-    combined = f"{url} {link_text}"
+    # 1. Try ontology-driven classification (highest priority)
+    ontology_result = classify_by_ontology(url, link_text)
+    if ontology_result is not None:
+        return ontology_result
 
-    # Try zoning-specific patterns first
-    for cls_name, pattern in _ZONING_CLASSIFICATIONS.items():
-        if pattern.search(combined):
-            return cls_name
-
-    # Fall back to base classifier
+    # 2. Fall back to base classifier
     base_classes = classify_pdf(url, link_text)
     if "ordinance" in base_classes:
         return "ordinance"
 
-    # Check if it's zoning-related at all
+    # 3. URL-path heuristic
+    for pattern, doc_type in _URL_PATH_HEURISTICS:
+        if pattern.search(url):
+            return doc_type
+
+    # 4. Check if it's zoning-related at all
+    combined = f"{url} {link_text}"
     if re.search(r"zoning|rezone|variance|planning|land.?use", combined, re.I):
         return "other_zoning"
 
+    # 5. Use base classifier result or unknown
     return base_classes[0] if base_classes else "unknown"
 
 
