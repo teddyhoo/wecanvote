@@ -20,6 +20,9 @@ import json
 import sys
 import os
 from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent.parent
 
 # Add parent directory to path so we can import research data files
 sys.path.insert(0, os.path.expanduser("~"))
@@ -1196,7 +1199,7 @@ def main():
         print("\n[OK] All validations passed")
 
     # Write JSON
-    outpath = "/Users/edwardhooban/Downloads/WECANVOTE/virginia-special-districts.json"
+    outpath = str(ROOT / "virginia-special-districts.json")
     with open(outpath, "w") as f:
         json.dump(output, f, indent=2, ensure_ascii=False)
 

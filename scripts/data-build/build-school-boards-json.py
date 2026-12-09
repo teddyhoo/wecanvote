@@ -7,6 +7,9 @@ Covers all 133 Virginia localities (95 counties + 38 independent cities).
 
 import json
 from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent.parent
 
 
 def build_cities_af():
@@ -1887,7 +1890,7 @@ def main():
     print(f"[OK] Appointed: {', '.join(loc['name'] for loc in appointed)}")
     print(f"[OK] Shared divisions: {len(shared)}")
 
-    outpath = "/Users/edwardhooban/DOWNLOADS/WECANVOTE/virginia-school-boards.json"
+    outpath = str(ROOT / "virginia-school-boards.json")
     with open(outpath, "w") as f:
         json.dump(output, f, indent=2, ensure_ascii=False)
     print(f"\n[DONE] Wrote {outpath}")

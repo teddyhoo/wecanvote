@@ -43,14 +43,16 @@ import time
 import re
 import argparse
 from datetime import date
+from pathlib import Path
 
 # ---------------------------------------------------------------------------
 # Constants
 # ---------------------------------------------------------------------------
+ROOT = Path(__file__).resolve().parent.parent.parent
 LEGACY_BASE = "https://legacylis.virginia.gov/SiteInformation/csv"
 BLOB_BASE = "https://lis.blob.core.windows.net/lisfiles"
-CACHE_DIR = os.path.expanduser("~/Downloads/WECANVOTE/voting-cache")
-OUTPUT_FILE = os.path.expanduser("~/Downloads/WECANVOTE/virginia-ga-voting-records.json")
+CACHE_DIR = str(ROOT / "voting-cache")
+OUTPUT_FILE = str(ROOT / "virginia-ga-voting-records.json")
 STAGING_FILE = os.path.join(CACHE_DIR, "_staging.jsonl")
 USER_AGENT = "WeCanVote-VA-Voting-Scraper/1.0 (civic data project; polite; cached)"
 

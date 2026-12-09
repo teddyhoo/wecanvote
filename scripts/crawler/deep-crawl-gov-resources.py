@@ -47,11 +47,11 @@ from bs4 import BeautifulSoup
 # Paths & Constants
 # ---------------------------------------------------------------------------
 
-SCRIPT_DIR = Path(__file__).resolve().parent
-CACHE_DIR = SCRIPT_DIR / "municipality-cache"
-SEED_FILE = SCRIPT_DIR / "virginia-municipalities.json"
-SITES_FILE = SCRIPT_DIR / "virginia-municipality-sites.json"
-OUTPUT_FILE = SCRIPT_DIR / "virginia-gov-resources.json"
+ROOT = Path(__file__).resolve().parent.parent.parent
+CACHE_DIR = ROOT / "municipality-cache"
+SEED_FILE = ROOT / "virginia-municipalities.json"
+SITES_FILE = ROOT / "virginia-municipality-sites.json"
+OUTPUT_FILE = ROOT / "virginia-gov-resources.json"
 STATE_FILE = CACHE_DIR / "_deep_crawl_state.json"
 
 TODAY = datetime.now().strftime("%Y-%m-%d")

@@ -11,11 +11,12 @@ Research date: November 2026
 import json
 import re
 import os
+from pathlib import Path
 
-SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-JSON_PATH = os.path.join(SCRIPT_DIR, "virginia-school-boards.json")
-BUILD_PATH = os.path.join(SCRIPT_DIR, "build-school-boards-json.py")
-DASHBOARD_PATH = os.path.join(SCRIPT_DIR, "virginia-political-dashboard.html")
+ROOT = Path(__file__).resolve().parent.parent.parent
+JSON_PATH = str(ROOT / "virginia-school-boards.json")
+BUILD_PATH = str(ROOT / "build-school-boards-json.py")
+DASHBOARD_PATH = str(ROOT / "virginia-political-dashboard.html")
 
 # Researched lookup table: locality name -> replacement member data
 # Each entry: { "members": [...], "chair": str|None, "vice_chair": str|None }

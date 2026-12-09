@@ -32,11 +32,12 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime
+from pathlib import Path
 
-SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-SEED_FILE = os.path.join(SCRIPT_DIR, "virginia-municipalities.json")
-OUTPUT_FILE = os.path.join(SCRIPT_DIR, "virginia-municipality-sites.json")
-CACHE_DIR = os.path.join(SCRIPT_DIR, "municipality-cache")
+ROOT = Path(__file__).resolve().parent.parent.parent
+SEED_FILE = str(ROOT / "virginia-municipalities.json")
+OUTPUT_FILE = str(ROOT / "virginia-municipality-sites.json")
+CACHE_DIR = str(ROOT / "municipality-cache")
 STATE_FILE = os.path.join(CACHE_DIR, "_crawl_state.json")
 STAGING_FILE = os.path.join(CACHE_DIR, "_staging.jsonl")
 

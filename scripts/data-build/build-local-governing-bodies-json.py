@@ -5,6 +5,9 @@ Compiles city council and county board of supervisors data for all 133 Virginia 
 """
 import json
 from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent.parent
 
 def build_cities():
     """Return list of all 38 independent city governing bodies."""
@@ -1739,7 +1742,7 @@ def main():
         "localities": all_localities
     }
 
-    outfile = "/Users/edwardhooban/DOWNLOADS/WECANVOTE/virginia-local-governing-bodies.json"
+    outfile = str(ROOT / "virginia-local-governing-bodies.json")
     with open(outfile, "w") as f:
         json.dump(data, f, indent=2)
 

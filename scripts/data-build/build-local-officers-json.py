@@ -2,6 +2,9 @@
 """Build virginia-local-constitutional-officers.json from compiled research data."""
 import json
 from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent.parent
 
 def build():
     data = {
@@ -1161,7 +1164,7 @@ def build():
     cities = [l for l in locs if l["type"] == "independent_city"]
     print(f"Counties: {len(counties)}, Independent Cities: {len(cities)}, Total: {len(locs)}")
 
-    with open("/Users/edwardhooban/DOWNLOADS/WECANVOTE/virginia-local-constitutional-officers.json", "w") as f:
+    with open(str(ROOT / "virginia-local-constitutional-officers.json"), "w") as f:
         json.dump(data, f, indent=2)
     print("Written to virginia-local-constitutional-officers.json")
 

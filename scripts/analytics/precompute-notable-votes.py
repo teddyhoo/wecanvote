@@ -17,11 +17,12 @@ import json
 import re
 import os
 import sys
+from pathlib import Path
 
-SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-VOTING_FILE = os.path.join(SCRIPT_DIR, 'virginia-ga-voting-records.json')
-OFFICEHOLDERS_FILE = os.path.join(SCRIPT_DIR, 'virginia-officeholders-statewide-ga.json')
-DASHBOARD_FILE = os.path.join(SCRIPT_DIR, 'virginia-political-dashboard.html')
+ROOT = Path(__file__).resolve().parent.parent.parent
+VOTING_FILE = str(ROOT / 'virginia-ga-voting-records.json')
+OFFICEHOLDERS_FILE = str(ROOT / 'virginia-officeholders-statewide-ga.json')
+DASHBOARD_FILE = str(ROOT / 'virginia-political-dashboard.html')
 
 PARTY_LINE_THRESHOLD = 0.80  # 80% cohesion = party-line vote
 

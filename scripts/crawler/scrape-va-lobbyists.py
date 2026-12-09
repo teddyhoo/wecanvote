@@ -35,14 +35,16 @@ import re
 import ssl
 from html.parser import HTMLParser
 from datetime import date
+from pathlib import Path
 
 # ---------------------------------------------------------------------------
 # Constants
 # ---------------------------------------------------------------------------
+ROOT = Path(__file__).resolve().parent.parent.parent
 BASE_URL = "https://ethicssearch.dls.virginia.gov"
 FILING_URL = BASE_URL + "/ViewFormBinary.aspx"
-CACHE_DIR = os.path.expanduser("~/Downloads/WECANVOTE/lobbyist-cache")
-OUTPUT_FILE = os.path.expanduser("~/Downloads/WECANVOTE/virginia-lobbyist-registrations.json")
+CACHE_DIR = str(ROOT / "lobbyist-cache")
+OUTPUT_FILE = str(ROOT / "virginia-lobbyist-registrations.json")
 STAGING_FILE = os.path.join(CACHE_DIR, "_results.jsonl")
 USER_AGENT = "WeCanVote-VA-Lobbyist-Scraper/1.0 (civic data project; polite; cached)"
 

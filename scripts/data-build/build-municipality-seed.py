@@ -19,10 +19,11 @@ import sys
 import time
 import urllib.request
 from datetime import datetime
+from pathlib import Path
 
-SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-INPUT_FILE = os.path.join(SCRIPT_DIR, "virginia-local-governing-bodies.json")
-OUTPUT_FILE = os.path.join(SCRIPT_DIR, "virginia-municipalities.json")
+ROOT = Path(__file__).resolve().parent.parent.parent
+INPUT_FILE = str(ROOT / "virginia-local-governing-bodies.json")
+OUTPUT_FILE = str(ROOT / "virginia-municipalities.json")
 TODAY = datetime.now().strftime("%Y-%m-%d")
 
 USER_AGENT = "WeCanVote-VA-Municipality-Crawler/1.0 (civic data project; polite; cached)"
