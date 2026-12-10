@@ -21,6 +21,7 @@ from crawler.data.entity import EntityTarget
 from crawler.fetching.http_client import TieredHttpClient
 from crawler.fetching.rate_limiter import PerDomainRateLimiter
 from crawler.fetching.request_logger import RequestLogger
+from crawler.fetching.site_strategies import SiteStrategyRegistry
 
 from crawler.zoning_crawl import ZoningPhase
 from crawler.zoning_crawl.crawl_state import ZoningCrawlState
@@ -36,6 +37,7 @@ from crawler.zoning_crawl.schemas import (
 )
 from crawler.zoning_crawl.site_recon import run_site_recon
 from crawler.zoning_crawl.target_selector import (
+    select_top_cities,
     select_top_n_per_state,
     write_target_selection,
 )
@@ -69,6 +71,23 @@ def build_parser() -> argparse.ArgumentParser:
         "--entity", "-e",
         type=str, nargs="+",
         help="Entity name(s) to crawl (substring match)",
+    )
+    parser.add_argument(
+        "--top-cities",
+        type=int, default=0,
+        help="Select top N cities globally by population (instead of per-state)",
+    )
+
+    # Crawl presets
+    parser.add_argument(
+        "--deep",
+        action="store_true",
+        help="Deep crawl preset: max-pages=150, max-depth=5, follow-threshold=1, max-docs=400",
+    )
+    parser.add_argument(
+        "--google-fallback",
+        action="store_true",
+        help="Enable Google Search PDF discovery fallback for low-result entities",
     )
 
     # Pipeline control
@@ -150,6 +169,18 @@ def main(argv: list[str] | None = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
 
+    # Apply --deep preset (overrides defaults unless user explicitly provided them)
+    if args.deep:
+        raw_args = argv if argv is not None else sys.argv[1:]
+        if "--max-pages" not in raw_args:
+            args.max_pages = 150
+        if "--max-depth" not in raw_args:
+            args.max_depth = 5
+        if "--follow-threshold" not in raw_args:
+            args.follow_threshold = 1
+        if "--max-docs" not in raw_args:
+            args.max_docs = 400
+
     # Configure logging
     level = logging.DEBUG if args.verbose else logging.INFO
     handler = logging.StreamHandler(sys.stderr)
@@ -201,6 +232,19 @@ def main(argv: list[str] | None = None) -> int:
         selection: dict[str, list[EntityTarget]] = {}
         for e in entities:
             selection.setdefault(e.state_code, []).append(e)
+    elif args.top_cities > 0:
+        # Global top N cities by population (not per-state)
+        selection = select_top_cities(
+            config.targets_file,
+            n=args.top_cities,
+            states=config.states,
+        )
+        # Flatten for processing
+        entities = []
+        for state_entities in selection.values():
+            entities.extend(state_entities)
+        # Sort globally by population so highest-pop cities go first
+        entities.sort(key=lambda e: e.population or 0, reverse=True)
     else:
         selection = select_top_n_per_state(
             config.targets_file,
@@ -279,6 +323,7 @@ def main(argv: list[str] | None = None) -> int:
         rpm=config.per_domain_rpm,
         default_delay=config.fetch_delay,
     )
+    strategy_registry = SiteStrategyRegistry(config.strategy_file)
 
     results: list[ZoningCrawlResult] = []
 
@@ -363,6 +408,7 @@ def main(argv: list[str] | None = None) -> int:
                 ordinances, ord_docs = find_ordinances(
                     recon, http, entity.name,
                     state_code=entity.state_code,
+                    google_fallback=args.google_fallback,
                 )
                 result.ordinances = ordinances
                 all_documents.extend(ord_docs)
@@ -400,6 +446,8 @@ def main(argv: list[str] | None = None) -> int:
                     download_timeout=config.download_timeout,
                     user_agent=config.user_agent,
                     min_pdf_size=config.min_pdf_size,
+                    http_client=http,
+                    strategy_registry=strategy_registry,
                 )
 
                 result.documents = harvested
@@ -436,6 +484,10 @@ def main(argv: list[str] | None = None) -> int:
             result.pdfs_downloaded,
             result.total_bytes / 1_048_576 if result.total_bytes else 0,
         )
+
+    # ── Save strategy registry ──────────────────────────────────────
+
+    strategy_registry.save()
 
     # ── Write global manifest ────────────────────────────────────────
 

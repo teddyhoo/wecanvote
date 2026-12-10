@@ -8,13 +8,17 @@ import re
 import time
 import urllib.parse
 from pathlib import Path
-from typing import Optional
+from typing import TYPE_CHECKING, Optional
 
 from crawler.analysis.classifier import classify_pdf
-from crawler.fetching.downloader import download_file
+from crawler.fetching.downloader import download_file_ex
 
 from .ontology import classify_by_ontology
 from .schemas import ZoningDocument
+
+if TYPE_CHECKING:
+    from crawler.fetching.http_client import TieredHttpClient
+    from crawler.fetching.site_strategies import SiteStrategyRegistry
 
 log = logging.getLogger(__name__)
 
@@ -83,6 +87,8 @@ def harvest_documents(
     download_timeout: int = 120,
     user_agent: str = "WeCanVote-Crawler/0.1 (civic data project; polite; cached)",
     min_pdf_size: int = 1024,
+    http_client: Optional[TieredHttpClient] = None,
+    strategy_registry: Optional[SiteStrategyRegistry] = None,
 ) -> list[ZoningDocument]:
     """Download and classify zoning documents.
 
@@ -94,6 +100,8 @@ def harvest_documents(
         download_timeout: Download timeout in seconds.
         user_agent: User-Agent header value.
         min_pdf_size: Minimum PDF size in bytes.
+        http_client: TieredHttpClient for cookie propagation and sessions.
+        strategy_registry: Per-domain strategy registry for method selection.
 
     Returns:
         Updated list of ZoningDocument with local paths and classifications.
@@ -142,16 +150,18 @@ def harvest_documents(
             continue
 
         download_url = _rewrite_download_url(doc.url)
-        size = download_file(
+        dl_result = download_file_ex(
             download_url,
             local_path,
             timeout=download_timeout,
-            user_agent=user_agent,
             min_size=min_pdf_size,
+            http_client=http_client,
+            strategy_registry=strategy_registry,
         )
-        if size:
+        if dl_result.success:
             doc.local_path = str(local_path)
-            doc.file_size = size
+            doc.file_size = dl_result.file_size
+            doc.download_method = dl_result.method
             downloaded += 1
         else:
             failed += 1

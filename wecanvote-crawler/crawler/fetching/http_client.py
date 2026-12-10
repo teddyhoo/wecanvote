@@ -87,6 +87,9 @@ class TieredHttpClient:
         self._browser = None
         self._playwright = None
 
+        # Persistent Playwright contexts keyed by domain
+        self._pw_contexts: dict = {}
+
     # -- requests.Session-compatible interface --------------------------------
 
     @property
@@ -127,6 +130,45 @@ class TieredHttpClient:
         self.entity = entity
         if self.request_logger:
             self.request_logger.set_entity(entity)
+
+    # -- cookie export -------------------------------------------------------
+
+    def export_cookies(self, url: str) -> dict[str, str]:
+        """Export cookies applicable to *url* as a simple name→value dict.
+
+        Merges cookies from requests.Session and any persistent Playwright
+        context for the domain.
+        """
+        domain = urllib.parse.urlparse(url).hostname or ""
+        cookies: dict[str, str] = {}
+
+        # Cookies from requests.Session
+        for cookie in self._session.cookies:
+            cookie_domain = (cookie.domain or "").lstrip(".")
+            if cookie_domain and (domain == cookie_domain or domain.endswith("." + cookie_domain)):
+                cookies[cookie.name] = cookie.value
+
+        # Cookies from persistent Playwright context
+        ctx = self._pw_contexts.get(domain)
+        if ctx is not None:
+            try:
+                for c in ctx.cookies():
+                    c_domain = (c.get("domain", "") or "").lstrip(".")
+                    if c_domain and (domain == c_domain or domain.endswith("." + c_domain)):
+                        cookies[c["name"]] = c["value"]
+            except Exception:
+                pass
+
+        return cookies
+
+    def export_cookie_string(self, url: str) -> str:
+        """Export cookies for *url* as a curl-compatible cookie header string."""
+        cookies = self.export_cookies(url)
+        return "; ".join(f"{k}={v}" for k, v in cookies.items())
+
+    def get_playwright_context(self, domain: str):
+        """Return the persistent Playwright BrowserContext for *domain*, or None."""
+        return self._pw_contexts.get(domain)
 
     # -- tiered dispatch -----------------------------------------------------
 
@@ -200,17 +242,26 @@ class TieredHttpClient:
         if self._browser is None:
             self._playwright = sync_playwright().start()
             self._browser = self._playwright.chromium.launch(headless=True)
-        context = self._browser.new_context(user_agent=self._ua)
-        cookie_list = []
-        for cookie in self._session.cookies:
-            cookie_list.append({
-                "name": cookie.name,
-                "value": cookie.value,
-                "domain": cookie.domain or urllib.parse.urlparse(url).hostname,
-                "path": cookie.path or "/",
-            })
-        if cookie_list:
-            context.add_cookies(cookie_list)
+
+        domain = urllib.parse.urlparse(url).hostname or ""
+
+        # Reuse persistent context for this domain, or create a new one
+        context = self._pw_contexts.get(domain)
+        if context is None:
+            context = self._browser.new_context(user_agent=self._ua)
+            # Inject cookies from requests.Session into the new context
+            cookie_list = []
+            for cookie in self._session.cookies:
+                cookie_list.append({
+                    "name": cookie.name,
+                    "value": cookie.value,
+                    "domain": cookie.domain or domain,
+                    "path": cookie.path or "/",
+                })
+            if cookie_list:
+                context.add_cookies(cookie_list)
+            self._pw_contexts[domain] = context
+
         page = context.new_page()
         resp = page.goto(url, wait_until="networkidle",
                          timeout=kwargs.get("timeout", DEFAULT_TIMEOUT) * 1000)
@@ -218,8 +269,25 @@ class TieredHttpClient:
         status = resp.status if resp else 200
         headers = dict(resp.headers) if resp else {}
         page.close()
-        context.close()
+
+        # Harvest cookies from Playwright context back to requests.Session
+        self._harvest_pw_cookies(context, domain)
+
         return _PlaywrightResponse(status, headers, body, url)
+
+    def _harvest_pw_cookies(self, context, domain: str) -> None:
+        """Copy cookies from a Playwright BrowserContext back to self._session."""
+        try:
+            pw_cookies = context.cookies()
+        except Exception:
+            return
+        for c in pw_cookies:
+            self._session.cookies.set(
+                c["name"],
+                c["value"],
+                domain=c.get("domain", domain),
+                path=c.get("path", "/"),
+            )
 
     def _tier4_request(self, method, url, **kwargs):
         raise NotImplementedError("Tier 4 (CAPTCHA-solving service) is not yet implemented")
@@ -254,6 +322,13 @@ class TieredHttpClient:
                 self._tls_session.close()
             except Exception:
                 pass
+        # Close all persistent Playwright contexts
+        for domain, ctx in list(self._pw_contexts.items()):
+            try:
+                ctx.close()
+            except Exception:
+                pass
+        self._pw_contexts.clear()
         if self._browser is not None:
             try:
                 self._browser.close()

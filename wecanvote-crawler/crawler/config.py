@@ -16,6 +16,7 @@ class CrawlConfig:
     output_dir: Path = field(default=None)
     cache_dir: Path = field(default=None)
     state_dir: Path = field(default=None)
+    strategy_file: Path = field(default=None)
     entity_configs_dir: Path = field(default=None)
 
     # Rate limiting
@@ -71,5 +72,7 @@ class CrawlConfig:
             self.cache_dir = self.project_root / "crawl-cache"
         if self.state_dir is None:
             self.state_dir = self.project_root / "crawl-cache" / "_state"
+        if self.strategy_file is None:
+            self.strategy_file = self.state_dir / "site_strategies.json"
         if self.entity_configs_dir is None:
             self.entity_configs_dir = Path(__file__).resolve().parent.parent / "entity_configs"
