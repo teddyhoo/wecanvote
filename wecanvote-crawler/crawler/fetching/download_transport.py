@@ -383,36 +383,48 @@ def _download_playwright(
         http_client._pw_contexts[domain] = context
 
     page = context.new_page()
+
     try:
-        # Navigate and read the response directly — this handles both
-        # inline PDFs and 403/redirect responses quickly.
-        resp = page.goto(url, wait_until="load", timeout=timeout * 1000)
-        if resp is None:
-            return None
-
-        # Check for download triggered by navigation (Content-Disposition)
+        resp = None
+        download = None
         try:
-            # Short timeout: if a download event fires, grab it
-            download = page.wait_for_event("download", timeout=3000)
-            local_path.parent.mkdir(parents=True, exist_ok=True)
-            download.save_as(str(local_path))
-            http_client._harvest_pw_cookies(context, domain)
-            if local_path.exists():
-                size = local_path.stat().st_size
-                return size if 0 < size <= max_size else None
-            return None
-        except Exception:
-            pass
+            resp = page.goto(url, wait_until="load", timeout=timeout * 1000)
+        except Exception as goto_exc:
+            # "Download is starting" means the server sent Content-Disposition
+            # and Playwright fired a download event instead of a page load.
+            if "download" not in str(goto_exc).lower():
+                raise  # genuine navigation error
+            # Wait for the download event that triggered the exception
+            try:
+                download = page.wait_for_event("download", timeout=10000)
+            except Exception:
+                log.debug("Playwright: download event not received for %s", url)
+                return None
 
-        # Read response body directly (inline PDF or error page)
-        body = resp.body()
-        if len(body) > max_size:
+        # If we didn't get a download from the exception path, check if the
+        # page response itself triggers a download (some servers do inline)
+        if download is None and resp is not None:
+            # Normal page load — read response body (inline PDF or error page)
+            body = resp.body()
+            if len(body) > max_size:
+                return None
+            local_path.parent.mkdir(parents=True, exist_ok=True)
+            with open(local_path, "wb") as f:
+                f.write(body)
+            http_client._harvest_pw_cookies(context, domain)
+            return len(body)
+
+        if download is None:
             return None
+
+        # Save the captured download
         local_path.parent.mkdir(parents=True, exist_ok=True)
-        with open(local_path, "wb") as f:
-            f.write(body)
+        download.save_as(str(local_path))
         http_client._harvest_pw_cookies(context, domain)
-        return len(body)
+        if local_path.exists():
+            size = local_path.stat().st_size
+            return size if 0 < size <= max_size else None
+        return None
     except Exception as exc:
         log.debug("Playwright download failed for %s: %s", url, exc)
         return None
@@ -496,31 +508,42 @@ def _download_playwright_stealth(
         context.add_cookies(pw_cookies)
 
     page = context.new_page()
+
     try:
-        resp = page.goto(url, wait_until="load", timeout=timeout * 1000)
-        if resp is None:
-            return None
-
-        # Check for download event (short timeout)
+        resp = None
+        download = None
         try:
-            download = page.wait_for_event("download", timeout=3000)
-            local_path.parent.mkdir(parents=True, exist_ok=True)
-            download.save_as(str(local_path))
-            if local_path.exists():
-                size = local_path.stat().st_size
-                return size if 0 < size <= max_size else None
-            return None
-        except Exception:
-            pass
+            resp = page.goto(url, wait_until="load", timeout=timeout * 1000)
+        except Exception as goto_exc:
+            if "download" not in str(goto_exc).lower():
+                raise
+            # Wait for the download event that triggered the exception
+            try:
+                download = page.wait_for_event("download", timeout=10000)
+            except Exception:
+                log.debug("Stealth: download event not received for %s", url)
+                return None
 
-        # Read response body
-        body = resp.body()
-        if len(body) > max_size:
+        # Normal page load — read response body
+        if download is None and resp is not None:
+            body = resp.body()
+            if len(body) > max_size:
+                return None
+            local_path.parent.mkdir(parents=True, exist_ok=True)
+            with open(local_path, "wb") as f:
+                f.write(body)
+            return len(body)
+
+        if download is None:
             return None
+
+        # Save the captured download
         local_path.parent.mkdir(parents=True, exist_ok=True)
-        with open(local_path, "wb") as f:
-            f.write(body)
-        return len(body)
+        download.save_as(str(local_path))
+        if local_path.exists():
+            size = local_path.stat().st_size
+            return size if 0 < size <= max_size else None
+        return None
     except Exception as exc:
         log.debug("Stealth Playwright failed for %s: %s", url, exc)
         return None
