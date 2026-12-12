@@ -960,6 +960,10 @@ def main():
     parser = argparse.ArgumentParser(
         description="GPT ACFR Revenue Extraction Experiment")
     parser.add_argument(
+        "--municipality", default=None,
+        help="Comma-separated municipality filter, or 'all' for every "
+             "municipality with marker extraction data (default: TARGET_MUNIS)")
+    parser.add_argument(
         "--api-key", default=None,
         help="OpenAI API key (or set OPENAI_API_KEY env)")
     parser.add_argument(
@@ -991,8 +995,19 @@ def main():
     strategies_list = [s.strip() for s in args.strategies.split(",")]
     strategies_list = [s for s in strategies_list if s in STRATEGIES]
 
+    # Determine municipality list
+    if args.municipality and args.municipality.lower() == "all":
+        # Scan extracted_revenues_marker for all available municipalities
+        munis = sorted(
+            p.stem for p in EXTRACTED_DIR.glob("*.json") if p.stat().st_size > 0
+        )
+    elif args.municipality:
+        munis = [m.strip().lower() for m in args.municipality.split(",")]
+    else:
+        munis = list(TARGET_MUNIS)
+
     print(f"GPT ACFR Extraction Experiment")
-    print(f"  Municipalities: {', '.join(TARGET_MUNIS)}")
+    print(f"  Municipalities: {', '.join(munis)}")
     print(f"  Models: {', '.join(models)}")
     print(f"  Strategies: {', '.join(strategies_list)}")
     print(f"  Max tables per muni: {args.max_tables}")
@@ -1001,7 +1016,7 @@ def main():
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     experiment_results = []
 
-    for muni in TARGET_MUNIS:
+    for muni in munis:
         display = muni.replace("-", " ").title()
         print(f"\n{'='*60}")
         print(f"  {display}")
